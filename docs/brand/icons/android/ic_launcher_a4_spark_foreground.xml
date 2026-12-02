@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Kilo A4 (AI Spark): kinetic K with AI 4-point sparkle nestled in the right bay -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.82"
+        android:scaleY="0.82">
+        <path
+            android:fillColor="#FFF3F4EF"
+            android:pathData="M33.3,27 H37.2 C38.5,27 39.5,28 39.5,29.3 V78.7 C39.5,80 38.5,81 37.2,81 H28.8 C27.5,81 26.5,80 26.5,78.7 V34.0 C26.5,33.4 26.7,32.8 27.2,32.3 L31.6,27.7 C32.1,27.2 32.7,27 33.3,27 Z" />
+        <path android:pathData="M59.5,27 H73.0 C74.5,27 75.3,28.7 74.4,29.9 L56.2,53.0 L75.0,78.1 C75.9,79.3 75.1,81 73.6,81 H60.2 C58.9,81 57.7,80.3 57.0,79.2 L43.8,57.8 C42.5,55.8 42.5,50.2 43.8,48.2 L56.3,28.8 C57.0,27.7 58.2,27 59.5,27 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:endX="72"
+                    android:endY="81"
+                    android:startX="46"
+                    android:startY="27"
+                    android:type="linear">
+                    <item
+                        android:color="#FFDCFF5C"
+                        android:offset="0.0" />
+                    <item
+                        android:color="#FFB0E21C"
+                        android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path
+            android:fillAlpha="0.20"
+            android:fillColor="#FF14161A"
+            android:pathData="M56.2,53.0 L75.0,78.1 C75.9,79.3 75.1,81 73.6,81 H60.2 C58.9,81 57.7,80.3 57.0,79.2 L45.0,59.8 Z" />
+        <path
+            android:fillColor="#FFF3F4EF"
+            android:pathData="M75.5,43.5 C76.5,49.8 79.2,52.5 85.5,53.5 C79.2,54.5 76.5,57.2 75.5,63.5 C74.5,57.2 71.8,54.5 65.5,53.5 C71.8,52.5 74.5,49.8 75.5,43.5 Z" />
+    </group>
+</vector>

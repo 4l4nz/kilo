@@ -1,0 +1,1398 @@
+{
+  "category": "condiment",
+  "items": [
+    {
+      "key": "vegetable_oil",
+      "name": "植物油",
+      "aliases": [
+        "食用油",
+        "大豆油",
+        "调和油",
+        "炒菜油"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 10
+        },
+        {
+          "label": "1 茶匙",
+          "grams": 5
+        }
+      ],
+      "popularity": 5,
+      "image": "vegetable_oil.webp",
+      "note": "通用精炼植物食用油",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171411,
+        "notes": "USDA SR Legacy 精炼大豆烹调油"
+      },
+      "image_prompt": "One small minimalist crystal-clear round glass condiment dipping bowl containing pale golden-yellow translucent refined vegetable cooking oil (about 1-2 tablespoons), clean luminous studio look.",
+      "en": {
+        "name": "Vegetable oil",
+        "aliases": [
+          "Cooking oil",
+          "Soybean oil",
+          "Refined vegetable oil"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 teaspoon"
+        ],
+        "note": "Generic refined vegetable cooking oil"
+      }
+    },
+    {
+      "key": "olive_oil",
+      "name": "橄榄油",
+      "aliases": [
+        "特级初榨橄榄油",
+        "初榨橄榄油",
+        "烹调橄榄油"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 10
+        },
+        {
+          "label": "1 茶匙",
+          "grams": 5
+        }
+      ],
+      "popularity": 5,
+      "image": "olive_oil.webp",
+      "image_prompt": "One small minimalist crystal-clear round glass dipping bowl containing luminous greenish-gold extra virgin olive oil (about 1 tablespoon).",
+      "note": "纯油脂，凉拌或中低温烹调",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171413,
+        "notes": "USDA SR Legacy 橄榄油(烹调/凉拌)"
+      },
+      "en": {
+        "name": "Olive oil",
+        "aliases": [
+          "Extra virgin olive oil",
+          "Cooking olive oil"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 teaspoon"
+        ],
+        "note": "Pure fat for dressings or low-to-medium heat cooking"
+      }
+    },
+    {
+      "key": "peanut_oil",
+      "name": "花生油",
+      "aliases": [
+        "压榨花生油",
+        "浓香花生油",
+        "纯花生油"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 10
+        },
+        {
+          "label": "1 茶匙",
+          "grams": 5
+        }
+      ],
+      "popularity": 4,
+      "image": "vegetable_oil.webp",
+      "note": "纯油脂",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171410,
+        "notes": "USDA SR Legacy 花生油, 与植物油共用图片"
+      },
+      "en": {
+        "name": "Peanut oil",
+        "aliases": [
+          "Groundnut oil",
+          "Roasted peanut oil"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 teaspoon"
+        ],
+        "note": "Pure fat"
+      }
+    },
+    {
+      "key": "canola_oil",
+      "name": "菜籽油",
+      "aliases": [
+        "菜油",
+        "双低菜籽油",
+        "浓香菜籽油"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 10
+        },
+        {
+          "label": "1 茶匙",
+          "grams": 5
+        }
+      ],
+      "popularity": 4,
+      "image": "vegetable_oil.webp",
+      "note": "纯油脂",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172336,
+        "notes": "USDA SR Legacy 菜籽油, 与植物油共用图片"
+      },
+      "en": {
+        "name": "Canola oil",
+        "aliases": [
+          "Rapeseed oil"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 teaspoon"
+        ],
+        "note": "Pure fat"
+      }
+    },
+    {
+      "key": "corn_oil",
+      "name": "玉米油",
+      "aliases": [
+        "玉米胚芽油",
+        "玉米烹调油"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 10
+        },
+        {
+          "label": "1 茶匙",
+          "grams": 5
+        }
+      ],
+      "popularity": 4,
+      "image": "vegetable_oil.webp",
+      "note": "纯油脂",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171029,
+        "notes": "USDA SR Legacy 精炼玉米油, 与植物油共用图片"
+      },
+      "en": {
+        "name": "Corn oil",
+        "aliases": [
+          "Maize oil"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 teaspoon"
+        ],
+        "note": "Pure fat"
+      }
+    },
+    {
+      "key": "sunflower_oil",
+      "name": "葵花籽油",
+      "aliases": [
+        "葵花油",
+        "向日葵油"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 10
+        },
+        {
+          "label": "1 茶匙",
+          "grams": 5
+        }
+      ],
+      "popularity": 3,
+      "image": "vegetable_oil.webp",
+      "note": "纯油脂",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171025,
+        "notes": "USDA SR Legacy 葵花籽油, 与植物油共用图片"
+      },
+      "en": {
+        "name": "Sunflower oil",
+        "aliases": [
+          "Sunflower seed oil"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 teaspoon"
+        ],
+        "note": "Pure fat"
+      }
+    },
+    {
+      "key": "sesame_oil",
+      "name": "香油",
+      "aliases": [
+        "芝麻油",
+        "麻油",
+        "小磨香油",
+        "白芝麻油"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 茶匙",
+          "grams": 5
+        },
+        {
+          "label": "1 汤匙",
+          "grams": 10
+        }
+      ],
+      "popularity": 5,
+      "image": "sesame_oil.webp",
+      "image_prompt": "One small minimalist crystal-clear round glass dipping dish holding glossy warm amber-brown toasted Chinese sesame oil (about 1 teaspoon).",
+      "note": "凉拌或出锅点香用纯芝麻油",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171016,
+        "notes": "USDA SR Legacy 芝麻香油"
+      },
+      "en": {
+        "name": "Sesame oil",
+        "aliases": [
+          "Toasted sesame oil",
+          "Chinese sesame oil"
+        ],
+        "units": [
+          "1 teaspoon",
+          "1 tablespoon"
+        ],
+        "note": "Pure sesame oil for dressings or finishing dishes"
+      }
+    },
+    {
+      "key": "lard",
+      "name": "猪油",
+      "aliases": [
+        "大油",
+        "荤油",
+        "炼猪油",
+        "猪板油(炼)"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 10
+        },
+        {
+          "label": "1 茶匙",
+          "grams": 5
+        }
+      ],
+      "popularity": 3,
+      "image": "lard.webp",
+      "image_prompt": "One small minimalist matte white ceramic condiment dish containing a neat smooth scoop of opaque creamy snow-white solidified rendered pork lard (10g).",
+      "note": "熬制凝固熟猪油，含极微量水分",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 171401,
+              "name": "精炼猪油",
+              "grams": 99.5
+            },
+            {
+              "fdc_id": 173647,
+              "name": "微量水分",
+              "grams": 0.5
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 10
+        },
+        "notes": "按家常熬制凝固猪油(含约 0.5% 微量水分)折算, 基于 USDA SR Legacy 171401 猪油"
+      },
+      "en": {
+        "name": "Lard",
+        "aliases": [
+          "Pork lard",
+          "Rendered pork fat"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 teaspoon"
+        ],
+        "note": "Rendered solid pork lard with trace moisture"
+      }
+    },
+    {
+      "key": "butter",
+      "name": "黄油",
+      "aliases": [
+        "无盐黄油",
+        "奶油黄油",
+        "发酵黄油",
+        "动物黄油"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小块",
+          "grams": 10
+        },
+        {
+          "label": "1 汤匙",
+          "grams": 15
+        }
+      ],
+      "popularity": 4,
+      "image": "butter.webp",
+      "image_prompt": "One neat pale buttercup-yellow rectangular pat of smooth unsalted butter (10g) resting cleanly in the center of a small minimalist matte white ceramic saucer.",
+      "note": "无盐动物黄油，约含 81% 乳脂",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173430,
+        "notes": "USDA SR Legacy 无盐动物黄油"
+      },
+      "en": {
+        "name": "Butter",
+        "aliases": [
+          "Unsalted butter",
+          "Sweet cream butter"
+        ],
+        "units": [
+          "1 pat",
+          "1 tablespoon"
+        ],
+        "note": "Unsalted dairy butter; ~81% milk fat"
+      }
+    },
+    {
+      "key": "coconut_oil",
+      "name": "椰子油",
+      "aliases": [
+        "初榨椰子油",
+        "冷榨椰子油",
+        "纯椰子油"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 10
+        },
+        {
+          "label": "1 茶匙",
+          "grams": 5
+        }
+      ],
+      "popularity": 3,
+      "image": "coconut_oil.webp",
+      "image_prompt": "One small minimalist clear glass condiment dish holding translucent silky white semi-solid virgin coconut oil (10g).",
+      "note": "纯植物饱和油脂",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171412,
+        "notes": "USDA SR Legacy 椰子油"
+      },
+      "en": {
+        "name": "Coconut oil",
+        "aliases": [
+          "Virgin coconut oil",
+          "Cold-pressed coconut oil"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 teaspoon"
+        ],
+        "note": "Pure plant-based saturated fat"
+      }
+    },
+    {
+      "key": "chili_oil",
+      "name": "辣椒油",
+      "aliases": [
+        "红油",
+        "油泼辣子",
+        "辣油",
+        "油辣椒"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 15
+        },
+        {
+          "label": "1 茶匙",
+          "grams": 5
+        }
+      ],
+      "popularity": 4,
+      "image": "chili_oil.webp",
+      "image_prompt": "One small minimalist matte white ceramic dipping bowl filled with vibrant glossy crimson-red Chinese chili oil studded with crushed red chili flakes and toasted white sesame seeds (15g).",
+      "note": "含油与辣椒碎、熟芝麻混合计重",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "vegetable_oil",
+              "grams": 82
+            },
+            {
+              "fdc_id": 170932,
+              "name": "干红辣椒面",
+              "grams": 14
+            },
+            {
+              "fdc_id": 170151,
+              "name": "熟白芝麻",
+              "grams": 3
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 15
+        },
+        "notes": "按家常川味红油油泼辣子配比(油约占 82%, 含干辣椒碎与熟芝麻)计算"
+      },
+      "en": {
+        "name": "Chili oil",
+        "aliases": [
+          "Chinese chili oil",
+          "Red chili oil",
+          "Chili crisp oil"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 teaspoon"
+        ],
+        "note": "Weight includes oil, chili flakes, and toasted sesame seeds"
+      }
+    },
+    {
+      "key": "light_soy_sauce",
+      "name": "生抽",
+      "aliases": [
+        "酱油",
+        "味极鲜",
+        "生抽酱油",
+        "淡色酱油"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 15
+        },
+        {
+          "label": "1 茶匙",
+          "grams": 5
+        }
+      ],
+      "popularity": 5,
+      "image": "light_soy_sauce.webp",
+      "image_prompt": "One small minimalist matte white ceramic dipping dish filled with dark reddish-brown translucent Chinese light soy sauce (15g) with a clean glossy surface.",
+      "note": "含钠量较高，1 汤匙约含 820 mg 钠",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174277,
+        "notes": "USDA SR Legacy 酿造酱油(shoyu)"
+      },
+      "en": {
+        "name": "Light soy sauce",
+        "aliases": [
+          "Soy sauce",
+          "Regular soy sauce",
+          "Shengchou"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 teaspoon"
+        ],
+        "note": "High in sodium; ~820 mg sodium per tablespoon"
+      }
+    },
+    {
+      "key": "dark_soy_sauce",
+      "name": "老抽",
+      "aliases": [
+        "老抽酱油",
+        "红烧酱油",
+        "草菇老抽"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 茶匙",
+          "grams": 5
+        },
+        {
+          "label": "1 汤匙",
+          "grams": 15
+        }
+      ],
+      "popularity": 4,
+      "image": "light_soy_sauce.webp",
+      "note": "色深味微甜，主要用于红烧上色",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "light_soy_sauce",
+              "grams": 78
+            },
+            {
+              "fdc_id": 168820,
+              "name": "焦糖糖蜜",
+              "grams": 22
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 10
+        },
+        "notes": "按中式酿造老抽(生抽加焦糖糖蜜调色增稠)典型比例计算"
+      },
+      "en": {
+        "name": "Dark soy sauce",
+        "aliases": [
+          "Laochou",
+          "Chinese dark soy sauce"
+        ],
+        "units": [
+          "1 teaspoon",
+          "1 tablespoon"
+        ],
+        "note": "Dark and mildly sweet; mainly used to color braised dishes"
+      }
+    },
+    {
+      "key": "oyster_sauce",
+      "name": "蚝油",
+      "aliases": [
+        "鲜味蚝油",
+        "鲍鱼蚝油",
+        "炒菜蚝油"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 15
+        },
+        {
+          "label": "1 茶匙",
+          "grams": 5
+        }
+      ],
+      "popularity": 5,
+      "image": "oyster_sauce.webp",
+      "image_prompt": "One small minimalist matte white ceramic dipping dish containing thick glossy deep mahogany-brown Chinese oyster sauce (15g).",
+      "note": "浓稠鲜味酱汁，含一定糖分与钠",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174529,
+        "notes": "USDA SR Legacy 蚝油"
+      },
+      "en": {
+        "name": "Oyster sauce",
+        "aliases": [
+          "Chinese oyster sauce"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 teaspoon"
+        ],
+        "note": "Thick savory umami sauce; contains some sugar and sodium"
+      }
+    },
+    {
+      "key": "vinegar",
+      "name": "陈醋",
+      "aliases": [
+        "醋",
+        "老陈醋",
+        "香醋",
+        "黑醋"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 15
+        },
+        {
+          "label": "1 茶匙",
+          "grams": 5
+        }
+      ],
+      "popularity": 5,
+      "image": "vinegar.webp",
+      "image_prompt": "One small minimalist clear glass dipping bowl filled with dark amber-brown Chinese aged black vinegar (15g).",
+      "note": "酿造谷物食醋，热量极低",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173469,
+        "notes": "USDA SR Legacy 酿造食醋(与常见酿造陈醋/香醋热量一致)"
+      },
+      "en": {
+        "name": "Chinese black vinegar",
+        "aliases": [
+          "Aged vinegar",
+          "Black vinegar",
+          "Chinkiang vinegar",
+          "Vinegar"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 teaspoon"
+        ],
+        "note": "Brewed grain vinegar; very low in calories"
+      }
+    },
+    {
+      "key": "cooking_wine",
+      "name": "料酒",
+      "aliases": [
+        "烹调料酒",
+        "葱姜料酒",
+        "花雕料酒"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "alcoholic": true,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 15
+        },
+        {
+          "label": "1 茶匙",
+          "grams": 5
+        }
+      ],
+      "popularity": 4,
+      "image": "cooking_wine.webp",
+      "image_prompt": "One small minimalist clear glass condiment dish holding pale golden-amber clear Chinese Shaoxing cooking wine (15g).",
+      "note": "烹调去腥用，加热后部分酒精会挥发",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169070,
+        "notes": "USDA SR Legacy 烹调料酒(含盐与少量酒精)"
+      },
+      "en": {
+        "name": "Cooking wine",
+        "aliases": [
+          "Chinese cooking wine",
+          "Shaoxing cooking wine",
+          "Liaojiu"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 teaspoon"
+        ],
+        "note": "Used to remove gamey odors; alcohol partially evaporates during cooking"
+      }
+    },
+    {
+      "key": "ketchup",
+      "name": "番茄酱",
+      "aliases": [
+        "番茄沙司",
+        "西红柿酱",
+        "蕃茄酱"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 15
+        },
+        {
+          "label": "1 小包",
+          "grams": 10
+        }
+      ],
+      "popularity": 4,
+      "image": "ketchup.webp",
+      "image_prompt": "One small minimalist matte white ceramic dipping dish filled with smooth glossy bright red tomato ketchup (15g) with a gentle swirl peak.",
+      "note": "含添加糖，约 21% 糖分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168556,
+        "notes": "USDA SR Legacy 商业番茄酱(Catsup)"
+      },
+      "en": {
+        "name": "Ketchup",
+        "aliases": [
+          "Tomato ketchup",
+          "Catsup",
+          "Tomato sauce"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 packet"
+        ],
+        "note": "Contains added sugar; ~21% sugar"
+      }
+    },
+    {
+      "key": "sweet_bean_sauce",
+      "name": "甜面酱",
+      "aliases": [
+        "面酱",
+        "甜酱",
+        "烤鸭酱"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 15
+        },
+        {
+          "label": "1 茶匙",
+          "grams": 5
+        }
+      ],
+      "popularity": 3,
+      "image": "sweet_bean_sauce.webp",
+      "image_prompt": "One small minimalist matte white ceramic dipping dish holding thick glossy dark reddish-brown Chinese sweet bean sauce (15g).",
+      "note": "发酵甜咸面酱，糖分和钠均较高",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172886,
+        "notes": "USDA SR Legacy 中式甜面酱/海鲜酱典型实测值(Hoisin sauce)"
+      },
+      "en": {
+        "name": "Sweet bean sauce",
+        "aliases": [
+          "Tianmianjiang",
+          "Sweet flour sauce",
+          "Hoisin-style bean sauce"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 teaspoon"
+        ],
+        "note": "Fermented sweet-savory wheat paste; high in sugar and sodium"
+      }
+    },
+    {
+      "key": "doubanjiang",
+      "name": "豆瓣酱",
+      "aliases": [
+        "红油豆瓣酱",
+        "辣豆瓣酱",
+        "川味豆瓣酱",
+        "蚕豆酱"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 15
+        },
+        {
+          "label": "1 茶匙",
+          "grams": 5
+        }
+      ],
+      "popularity": 4,
+      "image": "doubanjiang.webp",
+      "image_prompt": "One small minimalist matte white ceramic dipping dish containing chunky deep brick-red Sichuan fermented chili broad bean paste (doubanjiang, 15g) with visible chili flecks and shiny red oil.",
+      "note": "含油含辣椒发酵酱，钠含量高",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 172442,
+              "name": "发酵豆酱",
+              "grams": 40
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 38
+            },
+            {
+              "fdc_id": 170932,
+              "name": "干红辣椒碎",
+              "grams": 10
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 5
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 7
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 15
+        },
+        "notes": "按川味红油豆瓣酱(发酵豆瓣+辣椒+少量植物油+高盐)典型营养构成计算"
+      },
+      "en": {
+        "name": "Doubanjiang (chili bean paste)",
+        "aliases": [
+          "Sichuan chili bean paste",
+          "Pixian doubanjiang",
+          "Broad bean paste"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 teaspoon"
+        ],
+        "note": "Fermented chili and oil bean paste; high in sodium"
+      }
+    },
+    {
+      "key": "sesame_paste",
+      "name": "芝麻酱",
+      "aliases": [
+        "麻酱",
+        "纯芝麻酱",
+        "白芝麻酱",
+        "二八酱"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 15
+        },
+        {
+          "label": "1 勺",
+          "grams": 20
+        }
+      ],
+      "popularity": 4,
+      "image": "sesame_paste.webp",
+      "image_prompt": "One small minimalist matte white ceramic dipping dish filled with thick creamy velvety tan-beige Chinese roasted sesame paste (15g) with a smooth glossy swirl.",
+      "note": "未加水稀释的纯芝麻酱，脂肪含量高",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170189,
+        "notes": "USDA SR Legacy 烘烤白芝麻酱(Tahini)"
+      },
+      "en": {
+        "name": "Sesame paste",
+        "aliases": [
+          "Chinese sesame paste",
+          "Tahini",
+          "Roasted sesame paste"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 spoonful"
+        ],
+        "note": "Undiluted pure sesame paste; high in fat"
+      }
+    },
+    {
+      "key": "peanut_butter",
+      "name": "花生酱",
+      "aliases": [
+        "原味花生酱",
+        "幼滑花生酱",
+        "颗粒花生酱"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 15
+        },
+        {
+          "label": "1 勺",
+          "grams": 20
+        }
+      ],
+      "popularity": 4,
+      "image": "peanut_butter.webp",
+      "image_prompt": "One small minimalist matte white ceramic dipping dish holding a smooth creamy golden-brown scoop of peanut butter (15g) with soft swirl ridges.",
+      "note": "原味顺滑花生酱，高蛋白高脂肪",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174294,
+        "notes": "USDA SR Legacy 幼滑花生酱"
+      },
+      "en": {
+        "name": "Peanut butter",
+        "aliases": [
+          "Smooth peanut butter",
+          "Creamy peanut butter"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 spoonful"
+        ],
+        "note": "Plain creamy peanut butter; high in protein and fat"
+      }
+    },
+    {
+      "key": "mayonnaise",
+      "name": "蛋黄酱",
+      "aliases": [
+        "美乃滋",
+        "原味蛋黄酱",
+        "蛋黄沙拉酱"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 15
+        },
+        {
+          "label": "1 茶匙",
+          "grams": 5
+        }
+      ],
+      "popularity": 4,
+      "image": "mayonnaise.webp",
+      "image_prompt": "One small minimalist matte white ceramic dipping dish containing a plump glossy swirl of pale ivory-yellow creamy mayonnaise (15g).",
+      "note": "传统高脂蛋黄酱，脂肪约 75%",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171009,
+        "notes": "USDA SR Legacy 全脂经典蛋黄酱"
+      },
+      "en": {
+        "name": "Mayonnaise",
+        "aliases": [
+          "Mayo",
+          "Regular mayonnaise"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 teaspoon"
+        ],
+        "note": "Classic full-fat mayonnaise; ~75% fat"
+      }
+    },
+    {
+      "key": "salad_dressing",
+      "name": "沙拉酱",
+      "aliases": [
+        "香甜沙拉酱",
+        "西式沙拉酱",
+        "拌菜沙拉酱"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 15
+        },
+        {
+          "label": "1 份",
+          "grams": 20
+        }
+      ],
+      "popularity": 4,
+      "image": "salad_dressing.webp",
+      "image_prompt": "One small minimalist matte white ceramic dipping dish filled with smooth pale cream-white commercial salad dressing (15g).",
+      "note": "常规全脂沙拉酱，非低脂油醋汁",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2710195,
+        "notes": "USDA Survey (FNDDS) 通用原味沙拉酱"
+      },
+      "en": {
+        "name": "Salad dressing",
+        "aliases": [
+          "Creamy salad dressing",
+          "Regular salad dressing"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 serving"
+        ],
+        "note": "Regular full-fat salad dressing, not low-fat vinaigrette"
+      }
+    },
+    {
+      "key": "black_pepper_sauce",
+      "name": "黑胡椒酱",
+      "aliases": [
+        "黑椒酱",
+        "黑椒汁",
+        "牛排黑椒酱"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 15
+        },
+        {
+          "label": "1 份",
+          "grams": 30
+        }
+      ],
+      "popularity": 3,
+      "image": "black_pepper_sauce.webp",
+      "image_prompt": "One small minimalist matte white ceramic dipping dish containing glossy dark brown savory black pepper sauce (15g) speckled with coarse cracked black peppercorns.",
+      "note": "市售即食黑胡椒酱汁",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171825,
+        "notes": "USDA SR Legacy 番茄基底牛排黑椒酱(Steak sauce)"
+      },
+      "en": {
+        "name": "Black pepper sauce",
+        "aliases": [
+          "Black pepper steak sauce",
+          "Peppercorn sauce",
+          "Steak sauce"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 serving"
+        ],
+        "note": "Store-bought ready-to-use black pepper sauce"
+      }
+    },
+    {
+      "key": "honey",
+      "name": "蜂蜜",
+      "aliases": [
+        "纯蜂蜜",
+        "百花蜜",
+        "洋槐蜜",
+        "土蜂蜜"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 20
+        },
+        {
+          "label": "1 茶匙",
+          "grams": 7
+        }
+      ],
+      "popularity": 4,
+      "image": "honey.webp",
+      "image_prompt": "One small minimalist crystal-clear round glass dipping bowl filled with luminous glossy golden-amber liquid honey (20g).",
+      "note": "天然高糖液体，1 汤匙约重 20 g",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169640,
+        "notes": "USDA SR Legacy 天然纯蜂蜜"
+      },
+      "en": {
+        "name": "Honey",
+        "aliases": [
+          "Pure honey",
+          "Raw honey",
+          "Wildflower honey"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 teaspoon"
+        ],
+        "note": "Natural high-sugar liquid; 1 tablespoon is ~20 g"
+      }
+    },
+    {
+      "key": "white_sugar",
+      "name": "白砂糖",
+      "aliases": [
+        "白糖",
+        "细砂糖",
+        "绵白糖",
+        "蔗糖"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 茶匙",
+          "grams": 5
+        },
+        {
+          "label": "1 汤匙",
+          "grams": 12
+        }
+      ],
+      "popularity": 5,
+      "image": "white_sugar.webp",
+      "image_prompt": "One small minimalist matte white ceramic condiment dish holding a neat sparkling white mound of fine granulated white sugar (12g).",
+      "note": "纯蔗糖",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169655,
+        "notes": "USDA SR Legacy 精制白砂糖"
+      },
+      "en": {
+        "name": "White sugar",
+        "aliases": [
+          "Granulated sugar",
+          "Table sugar",
+          "Sugar"
+        ],
+        "units": [
+          "1 teaspoon",
+          "1 tablespoon"
+        ],
+        "note": "Pure sucrose"
+      }
+    },
+    {
+      "key": "brown_sugar",
+      "name": "红糖",
+      "aliases": [
+        "黑糖",
+        "赤砂糖",
+        "古法红糖"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 12
+        },
+        {
+          "label": "1 块",
+          "grams": 15
+        }
+      ],
+      "popularity": 4,
+      "image": "brown_sugar.webp",
+      "image_prompt": "One small minimalist matte white ceramic condiment dish holding a neat soft mound of moist rich dark caramel-brown unrefined brown sugar (12g).",
+      "note": "未完全精炼蔗糖，热量与白糖相近",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168833,
+        "notes": "USDA SR Legacy 红糖/赤砂糖"
+      },
+      "en": {
+        "name": "Brown sugar",
+        "aliases": [
+          "Dark brown sugar",
+          "Chinese brown sugar",
+          "Muscovado sugar"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 cube"
+        ],
+        "note": "Unrefined cane sugar; calories similar to white sugar"
+      }
+    },
+    {
+      "key": "rock_sugar",
+      "name": "冰糖",
+      "aliases": [
+        "黄冰糖",
+        "单晶冰糖",
+        "老冰糖",
+        "多晶冰糖"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 10
+        },
+        {
+          "label": "1 小把",
+          "grams": 20
+        }
+      ],
+      "popularity": 3,
+      "image": "rock_sugar.webp",
+      "image_prompt": "One small minimalist matte white ceramic condiment dish holding several translucent angular crystalline pale amber-white rock sugar chunks (20g).",
+      "note": "结晶蔗糖，热量与白砂糖相同",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169655,
+        "notes": "USDA SR Legacy 结晶纯蔗糖(冰糖成分与白砂糖一致)"
+      },
+      "en": {
+        "name": "Rock sugar",
+        "aliases": [
+          "Yellow rock sugar",
+          "Crystal sugar",
+          "Rock candy sugar"
+        ],
+        "units": [
+          "1 piece",
+          "1 small handful"
+        ],
+        "note": "Crystallized sucrose; same calories as white sugar"
+      }
+    },
+    {
+      "key": "salt",
+      "name": "食盐",
+      "aliases": [
+        "盐",
+        "食用盐",
+        "精制盐",
+        "海盐"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 克",
+          "grams": 1
+        },
+        {
+          "label": "1 茶匙",
+          "grams": 5
+        }
+      ],
+      "popularity": 5,
+      "image": "salt.webp",
+      "image_prompt": "One small minimalist dark-rimmed or plain matte white ceramic pinch bowl holding a neat fine white crystalline mound of table salt (5g).",
+      "note": "0 热量，每克约含 388 mg 钠",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173468,
+        "notes": "USDA SR Legacy 食用精制盐"
+      },
+      "en": {
+        "name": "Table salt",
+        "aliases": [
+          "Salt",
+          "Sea salt",
+          "Cooking salt"
+        ],
+        "units": [
+          "1 gram",
+          "1 teaspoon"
+        ],
+        "note": "Zero calories; ~388 mg sodium per gram"
+      }
+    },
+    {
+      "key": "cornstarch",
+      "name": "玉米淀粉",
+      "aliases": [
+        "淀粉",
+        "生粉",
+        "勾芡淀粉",
+        "粟粉"
+      ],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 10
+        },
+        {
+          "label": "1 茶匙",
+          "grams": 4
+        }
+      ],
+      "popularity": 4,
+      "image": "cornstarch.webp",
+      "image_prompt": "One small minimalist matte white ceramic pinch bowl filled with a soft silky pure snow-white mound of fine cornstarch powder (10g).",
+      "note": "纯淀粉，勾芡或腌肉上浆用干重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169698,
+        "notes": "USDA SR Legacy 纯玉米淀粉"
+      },
+      "en": {
+        "name": "Cornstarch",
+        "aliases": [
+          "Corn starch",
+          "Cooking starch",
+          "Maize starch"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 teaspoon"
+        ],
+        "note": "Pure starch; dry weight for thickening or velveting meat"
+      }
+    }
+  ]
+}

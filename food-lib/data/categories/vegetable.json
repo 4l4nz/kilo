@@ -1,0 +1,5515 @@
+{
+  "category": "vegetable",
+  "items": [
+    {
+      "key": "broccoli",
+      "name": "西兰花(焯水)",
+      "aliases": [
+        "西兰花",
+        "水煮西兰花",
+        "白灼西兰花",
+        "熟西兰花"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 朵",
+          "grams": 30
+        }
+      ],
+      "popularity": 5,
+      "image": "broccoli.webp",
+      "image_prompt": "One serving (150g) of freshly blanched vibrant emerald-green broccoli florets glistening lightly with moisture, neatly piled on a minimalist round matte white ceramic plate.",
+      "note": "沸水焯熟沥干，不含油盐",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169967,
+        "notes": "USDA SR Legacy 水煮沥干无盐西兰花"
+      },
+      "en": {
+        "name": "Broccoli (blanched)",
+        "aliases": [
+          "Boiled broccoli",
+          "Steamed broccoli",
+          "Broccoli"
+        ],
+        "units": [
+          "1 serving",
+          "1 floret"
+        ],
+        "note": "Blanched and drained; no added oil or salt"
+      }
+    },
+    {
+      "key": "broccoli_raw",
+      "name": "西兰花(生)",
+      "aliases": [
+        "生西兰花",
+        "鲜西兰花",
+        "绿花菜(生)"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 颗",
+          "grams": 300
+        }
+      ],
+      "popularity": 5,
+      "image": "broccoli_raw.webp",
+      "image_prompt": "One neat cluster (150g) of crisp raw matte dark-green broccoli florets with firm pale green stems, resting cleanly on the seamless background.",
+      "note": "去硬梗可食生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170379,
+        "notes": "USDA SR Legacy 新鲜生西兰花"
+      },
+      "en": {
+        "name": "Broccoli (raw)",
+        "aliases": [
+          "Raw broccoli",
+          "Fresh broccoli"
+        ],
+        "units": [
+          "1 serving",
+          "1 head"
+        ],
+        "note": "Raw edible weight with tough stalks removed"
+      }
+    },
+    {
+      "key": "spinach",
+      "name": "菠菜(焯水)",
+      "aliases": [
+        "菠菜",
+        "水煮菠菜",
+        "焯菠菜",
+        "熟菠菜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 小碗",
+          "grams": 100
+        }
+      ],
+      "popularity": 5,
+      "image": "spinach.webp",
+      "image_prompt": "One serving (150g) of tender dark-green blanched spinach leaves neatly gathered and lightly glistening in a small minimalist matte white ceramic bowl.",
+      "note": "沸水焯熟挤干水分，不含油盐",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168463,
+        "notes": "USDA SR Legacy 水煮沥干无盐菠菜"
+      },
+      "en": {
+        "name": "Spinach (blanched)",
+        "aliases": [
+          "Boiled spinach",
+          "Cooked spinach",
+          "Spinach"
+        ],
+        "units": [
+          "1 serving",
+          "1 small bowl"
+        ],
+        "note": "Blanched and squeezed dry; no added oil or salt"
+      }
+    },
+    {
+      "key": "spinach_raw",
+      "name": "菠菜(生)",
+      "aliases": [
+        "生菠菜",
+        "鲜菠菜",
+        "菠菜叶(生)"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 150
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "spinach_raw.webp",
+      "image_prompt": "One fresh neat bunch (150g) of crisp raw dark-green Chinese spinach leaves with slender green stems and tiny reddish root bases trimmed, centered on the seamless background.",
+      "note": "去根洗净生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168462,
+        "notes": "USDA SR Legacy 新鲜生菠菜"
+      },
+      "en": {
+        "name": "Spinach (raw)",
+        "aliases": [
+          "Raw spinach",
+          "Fresh spinach",
+          "Baby spinach"
+        ],
+        "units": [
+          "1 bunch",
+          "1 serving"
+        ],
+        "note": "Washed raw weight with roots removed"
+      }
+    },
+    {
+      "key": "bokchoy_raw",
+      "name": "油菜(生)",
+      "aliases": [
+        "生油菜",
+        "小油菜(生)",
+        "上海青(生)",
+        "青菜(生)"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 150
+        },
+        {
+          "label": "1 棵",
+          "grams": 50
+        }
+      ],
+      "popularity": 4,
+      "image": "bokchoy_raw.webp",
+      "image_prompt": "One neat fresh bunch (150g, about 3 small heads) of crisp raw Chinese baby bok choy (小油菜 / 上海青) with glossy dark green leaves and pale crisp stems, centered neatly on the seamless background.",
+      "note": "生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170390,
+        "notes": "USDA SR Legacy 生小白菜/上海青(pak-choi)"
+      },
+      "en": {
+        "name": "Bok choy (raw)",
+        "aliases": [
+          "Raw bok choy",
+          "Pak choi (raw)",
+          "Shanghai bok choy (raw)"
+        ],
+        "units": [
+          "1 bunch",
+          "1 head"
+        ],
+        "note": "Raw weight"
+      }
+    },
+    {
+      "key": "bokchoy_cooked",
+      "name": "油菜(焯水)",
+      "aliases": [
+        "油菜",
+        "小油菜",
+        "上海青",
+        "白灼油菜",
+        "水煮油菜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 盘",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "bokchoy_cooked.webp",
+      "image_prompt": "One serving (150g) of freshly blanched tender Chinese baby bok choy halves with vibrant glossy green leaves and translucent pale stems arranged neatly on a minimalist round matte white ceramic plate.",
+      "note": "沸水焯熟沥干，不含油盐",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170391,
+        "notes": "USDA SR Legacy 水煮沥干无盐小白菜/上海青(pak-choi)"
+      },
+      "en": {
+        "name": "Bok choy (blanched)",
+        "aliases": [
+          "Boiled bok choy",
+          "Pak choi (blanched)",
+          "Bok choy"
+        ],
+        "units": [
+          "1 serving",
+          "1 plate"
+        ],
+        "note": "Blanched and drained; no added oil or salt"
+      }
+    },
+    {
+      "key": "lettuce",
+      "name": "生菜",
+      "aliases": [
+        "叶用生菜",
+        "球生菜",
+        "结球生菜",
+        "生菜(生)"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 片",
+          "grams": 20
+        }
+      ],
+      "popularity": 5,
+      "image": "lettuce.webp",
+      "image_prompt": "One crisp fresh bunch (100g) of raw bright light-green curly leaf lettuce leaves stacked neatly with delicate ruffled edges on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169249,
+        "notes": "USDA SR Legacy 新鲜生绿叶生菜"
+      },
+      "en": {
+        "name": "Lettuce",
+        "aliases": [
+          "Green leaf lettuce",
+          "Fresh lettuce",
+          "Raw lettuce"
+        ],
+        "units": [
+          "1 serving",
+          "1 leaf"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "lettuce_cooked",
+      "name": "生菜(焯水)",
+      "aliases": [
+        "白灼生菜",
+        "水煮生菜",
+        "熟生菜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 盘",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "lettuce_cooked.webp",
+      "image_prompt": "One serving (150g) of freshly blanched glossy bright-green wilted leaf lettuce neatly folded on a minimalist round matte white ceramic plate.",
+      "note": "沸水烫熟沥干，不含油和蚝油",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "lettuce",
+              "grams": 100
+            }
+          ],
+          "cooked_yield": 0.9,
+          "serving_grams": 150
+        },
+        "notes": "按生菜 100 g 沸水快烫沥干熟制率 0.90 计算"
+      },
+      "en": {
+        "name": "Lettuce (blanched)",
+        "aliases": [
+          "Boiled lettuce",
+          "Cooked lettuce"
+        ],
+        "units": [
+          "1 serving",
+          "1 plate"
+        ],
+        "note": "Blanched and drained; no oil or oyster sauce"
+      }
+    },
+    {
+      "key": "romaine_raw",
+      "name": "油麦菜(生)",
+      "aliases": [
+        "生油麦菜",
+        "凤尾菜(生)",
+        "罗马生菜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 150
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "romaine_raw.webp",
+      "image_prompt": "One fresh neat bundle (150g) of raw crisp long sword-shaped bright-green Chinese romaine lettuce (油麦菜) leaves with pale crisp midribs on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169247,
+        "notes": "USDA SR Legacy 新鲜生罗马长叶生菜(莴苣属油麦菜近缘实测值)"
+      },
+      "en": {
+        "name": "Chinese romaine lettuce (raw)",
+        "aliases": [
+          "Romaine lettuce (raw)",
+          "Youmaicai (raw)",
+          "A-choy (raw)",
+          "Cos lettuce (raw)"
+        ],
+        "units": [
+          "1 bunch",
+          "1 serving"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "romaine_cooked",
+      "name": "油麦菜(焯水)",
+      "aliases": [
+        "油麦菜",
+        "水煮油麦菜",
+        "白灼油麦菜",
+        "熟油麦菜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 盘",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "romaine_cooked.webp",
+      "image_prompt": "One serving (150g) of freshly blanched tender emerald-green Chinese romaine lettuce (油麦菜) cut into neat lengths arranged on a minimalist round matte white ceramic plate.",
+      "note": "沸水焯熟沥干，不含油盐",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "romaine_raw",
+              "grams": 100
+            }
+          ],
+          "cooked_yield": 0.88,
+          "serving_grams": 150
+        },
+        "notes": "按油麦菜(生) 100 g 沸水焯熟沥干熟制率 0.88 计算"
+      },
+      "en": {
+        "name": "Chinese romaine lettuce (blanched)",
+        "aliases": [
+          "Romaine lettuce (blanched)",
+          "Youmaicai",
+          "A-choy"
+        ],
+        "units": [
+          "1 serving",
+          "1 plate"
+        ],
+        "note": "Blanched and drained; no added oil or salt"
+      }
+    },
+    {
+      "key": "baby_napa_raw",
+      "name": "娃娃菜(生)",
+      "aliases": [
+        "生娃娃菜",
+        "迷你大白菜(生)",
+        "黄金娃娃菜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 棵",
+          "grams": 180
+        },
+        {
+          "label": "半棵",
+          "grams": 90
+        }
+      ],
+      "popularity": 4,
+      "image": "baby_napa_raw.webp",
+      "image_prompt": "One whole fresh compact raw baby napa cabbage head (180g) with crisp pale cream stalks and tender golden-yellow inner leaves, resting neatly on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169979,
+        "notes": "USDA SR Legacy 新鲜生大白菜(pe-tsai, 娃娃菜同属嫩株)"
+      },
+      "en": {
+        "name": "Baby napa cabbage (raw)",
+        "aliases": [
+          "Raw baby napa cabbage",
+          "Mini Chinese cabbage (raw)"
+        ],
+        "units": [
+          "1 head",
+          "½ head"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "baby_napa_cooked",
+      "name": "娃娃菜(焯水)",
+      "aliases": [
+        "娃娃菜",
+        "水煮娃娃菜",
+        "熟娃娃菜",
+        "白灼娃娃菜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 碗",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "baby_napa_cooked.webp",
+      "image_prompt": "One serving (150g) of freshly blanched quartered baby napa cabbage wedges with silky translucent pale stems and soft golden-yellow leaves neatly arranged on a minimalist round matte white ceramic plate.",
+      "note": "沸水焯熟沥干，不含油盐",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169980,
+        "notes": "USDA SR Legacy 水煮沥干无盐大白菜(pe-tsai)"
+      },
+      "en": {
+        "name": "Baby napa cabbage (blanched)",
+        "aliases": [
+          "Boiled baby napa cabbage",
+          "Baby napa cabbage",
+          "Baby Chinese cabbage"
+        ],
+        "units": [
+          "1 serving",
+          "1 bowl"
+        ],
+        "note": "Blanched and drained; no added oil or salt"
+      }
+    },
+    {
+      "key": "napa_cabbage_raw",
+      "name": "大白菜(生)",
+      "aliases": [
+        "生大白菜",
+        "白菜(生)",
+        "黄芽白(生)",
+        "绍菜(生)"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 片",
+          "grams": 60
+        }
+      ],
+      "popularity": 4,
+      "image": "napa_cabbage_raw.webp",
+      "image_prompt": "Several crisp fresh raw Chinese napa cabbage leaves (150g) with wide white crunchy ribs and pale yellow-green crinkly leaf tips neatly layered on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169979,
+        "notes": "USDA SR Legacy 新鲜生大白菜(pe-tsai)"
+      },
+      "en": {
+        "name": "Napa cabbage (raw)",
+        "aliases": [
+          "Raw napa cabbage",
+          "Chinese cabbage (raw)",
+          "Chinese leaf (raw)"
+        ],
+        "units": [
+          "1 serving",
+          "1 leaf"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "napa_cabbage_cooked",
+      "name": "大白菜(焯水)",
+      "aliases": [
+        "大白菜",
+        "白菜",
+        "水煮大白菜",
+        "熟大白菜",
+        "熟白菜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 碗",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "napa_cabbage_cooked.webp",
+      "image_prompt": "One serving (150g) of tender freshly boiled Chinese napa cabbage pieces with soft translucent white stems and pale green leaves in a minimalist matte white ceramic bowl.",
+      "note": "沸水焯熟沥干，不含油盐",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169980,
+        "notes": "USDA SR Legacy 水煮沥干无盐大白菜(pe-tsai)"
+      },
+      "en": {
+        "name": "Napa cabbage (blanched)",
+        "aliases": [
+          "Boiled napa cabbage",
+          "Napa cabbage",
+          "Chinese cabbage"
+        ],
+        "units": [
+          "1 serving",
+          "1 bowl"
+        ],
+        "note": "Blanched and drained; no added oil or salt"
+      }
+    },
+    {
+      "key": "cabbage_raw",
+      "name": "包菜(生)",
+      "aliases": [
+        "生包菜",
+        "卷心菜(生)",
+        "圆白菜(生)",
+        "甘蓝(生)"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 片",
+          "grams": 40
+        }
+      ],
+      "popularity": 4,
+      "image": "cabbage_raw.webp",
+      "image_prompt": "One crisp fresh wedge (150g) of raw pale-green round cabbage showing tightly layered crunchy pale leaves in cross-section, resting on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169975,
+        "notes": "USDA SR Legacy 新鲜生圆白菜/卷心菜"
+      },
+      "en": {
+        "name": "Green cabbage (raw)",
+        "aliases": [
+          "Raw cabbage",
+          "White cabbage (raw)",
+          "Cabbage (raw)"
+        ],
+        "units": [
+          "1 serving",
+          "1 leaf"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "cabbage_cooked",
+      "name": "包菜(焯水)",
+      "aliases": [
+        "包菜",
+        "卷心菜",
+        "圆白菜",
+        "莲花白",
+        "水煮包菜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 盘",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "cabbage_cooked.webp",
+      "image_prompt": "One serving (150g) of tender freshly blanched hand-torn pale-green cabbage pieces lightly glistening with moisture on a minimalist round matte white ceramic plate.",
+      "note": "沸水焯熟沥干，不含油盐",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169976,
+        "notes": "USDA SR Legacy 水煮沥干无盐圆白菜/卷心菜"
+      },
+      "en": {
+        "name": "Green cabbage (blanched)",
+        "aliases": [
+          "Boiled cabbage",
+          "Cabbage",
+          "Cooked cabbage"
+        ],
+        "units": [
+          "1 serving",
+          "1 plate"
+        ],
+        "note": "Blanched and drained; no added oil or salt"
+      }
+    },
+    {
+      "key": "asparagus_raw",
+      "name": "芦笋(生)",
+      "aliases": [
+        "生芦笋",
+        "鲜芦笋",
+        "绿芦笋(生)"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 150
+        },
+        {
+          "label": "1 根",
+          "grams": 20
+        }
+      ],
+      "popularity": 4,
+      "image": "asparagus_raw.webp",
+      "image_prompt": "One neat fresh bundle (150g, about 7 slender spears) of crisp raw green asparagus with tight pointed purple-tinted tips resting neatly on the seamless background.",
+      "note": "去老根可食生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168389,
+        "notes": "USDA SR Legacy 新鲜生芦笋"
+      },
+      "en": {
+        "name": "Asparagus (raw)",
+        "aliases": [
+          "Raw asparagus",
+          "Fresh asparagus",
+          "Green asparagus (raw)"
+        ],
+        "units": [
+          "1 bunch",
+          "1 spear"
+        ],
+        "note": "Raw edible weight with woody ends trimmed"
+      }
+    },
+    {
+      "key": "asparagus_cooked",
+      "name": "芦笋(焯水)",
+      "aliases": [
+        "芦笋",
+        "水煮芦笋",
+        "白灼芦笋",
+        "熟芦笋"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 120
+        },
+        {
+          "label": "5 根",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "asparagus_cooked.webp",
+      "image_prompt": "One serving (120g, about 6 spears) of freshly blanched vibrant bright-green tender asparagus spears neatly lined up on a minimalist round matte white ceramic plate.",
+      "note": "沸水焯熟沥干，不含油盐",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168390,
+        "notes": "USDA SR Legacy 水煮沥干无盐芦笋"
+      },
+      "en": {
+        "name": "Asparagus (blanched)",
+        "aliases": [
+          "Boiled asparagus",
+          "Cooked asparagus",
+          "Asparagus"
+        ],
+        "units": [
+          "1 serving",
+          "5 spears"
+        ],
+        "note": "Blanched and drained; no added oil or salt"
+      }
+    },
+    {
+      "key": "okra_raw",
+      "name": "秋葵(生)",
+      "aliases": [
+        "生秋葵",
+        "黄秋葵(生)",
+        "鲜秋葵"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 根",
+          "grams": 15
+        }
+      ],
+      "popularity": 3,
+      "image": "okra_raw.webp",
+      "image_prompt": "One neat portion (100g, about 6 whole pods) of fresh raw slender velvety bright-green okra pods with crisp ridges resting on the seamless background.",
+      "note": "去蒂生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169260,
+        "notes": "USDA SR Legacy 新鲜生秋葵"
+      },
+      "en": {
+        "name": "Okra (raw)",
+        "aliases": [
+          "Raw okra",
+          "Fresh okra",
+          "Ladyfinger (raw)"
+        ],
+        "units": [
+          "1 serving",
+          "1 pod"
+        ],
+        "note": "Raw weight with stems removed"
+      }
+    },
+    {
+      "key": "okra_cooked",
+      "name": "秋葵(焯水)",
+      "aliases": [
+        "秋葵",
+        "黄秋葵",
+        "白灼秋葵",
+        "水煮秋葵"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "6 根",
+          "grams": 90
+        }
+      ],
+      "popularity": 4,
+      "image": "okra_cooked.webp",
+      "image_prompt": "One serving (100g) of freshly blanched glossy vivid-green okra pods, with a couple sliced crosswise showing star-shaped pale seed chambers, arranged on a minimalist round matte white ceramic plate.",
+      "note": "沸水焯熟沥干，不含蘸料",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169261,
+        "notes": "USDA SR Legacy 水煮沥干无盐秋葵"
+      },
+      "en": {
+        "name": "Okra (blanched)",
+        "aliases": [
+          "Boiled okra",
+          "Cooked okra",
+          "Okra"
+        ],
+        "units": [
+          "1 serving",
+          "6 pods"
+        ],
+        "note": "Blanched and drained; no dipping sauce"
+      }
+    },
+    {
+      "key": "snow_pea_raw",
+      "name": "荷兰豆(生)",
+      "aliases": [
+        "生荷兰豆",
+        "甜豆(生)",
+        "食荚豌豆(生)"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 把",
+          "grams": 150
+        }
+      ],
+      "popularity": 3,
+      "image": "snow_pea_raw.webp",
+      "image_prompt": "One fresh neat heap (100g) of raw crisp flat bright-green snow pea pods with smooth translucent flat sides resting on the seamless background.",
+      "note": "去筋生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170010,
+        "notes": "USDA SR Legacy 新鲜生荷兰豆(edible-podded peas)"
+      },
+      "en": {
+        "name": "Snow peas (raw)",
+        "aliases": [
+          "Raw snow peas",
+          "Mangetout (raw)",
+          "Sugar snap peas (raw)"
+        ],
+        "units": [
+          "1 serving",
+          "1 bunch"
+        ],
+        "note": "Trimmed raw weight with strings removed"
+      }
+    },
+    {
+      "key": "snow_pea_cooked",
+      "name": "荷兰豆(焯水)",
+      "aliases": [
+        "荷兰豆",
+        "甜豆",
+        "食荚豌豆",
+        "熟荷兰豆"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 盘",
+          "grams": 150
+        }
+      ],
+      "popularity": 3,
+      "image": "snow_pea_cooked.webp",
+      "image_prompt": "One serving (100g) of freshly blanched glossy vivid emerald-green snow pea pods neatly piled on a minimalist round matte white ceramic plate.",
+      "note": "沸水焯熟沥干，不含油盐",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170011,
+        "notes": "USDA SR Legacy 水煮沥干无盐荷兰豆"
+      },
+      "en": {
+        "name": "Snow peas (blanched)",
+        "aliases": [
+          "Boiled snow peas",
+          "Snow peas",
+          "Mangetout"
+        ],
+        "units": [
+          "1 serving",
+          "1 plate"
+        ],
+        "note": "Blanched and drained; no added oil or salt"
+      }
+    },
+    {
+      "key": "green_bean_raw",
+      "name": "四季豆(生)",
+      "aliases": [
+        "生四季豆",
+        "菜豆(生)",
+        "芸豆角(生)",
+        "刀豆(生)"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 把",
+          "grams": 200
+        }
+      ],
+      "popularity": 3,
+      "image": "green_bean_raw.webp",
+      "image_prompt": "One fresh neat bundle (150g) of raw crisp slender green snap beans with trimmed ends resting neatly on the seamless background.",
+      "note": "去两头和老筋生重，需彻底煮熟食用",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169961,
+        "notes": "USDA SR Legacy 新鲜生四季豆(snap green beans)"
+      },
+      "en": {
+        "name": "Green beans (raw)",
+        "aliases": [
+          "Raw green beans",
+          "String beans (raw)",
+          "French beans (raw)"
+        ],
+        "units": [
+          "1 serving",
+          "1 bunch"
+        ],
+        "note": "Trimmed raw weight; must be thoroughly cooked before eating"
+      }
+    },
+    {
+      "key": "green_bean_cooked",
+      "name": "四季豆(焯水)",
+      "aliases": [
+        "四季豆",
+        "芸豆角",
+        "菜豆",
+        "刀豆",
+        "熟四季豆"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 盘",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "green_bean_cooked.webp",
+      "image_prompt": "One serving (150g) of freshly boiled tender glossy deep-green snap beans cut into bite-sized segments on a minimalist round matte white ceramic plate.",
+      "note": "沸水彻底煮熟沥干，不含油盐",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169141,
+        "notes": "USDA SR Legacy 水煮沥干无盐四季豆"
+      },
+      "en": {
+        "name": "Green beans (blanched)",
+        "aliases": [
+          "Boiled green beans",
+          "Green beans",
+          "String beans"
+        ],
+        "units": [
+          "1 serving",
+          "1 plate"
+        ],
+        "note": "Thoroughly boiled and drained; no added oil or salt"
+      }
+    },
+    {
+      "key": "stir_fry_greens",
+      "name": "清炒时蔬",
+      "aliases": [
+        "炒青菜",
+        "清炒青菜",
+        "清炒绿叶菜",
+        "素炒时蔬"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 盘",
+          "grams": 220
+        }
+      ],
+      "popularity": 5,
+      "image": "stir_fry_greens.webp",
+      "image_prompt": "One home-style serving (150g) of Chinese light stir-fried seasonal green vegetables featuring glossy emerald bok choy, crisp broccoli florets, and tender napa cabbage flecked with minced garlic on a minimalist round matte white ceramic plate.",
+      "note": "家常快炒混合绿叶时蔬，每份用油约 6 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "bokchoy_raw",
+              "grams": 100
+            },
+            {
+              "ref": "broccoli_raw",
+              "grams": 50
+            },
+            {
+              "ref": "napa_cabbage_raw",
+              "grams": 50
+            },
+            {
+              "ref": "garlic",
+              "grams": 5
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 7
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.0
+            }
+          ],
+          "cooked_yield": 0.8,
+          "serving_grams": 150
+        },
+        "notes": "按常见清炒混合时蔬配方(油菜 100 g + 西兰花 50 g + 大白菜 50 g + 蒜 5 g + 植物油 7 g, 熟制率 0.80)计算"
+      },
+      "en": {
+        "name": "Stir-fried seasonal greens",
+        "aliases": [
+          "Stir-fried greens",
+          "Sauteed leafy greens",
+          "Stir-fried vegetables"
+        ],
+        "units": [
+          "1 serving",
+          "1 plate"
+        ],
+        "note": "Home-style quick stir-fried leafy greens; ~6 g oil per serving"
+      }
+    },
+    {
+      "key": "salad",
+      "name": "蔬菜沙拉(无酱)",
+      "aliases": [
+        "无酱沙拉",
+        "纯蔬菜沙拉",
+        "减脂沙拉",
+        "生菜沙拉"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 200
+        },
+        {
+          "label": "1 大碗",
+          "grams": 300
+        }
+      ],
+      "popularity": 4,
+      "image": "salad.webp",
+      "image_prompt": "One fresh bowl (200g) of dry undressed mixed garden vegetable salad with crisp torn green lettuce, sliced green cucumber, red tomato wedges, shredded purple cabbage, and orange carrot ribbons in a minimalist matte white ceramic bowl.",
+      "note": "纯生鲜混合蔬菜，不含任何沙拉酱或油醋汁",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "lettuce",
+              "grams": 80
+            },
+            {
+              "ref": "cucumber",
+              "grams": 50
+            },
+            {
+              "ref": "tomato",
+              "grams": 40
+            },
+            {
+              "ref": "purple_cabbage",
+              "grams": 20
+            },
+            {
+              "ref": "carrot_raw",
+              "grams": 10
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 200
+        },
+        "notes": "按无酱纯蔬菜沙拉配方(生菜 80 g + 黄瓜 50 g + 番茄 40 g + 紫甘蓝 20 g + 胡萝卜 10 g)计算"
+      },
+      "en": {
+        "name": "Vegetable salad (no dressing)",
+        "aliases": [
+          "Plain garden salad",
+          "Green salad (undressed)",
+          "Mixed vegetable salad"
+        ],
+        "units": [
+          "1 serving",
+          "1 large bowl"
+        ],
+        "note": "Fresh raw mixed vegetables with no dressing or vinaigrette"
+      }
+    },
+    {
+      "key": "water_spinach",
+      "name": "空心菜",
+      "aliases": [
+        "通菜",
+        "蕹菜",
+        "竹叶菜",
+        "空心菜(生)"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 150
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "water_spinach.webp",
+      "image_prompt": "One fresh neat bunch (150g) of raw bright-green Chinese water spinach (空心菜) with crisp hollow tender stems and pointed lance-shaped leaves on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169301,
+        "notes": "USDA SR Legacy 新鲜生空心菜(water convolvulus)"
+      },
+      "en": {
+        "name": "Water spinach",
+        "aliases": [
+          "Morning glory greens",
+          "Ong choy",
+          "Kang kong"
+        ],
+        "units": [
+          "1 bunch",
+          "1 serving"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "garland_chrysanthemum",
+      "name": "茼蒿",
+      "aliases": [
+        "蒿子杆",
+        "皇帝菜",
+        "蓬蒿",
+        "春菊"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 150
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "garland_chrysanthemum.webp",
+      "image_prompt": "One fresh neat bunch (150g) of raw Chinese garland chrysanthemum greens (茼蒿) with tender feathery deeply lobed emerald leaves and slender crisp stems on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169995,
+        "notes": "USDA SR Legacy 新鲜生茼蒿(garland chrysanthemum)"
+      },
+      "en": {
+        "name": "Garland chrysanthemum",
+        "aliases": [
+          "Chrysanthemum greens",
+          "Tonghao",
+          "Shungiku"
+        ],
+        "units": [
+          "1 bunch",
+          "1 serving"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "chinese_broccoli",
+      "name": "芥蓝",
+      "aliases": [
+        "芥兰",
+        "甘蓝菜",
+        "绿叶芥蓝",
+        "白花芥蓝"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 150
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "chinese_broccoli.webp",
+      "image_prompt": "One fresh neat bundle (150g) of raw Chinese broccoli (芥蓝) with thick crisp blue-green stalks, glossy broad leaves, and tiny green flower buds on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169404,
+        "notes": "USDA SR Legacy 新鲜生芥蓝(Chinese broccoli)"
+      },
+      "en": {
+        "name": "Chinese broccoli (gai lan)",
+        "aliases": [
+          "Gai lan",
+          "Chinese kale",
+          "Chinese broccoli"
+        ],
+        "units": [
+          "1 bunch",
+          "1 serving"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "choy_sum",
+      "name": "菜心",
+      "aliases": [
+        "广东菜心",
+        "菜薹",
+        "油菜心",
+        "甜菜心"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 150
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "choy_sum.webp",
+      "image_prompt": "One fresh neat bunch (150g) of raw Chinese flowering choy sum (广东菜心) with slender crisp bright-green stems, oval dark-green leaves, and tiny yellow blossoms at the tips on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168438,
+        "notes": "USDA SR Legacy 新鲜生芥蓝叶/嫩菜心类芸薹属叶菜(tendergreen)"
+      },
+      "en": {
+        "name": "Choy sum",
+        "aliases": [
+          "Chinese flowering cabbage",
+          "Caixin",
+          "Cantonese choy sum"
+        ],
+        "units": [
+          "1 bunch",
+          "1 serving"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "celery",
+      "name": "芹菜",
+      "aliases": [
+        "香芹",
+        "水芹",
+        "小芹菜",
+        "旱芹"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 120
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "celery.webp",
+      "image_prompt": "One fresh neat bunch (120g) of slender raw Chinese celery (香芹) with thin crisp bright-green grooved stalks and delicate aromatic leaves on the seamless background.",
+      "note": "去根生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169988,
+        "notes": "USDA SR Legacy 新鲜生芹菜"
+      },
+      "en": {
+        "name": "Chinese celery",
+        "aliases": [
+          "Thin celery",
+          "Small celery",
+          "Fragrant celery"
+        ],
+        "units": [
+          "1 bunch",
+          "1 serving"
+        ],
+        "note": "Raw weight with roots removed"
+      }
+    },
+    {
+      "key": "western_celery",
+      "name": "西芹",
+      "aliases": [
+        "西洋芹",
+        "芹菜杆",
+        "大西芹"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 根",
+          "grams": 80
+        },
+        {
+          "label": "1 份",
+          "grams": 150
+        }
+      ],
+      "popularity": 4,
+      "image": "western_celery.webp",
+      "image_prompt": "Two crisp thick pale-green raw Western celery stalks (150g) cleanly trimmed and neatly arranged side by side on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2346405,
+        "notes": "USDA Foundation Foods 新鲜生西芹"
+      },
+      "en": {
+        "name": "Celery",
+        "aliases": [
+          "Western celery",
+          "Celery stalk",
+          "Fresh celery"
+        ],
+        "units": [
+          "1 stalk",
+          "1 serving"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "garlic_chives",
+      "name": "韭菜",
+      "aliases": [
+        "鲜韭菜",
+        "起阳草",
+        "青韭",
+        "韭菜(生)"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 100
+        },
+        {
+          "label": "1 份",
+          "grams": 150
+        }
+      ],
+      "popularity": 4,
+      "image": "garlic_chives.webp",
+      "image_prompt": "One neat fresh bundle (100g) of raw flat slender dark-green Chinese garlic chives (韭菜) with crisp pale-white bases resting cleanly on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169994,
+        "notes": "USDA SR Legacy 新鲜生韭菜/细香葱(chives)"
+      },
+      "en": {
+        "name": "Garlic chives",
+        "aliases": [
+          "Chinese chives",
+          "Chives",
+          "Jiucai"
+        ],
+        "units": [
+          "1 bunch",
+          "1 serving"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "yellow_chives",
+      "name": "韭黄",
+      "aliases": [
+        "黄韭",
+        "韭芽",
+        "软化韭菜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 100
+        },
+        {
+          "label": "1 份",
+          "grams": 150
+        }
+      ],
+      "popularity": 3,
+      "image": "yellow_chives.webp",
+      "image_prompt": "One neat fresh bundle (100g) of raw tender pale golden-yellow blanched Chinese yellow chives (韭黄) with delicate silky flat blades resting on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169994,
+        "notes": "USDA SR Legacy 新鲜生韭菜(韭黄为避光软化栽培同种植物)"
+      },
+      "en": {
+        "name": "Yellow chives",
+        "aliases": [
+          "Yellow garlic chives",
+          "Blanched garlic chives",
+          "Jiuhuang"
+        ],
+        "units": [
+          "1 bunch",
+          "1 serving"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "amaranth_greens",
+      "name": "苋菜",
+      "aliases": [
+        "红苋菜",
+        "青苋菜",
+        "米苋",
+        "雁来红"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 150
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "amaranth_greens.webp",
+      "image_prompt": "One fresh neat bunch (150g) of raw Chinese red-veined amaranth greens (红苋菜) with vibrant green oval leaves splashed with deep magenta-red centers on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168385,
+        "notes": "USDA SR Legacy 新鲜生苋菜叶"
+      },
+      "en": {
+        "name": "Amaranth greens",
+        "aliases": [
+          "Chinese spinach",
+          "Amaranth leaves",
+          "Red amaranth"
+        ],
+        "units": [
+          "1 bunch",
+          "1 serving"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "kale",
+      "name": "羽衣甘蓝",
+      "aliases": [
+        "甘蓝叶",
+        "无头甘蓝",
+        "叶牡丹"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 片",
+          "grams": 25
+        }
+      ],
+      "popularity": 4,
+      "image": "kale.webp",
+      "image_prompt": "Several crisp fresh raw curly dark blue-green kale leaves (100g) with deeply ruffled frilly edges stacked neatly on the seamless background.",
+      "note": "去粗硬中肋生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168421,
+        "notes": "USDA SR Legacy 新鲜生羽衣甘蓝"
+      },
+      "en": {
+        "name": "Kale",
+        "aliases": [
+          "Curly kale",
+          "Fresh kale",
+          "Raw kale"
+        ],
+        "units": [
+          "1 serving",
+          "1 leaf"
+        ],
+        "note": "Raw weight with tough stems removed"
+      }
+    },
+    {
+      "key": "arugula",
+      "name": "芝麻菜",
+      "aliases": [
+        "火箭菜",
+        "紫花南芥",
+        "色拉芝麻菜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 50
+        },
+        {
+          "label": "1 盒",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "arugula.webp",
+      "image_prompt": "One airy fresh mound (50g) of tender raw deeply lobed dark-green baby arugula leaves with delicate slender stems on a minimalist round matte white ceramic plate.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169387,
+        "notes": "USDA SR Legacy 新鲜生芝麻菜"
+      },
+      "en": {
+        "name": "Arugula",
+        "aliases": [
+          "Rocket",
+          "Salad rocket",
+          "Roquette"
+        ],
+        "units": [
+          "1 serving",
+          "1 box"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "endive",
+      "name": "苦菊",
+      "aliases": [
+        "苦苣",
+        "苦细叶生菜",
+        "菊苣菜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 80
+        },
+        {
+          "label": "1 棵",
+          "grams": 150
+        }
+      ],
+      "popularity": 3,
+      "image": "endive.webp",
+      "image_prompt": "One fresh crisp loose rosette (80g) of raw frisée endive (苦菊) with delicate feathery jagged pale-yellow inner leaves and bright-green tips on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168412,
+        "notes": "USDA SR Legacy 新鲜生苦菊/菊苣(endive)"
+      },
+      "en": {
+        "name": "Endive",
+        "aliases": [
+          "Frisee",
+          "Curly endive",
+          "Chicory greens"
+        ],
+        "units": [
+          "1 serving",
+          "1 head"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "purple_cabbage",
+      "name": "紫甘蓝",
+      "aliases": [
+        "紫包菜",
+        "紫圆白菜",
+        "红甘蓝"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 片",
+          "grams": 45
+        }
+      ],
+      "popularity": 4,
+      "image": "purple_cabbage.webp",
+      "image_prompt": "One crisp fresh quarter wedge (100g) of raw deep vibrant violet-purple cabbage showing intricate white-veined marbled inner layers on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169977,
+        "notes": "USDA SR Legacy 新鲜生紫甘蓝"
+      },
+      "en": {
+        "name": "Purple cabbage",
+        "aliases": [
+          "Red cabbage",
+          "Raw purple cabbage"
+        ],
+        "units": [
+          "1 serving",
+          "1 leaf"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "garlic_sprouts",
+      "name": "蒜苗",
+      "aliases": [
+        "青蒜",
+        "青蒜苗",
+        "大蒜苗"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 100
+        },
+        {
+          "label": "1 根",
+          "grams": 25
+        }
+      ],
+      "popularity": 3,
+      "image": "garlic_sprouts.webp",
+      "image_prompt": "One neat fresh bundle (100g, about 4 stalks) of raw Chinese green garlic sprouts (青蒜苗) with firm white slender bulbs and flat vibrant green leaves on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170007,
+        "notes": "USDA SR Legacy 新鲜生葱属青茎叶(Welsh onion, 营养组成与青蒜苗高度一致)"
+      },
+      "en": {
+        "name": "Green garlic",
+        "aliases": [
+          "Garlic sprouts",
+          "Garlic greens",
+          "Young garlic"
+        ],
+        "units": [
+          "1 bunch",
+          "1 stalk"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "cilantro",
+      "name": "香菜",
+      "aliases": [
+        "芫荽",
+        "胡荽",
+        "盐须"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小把",
+          "grams": 20
+        },
+        {
+          "label": "1 根",
+          "grams": 5
+        }
+      ],
+      "popularity": 4,
+      "image": "cilantro.webp",
+      "image_prompt": "One small fresh delicate sprig bunch (20g) of raw bright-green Chinese cilantro (香菜) with finely serrated lacy leaves and tender pale green stems on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169997,
+        "notes": "USDA SR Legacy 新鲜生香菜(coriander/cilantro)"
+      },
+      "en": {
+        "name": "Cilantro",
+        "aliases": [
+          "Coriander",
+          "Fresh coriander",
+          "Chinese parsley"
+        ],
+        "units": [
+          "1 small bunch",
+          "1 sprig"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "scallion",
+      "name": "小葱",
+      "aliases": [
+        "香葱",
+        "青葱",
+        "细葱",
+        "葱花"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 30
+        },
+        {
+          "label": "1 根",
+          "grams": 10
+        }
+      ],
+      "popularity": 4,
+      "image": "scallion.webp",
+      "image_prompt": "One small fresh neat bundle (30g, about 3 slender stalks) of crisp raw green scallions (小葱) with sleek white bases and hollow emerald-green tops on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170005,
+        "notes": "USDA SR Legacy 新鲜生小葱/香葱(scallions)"
+      },
+      "en": {
+        "name": "Scallion",
+        "aliases": [
+          "Spring onion",
+          "Green onion",
+          "Scallions"
+        ],
+        "units": [
+          "1 bunch",
+          "1 stalk"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "green_onion",
+      "name": "大葱",
+      "aliases": [
+        "京葱",
+        "章丘大葱",
+        "葱白"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 根",
+          "grams": 100
+        },
+        {
+          "label": "1 段",
+          "grams": 30
+        }
+      ],
+      "popularity": 4,
+      "image": "green_onion.webp",
+      "image_prompt": "One fresh crisp Chinese green onion stalk (大葱, 100g) trimmed neatly showing a thick glossy snow-white lower stem transitioning into vivid green tubular leaves on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170007,
+        "notes": "USDA SR Legacy 新鲜生大葱(Welsh onion)"
+      },
+      "en": {
+        "name": "Welsh onion",
+        "aliases": [
+          "Chinese leek",
+          "Large green onion",
+          "Negi"
+        ],
+        "units": [
+          "1 stalk",
+          "1 section"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "garlic_scape",
+      "name": "蒜苔",
+      "aliases": [
+        "蒜薹",
+        "蒜毫",
+        "蒜梗"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 150
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "garlic_scape.webp",
+      "image_prompt": "One neat fresh bundle (150g) of crisp raw glossy emerald-green Chinese garlic scapes (蒜苔) with slender cylindrical stalks and pointed pale green tips on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169246,
+        "notes": "USDA SR Legacy 新鲜生韭葱嫩茎(leeks, 碳水与热量与蒜苔高度接近)"
+      },
+      "en": {
+        "name": "Garlic scapes",
+        "aliases": [
+          "Garlic stems",
+          "Garlic shoots",
+          "Garlic bolts"
+        ],
+        "units": [
+          "1 bunch",
+          "1 serving"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "mung_bean_sprouts",
+      "name": "绿豆芽",
+      "aliases": [
+        "豆芽",
+        "豆芽菜",
+        "银芽",
+        "绿豆芽(生)"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 把",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "mung_bean_sprouts.webp",
+      "image_prompt": "One fresh neat pile (150g) of crisp raw translucent white mung bean sprouts (绿豆芽) with tiny pale yellow bean tips in a minimalist matte white ceramic bowl.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169957,
+        "notes": "USDA SR Legacy 新鲜生绿豆芽"
+      },
+      "en": {
+        "name": "Mung bean sprouts",
+        "aliases": [
+          "Bean sprouts",
+          "Fresh bean sprouts"
+        ],
+        "units": [
+          "1 serving",
+          "1 handful"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "soybean_sprouts",
+      "name": "黄豆芽",
+      "aliases": [
+        "大豆芽",
+        "如意菜",
+        "黄豆芽(生)"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 把",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "soybean_sprouts.webp",
+      "image_prompt": "One fresh neat pile (150g) of crisp raw Chinese soybean sprouts (黄豆芽) with plump golden-yellow soybean heads and sturdy ivory stems in a minimalist matte white ceramic bowl.",
+      "note": "焯水/蒸熟黄豆芽均值（贴合国内长芽食用形态）",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168460,
+        "notes": "USDA SR Legacy 蒸熟黄豆芽(较生豆芽 169284 更贴合国内长芽低热量形态)"
+      },
+      "en": {
+        "name": "Soybean sprouts",
+        "aliases": [
+          "Yellow bean sprouts",
+          "Soy sprouts"
+        ],
+        "units": [
+          "1 serving",
+          "1 handful"
+        ],
+        "note": "Average for blanched or steamed long soybean sprouts"
+      }
+    },
+    {
+      "key": "pea_shoots",
+      "name": "豌豆苗",
+      "aliases": [
+        "豆苗",
+        "豌豆尖",
+        "龙须菜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 100
+        },
+        {
+          "label": "1 份",
+          "grams": 150
+        }
+      ],
+      "popularity": 3,
+      "image": "pea_shoots.webp",
+      "image_prompt": "One fresh airy bundle (100g) of tender raw bright-green Chinese pea shoots (豌豆苗) with delicate curled tendrils and soft paired leaves on a minimalist round matte white ceramic plate.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169224,
+        "notes": "USDA SR Legacy 新鲜生豆科嫩梢(cowpea leafy tips, 与豌豆苗营养高度接近)"
+      },
+      "en": {
+        "name": "Pea shoots",
+        "aliases": [
+          "Snow pea shoots",
+          "Pea tips",
+          "Pea tendrils"
+        ],
+        "units": [
+          "1 bunch",
+          "1 serving"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "baby_bokchoy",
+      "name": "鸡毛菜",
+      "aliases": [
+        "小白菜苗",
+        "小青菜苗",
+        "嫩青菜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 150
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "baby_bokchoy.webp",
+      "image_prompt": "One fresh neat cluster (150g) of tiny tender raw Chinese baby greens (鸡毛菜) with delicate bright emerald spoon-shaped young leaves and slender crisp white stems on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2685572,
+        "notes": "USDA Foundation Foods 新鲜生小白菜嫩苗(bok choy)"
+      },
+      "en": {
+        "name": "Baby bok choy",
+        "aliases": [
+          "Baby pak choi",
+          "Bok choy sprouts",
+          "Jimaocai"
+        ],
+        "units": [
+          "1 bunch",
+          "1 serving"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "mustard_greens",
+      "name": "芥菜",
+      "aliases": [
+        "大叶芥菜",
+        "盖菜",
+        "苦芥",
+        "青芥菜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 150
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "mustard_greens.webp",
+      "image_prompt": "One fresh crisp bunch (150g) of raw Chinese broad-leaf mustard greens (大叶芥菜) with wide ruffled bright-green leaves and thick pale green succulent stems on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169256,
+        "notes": "USDA SR Legacy 新鲜生大叶芥菜(mustard greens)"
+      },
+      "en": {
+        "name": "Mustard greens",
+        "aliases": [
+          "Chinese mustard greens",
+          "Gai choy",
+          "Leaf mustard"
+        ],
+        "units": [
+          "1 bunch",
+          "1 serving"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "celtuce_leaves",
+      "name": "莴笋叶",
+      "aliases": [
+        "莴苣叶",
+        "油麦叶",
+        "生笋叶"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 150
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "celtuce_leaves.webp",
+      "image_prompt": "One fresh neat bunch (150g) of raw long slender dark-green Chinese celtuce leaves (莴笋叶) with tender pale green midribs arranged cleanly on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169247,
+        "notes": "USDA SR Legacy 新鲜生莴苣属长叶(cos/romaine lettuce)"
+      },
+      "en": {
+        "name": "Celtuce leaves",
+        "aliases": [
+          "Stem lettuce leaves",
+          "Celtuce greens"
+        ],
+        "units": [
+          "1 bunch",
+          "1 serving"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "cauliflower_raw",
+      "name": "菜花(生)",
+      "aliases": [
+        "花菜(生)",
+        "花椰菜(生)",
+        "白花菜(生)",
+        "有机花菜(生)"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 朵",
+          "grams": 30
+        }
+      ],
+      "popularity": 4,
+      "image": "cauliflower_raw.webp",
+      "image_prompt": "One crisp fresh cluster (150g) of raw creamy-white cauliflower florets with tight bumpy curds and pale green stem bases on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169986,
+        "notes": "USDA SR Legacy 新鲜生白花椰菜"
+      },
+      "en": {
+        "name": "Cauliflower (raw)",
+        "aliases": [
+          "Raw cauliflower",
+          "Fresh cauliflower"
+        ],
+        "units": [
+          "1 serving",
+          "1 floret"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "cauliflower_cooked",
+      "name": "菜花(焯水)",
+      "aliases": [
+        "菜花",
+        "花菜",
+        "花椰菜",
+        "白花菜",
+        "水煮菜花"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 盘",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "cauliflower_cooked.webp",
+      "image_prompt": "One serving (150g) of freshly blanched tender ivory-white cauliflower florets lightly glistening with moisture on a minimalist round matte white ceramic plate.",
+      "note": "沸水焯熟沥干，不含油盐",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170397,
+        "notes": "USDA SR Legacy 水煮沥干无盐白花椰菜"
+      },
+      "en": {
+        "name": "Cauliflower (blanched)",
+        "aliases": [
+          "Boiled cauliflower",
+          "Cooked cauliflower",
+          "Cauliflower"
+        ],
+        "units": [
+          "1 serving",
+          "1 plate"
+        ],
+        "note": "Blanched and drained; no added oil or salt"
+      }
+    },
+    {
+      "key": "brussels_sprouts",
+      "name": "抱子甘蓝",
+      "aliases": [
+        "孢子甘蓝",
+        "球芽甘蓝",
+        "小圆白菜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "5 颗",
+          "grams": 90
+        }
+      ],
+      "popularity": 3,
+      "image": "brussels_sprouts.webp",
+      "image_prompt": "One neat portion (100g, about 6 heads) of fresh raw mini round bright-green Brussels sprouts with tightly wrapped leaves, one sliced in half cleanly, on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170383,
+        "notes": "USDA SR Legacy 新鲜生孢子甘蓝"
+      },
+      "en": {
+        "name": "Brussels sprouts",
+        "aliases": [
+          "Fresh Brussels sprouts",
+          "Raw Brussels sprouts"
+        ],
+        "units": [
+          "1 serving",
+          "5 sprouts"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "celtuce",
+      "name": "莴笋",
+      "aliases": [
+        "莴苣",
+        "青笋",
+        "香莴笋"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 根",
+          "grams": 250
+        },
+        {
+          "label": "1 份",
+          "grams": 150
+        }
+      ],
+      "popularity": 4,
+      "image": "celtuce.webp",
+      "image_prompt": "One freshly peeled crisp jade-green Chinese celtuce stem (莴笋, 150g) with a few neat translucent diagonal slices laid beside it on a minimalist round matte white ceramic plate.",
+      "note": "去皮可食茎部生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169990,
+        "notes": "USDA SR Legacy 新鲜生莴笋(celtuce)"
+      },
+      "en": {
+        "name": "Celtuce",
+        "aliases": [
+          "Stem lettuce",
+          "Asparagus lettuce",
+          "Chinese lettuce stem"
+        ],
+        "units": [
+          "1 stalk",
+          "1 serving"
+        ],
+        "note": "Peeled edible stem, raw weight"
+      }
+    },
+    {
+      "key": "water_bamboo",
+      "name": "茭白",
+      "aliases": [
+        "高笋",
+        "菰笋",
+        "水笋",
+        "茭笋"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 根",
+          "grams": 100
+        },
+        {
+          "label": "2 根",
+          "grams": 200
+        }
+      ],
+      "popularity": 3,
+      "image": "water_bamboo.webp",
+      "image_prompt": "Two freshly husked crisp smooth ivory-white tapered Chinese water bamboo shoots (茭白, 150g) with one cut diagonally showing dense creamy white flesh on the seamless background.",
+      "note": "剥壳可食生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169210,
+        "notes": "USDA SR Legacy 新鲜生竹笋(禾本科水生嫩茎, 营养组成与茭白接近)"
+      },
+      "en": {
+        "name": "Water bamboo (jiaobai)",
+        "aliases": [
+          "Wild rice stem",
+          "Jiaobai",
+          "Water bamboo shoots"
+        ],
+        "units": [
+          "1 shoot",
+          "2 shoots"
+        ],
+        "note": "Husked edible raw weight"
+      }
+    },
+    {
+      "key": "bamboo_shoot_spring",
+      "name": "春笋",
+      "aliases": [
+        "竹笋",
+        "鲜竹笋",
+        "毛竹笋",
+        "雷笋"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 根",
+          "grams": 120
+        }
+      ],
+      "popularity": 3,
+      "image": "bamboo_shoot_spring.webp",
+      "image_prompt": "Two peeled crisp fresh slender spring bamboo shoots (春笋, 150g) with pale creamy-white tender conical flesh and delicate segmented ridges on the seamless background.",
+      "note": "剥壳去老根可食生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169210,
+        "notes": "USDA SR Legacy 新鲜生竹笋"
+      },
+      "en": {
+        "name": "Spring bamboo shoots",
+        "aliases": [
+          "Fresh bamboo shoots",
+          "Bamboo shoots",
+          "Chunsun"
+        ],
+        "units": [
+          "1 serving",
+          "1 shoot"
+        ],
+        "note": "Peeled edible raw weight with tough base removed"
+      }
+    },
+    {
+      "key": "bamboo_shoot_winter",
+      "name": "冬笋",
+      "aliases": [
+        "鲜冬笋",
+        "鞭笋",
+        "南竹冬笋"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 个",
+          "grams": 180
+        }
+      ],
+      "popularity": 3,
+      "image": "bamboo_shoot_winter.webp",
+      "image_prompt": "One plump peeled raw pale-gold conical Chinese winter bamboo shoot (冬笋, 150g) cleanly halved lengthwise revealing dense smooth ivory-yellow interior on the seamless background.",
+      "note": "剥壳可食生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169210,
+        "notes": "USDA SR Legacy 新鲜生竹笋"
+      },
+      "en": {
+        "name": "Winter bamboo shoots",
+        "aliases": [
+          "Fresh winter bamboo shoots",
+          "Dongsun"
+        ],
+        "units": [
+          "1 serving",
+          "1 shoot"
+        ],
+        "note": "Peeled edible raw weight"
+      }
+    },
+    {
+      "key": "pickled_mustard_tuber",
+      "name": "榨菜",
+      "aliases": [
+        "榨菜丝",
+        "脆榨菜",
+        "腌榨菜",
+        "榨菜芯"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小包",
+          "grams": 30
+        },
+        {
+          "label": "1 碟",
+          "grams": 50
+        }
+      ],
+      "popularity": 4,
+      "image": "pickled_mustard_tuber.webp",
+      "image_prompt": "One small serving (30g) of crisp amber-brown shredded Chinese pickled mustard tuber (榨菜丝) lightly flecked with tiny chili bits in a small minimalist matte white ceramic dish.",
+      "note": "开袋即食腌渍榨菜，钠含量较高",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169891,
+        "notes": "USDA SR Legacy 盐渍芥菜(salted mustard cabbage)"
+      },
+      "en": {
+        "name": "Pickled mustard tuber (zhacai)",
+        "aliases": [
+          "Zhacai",
+          "Sichuan pickled mustard",
+          "Pickled mustard stem"
+        ],
+        "units": [
+          "1 packet",
+          "1 dish"
+        ],
+        "note": "Ready-to-eat pickled mustard tuber; high in sodium"
+      }
+    },
+    {
+      "key": "kimchi",
+      "name": "泡菜",
+      "aliases": [
+        "辣白菜",
+        "韩式泡菜",
+        "四川泡菜",
+        "腌泡菜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 80
+        },
+        {
+          "label": "1 小碟",
+          "grams": 50
+        }
+      ],
+      "popularity": 4,
+      "image": "kimchi.webp",
+      "image_prompt": "One small serving (80g) of vibrant red fermented napa cabbage kimchi (泡菜) coated in glossy chili seasoning with crisp white stems in a small minimalist matte white ceramic bowl.",
+      "note": "发酵腌渍蔬菜，钠含量较高",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170392,
+        "notes": "USDA SR Legacy 发酵辣白菜泡菜(kimchi)"
+      },
+      "en": {
+        "name": "Kimchi",
+        "aliases": [
+          "Korean kimchi",
+          "Napa cabbage kimchi",
+          "Spicy pickled cabbage"
+        ],
+        "units": [
+          "1 serving",
+          "1 small dish"
+        ],
+        "note": "Fermented pickled vegetables; high in sodium"
+      }
+    },
+    {
+      "key": "sauerkraut",
+      "name": "酸菜",
+      "aliases": [
+        "东北酸菜",
+        "酸白菜",
+        "老坛酸菜",
+        "酸菜丝"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 小碗",
+          "grams": 150
+        }
+      ],
+      "popularity": 4,
+      "image": "sauerkraut.webp",
+      "image_prompt": "One serving (100g) of finely shredded pale golden-ivory fermented Chinese pickled cabbage (酸菜丝) neatly mounded in a small minimalist matte white ceramic bowl.",
+      "note": "发酵腌渍酸白菜，沥汤计重，钠含量较高",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169279,
+        "notes": "USDA SR Legacy 发酵酸白菜(sauerkraut)"
+      },
+      "en": {
+        "name": "Chinese sauerkraut (suancai)",
+        "aliases": [
+          "Sauerkraut",
+          "Suancai",
+          "Pickled napa cabbage"
+        ],
+        "units": [
+          "1 serving",
+          "1 small bowl"
+        ],
+        "note": "Drained fermented sour cabbage; high in sodium"
+      }
+    },
+    {
+      "key": "preserved_mustard_dry",
+      "name": "梅干菜",
+      "aliases": [
+        "梅菜干",
+        "雪菜干",
+        "霉干菜",
+        "绍兴梅干菜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小把",
+          "grams": 20
+        },
+        {
+          "label": "1 份",
+          "grams": 30
+        }
+      ],
+      "popularity": 3,
+      "image": "preserved_mustard_dry.webp",
+      "image_prompt": "One small portion (30g) of dry dark umber-black finely chopped sun-dried Chinese preserved mustard greens (梅干菜) neatly heaped in a small minimalist matte white ceramic dish.",
+      "note": "干重，钠含量高，烹调前常需泡发洗净",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169891,
+              "name": "腌芥菜",
+              "grams": 100
+            }
+          ],
+          "cooked_yield": 0.15,
+          "serving_grams": 30
+        },
+        "notes": "按盐渍芥菜(USDA 169891)日晒脱水至干重(熟制/干燥率 0.15)计算"
+      },
+      "en": {
+        "name": "Meigancai (dried mustard greens)",
+        "aliases": [
+          "Meicai",
+          "Preserved mustard greens (dried)",
+          "Dried salted mustard"
+        ],
+        "units": [
+          "1 small handful",
+          "1 serving"
+        ],
+        "note": "Dry weight; high in sodium, usually soaked and rinsed before cooking"
+      }
+    },
+    {
+      "key": "tomato",
+      "name": "番茄",
+      "aliases": [
+        "西红柿",
+        "生番茄",
+        "大番茄"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 150
+        },
+        {
+          "label": "1 个(大)",
+          "grams": 220
+        }
+      ],
+      "popularity": 5,
+      "image": "tomato.webp",
+      "image_prompt": "One fresh ripe glossy red medium round tomato (150g) with a tiny fresh green calyx on top, resting directly on the seamless background.",
+      "note": null,
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170457,
+        "notes": "USDA SR Legacy 新鲜成熟红番茄"
+      },
+      "en": {
+        "name": "Tomato",
+        "aliases": [
+          "Fresh tomato",
+          "Raw tomato"
+        ],
+        "units": [
+          "1 medium tomato",
+          "1 large tomato"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "cucumber",
+      "name": "黄瓜",
+      "aliases": [
+        "青瓜",
+        "生黄瓜",
+        "旱黄瓜",
+        "水果黄瓜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 根",
+          "grams": 200
+        },
+        {
+          "label": "半根",
+          "grams": 100
+        }
+      ],
+      "popularity": 5,
+      "image": "cucumber.webp",
+      "image_prompt": "One crisp fresh whole slender dark-green Chinese cucumber (200g) with delicate bumps along the skin and a few crisp diagonal slices beside it on the seamless background.",
+      "note": "带皮新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168409,
+        "notes": "USDA SR Legacy 带皮新鲜生黄瓜"
+      },
+      "en": {
+        "name": "Cucumber",
+        "aliases": [
+          "Fresh cucumber",
+          "Raw cucumber",
+          "Chinese cucumber"
+        ],
+        "units": [
+          "1 cucumber",
+          "½ cucumber"
+        ],
+        "note": "Fresh raw weight with skin"
+      }
+    },
+    {
+      "key": "cherry_tomato",
+      "name": "圣女果",
+      "aliases": [
+        "小番茄",
+        "樱桃番茄",
+        "千禧果",
+        "小西红柿"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "10 颗",
+          "grams": 120
+        }
+      ],
+      "popularity": 5,
+      "image": "cherry_tomato.webp",
+      "image_prompt": "One neat cluster (150g, about 12 fruits) of glossy bright-red oval cherry tomatoes (圣女果) with tiny green star stems heaped in a small minimalist matte white ceramic bowl.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 321360,
+        "notes": "USDA Foundation Foods 新鲜生圣女果(grape tomatoes)"
+      },
+      "en": {
+        "name": "Cherry tomatoes",
+        "aliases": [
+          "Grape tomatoes",
+          "Baby tomatoes",
+          "Cherry tomato"
+        ],
+        "units": [
+          "1 serving",
+          "10 tomatoes"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "eggplant_raw",
+      "name": "茄子(生)",
+      "aliases": [
+        "生茄子",
+        "紫茄子(生)",
+        "长茄子(生)",
+        "圆茄子(生)"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 根",
+          "grams": 200
+        },
+        {
+          "label": "1 份",
+          "grams": 150
+        }
+      ],
+      "popularity": 4,
+      "image": "eggplant_raw.webp",
+      "image_prompt": "One fresh whole glossy deep-purple slender Chinese eggplant (200g) with a green calyx cap resting cleanly on the seamless background.",
+      "note": "去蒂生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169228,
+        "notes": "USDA SR Legacy 新鲜生茄子"
+      },
+      "en": {
+        "name": "Eggplant (raw)",
+        "aliases": [
+          "Raw eggplant",
+          "Aubergine (raw)",
+          "Chinese eggplant (raw)"
+        ],
+        "units": [
+          "1 eggplant",
+          "1 serving"
+        ],
+        "note": "Raw weight with calyx removed"
+      }
+    },
+    {
+      "key": "eggplant_steamed",
+      "name": "茄子(蒸)",
+      "aliases": [
+        "茄子",
+        "蒸茄子",
+        "水煮茄子",
+        "熟茄子"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 根",
+          "grams": 180
+        }
+      ],
+      "popularity": 4,
+      "image": "eggplant_steamed.webp",
+      "image_prompt": "One serving (150g) of soft tender steamed Chinese eggplant strips showing silky pale-beige cooked flesh and muted violet skin neatly arranged on a minimalist round matte white ceramic plate.",
+      "note": "清蒸或水煮沥干，不含油和蘸料",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169229,
+        "notes": "USDA SR Legacy 水煮沥干无盐茄子"
+      },
+      "en": {
+        "name": "Eggplant (steamed)",
+        "aliases": [
+          "Steamed eggplant",
+          "Eggplant",
+          "Aubergine (steamed)",
+          "Aubergine"
+        ],
+        "units": [
+          "1 serving",
+          "1 eggplant"
+        ],
+        "note": "Steamed or boiled and drained; no oil or dipping sauce"
+      }
+    },
+    {
+      "key": "green_bell_pepper",
+      "name": "青椒",
+      "aliases": [
+        "青甜椒",
+        "灯笼椒",
+        "柿子椒",
+        "大青椒"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 120
+        },
+        {
+          "label": "半个",
+          "grams": 60
+        }
+      ],
+      "popularity": 5,
+      "image": "green_bell_pepper.webp",
+      "image_prompt": "One fresh glossy crisp emerald-green bell pepper (120g) resting beside two clean thick raw slices on the seamless background.",
+      "note": "去籽去蒂可食生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170427,
+        "notes": "USDA SR Legacy 新鲜生青甜椒"
+      },
+      "en": {
+        "name": "Green bell pepper",
+        "aliases": [
+          "Green sweet pepper",
+          "Green capsicum",
+          "Bell pepper"
+        ],
+        "units": [
+          "1 pepper",
+          "½ pepper"
+        ],
+        "note": "Seeded and stemmed edible raw weight"
+      }
+    },
+    {
+      "key": "red_bell_pepper",
+      "name": "红彩椒",
+      "aliases": [
+        "红甜椒",
+        "红灯笼椒",
+        "红柿子椒",
+        "红椒"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 150
+        },
+        {
+          "label": "半个",
+          "grams": 75
+        }
+      ],
+      "popularity": 4,
+      "image": "red_bell_pepper.webp",
+      "image_prompt": "One fresh glossy vibrant crimson-red bell pepper (150g) standing neatly with a clean slice cut beside it showing crisp juicy walls on the seamless background.",
+      "note": "去籽去蒂可食生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170108,
+        "notes": "USDA SR Legacy 新鲜生红甜椒"
+      },
+      "en": {
+        "name": "Red bell pepper",
+        "aliases": [
+          "Red sweet pepper",
+          "Red capsicum"
+        ],
+        "units": [
+          "1 pepper",
+          "½ pepper"
+        ],
+        "note": "Seeded and stemmed edible raw weight"
+      }
+    },
+    {
+      "key": "yellow_bell_pepper",
+      "name": "黄彩椒",
+      "aliases": [
+        "黄甜椒",
+        "黄灯笼椒",
+        "黄柿子椒",
+        "黄椒"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 150
+        },
+        {
+          "label": "半个",
+          "grams": 75
+        }
+      ],
+      "popularity": 3,
+      "image": "yellow_bell_pepper.webp",
+      "image_prompt": "One fresh glossy bright sunshine-yellow bell pepper (150g) with a crisp cut wedge beside it resting neatly on the seamless background.",
+      "note": "去籽去蒂可食生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169383,
+        "notes": "USDA SR Legacy 新鲜生黄甜椒"
+      },
+      "en": {
+        "name": "Yellow bell pepper",
+        "aliases": [
+          "Yellow sweet pepper",
+          "Yellow capsicum"
+        ],
+        "units": [
+          "1 pepper",
+          "½ pepper"
+        ],
+        "note": "Seeded and stemmed edible raw weight"
+      }
+    },
+    {
+      "key": "green_chili",
+      "name": "尖椒",
+      "aliases": [
+        "青辣椒",
+        "青尖椒",
+        "螺丝椒",
+        "线椒",
+        "杭椒"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "2 根",
+          "grams": 60
+        },
+        {
+          "label": "1 根",
+          "grams": 30
+        }
+      ],
+      "popularity": 4,
+      "image": "green_chili.webp",
+      "image_prompt": "Three fresh crisp glossy slender dark-green Chinese pointed chili peppers (尖椒, 60g) with gently curved tapered tips arranged neatly on the seamless background.",
+      "note": "去蒂生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170497,
+        "notes": "USDA SR Legacy 新鲜生青辣椒(hot green chili)"
+      },
+      "en": {
+        "name": "Green chili pepper",
+        "aliases": [
+          "Green chili",
+          "Green chilli",
+          "Hot green pepper"
+        ],
+        "units": [
+          "2 chilies",
+          "1 chili"
+        ],
+        "note": "Raw weight with stems removed"
+      }
+    },
+    {
+      "key": "bitter_gourd",
+      "name": "苦瓜",
+      "aliases": [
+        "凉瓜",
+        "赖瓜",
+        "生苦瓜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "半根",
+          "grams": 150
+        },
+        {
+          "label": "1 根",
+          "grams": 300
+        }
+      ],
+      "popularity": 4,
+      "image": "bitter_gourd.webp",
+      "image_prompt": "Half of a fresh raw bumpy pale jade-green bitter gourd (苦瓜, 150g) accompanied by several crisp hollowed half-moon slices on the seamless background.",
+      "note": "去瓤去籽可食生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168393,
+        "notes": "USDA SR Legacy 新鲜生苦瓜(balsam-pear pods)"
+      },
+      "en": {
+        "name": "Bitter melon",
+        "aliases": [
+          "Bitter gourd",
+          "Balsam pear",
+          "Kugua"
+        ],
+        "units": [
+          "½ melon",
+          "1 melon"
+        ],
+        "note": "Seeded edible raw weight with pith removed"
+      }
+    },
+    {
+      "key": "winter_melon",
+      "name": "冬瓜",
+      "aliases": [
+        "白瓜",
+        "生冬瓜",
+        "黑皮冬瓜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 200
+        },
+        {
+          "label": "1 份",
+          "grams": 150
+        }
+      ],
+      "popularity": 4,
+      "image": "winter_melon.webp",
+      "image_prompt": "One clean thick crescent wedge (200g) of raw peeled snowy-white translucent Chinese winter melon (冬瓜) flesh with a narrow rim of dark green skin resting on a minimalist round matte white ceramic plate.",
+      "note": "去皮去瓤可食生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170069,
+        "notes": "USDA SR Legacy 新鲜生冬瓜(waxgourd)"
+      },
+      "en": {
+        "name": "Winter melon",
+        "aliases": [
+          "Wax gourd",
+          "Ash gourd",
+          "Donggua"
+        ],
+        "units": [
+          "1 piece",
+          "1 serving"
+        ],
+        "note": "Peeled and seeded edible raw weight"
+      }
+    },
+    {
+      "key": "luffa",
+      "name": "丝瓜",
+      "aliases": [
+        "胜瓜",
+        "水瓜",
+        "水丝瓜",
+        "八棱丝瓜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 根",
+          "grams": 200
+        },
+        {
+          "label": "1 份",
+          "grams": 150
+        }
+      ],
+      "popularity": 4,
+      "image": "luffa.webp",
+      "image_prompt": "One fresh raw slender bright-green Chinese luffa gourd (丝瓜, 200g) partially peeled into neat pale-green spongy rolling chunks on a minimalist round matte white ceramic plate.",
+      "note": "去皮可食生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168414,
+        "notes": "USDA SR Legacy 新鲜生丝瓜(dishcloth/towel gourd)"
+      },
+      "en": {
+        "name": "Luffa",
+        "aliases": [
+          "Loofah",
+          "Sponge gourd",
+          "Silk melon",
+          "Chinese okra"
+        ],
+        "units": [
+          "1 gourd",
+          "1 serving"
+        ],
+        "note": "Peeled edible raw weight"
+      }
+    },
+    {
+      "key": "zucchini",
+      "name": "西葫芦",
+      "aliases": [
+        "翠玉瓜",
+        "美洲南瓜",
+        "角瓜",
+        "小瓜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "半根",
+          "grams": 150
+        },
+        {
+          "label": "1 根",
+          "grams": 300
+        }
+      ],
+      "popularity": 4,
+      "image": "zucchini.webp",
+      "image_prompt": "One fresh raw smooth pale jade-green Chinese zucchini (西葫芦) cut in half with several crisp pale creamy round slices fanned beside it on the seamless background.",
+      "note": "带皮新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169291,
+        "notes": "USDA SR Legacy 带皮新鲜生西葫芦(zucchini)"
+      },
+      "en": {
+        "name": "Zucchini",
+        "aliases": [
+          "Courgette",
+          "Summer squash",
+          "Green zucchini"
+        ],
+        "units": [
+          "½ zucchini",
+          "1 zucchini"
+        ],
+        "note": "Fresh raw weight with skin"
+      }
+    },
+    {
+      "key": "chayote",
+      "name": "佛手瓜",
+      "aliases": [
+        "合掌瓜",
+        "洋丝瓜",
+        "寿瓜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 200
+        },
+        {
+          "label": "半个",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "chayote.webp",
+      "image_prompt": "One fresh whole pear-shaped pale-green wrinkled chayote squash (佛手瓜, 200g) with its signature creased base resting cleanly on the seamless background.",
+      "note": "去核生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170402,
+        "notes": "USDA SR Legacy 新鲜生佛手瓜(chayote)"
+      },
+      "en": {
+        "name": "Chayote",
+        "aliases": [
+          "Chayote squash",
+          "Mirliton",
+          "Chow chow"
+        ],
+        "units": [
+          "1 chayote",
+          "½ chayote"
+        ],
+        "note": "Pitted raw weight"
+      }
+    },
+    {
+      "key": "pumpkin_raw",
+      "name": "南瓜(生)",
+      "aliases": [
+        "生南瓜",
+        "老南瓜(生)",
+        "金瓜(生)"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 200
+        },
+        {
+          "label": "1 份",
+          "grams": 150
+        }
+      ],
+      "popularity": 4,
+      "image": "pumpkin_raw.webp",
+      "image_prompt": "One clean thick fresh wedge (200g) of raw dense bright golden-orange pumpkin flesh with seeds removed and natural ribbed rind resting on the seamless background.",
+      "note": "去皮去籽可食生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168448,
+        "notes": "USDA SR Legacy 新鲜生南瓜"
+      },
+      "en": {
+        "name": "Pumpkin (raw)",
+        "aliases": [
+          "Raw pumpkin",
+          "Fresh pumpkin"
+        ],
+        "units": [
+          "1 piece",
+          "1 serving"
+        ],
+        "note": "Peeled and seeded edible raw weight"
+      }
+    },
+    {
+      "key": "fuzzy_melon",
+      "name": "节瓜",
+      "aliases": [
+        "毛瓜",
+        "小冬瓜",
+        "北瓜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 根",
+          "grams": 200
+        },
+        {
+          "label": "半根",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "fuzzy_melon.webp",
+      "image_prompt": "One fresh raw cylindrical light-green Chinese fuzzy melon (节瓜, 200g) coated in delicate fine fuzz, with one end cleanly cut showing crisp pale flesh on the seamless background.",
+      "note": "去皮去籽可食生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170069,
+        "notes": "USDA SR Legacy 新鲜生冬瓜(节瓜为冬瓜变种, 营养组成高度接近)"
+      },
+      "en": {
+        "name": "Fuzzy melon",
+        "aliases": [
+          "Hairy melon",
+          "Hairy gourd",
+          "Jiegua"
+        ],
+        "units": [
+          "1 melon",
+          "½ melon"
+        ],
+        "note": "Peeled and seeded edible raw weight"
+      }
+    },
+    {
+      "key": "yardlong_bean",
+      "name": "豇豆",
+      "aliases": [
+        "长豆角",
+        "豆角",
+        "姜豆",
+        "带豆"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 150
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "yardlong_bean.webp",
+      "image_prompt": "One neat coiled fresh bunch (150g) of long slender crisp pale-green Chinese yardlong beans (长豇豆) resting cleanly on the seamless background.",
+      "note": "新鲜生重，需彻底煮熟食用",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169222,
+        "notes": "USDA SR Legacy 新鲜生长豇豆(yardlong bean)"
+      },
+      "en": {
+        "name": "Yardlong beans",
+        "aliases": [
+          "Chinese long beans",
+          "Snake beans",
+          "Asparagus beans"
+        ],
+        "units": [
+          "1 bunch",
+          "1 serving"
+        ],
+        "note": "Fresh raw weight; must be thoroughly cooked before eating"
+      }
+    },
+    {
+      "key": "hyacinth_bean",
+      "name": "扁豆角",
+      "aliases": [
+        "眉豆角",
+        "油豆角",
+        "宽豆角"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 把",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "hyacinth_bean.webp",
+      "image_prompt": "One fresh neat pile (150g) of raw wide flat pale-green Chinese flat bean pods (扁豆角) with crisp gently curved edges on the seamless background.",
+      "note": "去筋生重，需彻底煮熟食用",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169234,
+        "notes": "USDA SR Legacy 新鲜生嫩扁豆荚(hyacinth beans, immature)"
+      },
+      "en": {
+        "name": "Hyacinth bean pods",
+        "aliases": [
+          "Flat green beans",
+          "Lablab beans",
+          "Romano beans"
+        ],
+        "units": [
+          "1 serving",
+          "1 bunch"
+        ],
+        "note": "Trimmed raw weight; must be thoroughly cooked before eating"
+      }
+    },
+    {
+      "key": "green_peas",
+      "name": "青豆(甜豌豆)",
+      "aliases": [
+        "甜豌豆",
+        "鲜豌豆",
+        "青豌豆",
+        "青豆仁"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 80
+        },
+        {
+          "label": "1 小碗",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "green_peas.webp",
+      "image_prompt": "One serving (80g) of plump bright-green fresh raw shelled sweet green peas neatly heaped in a small minimalist matte white ceramic bowl.",
+      "note": "去荚鲜豌豆仁生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170419,
+        "notes": "USDA SR Legacy 新鲜生甜青豌豆仁"
+      },
+      "en": {
+        "name": "Green peas",
+        "aliases": [
+          "Sweet peas",
+          "Fresh green peas",
+          "Garden peas"
+        ],
+        "units": [
+          "1 serving",
+          "1 small bowl"
+        ],
+        "note": "Shelled fresh green peas, raw weight"
+      }
+    },
+    {
+      "key": "carrot_raw",
+      "name": "胡萝卜(生)",
+      "aliases": [
+        "胡萝卜",
+        "红萝卜",
+        "生胡萝卜",
+        "甘荀"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 根",
+          "grams": 120
+        },
+        {
+          "label": "半根",
+          "grams": 60
+        }
+      ],
+      "popularity": 5,
+      "image": "carrot_raw.webp",
+      "image_prompt": "One fresh crisp whole bright-orange peeled carrot (120g) with several neat round coins sliced at the tip resting cleanly on the seamless background.",
+      "note": "去皮新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170393,
+        "notes": "USDA SR Legacy 新鲜生胡萝卜"
+      },
+      "en": {
+        "name": "Carrot (raw)",
+        "aliases": [
+          "Raw carrot",
+          "Fresh carrot",
+          "Carrot"
+        ],
+        "units": [
+          "1 carrot",
+          "½ carrot"
+        ],
+        "note": "Peeled fresh raw weight"
+      }
+    },
+    {
+      "key": "carrot_cooked",
+      "name": "胡萝卜(熟)",
+      "aliases": [
+        "熟胡萝卜",
+        "水煮胡萝卜",
+        "蒸胡萝卜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 120
+        },
+        {
+          "label": "1 小碗",
+          "grams": 150
+        }
+      ],
+      "popularity": 4,
+      "image": "carrot_cooked.webp",
+      "image_prompt": "One serving (120g) of freshly boiled tender glossy deep-orange sliced carrot rounds neatly arranged in a small minimalist matte white ceramic bowl.",
+      "note": "水煮或清蒸沥干，不含油盐",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170394,
+        "notes": "USDA SR Legacy 水煮沥干无盐胡萝卜"
+      },
+      "en": {
+        "name": "Carrot (cooked)",
+        "aliases": [
+          "Boiled carrot",
+          "Steamed carrot",
+          "Cooked carrot"
+        ],
+        "units": [
+          "1 serving",
+          "1 small bowl"
+        ],
+        "note": "Boiled or steamed and drained; no added oil or salt"
+      }
+    },
+    {
+      "key": "daikon_raw",
+      "name": "白萝卜(生)",
+      "aliases": [
+        "白萝卜",
+        "生白萝卜",
+        "萝卜",
+        "象牙白萝卜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 块",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "daikon_raw.webp",
+      "image_prompt": "One crisp fresh thick cylindrical section (150g) of smooth snow-white Chinese daikon radish with a few crisp translucent round slices beside it on the seamless background.",
+      "note": "去皮新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168451,
+        "notes": "USDA SR Legacy 新鲜生白萝卜(oriental radish)"
+      },
+      "en": {
+        "name": "Daikon radish (raw)",
+        "aliases": [
+          "White radish (raw)",
+          "Daikon",
+          "Mooli"
+        ],
+        "units": [
+          "1 serving",
+          "1 piece"
+        ],
+        "note": "Peeled fresh raw weight"
+      }
+    },
+    {
+      "key": "daikon_cooked",
+      "name": "白萝卜(熟)",
+      "aliases": [
+        "熟白萝卜",
+        "水煮白萝卜",
+        "炖白萝卜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 碗",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "daikon_cooked.webp",
+      "image_prompt": "One serving (150g) of freshly boiled tender soft translucent ivory-white daikon radish chunks neatly arranged in a minimalist matte white ceramic bowl.",
+      "note": "清水炖煮沥干，不含油盐",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168452,
+        "notes": "USDA SR Legacy 水煮沥干无盐白萝卜"
+      },
+      "en": {
+        "name": "Daikon radish (cooked)",
+        "aliases": [
+          "Boiled daikon",
+          "Cooked white radish",
+          "Stewed daikon"
+        ],
+        "units": [
+          "1 serving",
+          "1 bowl"
+        ],
+        "note": "Boiled in plain water and drained; no added oil or salt"
+      }
+    },
+    {
+      "key": "green_radish",
+      "name": "青萝卜",
+      "aliases": [
+        "水果萝卜",
+        "沙窝萝卜",
+        "卫青萝卜",
+        "绿萝卜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "半根",
+          "grams": 180
+        }
+      ],
+      "popularity": 3,
+      "image": "green_radish.webp",
+      "image_prompt": "One crisp fresh Chinese emerald-green radish (青萝卜, 150g) cleanly sliced open revealing juicy bright jade-green crunchy flesh on the seamless background.",
+      "note": "去皮新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168451,
+        "notes": "USDA SR Legacy 新鲜生东方萝卜(oriental radish)"
+      },
+      "en": {
+        "name": "Green radish",
+        "aliases": [
+          "Chinese green radish",
+          "Shawo radish",
+          "Green daikon"
+        ],
+        "units": [
+          "1 serving",
+          "½ radish"
+        ],
+        "note": "Peeled fresh raw weight"
+      }
+    },
+    {
+      "key": "cherry_radish",
+      "name": "樱桃萝卜",
+      "aliases": [
+        "小红萝卜",
+        "水萝卜",
+        "红皮小萝卜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "5 个",
+          "grams": 80
+        }
+      ],
+      "popularity": 3,
+      "image": "cherry_radish.webp",
+      "image_prompt": "Five crisp fresh small round glossy ruby-red cherry radishes (100g) with one cleanly halved showing crisp snow-white flesh on the seamless background.",
+      "note": "去叶生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169276,
+        "notes": "USDA SR Legacy 新鲜生小红樱桃萝卜(radishes)"
+      },
+      "en": {
+        "name": "Cherry radishes",
+        "aliases": [
+          "Red radishes",
+          "Small radishes",
+          "Radish"
+        ],
+        "units": [
+          "1 serving",
+          "5 radishes"
+        ],
+        "note": "Raw weight with tops removed"
+      }
+    },
+    {
+      "key": "onion",
+      "name": "洋葱",
+      "aliases": [
+        "黄洋葱",
+        "白洋葱",
+        "圆葱",
+        "洋葱头"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "半个",
+          "grams": 100
+        },
+        {
+          "label": "1 个",
+          "grams": 200
+        }
+      ],
+      "popularity": 5,
+      "image": "onion.webp",
+      "image_prompt": "Half of a peeled fresh crisp pale golden-white yellow onion (100g) showing neat concentric glossy rings beside a few sliced arcs on the seamless background.",
+      "note": "去干皮可食生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170000,
+        "notes": "USDA SR Legacy 新鲜生洋葱"
+      },
+      "en": {
+        "name": "Onion",
+        "aliases": [
+          "Yellow onion",
+          "White onion",
+          "Raw onion"
+        ],
+        "units": [
+          "½ onion",
+          "1 onion"
+        ],
+        "note": "Peeled edible raw weight"
+      }
+    },
+    {
+      "key": "purple_onion",
+      "name": "紫洋葱",
+      "aliases": [
+        "红洋葱",
+        "紫皮洋葱",
+        "红皮洋葱"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "半个",
+          "grams": 100
+        },
+        {
+          "label": "1 个",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "purple_onion.webp",
+      "image_prompt": "Half of a peeled fresh crisp vivid purple-red onion (100g) displaying crisp alternating deep magenta and bright white concentric rings on the seamless background.",
+      "note": "去干皮可食生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 790577,
+        "notes": "USDA Foundation Foods 新鲜生紫皮/红皮洋葱"
+      },
+      "en": {
+        "name": "Red onion",
+        "aliases": [
+          "Purple onion",
+          "Raw red onion"
+        ],
+        "units": [
+          "½ onion",
+          "1 onion"
+        ],
+        "note": "Peeled edible raw weight"
+      }
+    },
+    {
+      "key": "garlic",
+      "name": "大蒜",
+      "aliases": [
+        "蒜瓣",
+        "生大蒜",
+        "独头蒜",
+        "蒜头"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "3 瓣",
+          "grams": 15
+        },
+        {
+          "label": "1 瓣",
+          "grams": 5
+        },
+        {
+          "label": "1 头",
+          "grams": 40
+        }
+      ],
+      "popularity": 4,
+      "image": "garlic.webp",
+      "image_prompt": "Three plump freshly peeled creamy ivory raw garlic cloves (15g) neatly clustered beside one whole crisp white garlic bulb on the seamless background.",
+      "note": "去皮蒜瓣可食生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169230,
+        "notes": "USDA SR Legacy 新鲜生大蒜"
+      },
+      "en": {
+        "name": "Garlic",
+        "aliases": [
+          "Raw garlic",
+          "Garlic cloves",
+          "Fresh garlic"
+        ],
+        "units": [
+          "3 cloves",
+          "1 clove",
+          "1 bulb"
+        ],
+        "note": "Peeled edible raw garlic cloves"
+      }
+    },
+    {
+      "key": "ginger",
+      "name": "生姜",
+      "aliases": [
+        "老姜",
+        "鲜姜",
+        "姜片",
+        "嫩姜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 20
+        },
+        {
+          "label": "3 片",
+          "grams": 10
+        }
+      ],
+      "popularity": 4,
+      "image": "ginger.webp",
+      "image_prompt": "One small fresh knobby pale tan raw ginger root piece (20g) with three thin crisp pale-yellow slices cut beside it on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169231,
+        "notes": "USDA SR Legacy 新鲜生老姜"
+      },
+      "en": {
+        "name": "Ginger",
+        "aliases": [
+          "Fresh ginger",
+          "Ginger root",
+          "Raw ginger"
+        ],
+        "units": [
+          "1 piece",
+          "3 slices"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "lotus_root",
+      "name": "莲藕(生)",
+      "aliases": [
+        "莲藕",
+        "鲜莲藕",
+        "脆藕",
+        "粉藕",
+        "藕片"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 节",
+          "grams": 200
+        },
+        {
+          "label": "1 份",
+          "grams": 150
+        }
+      ],
+      "popularity": 4,
+      "image": "lotus_root.webp",
+      "image_prompt": "One peeled fresh creamy ivory lotus root section (莲藕, 150g) with several crisp lacy round slices showing characteristic symmetrical air holes laid neatly on the seamless background.",
+      "note": "去皮可食生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169250,
+        "notes": "USDA SR Legacy 新鲜生莲藕"
+      },
+      "en": {
+        "name": "Lotus root (raw)",
+        "aliases": [
+          "Fresh lotus root",
+          "Raw lotus root",
+          "Lotus root"
+        ],
+        "units": [
+          "1 segment",
+          "1 serving"
+        ],
+        "note": "Peeled edible raw weight"
+      }
+    },
+    {
+      "key": "kohlrabi",
+      "name": "苤蓝",
+      "aliases": [
+        "撇兰",
+        "球茎甘蓝",
+        "芥菜头"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "半个",
+          "grams": 120
+        },
+        {
+          "label": "1 个",
+          "grams": 240
+        }
+      ],
+      "popularity": 2,
+      "image": "kohlrabi.webp",
+      "image_prompt": "One fresh raw pale celadon-green bulbous kohlrabi (苤蓝) trimmed cleanly with a crisp pale creamy wedge cut out showing crunchy white flesh on the seamless background.",
+      "note": "去皮可食生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168424,
+        "notes": "USDA SR Legacy 新鲜生苤蓝(kohlrabi)"
+      },
+      "en": {
+        "name": "Kohlrabi",
+        "aliases": [
+          "German turnip",
+          "Raw kohlrabi"
+        ],
+        "units": [
+          "½ bulb",
+          "1 bulb"
+        ],
+        "note": "Peeled edible raw weight"
+      }
+    },
+    {
+      "key": "beetroot",
+      "name": "甜菜根",
+      "aliases": [
+        "红菜头",
+        "紫菜头",
+        "红甜菜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 120
+        },
+        {
+          "label": "半个",
+          "grams": 60
+        }
+      ],
+      "popularity": 3,
+      "image": "beetroot.webp",
+      "image_prompt": "One fresh raw round deep burgundy beetroot (120g) cleanly halved revealing striking vibrant ruby-crimson concentric rings on a minimalist round matte white ceramic plate.",
+      "note": "去皮生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169145,
+        "notes": "USDA SR Legacy 新鲜生甜菜根(beets)"
+      },
+      "en": {
+        "name": "Beet",
+        "aliases": [
+          "Beetroot",
+          "Red beet",
+          "Beets"
+        ],
+        "units": [
+          "1 beet",
+          "½ beet"
+        ],
+        "note": "Peeled raw weight"
+      }
+    },
+    {
+      "key": "burdock_root",
+      "name": "牛蒡",
+      "aliases": [
+        "牛蒡根",
+        "东洋参",
+        "鲜牛蒡"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 根",
+          "grams": 150
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 2,
+      "image": "burdock_root.webp",
+      "image_prompt": "Two slender fresh earthy light-brown burdock root segments (牛蒡, 150g) with several diagonal pale ivory slices showing crisp fibrous flesh on the seamless background.",
+      "note": "去皮生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169974,
+        "notes": "USDA SR Legacy 新鲜生牛蒡根"
+      },
+      "en": {
+        "name": "Burdock root",
+        "aliases": [
+          "Gobo",
+          "Fresh burdock root"
+        ],
+        "units": [
+          "1 root",
+          "1 serving"
+        ],
+        "note": "Peeled raw weight"
+      }
+    },
+    {
+      "key": "lily_bulb",
+      "name": "百合(鲜)",
+      "aliases": [
+        "鲜百合",
+        "兰州百合",
+        "甜百合"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 头",
+          "grams": 80
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "lily_bulb.webp",
+      "image_prompt": "One fresh plump snow-white Chinese edible lily bulb (鲜百合, 80g) with several delicate curved pearlescent petals gently separated on a minimalist round matte white ceramic plate.",
+      "note": "剥瓣洗净新鲜生重",
+      "source": {
+        "quality": "estimated",
+        "method": "estimate",
+        "per100": {
+          "kcal": 162,
+          "protein": 3.2,
+          "carbs": 36.8,
+          "fat": 0.2,
+          "fiber": 1.7,
+          "sugar": null,
+          "sodium": 10
+        },
+        "notes": "USDA 无鲜食用百合条目, 按公开植物营养文献典型鲜百合(Lilium davidii)每 100 g 含约 37 g 碳水与 3.2 g 蛋白估算"
+      },
+      "en": {
+        "name": "Lily bulb (fresh)",
+        "aliases": [
+          "Fresh lily bulb",
+          "Lanzhou lily bulb",
+          "Edible lily bulb"
+        ],
+        "units": [
+          "1 bulb",
+          "1 serving"
+        ],
+        "note": "Separated and washed fresh raw petals"
+      }
+    },
+    {
+      "key": "arrowhead",
+      "name": "慈姑",
+      "aliases": [
+        "茨菇",
+        "白地栗",
+        "剪刀草球茎"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "3 个",
+          "grams": 90
+        },
+        {
+          "label": "1 份",
+          "grams": 120
+        }
+      ],
+      "popularity": 2,
+      "image": "arrowhead.webp",
+      "image_prompt": "Three fresh smooth creamy buff-white Chinese arrowhead corms (慈姑, 90g) with slender pointed sprouts cleanly trimmed resting on the seamless background.",
+      "note": "去皮可食生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169203,
+        "notes": "USDA SR Legacy 新鲜生慈姑(arrowhead)"
+      },
+      "en": {
+        "name": "Arrowhead",
+        "aliases": [
+          "Chinese arrowhead",
+          "Arrowhead corm",
+          "Cigu"
+        ],
+        "units": [
+          "3 pieces",
+          "1 serving"
+        ],
+        "note": "Peeled edible raw weight"
+      }
+    },
+    {
+      "key": "houttuynia",
+      "name": "折耳根",
+      "aliases": [
+        "鱼腥草",
+        "侧耳根",
+        "猪鼻孔"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 100
+        },
+        {
+          "label": "1 份",
+          "grams": 80
+        }
+      ],
+      "popularity": 3,
+      "image": "houttuynia.webp",
+      "image_prompt": "One fresh neat bundle (100g) of clean crisp ivory-white segmented Chinese houttuynia roots (折耳根) with delicate reddish nodes and tiny green sprouts on a minimalist round matte white ceramic plate.",
+      "note": "洗净嫩根茎生重，不含调料",
+      "source": {
+        "quality": "estimated",
+        "method": "estimate",
+        "per100": {
+          "kcal": 44,
+          "protein": 2.2,
+          "carbs": 7.8,
+          "fat": 0.4,
+          "fiber": 2.0,
+          "sugar": null,
+          "sodium": 15
+        },
+        "notes": "USDA 无鱼腥草条目, 按公开植物成分资料典型鲜折耳根(Houttuynia cordata)可食根茎估算"
+      },
+      "en": {
+        "name": "Houttuynia root (fish mint)",
+        "aliases": [
+          "Fish mint",
+          "Zheergen",
+          "Chameleon plant root"
+        ],
+        "units": [
+          "1 bunch",
+          "1 serving"
+        ],
+        "note": "Washed raw tender roots; no dressing"
+      }
+    },
+    {
+      "key": "konjac_block",
+      "name": "魔芋(块)",
+      "aliases": [
+        "魔芋豆腐",
+        "魔芋块",
+        "蒟蒻块"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 150
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "konjac_block.webp",
+      "image_prompt": "One clean rectangular block (150g) of bouncy translucent light speckled-gray konjac jelly tofu (魔芋块) with a few neat slices cut beside it on a minimalist round matte white ceramic plate.",
+      "note": "原味清水魔芋块，几乎纯膳食纤维与水分",
+      "source": {
+        "quality": "measured",
+        "method": "label",
+        "per100": {
+          "kcal": 10,
+          "protein": 0.1,
+          "carbs": 2.4,
+          "fat": 0.0,
+          "fiber": 2.2,
+          "sugar": 0.0,
+          "sodium": 8
+        },
+        "notes": "按国内市售原味清水魔芋块/蒟蒻豆腐通用营养成分表均值(每 100 g 约 10 kcal, 碳水 2.4 g 以葡甘露聚糖纤维为主)"
+      },
+      "en": {
+        "name": "Konjac block",
+        "aliases": [
+          "Konjac cake",
+          "Konnyaku block",
+          "Konjac tofu"
+        ],
+        "units": [
+          "1 block",
+          "1 serving"
+        ],
+        "note": "Plain water-packed konjac block; almost pure dietary fiber and water"
+      }
+    },
+    {
+      "key": "shiitake_fresh",
+      "name": "香菇(鲜)",
+      "aliases": [
+        "香菇",
+        "鲜香菇",
+        "花菇(鲜)",
+        "冬菇(鲜)"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "4 朵",
+          "grams": 80
+        }
+      ],
+      "popularity": 5,
+      "image": "shiitake_fresh.webp",
+      "image_prompt": "Four fresh plump whole brown-capped Chinese shiitake mushrooms (香菇, 100g) with creamy white gills and short pale stems neatly arranged on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169242,
+        "notes": "USDA SR Legacy 新鲜生香菇"
+      },
+      "en": {
+        "name": "Shiitake mushrooms (fresh)",
+        "aliases": [
+          "Fresh shiitake",
+          "Shiitake mushrooms",
+          "Raw shiitake"
+        ],
+        "units": [
+          "1 serving",
+          "4 mushrooms"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "shiitake_dried",
+      "name": "香菇(干)",
+      "aliases": [
+        "干香菇",
+        "干花菇",
+        "干冬菇"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小把",
+          "grams": 20
+        },
+        {
+          "label": "3 朵",
+          "grams": 15
+        }
+      ],
+      "popularity": 4,
+      "image": "shiitake_dried.webp",
+      "image_prompt": "Five dry crinkled dark umber-brown dried Chinese shiitake mushrooms (干香菇, 20g) with classic pale cracked flower caps neatly clustered on a small minimalist matte white ceramic dish.",
+      "note": "未泡发干重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168436,
+        "notes": "USDA SR Legacy 干香菇"
+      },
+      "en": {
+        "name": "Shiitake mushrooms (dried)",
+        "aliases": [
+          "Dried shiitake",
+          "Dried Chinese mushrooms"
+        ],
+        "units": [
+          "1 small handful",
+          "3 mushrooms"
+        ],
+        "note": "Dry weight before soaking"
+      }
+    },
+    {
+      "key": "enoki_mushroom",
+      "name": "金针菇",
+      "aliases": [
+        "鲜金针菇",
+        "冬菇芽",
+        "构菌"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 100
+        },
+        {
+          "label": "半袋",
+          "grams": 100
+        }
+      ],
+      "popularity": 5,
+      "image": "enoki_mushroom.webp",
+      "image_prompt": "One neat fresh trimmed cluster (100g) of delicate ivory-white long slender enoki mushrooms (金针菇) with tiny button caps resting cleanly on the seamless background.",
+      "note": "去根新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169382,
+        "notes": "USDA SR Legacy 新鲜生金针菇"
+      },
+      "en": {
+        "name": "Enoki mushrooms",
+        "aliases": [
+          "Golden needle mushrooms",
+          "Enokitake",
+          "Enoki mushroom"
+        ],
+        "units": [
+          "1 bunch",
+          "½ pack"
+        ],
+        "note": "Fresh raw weight with roots trimmed"
+      }
+    },
+    {
+      "key": "oyster_mushroom",
+      "name": "平菇",
+      "aliases": [
+        "鲜平菇",
+        "侧耳菇",
+        "蚝菇",
+        "凤尾菇"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 把",
+          "grams": 150
+        }
+      ],
+      "popularity": 4,
+      "image": "oyster_mushroom.webp",
+      "image_prompt": "One fresh neat cluster (100g) of raw fan-shaped pale dove-gray Chinese oyster mushrooms (平菇) with wavy velvety edges and fine white gills resting on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168580,
+        "notes": "USDA SR Legacy 新鲜生平菇(oyster mushrooms)"
+      },
+      "en": {
+        "name": "Oyster mushrooms",
+        "aliases": [
+          "Fresh oyster mushrooms",
+          "Oyster mushroom",
+          "Pearl oyster mushrooms"
+        ],
+        "units": [
+          "1 serving",
+          "1 bunch"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "king_oyster_mushroom",
+      "name": "杏鲍菇",
+      "aliases": [
+        "鲜杏鲍菇",
+        "刺芹侧耳",
+        "鸡腿菇(大)"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 根",
+          "grams": 120
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 5,
+      "image": "king_oyster_mushroom.webp",
+      "image_prompt": "Two plump fresh raw king oyster mushrooms (杏鲍菇, 120g) with thick firm snow-white cylindrical stems and small smooth tan caps, one neatly sliced lengthwise, on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2003599,
+        "notes": "USDA Foundation Foods 新鲜生杏鲍菇(king oyster mushroom)"
+      },
+      "en": {
+        "name": "King oyster mushrooms",
+        "aliases": [
+          "King trumpet mushroom",
+          "Eryngii mushroom",
+          "King oyster mushroom"
+        ],
+        "units": [
+          "1 mushroom",
+          "1 serving"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "button_mushroom",
+      "name": "口蘑",
+      "aliases": [
+        "白蘑菇",
+        "双孢菇",
+        "洋蘑菇",
+        "鲜口蘑"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "5 颗",
+          "grams": 100
+        }
+      ],
+      "popularity": 5,
+      "image": "button_mushroom.webp",
+      "image_prompt": "Five fresh plump smooth snow-white button mushrooms (口蘑, 100g) with clean rounded caps, one neatly halved showing firm pale gills, resting on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169251,
+        "notes": "USDA SR Legacy 新鲜生白口蘑(white button mushrooms)"
+      },
+      "en": {
+        "name": "White button mushrooms",
+        "aliases": [
+          "Button mushrooms",
+          "Champignon mushrooms",
+          "White mushrooms"
+        ],
+        "units": [
+          "1 serving",
+          "5 mushrooms"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "tea_tree_mushroom",
+      "name": "茶树菇",
+      "aliases": [
+        "鲜茶树菇",
+        "茶薪菇",
+        "柱状田头菇"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 100
+        },
+        {
+          "label": "1 份",
+          "grams": 80
+        }
+      ],
+      "popularity": 3,
+      "image": "tea_tree_mushroom.webp",
+      "image_prompt": "One neat fresh bundle (100g) of slender long-stemmed raw tea tree mushrooms (茶树菇) with crisp pale stalks and small glossy chestnut-brown rounded caps on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2003604,
+        "notes": "USDA Foundation Foods 新鲜生茶树菇(pioppini mushroom)"
+      },
+      "en": {
+        "name": "Tea tree mushrooms",
+        "aliases": [
+          "Pioppino mushrooms",
+          "Velvet pioppini",
+          "Tea tree mushroom"
+        ],
+        "units": [
+          "1 bunch",
+          "1 serving"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "shimeji_brown",
+      "name": "蟹味菇",
+      "aliases": [
+        "真姬菇",
+        "斑玉蕈",
+        "鸿喜菇"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 盒",
+          "grams": 100
+        },
+        {
+          "label": "1 把",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "shimeji_brown.webp",
+      "image_prompt": "One neat fresh trimmed cluster (100g) of raw brown shimeji beech mushrooms (蟹味菇) with crisp white stems and small mottled warm-brown domed caps on the seamless background.",
+      "note": "去根新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2003603,
+        "notes": "USDA Foundation Foods 新鲜生蟹味菇/真姬菇(beech mushroom)"
+      },
+      "en": {
+        "name": "Brown shimeji mushrooms",
+        "aliases": [
+          "Brown beech mushrooms",
+          "Buna-shimeji",
+          "Shimeji mushrooms"
+        ],
+        "units": [
+          "1 pack",
+          "1 bunch"
+        ],
+        "note": "Fresh raw weight with roots trimmed"
+      }
+    },
+    {
+      "key": "shimeji_white",
+      "name": "白玉菇",
+      "aliases": [
+        "海鲜菇",
+        "白真姬菇",
+        "白蟹味菇"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 盒",
+          "grams": 100
+        },
+        {
+          "label": "1 把",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "shimeji_white.webp",
+      "image_prompt": "One neat fresh trimmed cluster (100g) of pure snow-white raw shimeji mushrooms (白玉菇) with delicate porcelain-white stems and smooth glossy tiny white caps on the seamless background.",
+      "note": "去根新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2003603,
+        "notes": "USDA Foundation Foods 新鲜生真姬菇(白玉菇/海鲜菇为同种白色栽培变种)"
+      },
+      "en": {
+        "name": "White shimeji mushrooms",
+        "aliases": [
+          "White beech mushrooms",
+          "Bunapi-shimeji",
+          "Seafood mushrooms"
+        ],
+        "units": [
+          "1 pack",
+          "1 bunch"
+        ],
+        "note": "Fresh raw weight with roots trimmed"
+      }
+    },
+    {
+      "key": "phoenix_oyster",
+      "name": "秀珍菇",
+      "aliases": [
+        "小平菇",
+        "鲜秀珍菇",
+        "环柄侧耳"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 把",
+          "grams": 120
+        }
+      ],
+      "popularity": 3,
+      "image": "phoenix_oyster.webp",
+      "image_prompt": "One fresh neat cluster (100g) of small delicate raw phoenix oyster mushrooms (秀珍菇) with tender slender white stems and compact shell-shaped light gray-brown caps on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 1999627,
+        "notes": "USDA Foundation Foods 新鲜生平菇属(oyster mushroom, 秀珍菇为小平菇栽培种)"
+      },
+      "en": {
+        "name": "Phoenix oyster mushrooms",
+        "aliases": [
+          "Indian oyster mushrooms",
+          "Small oyster mushrooms",
+          "Xiuzhengu"
+        ],
+        "units": [
+          "1 serving",
+          "1 bunch"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "nameko_mushroom",
+      "name": "滑子菇",
+      "aliases": [
+        "滑菇",
+        "珍珠菇",
+        "光帽鳞伞"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 小碗",
+          "grams": 80
+        }
+      ],
+      "popularity": 3,
+      "image": "nameko_mushroom.webp",
+      "image_prompt": "One fresh serving (100g) of small glistening golden-amber capped raw nameko mushrooms (滑子菇) with sleek translucent stems neatly mounded in a small minimalist matte white ceramic dish.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2003602,
+        "notes": "USDA Foundation Foods 新鲜生食用伞菌(maitake, 热量与宏量营养素与滑子菇高度接近)"
+      },
+      "en": {
+        "name": "Nameko mushrooms",
+        "aliases": [
+          "Amber cap mushrooms",
+          "Nameko mushroom",
+          "Huazigu"
+        ],
+        "units": [
+          "1 serving",
+          "1 small bowl"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "lions_mane",
+      "name": "猴头菇",
+      "aliases": [
+        "鲜猴头菇",
+        "猴头菌",
+        "刺猬菌"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 朵",
+          "grams": 100
+        },
+        {
+          "label": "1 份",
+          "grams": 120
+        }
+      ],
+      "popularity": 3,
+      "image": "lions_mane.webp",
+      "image_prompt": "One plump fresh whole ivory-white raw lion's mane mushroom (猴头菇, 100g) covered in soft cascading icicle-like fine spines resting cleanly on the seamless background.",
+      "note": "新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 1999626,
+        "notes": "USDA Foundation Foods 新鲜生猴头菇(lion's mane mushroom)"
+      },
+      "en": {
+        "name": "Lion's mane mushroom",
+        "aliases": [
+          "Lion's mane",
+          "Monkey head mushroom",
+          "Houtougu"
+        ],
+        "units": [
+          "1 mushroom",
+          "1 serving"
+        ],
+        "note": "Fresh raw weight"
+      }
+    },
+    {
+      "key": "matsutake",
+      "name": "松茸",
+      "aliases": [
+        "鲜松茸",
+        "松口蘑",
+        "松菇"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 根",
+          "grams": 60
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 2,
+      "image": "matsutake.webp",
+      "image_prompt": "Two fresh wild raw matsutake mushrooms (松茸, 100g) with sturdy fibrous creamy-white stalks and warm tawny-brown unopened caps, one cleanly sliced lengthwise, on the seamless background.",
+      "note": "刮净表面泥土新鲜生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168422,
+        "notes": "USDA SR Legacy 新鲜生野生鸡油菌/食用伞菌(营养组成与鲜松茸接近)"
+      },
+      "en": {
+        "name": "Matsutake mushroom",
+        "aliases": [
+          "Pine mushroom",
+          "Matsutake",
+          "Fresh matsutake"
+        ],
+        "units": [
+          "1 mushroom",
+          "1 serving"
+        ],
+        "note": "Cleaned fresh raw weight with dirt scraped off"
+      }
+    },
+    {
+      "key": "morel_dried",
+      "name": "羊肚菌(干)",
+      "aliases": [
+        "干羊肚菌",
+        "羊肚菌",
+        "羊肚菜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小把",
+          "grams": 15
+        },
+        {
+          "label": "5 朵",
+          "grams": 15
+        }
+      ],
+      "popularity": 2,
+      "image": "morel_dried.webp",
+      "image_prompt": "Six dry dark warm-brown dried morel mushrooms (干羊肚菌, 15g) with intricate honeycomb-pitted conical caps and pale hollow stems arranged neatly in a small minimalist matte white ceramic dish.",
+      "note": "未泡发干重",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 168423,
+              "name": "鲜羊肚菌",
+              "grams": 100
+            }
+          ],
+          "cooked_yield": 0.11,
+          "serving_grams": 15
+        },
+        "notes": "按 USDA SR Legacy 鲜羊肚菌(168423)脱水干燥至干重(干燥率 0.11)计算"
+      },
+      "en": {
+        "name": "Morel mushrooms (dried)",
+        "aliases": [
+          "Dried morels",
+          "Morel mushrooms",
+          "Dried morel mushrooms"
+        ],
+        "units": [
+          "1 small handful",
+          "5 mushrooms"
+        ],
+        "note": "Dry weight before soaking"
+      }
+    },
+    {
+      "key": "wood_ear_hydrated",
+      "name": "木耳(水发)",
+      "aliases": [
+        "木耳",
+        "黑木耳",
+        "泡发木耳",
+        "水发黑木耳"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 小碗",
+          "grams": 80
+        }
+      ],
+      "popularity": 5,
+      "image": "wood_ear_hydrated.webp",
+      "image_prompt": "One serving (100g) of plump glossy dark charcoal-black rehydrated Chinese wood ear mushrooms (水发木耳) with smooth ruffled translucent gelatinous petals in a small minimalist matte white ceramic bowl.",
+      "note": "冷水泡发沥干重，约 10 g 干木耳泡发而成",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169237,
+        "notes": "USDA SR Legacy 新鲜/水发黑木耳(Jew's ear raw)"
+      },
+      "en": {
+        "name": "Wood ear mushrooms (rehydrated)",
+        "aliases": [
+          "Black fungus (soaked)",
+          "Wood ear mushroom",
+          "Black fungus"
+        ],
+        "units": [
+          "1 serving",
+          "1 small bowl"
+        ],
+        "note": "Cold-soaked and drained; ~10 g dry wood ear makes 1 serving"
+      }
+    },
+    {
+      "key": "wood_ear_dried",
+      "name": "木耳(干)",
+      "aliases": [
+        "干木耳",
+        "干黑木耳",
+        "秋木耳(干)"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小把",
+          "grams": 15
+        },
+        {
+          "label": "1 份",
+          "grams": 10
+        }
+      ],
+      "popularity": 4,
+      "image": "wood_ear_dried.webp",
+      "image_prompt": "One small handful (15g) of crisp curled dry charcoal-black Chinese dried wood ear fungus pieces (干木耳) with powdery gray-brown undersides in a small minimalist matte white ceramic dish.",
+      "note": "未泡发干重，泡发率约 8–10 倍",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168581,
+        "notes": "USDA SR Legacy 干黑木耳(dried cloud ears)"
+      },
+      "en": {
+        "name": "Wood ear mushrooms (dried)",
+        "aliases": [
+          "Dried wood ear",
+          "Dried black fungus",
+          "Cloud ear mushrooms (dried)"
+        ],
+        "units": [
+          "1 small handful",
+          "1 serving"
+        ],
+        "note": "Dry weight before soaking; expands ~8-10x when rehydrated"
+      }
+    },
+    {
+      "key": "tremella_hydrated",
+      "name": "银耳(水发)",
+      "aliases": [
+        "银耳",
+        "白木耳",
+        "雪耳",
+        "泡发银耳"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 小碗",
+          "grams": 120
+        }
+      ],
+      "popularity": 4,
+      "image": "tremella_hydrated.webp",
+      "image_prompt": "One blooming blossom (100g) of glistening translucent pearl-white rehydrated snow fungus (水发银耳) with delicate frilly gelatinous ruffled petals in a small minimalist matte white ceramic bowl.",
+      "note": "冷水泡发去蒂沥干重，不含冰糖",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169237,
+        "notes": "USDA SR Legacy 水发胶质食用菌(银耳与木耳同为胶质菌, 泡发后水分及热量高度一致)"
+      },
+      "en": {
+        "name": "Snow fungus (rehydrated)",
+        "aliases": [
+          "Tremella (rehydrated)",
+          "White wood ear (soaked)",
+          "Snow fungus"
+        ],
+        "units": [
+          "1 serving",
+          "1 small bowl"
+        ],
+        "note": "Cold-soaked, stemmed, and drained; no rock sugar"
+      }
+    },
+    {
+      "key": "tremella_dried",
+      "name": "银耳(干)",
+      "aliases": [
+        "干银耳",
+        "干白木耳",
+        "干雪耳"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小朵",
+          "grams": 15
+        },
+        {
+          "label": "1 大朵",
+          "grams": 30
+        }
+      ],
+      "popularity": 3,
+      "image": "tremella_dried.webp",
+      "image_prompt": "One crisp dry pale cream-yellow whole rosette (15g) of dried Chinese tremella snow fungus (干银耳) with intricate frilly layered petals resting on a small minimalist matte white ceramic dish.",
+      "note": "未泡发干重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168581,
+        "notes": "USDA SR Legacy 干胶质食用菌(dried cloud ears, 干重宏量与膳食纤维结构与干银耳相近)"
+      },
+      "en": {
+        "name": "Snow fungus (dried)",
+        "aliases": [
+          "Dried tremella",
+          "Dried snow fungus",
+          "White wood ear (dried)"
+        ],
+        "units": [
+          "1 small cluster",
+          "1 large cluster"
+        ],
+        "note": "Dry weight before soaking"
+      }
+    },
+    {
+      "key": "straw_mushroom",
+      "name": "草菇",
+      "aliases": [
+        "鲜草菇",
+        "兰花菇",
+        "苞脚菇"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "5 颗",
+          "grams": 80
+        }
+      ],
+      "popularity": 3,
+      "image": "straw_mushroom.webp",
+      "image_prompt": "Six plump oval raw straw mushrooms (草菇, 100g) with smooth grayish-brown egg-shaped caps and creamy white bases, one neatly halved lengthwise, on a minimalist round matte white ceramic plate.",
+      "note": "沥干可食重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168582,
+        "notes": "USDA SR Legacy 草菇(straw mushrooms, drained solids)"
+      },
+      "en": {
+        "name": "Straw mushrooms",
+        "aliases": [
+          "Paddy straw mushrooms",
+          "Straw mushroom"
+        ],
+        "units": [
+          "1 serving",
+          "5 mushrooms"
+        ],
+        "note": "Drained edible weight"
+      }
+    },
+    {
+      "key": "kelp_hydrated",
+      "name": "海带(水发)",
+      "aliases": [
+        "海带",
+        "海带(生)",
+        "海带结",
+        "海带丝",
+        "生海带"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 碗",
+          "grams": 150
+        }
+      ],
+      "popularity": 4,
+      "image": "kelp_hydrated.webp",
+      "image_prompt": "One serving (100g) of glossy deep olive-green rehydrated Chinese kelp ribbons and neat kelp knots (水发海带) resting neatly in a small minimalist matte white ceramic bowl.",
+      "note": "鲜海带或泡发沥干重，不含油盐调料",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168457,
+        "notes": "USDA SR Legacy 新鲜生海带(seaweed, kelp, raw)"
+      },
+      "en": {
+        "name": "Kelp (rehydrated)",
+        "aliases": [
+          "Kombu (rehydrated)",
+          "Fresh kelp",
+          "Kelp"
+        ],
+        "units": [
+          "1 serving",
+          "1 bowl"
+        ],
+        "note": "Fresh or rehydrated and drained; no oil, salt, or seasoning"
+      }
+    },
+    {
+      "key": "laver_dried",
+      "name": "紫菜(干)",
+      "aliases": [
+        "紫菜",
+        "干紫菜",
+        "头水紫菜",
+        "坛紫菜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 10
+        },
+        {
+          "label": "1 小把",
+          "grams": 5
+        }
+      ],
+      "popularity": 4,
+      "image": "laver_dried.webp",
+      "image_prompt": "One crisp dry round textured dark purple-black sheet disc (10g) of Chinese dried laver seaweed (干紫菜) with delicate papery sea strands resting on a minimalist round matte white ceramic plate.",
+      "note": "未泡发干重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2709988,
+        "notes": "USDA Survey (FNDDS) 干紫菜/干海藻(dried seaweed)"
+      },
+      "en": {
+        "name": "Laver seaweed (dried)",
+        "aliases": [
+          "Dried laver",
+          "Dried purple seaweed",
+          "Zicai"
+        ],
+        "units": [
+          "1 piece",
+          "1 small handful"
+        ],
+        "note": "Dry weight before soaking"
+      }
+    },
+    {
+      "key": "wakame_hydrated",
+      "name": "裙带菜(水发)",
+      "aliases": [
+        "裙带菜",
+        "海白菜(裙带)",
+        "泡发裙带菜",
+        "嫩裙带菜"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 小碗",
+          "grams": 80
+        }
+      ],
+      "popularity": 4,
+      "image": "wakame_hydrated.webp",
+      "image_prompt": "One serving (100g) of glistening silky emerald-green rehydrated wakame seaweed leaves (水发裙带菜) neatly gathered in a small minimalist matte white ceramic bowl.",
+      "note": "泡发沥干重，不含调料",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170496,
+        "notes": "USDA SR Legacy 新鲜/水发裙带菜(seaweed, wakame, raw)"
+      },
+      "en": {
+        "name": "Wakame seaweed (rehydrated)",
+        "aliases": [
+          "Wakame",
+          "Rehydrated wakame",
+          "Sea mustard (rehydrated)"
+        ],
+        "units": [
+          "1 serving",
+          "1 small bowl"
+        ],
+        "note": "Rehydrated and drained; no seasoning"
+      }
+    },
+    {
+      "key": "roasted_nori",
+      "name": "海苔(原味)",
+      "aliases": [
+        "原味海苔",
+        "烤海苔",
+        "寿司海苔",
+        "海苔片"
+      ],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小包",
+          "grams": 5
+        },
+        {
+          "label": "1 张",
+          "grams": 3
+        }
+      ],
+      "popularity": 4,
+      "image": "roasted_nori.webp",
+      "image_prompt": "A neat crisp stack of thin dark emerald-green rectangular roasted nori seaweed sheets (原味海苔, 5g) gently fanned on a minimalist round matte white ceramic plate.",
+      "note": "无油原味烘烤干海苔片",
+      "source": {
+        "quality": "measured",
+        "method": "label",
+        "per100": {
+          "kcal": 330,
+          "protein": 38.0,
+          "carbs": 42.0,
+          "fat": 2.5,
+          "fiber": 22.0,
+          "sugar": 0.5,
+          "sodium": 1150
+        },
+        "notes": "按市售原味烘烤干海苔(无额外刷油/糖)通用营养标签均值"
+      },
+      "en": {
+        "name": "Roasted nori (plain)",
+        "aliases": [
+          "Roasted seaweed sheets",
+          "Sushi nori",
+          "Plain nori"
+        ],
+        "units": [
+          "1 packet",
+          "1 sheet"
+        ],
+        "note": "Plain oil-free roasted dried seaweed sheets"
+      }
+    }
+  ]
+}

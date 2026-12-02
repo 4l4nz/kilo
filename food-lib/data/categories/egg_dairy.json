@@ -1,0 +1,2222 @@
+{
+  "category": "egg_dairy",
+  "items": [
+    {
+      "key": "egg",
+      "name": "鸡蛋(水煮)",
+      "aliases": [
+        "鸡蛋",
+        "水煮蛋",
+        "白煮蛋",
+        "煮鸡蛋"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 50
+        },
+        {
+          "label": "1 个(大)",
+          "grams": 60
+        }
+      ],
+      "popularity": 5,
+      "image": "egg.webp",
+      "note": "去壳可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173424,
+        "notes": "USDA SR Legacy 全蛋水煮"
+      },
+      "image_prompt": "One peeled hard-boiled chicken egg (50g) neatly sliced in half lengthwise showing firm smooth white albumen and bright golden-yellow cooked yolk, centered on a minimalist small round matte white ceramic plate.",
+      "en": {
+        "name": "Egg (boiled)",
+        "aliases": [
+          "Hard-boiled egg",
+          "Boiled egg",
+          "Egg"
+        ],
+        "units": [
+          "1 egg",
+          "1 large egg"
+        ],
+        "note": "Shelled edible portion"
+      }
+    },
+    {
+      "key": "egg_raw",
+      "name": "鸡蛋(生)",
+      "aliases": [
+        "生鸡蛋",
+        "生全蛋",
+        "全蛋(生)"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 50
+        },
+        {
+          "label": "1 个(大)",
+          "grams": 60
+        }
+      ],
+      "popularity": 4,
+      "image": "egg_raw.webp",
+      "note": "去壳生蛋液可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171287,
+        "notes": "USDA SR Legacy 生鲜全鸡蛋"
+      },
+      "image_prompt": "One cracked raw fresh chicken egg (50g) with a plump glossy golden-orange yolk and translucent raw egg white resting neatly inside a small minimalist matte white ceramic bowl.",
+      "en": {
+        "name": "Egg (raw)",
+        "aliases": [
+          "Raw egg",
+          "Whole raw egg",
+          "Fresh egg"
+        ],
+        "units": [
+          "1 egg",
+          "1 large egg"
+        ],
+        "note": "Shelled raw whole egg edible portion"
+      }
+    },
+    {
+      "key": "egg_poached",
+      "name": "荷包蛋(水煮)",
+      "aliases": [
+        "水煮荷包蛋",
+        "水波蛋",
+        "溏心蛋",
+        "温泉蛋"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 50
+        },
+        {
+          "label": "2 个",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "egg_poached.webp",
+      "note": "清水煮制，无烹调用油",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172186,
+        "notes": "USDA SR Legacy 水波/水煮荷包全蛋(无额外用油)"
+      },
+      "image_prompt": "One tender freshly poached chicken egg (50g) with smooth delicate white albumen gently enclosing a soft rounded yolk, centered on a minimalist small round matte white ceramic plate.",
+      "en": {
+        "name": "Egg (poached)",
+        "aliases": [
+          "Poached egg",
+          "Soft-boiled egg",
+          "Onsen egg"
+        ],
+        "units": [
+          "1 egg",
+          "2 eggs"
+        ],
+        "note": "Poached in water; no cooking oil"
+      }
+    },
+    {
+      "key": "egg_fried",
+      "name": "煎蛋",
+      "aliases": [
+        "煎鸡蛋",
+        "单面煎蛋",
+        "双面煎蛋",
+        "太阳蛋",
+        "荷包蛋(煎)"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 50
+        },
+        {
+          "label": "2 个",
+          "grams": 100
+        }
+      ],
+      "popularity": 5,
+      "image": "egg_fried.webp",
+      "note": "家常煎蛋，每个用油约 4 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 50
+            },
+            {
+              "fdc_id": 171411,
+              "name": "植物油",
+              "grams": 4
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.2
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 50
+        },
+        "notes": "按家常单面/双面煎蛋配方计算(1 个鸡蛋用油 4 g, 熟制率 0.92)"
+      },
+      "image_prompt": "One classic pan-fried sunny-side-up chicken egg (50g) with delicately crisped golden-brown edges, set white albumen, and a bright glossy golden yolk centered on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Fried egg",
+        "aliases": [
+          "Egg (fried)",
+          "Sunny-side up egg",
+          "Pan-fried egg"
+        ],
+        "units": [
+          "1 egg",
+          "2 eggs"
+        ],
+        "note": "Home-style fried egg; ~4 g cooking oil per egg"
+      }
+    },
+    {
+      "key": "egg_scrambled",
+      "name": "炒鸡蛋",
+      "aliases": [
+        "清炒鸡蛋",
+        "滑蛋",
+        "炒蛋",
+        "美式炒蛋"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 120
+        },
+        {
+          "label": "1 小份",
+          "grams": 60
+        }
+      ],
+      "popularity": 4,
+      "image": "egg_scrambled.webp",
+      "note": "家常清炒鸡蛋，每 2 个蛋用油约 8 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 100
+            },
+            {
+              "fdc_id": 171411,
+              "name": "植物油",
+              "grams": 8
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 10
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.5
+            }
+          ],
+          "cooked_yield": 0.9,
+          "serving_grams": 120
+        },
+        "notes": "按家常清炒鸡蛋配方计算(2 个鸡蛋配 8 g 植物油, 熟制率 0.90)"
+      },
+      "image_prompt": "One home-style serving (120g) of fluffy golden-yellow Chinese scrambled eggs folded into soft glistening tender curds, served neatly on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Scrambled eggs",
+        "aliases": [
+          "Stir-fried eggs",
+          "Soft scrambled eggs",
+          "Scrambled egg"
+        ],
+        "units": [
+          "1 serving",
+          "1 small serving"
+        ],
+        "note": "Home-style plain scrambled eggs; ~8 g oil per 2 eggs"
+      }
+    },
+    {
+      "key": "egg_steamed",
+      "name": "鸡蛋羹",
+      "aliases": [
+        "蒸蛋",
+        "水蒸蛋",
+        "蒸鸡蛋羹",
+        "炖蛋"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 200
+        },
+        {
+          "label": "1 小碗",
+          "grams": 130
+        }
+      ],
+      "popularity": 4,
+      "image": "egg_steamed.webp",
+      "note": "按蛋液与水 1:1.5 蒸制，淋少量生抽与香油",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 100
+            },
+            {
+              "fdc_id": 173647,
+              "name": "温水",
+              "grams": 150
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 4
+            },
+            {
+              "fdc_id": 171016,
+              "name": "香油",
+              "grams": 2
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.5
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 200
+        },
+        "notes": "按蛋液与温水 1:1.5 蒸制并淋少量酱油香油计算(熟制率 0.98)"
+      },
+      "image_prompt": "One bowl (200g) of silky smooth pale-yellow Chinese steamed egg custard (鸡蛋羹) with a glossy surface lightly drizzled with amber soy sauce and sesame oil, garnished with a few tiny green scallion rings in a minimalist matte white ceramic bowl.",
+      "en": {
+        "name": "Steamed egg custard",
+        "aliases": [
+          "Chinese steamed egg",
+          "Steamed egg",
+          "Water-steamed egg"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Steamed at 1:1.5 egg-to-water ratio; drizzled with light soy and sesame oil"
+      }
+    },
+    {
+      "key": "tea_egg",
+      "name": "茶叶蛋",
+      "aliases": [
+        "五香茶叶蛋",
+        "卤茶叶蛋"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 50
+        },
+        {
+          "label": "2 个",
+          "grams": 100
+        }
+      ],
+      "popularity": 5,
+      "image": "tea_egg.webp",
+      "note": "去壳可食部分，含酱油与茶卤入味",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173424,
+              "name": "水煮鸡蛋",
+              "grams": 50
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 2
+            },
+            {
+              "fdc_id": 173227,
+              "name": "红茶卤汁",
+              "grams": 1
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.25
+            }
+          ],
+          "cooked_yield": 0.96,
+          "serving_grams": 50
+        },
+        "notes": "按去壳水煮蛋吸收少量茶卤与酱油盐分并轻微失水(熟制率 0.96)计算"
+      },
+      "image_prompt": "One peeled Chinese five-spice tea egg (茶叶蛋, 50g) displaying delicate dark brown marbled web patterns across the smooth tinted egg white, sliced cleanly in half showing a rich golden yolk on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Tea egg",
+        "aliases": [
+          "Chinese tea egg",
+          "Marbled tea egg",
+          "Spiced tea egg"
+        ],
+        "units": [
+          "1 egg",
+          "2 eggs"
+        ],
+        "note": "Shelled edible portion; simmered in tea and soy sauce"
+      }
+    },
+    {
+      "key": "braised_egg",
+      "name": "卤蛋",
+      "aliases": [
+        "五香卤蛋",
+        "酱卤蛋",
+        "卤鸡蛋"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 50
+        },
+        {
+          "label": "1 个(小)",
+          "grams": 35
+        }
+      ],
+      "popularity": 4,
+      "image": "braised_egg.webp",
+      "note": "去壳可食部分，酱油香料卤制",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173424,
+              "name": "水煮鸡蛋",
+              "grams": 50
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 3
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 0.6
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.3
+            }
+          ],
+          "cooked_yield": 0.94,
+          "serving_grams": 50
+        },
+        "notes": "按酱油五香卤制鸡蛋入味并轻微收干(熟制率 0.94)计算"
+      },
+      "image_prompt": "One glossy deep amber-brown Chinese soy-braised egg (卤蛋, 50g) cut neatly in half lengthwise showing firm soy-tinted albumen and savory golden yolk, centered on a minimalist small round matte white ceramic plate.",
+      "en": {
+        "name": "Soy-braised egg",
+        "aliases": [
+          "Braised egg",
+          "Five-spice braised egg",
+          "Lu dan"
+        ],
+        "units": [
+          "1 egg",
+          "1 small egg"
+        ],
+        "note": "Shelled edible portion; braised in soy sauce and spices"
+      }
+    },
+    {
+      "key": "egg_white",
+      "name": "鸡蛋白(熟)",
+      "aliases": [
+        "蛋白",
+        "鸡蛋白",
+        "熟蛋白",
+        "水煮蛋白"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 33
+        },
+        {
+          "label": "2 个",
+          "grams": 66
+        }
+      ],
+      "popularity": 4,
+      "image": "egg_white.webp",
+      "note": "单个常规鸡蛋去黄后熟蛋白约 33 g",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2707170,
+        "notes": "USDA Survey (FNDDS) 无油熟鸡蛋白"
+      },
+      "image_prompt": "Two clean halves of peeled hard-boiled egg white (33g) with smooth pure white albumen and empty hollow yolk centers, neatly arranged on a minimalist small round matte white ceramic plate.",
+      "en": {
+        "name": "Egg white (cooked)",
+        "aliases": [
+          "Egg white",
+          "Boiled egg white",
+          "Cooked egg white"
+        ],
+        "units": [
+          "1 white",
+          "2 whites"
+        ],
+        "note": "Cooked white from 1 regular egg is ~33 g"
+      }
+    },
+    {
+      "key": "egg_yolk",
+      "name": "鸡蛋黄(熟)",
+      "aliases": [
+        "蛋黄",
+        "鸡蛋黄",
+        "熟蛋黄",
+        "水煮蛋黄"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 17
+        },
+        {
+          "label": "2 个",
+          "grams": 34
+        }
+      ],
+      "popularity": 3,
+      "image": "egg_yolk.webp",
+      "note": "单个常规鸡蛋熟蛋黄约 17 g",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2707174,
+        "notes": "USDA Survey (FNDDS) 无油熟鸡蛋黄"
+      },
+      "image_prompt": "Two intact round golden-yellow hard-boiled chicken egg yolks (34g) with soft crumbly matte texture resting neatly in the center of a minimalist small round matte white ceramic dish.",
+      "en": {
+        "name": "Egg yolk (cooked)",
+        "aliases": [
+          "Egg yolk",
+          "Boiled egg yolk",
+          "Cooked egg yolk"
+        ],
+        "units": [
+          "1 yolk",
+          "2 yolks"
+        ],
+        "note": "Cooked yolk from 1 regular egg is ~17 g"
+      }
+    },
+    {
+      "key": "duck_egg",
+      "name": "鸭蛋(水煮)",
+      "aliases": [
+        "鸭蛋",
+        "水煮鸭蛋",
+        "熟鸭蛋"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 65
+        },
+        {
+          "label": "半个",
+          "grams": 33
+        }
+      ],
+      "popularity": 3,
+      "image": "duck_egg.webp",
+      "note": "去壳可食部分，无盐水煮",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 172189,
+              "name": "生鲜鸭蛋",
+              "grams": 100
+            }
+          ],
+          "cooked_yield": 0.96,
+          "serving_grams": 65
+        },
+        "notes": "由 USDA SR Legacy 生鲜鸭蛋(172189)按水煮轻度失水率 0.96 推算(无额外用油)"
+      },
+      "image_prompt": "One peeled hard-boiled duck egg (65g) sliced neatly in half lengthwise showing glossy pearly-white albumen and a large deep golden-orange cooked yolk, centered on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Duck egg (boiled)",
+        "aliases": [
+          "Duck egg",
+          "Boiled duck egg",
+          "Unsalted duck egg"
+        ],
+        "units": [
+          "1 egg",
+          "½ egg"
+        ],
+        "note": "Shelled edible portion; boiled without salt"
+      }
+    },
+    {
+      "key": "salted_duck_egg",
+      "name": "咸鸭蛋",
+      "aliases": [
+        "腌鸭蛋",
+        "熟咸鸭蛋",
+        "海鸭蛋"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 60
+        },
+        {
+          "label": "半个",
+          "grams": 30
+        }
+      ],
+      "popularity": 4,
+      "image": "salted_duck_egg.webp",
+      "note": "去壳可食部分，钠含量较高",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 172189,
+              "name": "生鲜鸭蛋",
+              "grams": 100
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 4.5
+            }
+          ],
+          "cooked_yield": 0.93,
+          "serving_grams": 60
+        },
+        "notes": "按生鲜鸭蛋(172189)盐腌煮熟渗透盐分及轻微失水(0.93)计算"
+      },
+      "image_prompt": "One cooked Chinese salted duck egg (咸鸭蛋, 60g) cut cleanly in half showing bright white salted egg white and a rich vibrant orange-red oily sandy yolk glistening with golden oil, centered on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Salted duck egg",
+        "aliases": [
+          "Chinese salted duck egg",
+          "Cured duck egg",
+          "Salted egg"
+        ],
+        "units": [
+          "1 egg",
+          "½ egg"
+        ],
+        "note": "Shelled edible portion; high in sodium"
+      }
+    },
+    {
+      "key": "salted_egg_yolk",
+      "name": "咸蛋黄",
+      "aliases": [
+        "咸鸭蛋黄",
+        "烤咸蛋黄",
+        "流油咸蛋黄"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 15
+        },
+        {
+          "label": "2 个",
+          "grams": 30
+        }
+      ],
+      "popularity": 3,
+      "image": "salted_egg_yolk.webp",
+      "note": "去蛋白后单颗熟咸鸭蛋黄重",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 2707174,
+              "name": "熟蛋黄",
+              "grams": 100
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 3.0
+            }
+          ],
+          "cooked_yield": 0.87,
+          "serving_grams": 15
+        },
+        "notes": "按熟蛋黄(2707174)盐腌烘烤浓缩失水(0.87)与入盐计算"
+      },
+      "image_prompt": "Two glossy deep orange-red roasted salted duck egg yolks (30g) with rich sandy oily sheen resting neatly on a minimalist small round matte white ceramic dish.",
+      "en": {
+        "name": "Salted duck egg yolk",
+        "aliases": [
+          "Salted egg yolk",
+          "Roasted salted egg yolk"
+        ],
+        "units": [
+          "1 yolk",
+          "2 yolks"
+        ],
+        "note": "Single cooked salted duck egg yolk without white"
+      }
+    },
+    {
+      "key": "century_egg",
+      "name": "皮蛋",
+      "aliases": [
+        "松花蛋",
+        "变蛋",
+        "皮蛋(熟)"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 60
+        },
+        {
+          "label": "半个",
+          "grams": 30
+        }
+      ],
+      "popularity": 4,
+      "image": "century_egg.webp",
+      "note": "去壳可食部分",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 172189,
+              "name": "生鲜鸭蛋",
+              "grams": 100
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.1
+            },
+            {
+              "fdc_id": 173647,
+              "name": "腌制液水分",
+              "grams": 6
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 60
+        },
+        "notes": "按生鲜鸭蛋(172189)碱腌熟成并吸收少量盐分水分计算"
+      },
+      "image_prompt": "One peeled Chinese century egg (皮蛋, 60g) neatly quartered into clean wedges displaying translucent amber-brown jelly-like egg white and creamy dark olive-green center yolk, arranged on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Century egg",
+        "aliases": [
+          "Preserved duck egg",
+          "Thousand-year egg",
+          "Pidan"
+        ],
+        "units": [
+          "1 egg",
+          "½ egg"
+        ],
+        "note": "Shelled edible portion"
+      }
+    },
+    {
+      "key": "quail_egg",
+      "name": "鹌鹑蛋(熟)",
+      "aliases": [
+        "鹌鹑蛋",
+        "水煮鹌鹑蛋",
+        "熟鹌鹑蛋",
+        "卤鹌鹑蛋"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "5 个",
+          "grams": 50
+        },
+        {
+          "label": "1 个",
+          "grams": 10
+        }
+      ],
+      "popularity": 4,
+      "image": "quail_egg.webp",
+      "note": "去壳可食部分，1 个约 10 g",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2707178,
+        "notes": "USDA Survey (FNDDS) 去壳熟鹌鹑蛋"
+      },
+      "image_prompt": "Five small peeled hard-boiled quail eggs (50g) with smooth snowy white exteriors, two neatly halved showing tiny golden-yellow yolks, arranged in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Quail egg (cooked)",
+        "aliases": [
+          "Quail egg",
+          "Boiled quail egg",
+          "Quail eggs"
+        ],
+        "units": [
+          "5 eggs",
+          "1 egg"
+        ],
+        "note": "Shelled edible portion; ~10 g per egg"
+      }
+    },
+    {
+      "key": "goose_egg",
+      "name": "鹅蛋(熟)",
+      "aliases": [
+        "鹅蛋",
+        "水煮鹅蛋",
+        "熟鹅蛋"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 130
+        },
+        {
+          "label": "半个",
+          "grams": 65
+        }
+      ],
+      "popularity": 2,
+      "image": "goose_egg.webp",
+      "note": "去壳可食部分，个头约为鸡蛋 2.5 倍",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 172190,
+              "name": "生鲜鹅蛋",
+              "grams": 100
+            }
+          ],
+          "cooked_yield": 0.96,
+          "serving_grams": 130
+        },
+        "notes": "由 USDA SR Legacy 生鲜鹅蛋(172190)按水煮轻度失水率 0.96 推算"
+      },
+      "image_prompt": "One large peeled hard-boiled goose egg (130g) neatly sliced in half lengthwise showing thick firm pure white albumen and an extra-large pale golden-yellow yolk, centered on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Goose egg (cooked)",
+        "aliases": [
+          "Goose egg",
+          "Boiled goose egg"
+        ],
+        "units": [
+          "1 egg",
+          "½ egg"
+        ],
+        "note": "Shelled edible portion; ~2.5x the size of a chicken egg"
+      }
+    },
+    {
+      "key": "milk",
+      "name": "牛奶(全脂)",
+      "aliases": [
+        "牛奶",
+        "纯牛奶",
+        "全脂牛奶",
+        "鲜牛奶"
+      ],
+      "category": "egg_dairy",
+      "liquid": true,
+      "units": [
+        {
+          "label": "1 盒",
+          "grams": 250
+        },
+        {
+          "label": "1 杯",
+          "grams": 200
+        }
+      ],
+      "popularity": 5,
+      "image": "milk.webp",
+      "note": null,
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171265,
+        "notes": "USDA SR Legacy 全脂牛奶(3.25%脂肪), 密度近似按 1.0 g/ml 计"
+      },
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with fresh pure white cow's milk (250ml).",
+      "en": {
+        "name": "Milk (whole)",
+        "aliases": [
+          "Whole milk",
+          "Full-fat milk",
+          "Milk"
+        ],
+        "units": [
+          "1 carton",
+          "1 cup"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "milk_lowfat",
+      "name": "低脂牛奶",
+      "aliases": [
+        "低脂奶",
+        "低脂纯牛奶",
+        "半脱脂牛奶"
+      ],
+      "category": "egg_dairy",
+      "liquid": true,
+      "units": [
+        {
+          "label": "1 盒",
+          "grams": 250
+        },
+        {
+          "label": "1 杯",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "milk.webp",
+      "note": "乳脂含量约 1%",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170872,
+        "notes": "USDA SR Legacy 1% 脂肪低脂流体牛奶, 与牛奶(全脂)共用图片"
+      },
+      "en": {
+        "name": "Milk (low-fat)",
+        "aliases": [
+          "Low-fat milk",
+          "1% milk",
+          "Semi-skimmed milk"
+        ],
+        "units": [
+          "1 carton",
+          "1 cup"
+        ],
+        "note": "~1% milk fat"
+      }
+    },
+    {
+      "key": "milk_skim",
+      "name": "脱脂牛奶",
+      "aliases": [
+        "脱脂奶",
+        "脱脂纯牛奶",
+        "零脂牛奶"
+      ],
+      "category": "egg_dairy",
+      "liquid": true,
+      "units": [
+        {
+          "label": "1 盒",
+          "grams": 250
+        },
+        {
+          "label": "1 杯",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "milk.webp",
+      "note": null,
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169868,
+        "notes": "USDA SR Legacy 脱脂流体牛奶, 与牛奶(全脂)共用图片"
+      },
+      "en": {
+        "name": "Milk (skim)",
+        "aliases": [
+          "Skim milk",
+          "Nonfat milk",
+          "Skimmed milk",
+          "Fat-free milk"
+        ],
+        "units": [
+          "1 carton",
+          "1 cup"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "milk_buffalo",
+      "name": "水牛奶",
+      "aliases": [
+        "纯水牛奶",
+        "广西水牛奶",
+        "水牛纯牛奶"
+      ],
+      "category": "egg_dairy",
+      "liquid": true,
+      "units": [
+        {
+          "label": "1 盒",
+          "grams": 200
+        },
+        {
+          "label": "1 杯",
+          "grams": 250
+        }
+      ],
+      "popularity": 3,
+      "image": "milk.webp",
+      "note": "乳脂与蛋白质含量高于普通牛奶",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171280,
+        "notes": "USDA SR Legacy 流体水牛奶, 与牛奶(全脂)共用图片"
+      },
+      "en": {
+        "name": "Buffalo milk",
+        "aliases": [
+          "Water buffalo milk",
+          "Whole buffalo milk"
+        ],
+        "units": [
+          "1 carton",
+          "1 cup"
+        ],
+        "note": "Higher in milk fat and protein than regular cow milk"
+      }
+    },
+    {
+      "key": "milk_lactose_free",
+      "name": "无乳糖牛奶",
+      "aliases": [
+        "零乳糖牛奶",
+        "低乳糖牛奶",
+        "无乳糖纯牛奶"
+      ],
+      "category": "egg_dairy",
+      "liquid": true,
+      "units": [
+        {
+          "label": "1 盒",
+          "grams": 250
+        },
+        {
+          "label": "1 杯",
+          "grams": 200
+        }
+      ],
+      "popularity": 3,
+      "image": "milk.webp",
+      "note": "全脂乳糖水解奶，口感微甜但未额外加糖",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2705392,
+        "notes": "USDA Survey (FNDDS) 全脂无乳糖牛奶, 与牛奶(全脂)共用图片"
+      },
+      "en": {
+        "name": "Milk (lactose-free)",
+        "aliases": [
+          "Lactose-free milk",
+          "Whole lactose-free milk"
+        ],
+        "units": [
+          "1 carton",
+          "1 cup"
+        ],
+        "note": "Whole lactose-hydrolyzed milk; mildly sweet with no added sugar"
+      }
+    },
+    {
+      "key": "milk_goat",
+      "name": "羊奶",
+      "aliases": [
+        "纯羊奶",
+        "鲜羊奶",
+        "山羊奶"
+      ],
+      "category": "egg_dairy",
+      "liquid": true,
+      "units": [
+        {
+          "label": "1 盒",
+          "grams": 200
+        },
+        {
+          "label": "1 杯",
+          "grams": 250
+        }
+      ],
+      "popularity": 2,
+      "image": "milk.webp",
+      "note": null,
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171278,
+        "notes": "USDA SR Legacy 全脂流体山羊奶, 与牛奶(全脂)共用图片"
+      },
+      "en": {
+        "name": "Goat milk",
+        "aliases": [
+          "Whole goat milk",
+          "Fresh goat milk"
+        ],
+        "units": [
+          "1 carton",
+          "1 cup"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "chocolate_milk",
+      "name": "巧克力牛奶",
+      "aliases": [
+        "巧克力奶",
+        "可可牛奶",
+        "巧克力味牛奶"
+      ],
+      "category": "egg_dairy",
+      "liquid": true,
+      "units": [
+        {
+          "label": "1 盒",
+          "grams": 250
+        },
+        {
+          "label": "1 杯",
+          "grams": 200
+        }
+      ],
+      "popularity": 3,
+      "image": "chocolate_milk.webp",
+      "note": "含可可粉与添加糖的调味乳",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170879,
+        "notes": "USDA SR Legacy 全脂市售巧克力调味牛奶"
+      },
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with smooth rich brown chocolate milk (250ml), clean fresh surface with no foam toppings.",
+      "en": {
+        "name": "Chocolate milk",
+        "aliases": [
+          "Cocoa milk",
+          "Chocolate flavored milk"
+        ],
+        "units": [
+          "1 carton",
+          "1 cup"
+        ],
+        "note": "Flavored milk with cocoa powder and added sugar"
+      }
+    },
+    {
+      "key": "strawberry_milk",
+      "name": "草莓牛奶",
+      "aliases": [
+        "草莓味牛奶",
+        "草莓奶"
+      ],
+      "category": "egg_dairy",
+      "liquid": true,
+      "units": [
+        {
+          "label": "1 盒",
+          "grams": 250
+        },
+        {
+          "label": "1 杯",
+          "grams": 200
+        }
+      ],
+      "popularity": 3,
+      "image": "strawberry_milk.webp",
+      "note": "含添加糖的草莓风味调味乳",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2705496,
+        "notes": "USDA Survey (FNDDS) 全脂草莓味调味牛奶"
+      },
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with smooth pastel soft-pink strawberry milk (250ml), clean fresh appearance.",
+      "en": {
+        "name": "Strawberry milk",
+        "aliases": [
+          "Strawberry flavored milk"
+        ],
+        "units": [
+          "1 carton",
+          "1 cup"
+        ],
+        "note": "Strawberry-flavored milk with added sugar"
+      }
+    },
+    {
+      "key": "milk_powder",
+      "name": "奶粉(全脂)",
+      "aliases": [
+        "全脂奶粉",
+        "奶粉",
+        "成人全脂奶粉"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 25
+        },
+        {
+          "label": "1 勺",
+          "grams": 10
+        }
+      ],
+      "popularity": 3,
+      "image": "milk_powder.webp",
+      "note": "未冲泡干粉重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170876,
+        "notes": "USDA SR Legacy 全脂干奶粉"
+      },
+      "image_prompt": "One serving (25g) of fine creamy off-white whole milk powder neatly mounded in a soft peak inside a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Milk powder (whole)",
+        "aliases": [
+          "Whole milk powder",
+          "Dry whole milk",
+          "Milk powder"
+        ],
+        "units": [
+          "1 serving",
+          "1 scoop"
+        ],
+        "note": "Dry powder weight before mixing"
+      }
+    },
+    {
+      "key": "milk_powder_skim",
+      "name": "脱脂奶粉",
+      "aliases": [
+        "无脂奶粉",
+        "低脂奶粉",
+        "脱脂高钙奶粉"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 25
+        },
+        {
+          "label": "1 勺",
+          "grams": 10
+        }
+      ],
+      "popularity": 2,
+      "image": "milk_powder.webp",
+      "note": "未冲泡干粉重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172195,
+        "notes": "USDA SR Legacy 脱脂干奶粉, 与奶粉(全脂)共用图片"
+      },
+      "en": {
+        "name": "Milk powder (skim)",
+        "aliases": [
+          "Skim milk powder",
+          "Nonfat dry milk",
+          "Skimmed milk powder"
+        ],
+        "units": [
+          "1 serving",
+          "1 scoop"
+        ],
+        "note": "Dry powder weight before mixing"
+      }
+    },
+    {
+      "key": "yogurt",
+      "name": "酸奶(原味)",
+      "aliases": [
+        "酸奶",
+        "原味酸奶",
+        "普通酸奶",
+        "风味发酵乳"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 200
+        },
+        {
+          "label": "1 小杯",
+          "grams": 100
+        }
+      ],
+      "popularity": 5,
+      "image": "yogurt.webp",
+      "note": "常规含糖原味酸奶，约含添加糖 7 g/100 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 171284,
+              "name": "全脂无糖酸奶",
+              "grams": 93
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 7
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 200
+        },
+        "notes": "按国内市售常规含糖原味全脂酸奶配比(全脂发酵乳 93% + 蔗糖 7%)计算"
+      },
+      "image_prompt": "One serving (200g) of smooth glossy creamy white plain yogurt with soft natural swirls in a small minimalist matte white ceramic bowl.",
+      "en": {
+        "name": "Yogurt (original)",
+        "aliases": [
+          "Yogurt",
+          "Sweetened yogurt",
+          "Regular yogurt",
+          "Yoghurt"
+        ],
+        "units": [
+          "1 cup",
+          "1 small cup"
+        ],
+        "note": "Regular sweetened original yogurt; ~7 g added sugar per 100 g"
+      }
+    },
+    {
+      "key": "yogurt_unsweetened",
+      "name": "无添加糖酸奶",
+      "aliases": [
+        "零蔗糖酸奶",
+        "纯酸奶",
+        "原味不加糖酸奶",
+        "不加糖酸奶"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 150
+        },
+        {
+          "label": "1 小杯",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "yogurt.webp",
+      "note": "不额外添加蔗糖，含牛奶天然乳糖",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171284,
+        "notes": "USDA SR Legacy 全脂无添加糖原味酸奶, 与酸奶(原味)共用图片"
+      },
+      "en": {
+        "name": "Yogurt (no added sugar)",
+        "aliases": [
+          "Unsweetened plain yogurt",
+          "Plain yogurt",
+          "No-added-sugar yogurt"
+        ],
+        "units": [
+          "1 cup",
+          "1 small cup"
+        ],
+        "note": "No added cane sugar; contains natural milk lactose"
+      }
+    },
+    {
+      "key": "yogurt_skim",
+      "name": "脱脂酸奶",
+      "aliases": [
+        "零脂酸奶",
+        "低脂酸奶"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 150
+        },
+        {
+          "label": "1 小杯",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "yogurt.webp",
+      "note": "脱脂原味酸奶，含天然乳糖",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2705420,
+        "notes": "USDA Survey (FNDDS) 脱脂原味酸奶, 与酸奶(原味)共用图片"
+      },
+      "en": {
+        "name": "Yogurt (nonfat)",
+        "aliases": [
+          "Nonfat yogurt",
+          "Skim yogurt",
+          "Fat-free yogurt"
+        ],
+        "units": [
+          "1 cup",
+          "1 small cup"
+        ],
+        "note": "Nonfat plain yogurt; contains natural lactose"
+      }
+    },
+    {
+      "key": "greek_yogurt",
+      "name": "希腊酸奶(无糖)",
+      "aliases": [
+        "希腊酸奶",
+        "脱脂希腊酸奶",
+        "高蛋白酸奶",
+        "滤乳清酸奶"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 135
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "greek_yogurt.webp",
+      "note": "脱脂无添加蔗糖，含少量天然乳糖，质地浓稠高蛋白",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170894,
+        "notes": "USDA SR Legacy 脱脂无糖原味希腊酸奶"
+      },
+      "image_prompt": "One serving (135g) of extra-thick velvety matte-white Greek yogurt sculpted with crisp rich peaks and ridges inside a small minimalist matte white ceramic bowl.",
+      "en": {
+        "name": "Greek yogurt (unsweetened)",
+        "aliases": [
+          "Plain Greek yogurt",
+          "Nonfat Greek yogurt",
+          "Greek yogurt"
+        ],
+        "units": [
+          "1 cup",
+          "1 serving"
+        ],
+        "note": "Nonfat, no added sugar; contains natural lactose; thick and high in protein"
+      }
+    },
+    {
+      "key": "greek_yogurt_whole",
+      "name": "希腊酸奶(全脂)",
+      "aliases": [
+        "全脂希腊酸奶",
+        "原味全脂希腊酸奶"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 135
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "greek_yogurt.webp",
+      "note": "全脂无添加糖，口感更绵密",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171304,
+        "notes": "USDA SR Legacy 全脂无糖原味希腊酸奶, 与希腊酸奶(无糖)共用图片"
+      },
+      "en": {
+        "name": "Greek yogurt (whole milk)",
+        "aliases": [
+          "Whole milk Greek yogurt",
+          "Full-fat Greek yogurt"
+        ],
+        "units": [
+          "1 cup",
+          "1 serving"
+        ],
+        "note": "Whole milk, no added sugar; richer, creamier texture"
+      }
+    },
+    {
+      "key": "yogurt_drink",
+      "name": "乳酸菌饮品",
+      "aliases": [
+        "酸奶饮品",
+        "益生菌饮品",
+        "活性乳酸菌",
+        "乳酸菌饮料"
+      ],
+      "category": "egg_dairy",
+      "liquid": true,
+      "units": [
+        {
+          "label": "1 瓶",
+          "grams": 100
+        },
+        {
+          "label": "1 大瓶",
+          "grams": 340
+        }
+      ],
+      "popularity": 4,
+      "image": "yogurt_drink.webp",
+      "note": "常见含糖活菌型乳酸菌饮品均值",
+      "source": {
+        "quality": "measured",
+        "method": "label",
+        "per100": {
+          "kcal": 65,
+          "protein": 1.1,
+          "carbs": 15.0,
+          "fat": 0.0,
+          "fiber": 0.0,
+          "sugar": 14.5,
+          "sodium": 25
+        },
+        "notes": "按国内市售主流原味含糖活性乳酸菌饮品营养标签均值(约 65 kcal, 15 g 碳水, 1.1 g 蛋白/100 ml)"
+      },
+      "image_prompt": "One small plain minimalist clear cylindrical glass filled with translucent pale creamy-beige probiotic yogurt drink (100ml).",
+      "en": {
+        "name": "Probiotic yogurt drink",
+        "aliases": [
+          "Fermented milk drink",
+          "Cultured milk drink",
+          "Lactobacillus drink"
+        ],
+        "units": [
+          "1 bottle",
+          "1 large bottle"
+        ],
+        "note": "Average of sweetened live-culture probiotic milk drinks"
+      }
+    },
+    {
+      "key": "milk_skin",
+      "name": "奶皮子",
+      "aliases": [
+        "内蒙奶皮子",
+        "鲜奶皮",
+        "乌日莫"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 30
+        },
+        {
+          "label": "1 张",
+          "grams": 60
+        }
+      ],
+      "popularity": 2,
+      "image": "milk_skin.webp",
+      "note": "鲜奶慢熬凝结的乳脂层，热量与乳脂较高",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 170859,
+              "name": "动物淡奶油",
+              "grams": 85
+            },
+            {
+              "fdc_id": 170876,
+              "name": "全脂奶粉",
+              "grams": 15
+            }
+          ],
+          "cooked_yield": 0.78,
+          "serving_grams": 30
+        },
+        "notes": "按鲜奶慢熬凝结浓缩乳脂蛋白层配比(淡奶油 85% + 全脂乳固体 15%, 浓缩率 0.78)计算"
+      },
+      "image_prompt": "Several folded pieces (30g) of traditional creamy pale-yellow Mongolian milk skin (奶皮子) with delicate wrinkled honeycomb dairy crust texture, resting neatly on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Mongolian milk skin (naipizi)",
+        "aliases": [
+          "Naipizi",
+          "Urum",
+          "Clotted milk skin"
+        ],
+        "units": [
+          "1 piece",
+          "1 sheet"
+        ],
+        "note": "Slow-simmered condensed milk fat layer; high in calories and fat"
+      }
+    },
+    {
+      "key": "heavy_cream",
+      "name": "淡奶油",
+      "aliases": [
+        "稀奶油",
+        "动物淡奶油",
+        "鲜奶油",
+        "搅打奶油"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 15
+        },
+        {
+          "label": "1 份",
+          "grams": 30
+        }
+      ],
+      "popularity": 3,
+      "image": "heavy_cream.webp",
+      "note": "未加糖动物乳脂淡奶油",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170859,
+        "notes": "USDA SR Legacy 动物高脂淡奶油(约 36% 乳脂)"
+      },
+      "image_prompt": "One small minimalist clear glass condiment bowl filled with rich glossy creamy ivory-white liquid heavy whipping cream (30g).",
+      "en": {
+        "name": "Heavy cream",
+        "aliases": [
+          "Heavy whipping cream",
+          "Double cream",
+          "Whipping cream"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 serving"
+        ],
+        "note": "Unsweetened dairy heavy cream"
+      }
+    },
+    {
+      "key": "condensed_milk",
+      "name": "炼乳",
+      "aliases": [
+        "甜炼乳",
+        "加糖炼乳",
+        "全脂炼乳"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 20
+        },
+        {
+          "label": "1 茶匙",
+          "grams": 7
+        }
+      ],
+      "popularity": 3,
+      "image": "condensed_milk.webp",
+      "note": "含糖浓缩乳，糖分与热量较高",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171275,
+        "notes": "USDA SR Legacy 加糖全脂炼乳"
+      },
+      "image_prompt": "One small minimalist matte white ceramic condiment dish containing thick glossy pale golden-ivory sweetened condensed milk (20g) with smooth syrupy sheen.",
+      "en": {
+        "name": "Sweetened condensed milk",
+        "aliases": [
+          "Condensed milk",
+          "Whole condensed milk"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 teaspoon"
+        ],
+        "note": "Sweetened concentrated milk; high in sugar and calories"
+      }
+    },
+    {
+      "key": "cheese_cheddar",
+      "name": "切达奶酪",
+      "aliases": [
+        "车打芝士",
+        "切达芝士",
+        "切达干酪",
+        "车打奶酪"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 30
+        },
+        {
+          "label": "1 片",
+          "grams": 20
+        }
+      ],
+      "popularity": 4,
+      "image": "cheese_cheddar.webp",
+      "note": null,
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173414,
+        "notes": "USDA SR Legacy 切达干酪"
+      },
+      "image_prompt": "One neat triangular wedge and two clean slices (30g total) of firm rich orange-yellow cheddar cheese resting centered on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Cheddar cheese",
+        "aliases": [
+          "Cheddar"
+        ],
+        "units": [
+          "1 piece",
+          "1 slice"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "cheese_mozzarella",
+      "name": "马苏里拉奶酪",
+      "aliases": [
+        "马苏里拉芝士",
+        "芝士碎",
+        "拉丝芝士",
+        "莫扎里拉奶酪"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 30
+        },
+        {
+          "label": "1 份",
+          "grams": 50
+        }
+      ],
+      "popularity": 4,
+      "image": "cheese_mozzarella.webp",
+      "note": "适合烘焙拉丝的常见低水分马苏里拉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170846,
+        "notes": "USDA SR Legacy 全脂低水分马苏里拉奶酪"
+      },
+      "image_prompt": "One handful (30g) of pale ivory-white shredded low-moisture mozzarella cheese neatly piled in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Mozzarella cheese",
+        "aliases": [
+          "Mozzarella",
+          "Shredded mozzarella",
+          "Low-moisture mozzarella"
+        ],
+        "units": [
+          "1 handful",
+          "1 serving"
+        ],
+        "note": "Low-moisture melting mozzarella commonly used for baking"
+      }
+    },
+    {
+      "key": "cheese_parmesan",
+      "name": "帕玛森奶酪",
+      "aliases": [
+        "帕玛森芝士",
+        "帕尔玛干酪",
+        "芝士粉",
+        "巴马臣芝士"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 10
+        },
+        {
+          "label": "1 份",
+          "grams": 20
+        }
+      ],
+      "popularity": 3,
+      "image": "cheese_parmesan.webp",
+      "note": null,
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170848,
+        "notes": "USDA SR Legacy 硬质帕玛森干酪"
+      },
+      "image_prompt": "One small wedge of aged pale-yellow granular hard Parmesan cheese alongside a small mound of finely grated Parmesan flakes (20g total) on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Parmesan cheese",
+        "aliases": [
+          "Parmesan",
+          "Parmigiano-Reggiano",
+          "Grated Parmesan"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 serving"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "cream_cheese",
+      "name": "奶油奶酪",
+      "aliases": [
+        "奶油芝士",
+        "乳酪",
+        "涂抹奶酪"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 15
+        },
+        {
+          "label": "1 份",
+          "grams": 30
+        }
+      ],
+      "popularity": 3,
+      "image": "cream_cheese.webp",
+      "note": null,
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173418,
+        "notes": "USDA SR Legacy 全脂原味奶油奶酪"
+      },
+      "image_prompt": "One neat thick rectangular cube (30g) of smooth dense snow-white cream cheese with a soft creamy texture centered on a minimalist small round matte white ceramic plate.",
+      "en": {
+        "name": "Cream cheese",
+        "aliases": [
+          "Spread cheese",
+          "Soft cream cheese"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 serving"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "cottage_cheese",
+      "name": "茅屋奶酪",
+      "aliases": [
+        "低脂干酪",
+        "农家干酪",
+        "茅屋芝士",
+        "低脂茅屋奶酪"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 勺",
+          "grams": 50
+        }
+      ],
+      "popularity": 2,
+      "image": "cottage_cheese.webp",
+      "note": "低脂高蛋白鲜干酪",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173417,
+        "notes": "USDA SR Legacy 1% 低脂茅屋奶酪"
+      },
+      "image_prompt": "One serving (100g) of fresh white small-curd low-fat cottage cheese showing soft moist lumpy curds neatly filled in a small minimalist matte white ceramic bowl.",
+      "en": {
+        "name": "Cottage cheese",
+        "aliases": [
+          "Low-fat cottage cheese",
+          "Fresh curd cheese"
+        ],
+        "units": [
+          "1 serving",
+          "1 scoop"
+        ],
+        "note": "Low-fat, high-protein fresh curd cheese"
+      }
+    },
+    {
+      "key": "cheese_slice",
+      "name": "再制干酪片",
+      "aliases": [
+        "芝士片",
+        "奶酪片",
+        "三明治芝士片",
+        "汉堡芝士片"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 片",
+          "grams": 20
+        },
+        {
+          "label": "2 片",
+          "grams": 40
+        }
+      ],
+      "popularity": 4,
+      "image": "cheese_slice.webp",
+      "note": "常见三明治单片再制干酪",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170856,
+        "notes": "USDA SR Legacy 美式再制干酪"
+      },
+      "image_prompt": "Two neat glossy square slices of smooth pale yellow-orange processed American cheese (40g) slightly staggered flat on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Processed cheese slice",
+        "aliases": [
+          "American cheese slice",
+          "Cheese slice",
+          "Sandwich cheese"
+        ],
+        "units": [
+          "1 slice",
+          "2 slices"
+        ],
+        "note": "Standard single processed cheese slice for sandwiches"
+      }
+    },
+    {
+      "key": "cheese_stick",
+      "name": "奶酪棒",
+      "aliases": [
+        "儿童奶酪棒",
+        "原味奶酪棒",
+        "芝士棒"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 支",
+          "grams": 20
+        },
+        {
+          "label": "2 支",
+          "grams": 40
+        }
+      ],
+      "popularity": 4,
+      "image": "cheese_stick.webp",
+      "note": "常见市售原味再制干酪棒均值",
+      "source": {
+        "quality": "measured",
+        "method": "label",
+        "per100": {
+          "kcal": 318,
+          "protein": 8.5,
+          "carbs": 16.5,
+          "fat": 24.2,
+          "fiber": 0.0,
+          "sugar": 12.0,
+          "sodium": 420
+        },
+        "notes": "按国内市售主流原味再制干酪奶酪棒营养标签均值(约 318 kcal, 8.5 g 蛋白, 24.2 g 脂肪/100 g)"
+      },
+      "image_prompt": "Two unwrapped smooth ivory-white rounded oval milk cheese lollipop bars on plain thin white paper sticks (40g total) resting neatly side by side on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Processed cheese stick",
+        "aliases": [
+          "Cheese stick",
+          "Kids cheese stick",
+          "Cheese lollipop"
+        ],
+        "units": [
+          "1 stick",
+          "2 sticks"
+        ],
+        "note": "Average of store-bought original processed cheese sticks"
+      }
+    },
+    {
+      "key": "milk_tofu",
+      "name": "奶豆腐",
+      "aliases": [
+        "内蒙奶豆腐",
+        "奶酪豆腐",
+        "鲜奶豆腐"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 50
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 2,
+      "image": "milk_tofu.webp",
+      "note": null,
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2705740,
+        "notes": "USDA Survey (FNDDS) 鲜凝乳奶酪(Paneer), 工艺与成分对应鲜奶豆腐"
+      },
+      "image_prompt": "Several neat rectangular slabs (50g) of firm creamy pale-ivory Mongolian milk curd (奶豆腐) with lightly matte porous dairy texture arranged cleanly on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Mongolian milk curd (milk tofu)",
+        "aliases": [
+          "Milk tofu",
+          "Naidoufu",
+          "Paneer"
+        ],
+        "units": [
+          "1 piece",
+          "1 serving"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "cheese_feta",
+      "name": "羊奶酪",
+      "aliases": [
+        "菲达奶酪",
+        "菲达芝士",
+        "希腊羊奶酪",
+        "羊乳酪"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 30
+        },
+        {
+          "label": "1 块",
+          "grams": 50
+        }
+      ],
+      "popularity": 2,
+      "image": "cheese_feta.webp",
+      "note": null,
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173420,
+        "notes": "USDA SR Legacy 菲达羊奶酪"
+      },
+      "image_prompt": "One small crumbly white rectangular block and a few clean crumbles (30g total) of brined white feta sheep cheese resting neatly on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Feta cheese",
+        "aliases": [
+          "Feta",
+          "Greek feta",
+          "Sheep milk cheese"
+        ],
+        "units": [
+          "1 serving",
+          "1 piece"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "cheese_blue",
+      "name": "蓝纹奶酪",
+      "aliases": [
+        "蓝纹芝士",
+        "蓝干酪",
+        "戈贡佐拉奶酪"
+      ],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 30
+        },
+        {
+          "label": "1 块",
+          "grams": 50
+        }
+      ],
+      "popularity": 2,
+      "image": "cheese_blue.webp",
+      "note": null,
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172175,
+        "notes": "USDA SR Legacy 蓝纹干酪"
+      },
+      "image_prompt": "One neat triangular wedge (30g) of creamy off-white blue cheese richly marbled with delicate blue-green veins resting cleanly on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Blue cheese",
+        "aliases": [
+          "Bleu cheese",
+          "Gorgonzola",
+          "Roquefort"
+        ],
+        "units": [
+          "1 serving",
+          "1 piece"
+        ],
+        "note": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,720 @@
+{
+  "generated": "2026-11-26",
+  "items": [
+    {
+      "key": "rice",
+      "name": "米饭",
+      "aliases": ["白米饭", "大米饭", "蒸米饭", "白饭"],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        { "label": "1 碗", "grams": 150 },
+        { "label": "1 小碗", "grams": 100 },
+        { "label": "1 大碗", "grams": 220 }
+      ],
+      "popularity": 5,
+      "image": "rice.webp",
+      "note": null,
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168878,
+        "notes": "USDA SR Legacy 熟白米饭(长粒, 未加盐)"
+      }
+    },
+    {
+      "key": "oats",
+      "name": "燕麦片(干)",
+      "aliases": ["燕麦片", "生燕麦片", "即食燕麦片", "燕麦"],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        { "label": "1 份", "grams": 40 },
+        { "label": "1 勺", "grams": 15 }
+      ],
+      "popularity": 5,
+      "image": "oats.webp",
+      "note": "未冲泡干重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2708489,
+        "notes": "USDA Survey (FNDDS) 原味干燕麦片"
+      }
+    },
+    {
+      "key": "rice_raw",
+      "name": "大米(生)",
+      "aliases": ["大米", "生大米", "白米", "粳米"],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        { "label": "1 份", "grams": 75 },
+        { "label": "1 量杯", "grams": 150 }
+      ],
+      "popularity": 4,
+      "image": "rice_raw.webp",
+      "note": "生干重, 约煮出 2.2 倍重熟米饭",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168877,
+        "notes": "USDA SR Legacy 生白大米"
+      }
+    },
+    {
+      "key": "baozi_pork",
+      "name": "肉包",
+      "aliases": ["猪肉包", "鲜肉包", "猪肉大葱包", "肉包子"],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        { "label": "1 个", "grams": 80 },
+        { "label": "1 个(小)", "grams": 50 }
+      ],
+      "popularity": 5,
+      "image": "baozi_pork.webp",
+      "note": "家常猪肉白菜/葱姜馅, 面皮约占 55%",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            { "fdc_id": 169761, "name": "中筋面粉", "grams": 50 },
+            { "fdc_id": 173647, "name": "水", "grams": 25 },
+            { "fdc_id": 168372, "name": "猪肉馅(84%瘦)", "grams": 40 },
+            { "fdc_id": 169979, "name": "大白菜", "grams": 15 },
+            { "fdc_id": 170005, "name": "大葱", "grams": 5 },
+            { "fdc_id": 169231, "name": "生姜", "grams": 2 },
+            { "fdc_id": 174277, "name": "酱油", "grams": 4 },
+            { "fdc_id": 171016, "name": "香油", "grams": 2 },
+            { "fdc_id": 173468, "name": "食盐", "grams": 0.6 }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 80
+        },
+        "notes": "按常见鲜肉大包皮馅比例及蒸制熟制率 0.98 计算"
+      }
+    },
+    {
+      "key": "jianbing",
+      "name": "煎饼果子",
+      "aliases": ["杂粮煎饼", "煎饼", "鸡蛋煎饼"],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        { "label": "1 套", "grams": 220 },
+        { "label": "半套", "grams": 110 }
+      ],
+      "popularity": 5,
+      "image": "jianbing.webp",
+      "note": "含 1 个鸡蛋、薄脆和甜面酱, 用油约 15 g(含薄脆吸油)",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            { "fdc_id": 169761, "name": "面粉", "grams": 45 },
+            { "fdc_id": 174256, "name": "绿豆面", "grams": 15 },
+            { "fdc_id": 173647, "name": "水", "grams": 65 },
+            { "fdc_id": 171287, "name": "生鸡蛋", "grams": 50 },
+            { "fdc_id": 172802, "name": "薄脆面皮", "grams": 22 },
+            { "ref": "vegetable_oil", "grams": 15 },
+            { "fdc_id": 172886, "name": "甜面酱", "grams": 12 },
+            { "fdc_id": 170005, "name": "香葱", "grams": 8 },
+            { "fdc_id": 169249, "name": "生菜", "grams": 15 }
+          ],
+          "cooked_yield": 0.88,
+          "serving_grams": 220
+        },
+        "notes": "按标准单蛋薄脆煎饼果子配方, 铁板摊制失水率约 12%"
+      }
+    },
+    {
+      "key": "chicken_breast",
+      "name": "鸡胸肉(熟)",
+      "aliases": ["鸡胸肉", "水煮鸡胸肉", "熟鸡胸肉", "鸡胸"],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        { "label": "1 块", "grams": 100 },
+        { "label": "1 份", "grams": 150 }
+      ],
+      "popularity": 5,
+      "image": "chicken_breast.webp",
+      "note": "去皮去骨纯肉, 无额外烹调用油",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171477,
+        "notes": "USDA SR Legacy 去皮烤熟鸡胸肉"
+      }
+    },
+    {
+      "key": "chicken_breast_raw",
+      "name": "鸡胸肉(生)",
+      "aliases": ["生鸡胸肉", "鸡小胸(生)", "鸡脯肉(生)"],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        { "label": "1 块", "grams": 150 },
+        { "label": "1 份", "grams": 100 }
+      ],
+      "popularity": 5,
+      "image": "chicken_breast_raw.webp",
+      "note": "去皮去骨生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171077,
+        "notes": "USDA SR Legacy 去皮去骨生鸡胸肉"
+      }
+    },
+    {
+      "key": "pork_belly_raw",
+      "name": "五花肉(生)",
+      "aliases": ["生五花肉", "五花肉", "猪五花"],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        { "label": "1 份", "grams": 100 },
+        { "label": "1 条", "grams": 250 }
+      ],
+      "popularity": 4,
+      "image": "pork_belly_raw.webp",
+      "note": "生重, 肥瘦相间",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167812,
+        "notes": "USDA SR Legacy 新鲜生猪五花肉"
+      }
+    },
+    {
+      "key": "salmon_raw",
+      "name": "三文鱼(生)",
+      "aliases": ["三文鱼刺身", "生三文鱼", "挪威三文鱼(生)"],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        { "label": "1 份", "grams": 100 },
+        { "label": "1 片", "grams": 20 }
+      ],
+      "popularity": 4,
+      "image": "salmon_raw.webp",
+      "note": "养殖大西洋三文鱼去骨生鱼肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 175167,
+        "notes": "USDA SR Legacy 养殖大西洋生三文鱼(国内市售主流)"
+      }
+    },
+    {
+      "key": "clam",
+      "name": "蛤蜊(熟)",
+      "aliases": ["蛤蜊", "花蛤", "花甲", "水煮蛤蜊"],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        { "label": "1 份", "grams": 100 },
+        { "label": "1 盘(去壳)", "grams": 150 }
+      ],
+      "popularity": 3,
+      "image": "clam.webp",
+      "note": "仅计去壳可食肉重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171975,
+        "notes": "USDA SR Legacy 水煮/清蒸蛤蜊可食肉"
+      }
+    },
+    {
+      "key": "egg",
+      "name": "鸡蛋(水煮)",
+      "aliases": ["鸡蛋", "水煮蛋", "白煮蛋", "煮鸡蛋"],
+      "category": "egg_dairy",
+      "liquid": false,
+      "units": [
+        { "label": "1 个", "grams": 50 },
+        { "label": "1 个(大)", "grams": 60 }
+      ],
+      "popularity": 5,
+      "image": "egg.webp",
+      "note": "去壳可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173424,
+        "notes": "USDA SR Legacy 全蛋水煮"
+      }
+    },
+    {
+      "key": "milk",
+      "name": "牛奶(全脂)",
+      "aliases": ["牛奶", "纯牛奶", "全脂牛奶", "鲜牛奶"],
+      "category": "egg_dairy",
+      "liquid": true,
+      "units": [
+        { "label": "1 盒", "grams": 250 },
+        { "label": "1 杯", "grams": 200 }
+      ],
+      "popularity": 5,
+      "image": "milk.webp",
+      "note": null,
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171265,
+        "notes": "USDA SR Legacy 全脂牛奶(3.25%脂肪), 密度近似按 1.0 g/ml 计"
+      }
+    },
+    {
+      "key": "milk_skim",
+      "name": "脱脂牛奶",
+      "aliases": ["脱脂奶", "脱脂纯牛奶", "零脂牛奶"],
+      "category": "egg_dairy",
+      "liquid": true,
+      "units": [
+        { "label": "1 盒", "grams": 250 },
+        { "label": "1 杯", "grams": 200 }
+      ],
+      "popularity": 4,
+      "image": "milk.webp",
+      "note": null,
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169868,
+        "notes": "USDA SR Legacy 脱脂流体牛奶, 与牛奶(全脂)共用图片"
+      }
+    },
+    {
+      "key": "edamame",
+      "name": "毛豆(煮)",
+      "aliases": ["毛豆", "水煮毛豆", "盐水毛豆", "毛豆仁"],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        { "label": "1 份", "grams": 100 },
+        { "label": "1 小碗", "grams": 80 }
+      ],
+      "popularity": 4,
+      "image": "edamame.webp",
+      "note": "仅计去荚后毛豆仁重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168411,
+        "notes": "USDA SR Legacy 煮熟去荚毛豆"
+      }
+    },
+    {
+      "key": "tofu_silken",
+      "name": "嫩豆腐",
+      "aliases": ["内酯豆腐", "南豆腐", "水豆腐", "软豆腐"],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        { "label": "1 块", "grams": 150 },
+        { "label": "1 盒", "grams": 300 }
+      ],
+      "popularity": 4,
+      "image": "tofu_silken.webp",
+      "note": null,
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174292,
+        "notes": "USDA SR Legacy 软嫩内酯豆腐(silken, soft)"
+      }
+    },
+    {
+      "key": "tomato",
+      "name": "番茄",
+      "aliases": ["西红柿", "生番茄", "大番茄"],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        { "label": "1 个", "grams": 150 },
+        { "label": "1 个(大)", "grams": 220 }
+      ],
+      "popularity": 5,
+      "image": "tomato.webp",
+      "note": null,
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170457,
+        "notes": "USDA SR Legacy 新鲜成熟红番茄"
+      }
+    },
+    {
+      "key": "bokchoy_raw",
+      "name": "油菜(生)",
+      "aliases": ["生油菜", "小油菜(生)", "上海青(生)", "青菜(生)"],
+      "category": "vegetable",
+      "liquid": false,
+      "units": [
+        { "label": "1 把", "grams": 150 },
+        { "label": "1 棵", "grams": 50 }
+      ],
+      "popularity": 4,
+      "image": "bokchoy_raw.webp",
+      "note": "生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170390,
+        "notes": "USDA SR Legacy 生小白菜/上海青(pak-choi)"
+      }
+    },
+    {
+      "key": "dragon_fruit",
+      "name": "火龙果",
+      "aliases": ["红心火龙果", "白心火龙果", "仙蜜果"],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        { "label": "半个", "grams": 160 },
+        { "label": "1 个", "grams": 320 }
+      ],
+      "popularity": 4,
+      "image": "dragon_fruit.webp",
+      "note": "去皮可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2709234,
+        "notes": "USDA Survey (FNDDS) 新鲜火龙果果肉"
+      }
+    },
+    {
+      "key": "mango",
+      "name": "芒果",
+      "aliases": ["青芒", "台农芒", "大青芒", "芒果肉"],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        { "label": "1 个", "grams": 180 },
+        { "label": "半个", "grams": 90 }
+      ],
+      "popularity": 4,
+      "image": "mango.webp",
+      "note": "去皮去核可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169910,
+        "notes": "USDA SR Legacy 新鲜芒果果肉"
+      }
+    },
+    {
+      "key": "cashew",
+      "name": "腰果",
+      "aliases": ["烤腰果", "原味腰果", "炭烤腰果"],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        { "label": "1 小把", "grams": 25 },
+        { "label": "10 颗", "grams": 15 }
+      ],
+      "popularity": 4,
+      "image": "cashew.webp",
+      "note": "原味干烤腰果仁",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170571,
+        "notes": "USDA SR Legacy 原味无盐干烤腰果"
+      }
+    },
+    {
+      "key": "kungpao_chicken",
+      "name": "宫保鸡丁",
+      "aliases": ["宫爆鸡丁", "川味宫保鸡丁"],
+      "category": "dish",
+      "liquid": false,
+      "units": [
+        { "label": "1 份", "grams": 200 },
+        { "label": "1 盘", "grams": 300 }
+      ],
+      "popularity": 5,
+      "image": "kungpao_chicken.webp",
+      "note": "家常做法, 含花生米, 每份用油约 12 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            { "ref": "chicken_breast_raw", "grams": 140 },
+            { "fdc_id": 174261, "name": "油炸花生米", "grams": 25 },
+            { "fdc_id": 168409, "name": "黄瓜", "grams": 40 },
+            { "fdc_id": 170005, "name": "大葱", "grams": 25 },
+            { "fdc_id": 170106, "name": "红辣椒", "grams": 5 },
+            { "ref": "vegetable_oil", "grams": 14 },
+            { "fdc_id": 174277, "name": "酱油", "grams": 10 },
+            { "fdc_id": 173469, "name": "醋", "grams": 8 },
+            { "fdc_id": 169655, "name": "白砂糖", "grams": 6 },
+            { "fdc_id": 169698, "name": "玉米淀粉", "grams": 6 },
+            { "fdc_id": 173647, "name": "水", "grams": 15 },
+            { "fdc_id": 173468, "name": "食盐", "grams": 0.8 }
+          ],
+          "cooked_yield": 0.82,
+          "serving_grams": 200
+        },
+        "notes": "家常宫保鸡丁配方(成品约 242 g, 熟制率 0.82)"
+      }
+    },
+    {
+      "key": "tomato_egg",
+      "name": "番茄炒蛋",
+      "aliases": ["西红柿炒鸡蛋", "番茄炒鸡蛋", "西红柿炒蛋"],
+      "category": "dish",
+      "liquid": false,
+      "units": [
+        { "label": "1 份", "grams": 200 },
+        { "label": "1 盘", "grams": 280 }
+      ],
+      "popularity": 5,
+      "image": "tomato_egg.webp",
+      "note": "家常做法, 2 个鸡蛋配番茄, 每份用油约 10 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            { "ref": "tomato", "grams": 180 },
+            { "fdc_id": 171287, "name": "生鸡蛋", "grams": 100 },
+            { "ref": "vegetable_oil", "grams": 12 },
+            { "fdc_id": 169655, "name": "白砂糖", "grams": 4 },
+            { "fdc_id": 170005, "name": "香葱", "grams": 5 },
+            { "fdc_id": 173468, "name": "食盐", "grams": 1.2 }
+          ],
+          "cooked_yield": 0.85,
+          "serving_grams": 200
+        },
+        "notes": "家常番茄炒蛋配方(2 蛋 180 g 番茄, 12 g 油, 成品约 257 g)"
+      }
+    },
+    {
+      "key": "garlic_bokchoy",
+      "name": "蒜蓉油菜",
+      "aliases": ["清炒油菜", "蒜蓉上海青", "蒜蓉小油菜", "炒油菜"],
+      "category": "dish",
+      "liquid": false,
+      "units": [
+        { "label": "1 份", "grams": 150 },
+        { "label": "1 盘", "grams": 220 }
+      ],
+      "popularity": 4,
+      "image": "garlic_bokchoy.webp",
+      "note": "家常快炒, 每份用油约 8 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            { "ref": "bokchoy_raw", "grams": 220 },
+            { "fdc_id": 169230, "name": "大蒜", "grams": 10 },
+            { "ref": "vegetable_oil", "grams": 10 },
+            { "fdc_id": 174529, "name": "蚝油", "grams": 5 },
+            { "fdc_id": 173468, "name": "食盐", "grams": 1.0 }
+          ],
+          "cooked_yield": 0.78,
+          "serving_grams": 150
+        },
+        "notes": "家常蒜蓉炒青菜配方(生菜 220 g 炒出约 192 g)"
+      }
+    },
+    {
+      "key": "tomato_egg_soup",
+      "name": "番茄蛋花汤",
+      "aliases": ["西红柿鸡蛋汤", "番茄鸡蛋汤", "西红柿蛋汤"],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        { "label": "1 碗", "grams": 300 },
+        { "label": "1 小碗", "grams": 200 }
+      ],
+      "popularity": 5,
+      "image": "tomato_egg_soup.webp",
+      "note": "家常做法, 淋少量香油, 含汤汁",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            { "fdc_id": 173647, "name": "水", "grams": 250 },
+            { "ref": "tomato", "grams": 80 },
+            { "fdc_id": 171287, "name": "生鸡蛋", "grams": 50 },
+            { "fdc_id": 169698, "name": "玉米淀粉", "grams": 3 },
+            { "fdc_id": 171016, "name": "香油", "grams": 2 },
+            { "fdc_id": 170005, "name": "香葱", "grams": 4 },
+            { "fdc_id": 173468, "name": "食盐", "grams": 1.5 }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 300
+        },
+        "notes": "家常蛋花汤配方(成品约 359 g)"
+      }
+    },
+    {
+      "key": "huangmenji",
+      "name": "黄焖鸡米饭",
+      "aliases": ["黄焖鸡", "黄焖鸡饭"],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        { "label": "1 份", "grams": 500 },
+        { "label": "1 小份", "grams": 380 }
+      ],
+      "popularity": 5,
+      "image": "huangmenji.webp",
+      "note": "含去骨带皮鸡腿肉、香菇、青椒、汤汁及约 1 碗米饭, 用油约 10 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            { "ref": "rice", "grams": 180 },
+            { "fdc_id": 172385, "name": "带皮鸡腿肉(生, 去骨)", "grams": 140 },
+            { "fdc_id": 169242, "name": "香菇", "grams": 40 },
+            { "fdc_id": 170427, "name": "青椒", "grams": 30 },
+            { "ref": "vegetable_oil", "grams": 10 },
+            { "fdc_id": 174277, "name": "酱油", "grams": 12 },
+            { "fdc_id": 174529, "name": "蚝油", "grams": 10 },
+            { "fdc_id": 169655, "name": "白砂糖", "grams": 4 },
+            { "fdc_id": 169231, "name": "生姜", "grams": 5 },
+            { "fdc_id": 173647, "name": "水", "grams": 120 }
+          ],
+          "cooked_yield": 0.88,
+          "serving_grams": 500
+        },
+        "notes": "快餐标准单人份黄焖鸡配米饭(黄焖鸡炖煮收汁约 304 g + 米饭 180 g)"
+      }
+    },
+    {
+      "key": "tangyuan_sesame",
+      "name": "黑芝麻汤圆",
+      "aliases": ["芝麻汤圆", "汤圆", "黑芝麻元宵"],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        { "label": "1 份(4 个)", "grams": 100 },
+        { "label": "1 个", "grams": 25 }
+      ],
+      "popularity": 4,
+      "image": "tangyuan_sesame.webp",
+      "note": "煮熟沥汤计重, 传统黑芝麻猪油馅",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            { "fdc_id": 169714, "name": "糯米粉/白米粉", "grams": 55 },
+            { "fdc_id": 173647, "name": "和面用水", "grams": 45 },
+            { "fdc_id": 170150, "name": "黑芝麻", "grams": 20 },
+            { "fdc_id": 169655, "name": "白砂糖", "grams": 14 },
+            { "fdc_id": 171401, "name": "猪油", "grams": 10 }
+          ],
+          "cooked_yield": 1.05,
+          "serving_grams": 100
+        },
+        "notes": "按经典黑芝麻汤圆皮馅配比及煮熟轻微吸水(1.05)计算"
+      }
+    },
+    {
+      "key": "milk_tea_half_sugar",
+      "name": "珍珠奶茶(半糖)",
+      "aliases": ["珍珠奶茶", "半糖珍珠奶茶", "波霸奶茶"],
+      "category": "drink",
+      "liquid": true,
+      "units": [
+        { "label": "1 中杯", "grams": 500 },
+        { "label": "1 大杯", "grams": 650 }
+      ],
+      "popularity": 5,
+      "image": "milk_tea_half_sugar.webp",
+      "note": "鲜奶红茶底加黑糖/木薯珍珠, 半糖约含添加糖 22 g/中杯",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            { "fdc_id": 173227, "name": "现泡红茶", "grams": 245 },
+            { "ref": "milk", "grams": 150 },
+            { "fdc_id": 169717, "name": "木薯珍珠(干)", "grams": 25 },
+            { "fdc_id": 173647, "name": "珍珠煮制吸水", "grams": 58 },
+            { "fdc_id": 169655, "name": "蔗糖", "grams": 22 }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 500
+        },
+        "notes": "按 500 ml 鲜奶半糖珍珠奶茶配方计算(总重约 500 g ≈ 500 ml)"
+      }
+    },
+    {
+      "key": "red_wine",
+      "name": "红葡萄酒",
+      "aliases": ["红酒", "干红", "干红葡萄酒"],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": true,
+      "units": [
+        { "label": "1 杯", "grams": 150 },
+        { "label": "1 瓶", "grams": 750 }
+      ],
+      "popularity": 3,
+      "image": "red_wine.webp",
+      "note": "酒精度约 13% vol",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173190,
+        "notes": "USDA SR Legacy 佐餐红葡萄酒"
+      }
+    },
+    {
+      "key": "vegetable_oil",
+      "name": "植物油",
+      "aliases": ["食用油", "大豆油", "调和油", "炒菜油"],
+      "category": "condiment",
+      "liquid": false,
+      "units": [
+        { "label": "1 汤匙", "grams": 10 },
+        { "label": "1 茶匙", "grams": 5 }
+      ],
+      "popularity": 5,
+      "image": "vegetable_oil.webp",
+      "note": "通用精炼植物食用油",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171411,
+        "notes": "USDA SR Legacy 精炼大豆烹调油"
+      }
+    },
+    {
+      "key": "protein_bar",
+      "name": "蛋白棒",
+      "aliases": ["乳清蛋白棒", "健身蛋白棒", "高蛋白棒"],
+      "category": "supplement",
+      "liquid": false,
+      "units": [
+        { "label": "1 根", "grams": 60 },
+        { "label": "1 根(小)", "grams": 40 }
+      ],
+      "popularity": 4,
+      "image": "protein_bar.webp",
+      "note": "通用高蛋白能量棒均值",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173158,
+        "notes": "USDA SR Legacy 高蛋白营养棒典型实测值(每 100 g 含约 30 g 蛋白质)"
+      }
+    }
+  ]
+}

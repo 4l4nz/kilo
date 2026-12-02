@@ -1,0 +1,1776 @@
+{
+  "category": "soy",
+  "items": [
+    {
+      "key": "soy_milk",
+      "name": "无糖豆浆",
+      "aliases": [
+        "豆浆",
+        "原味豆浆",
+        "纯豆浆",
+        "现磨无糖豆浆"
+      ],
+      "category": "soy",
+      "liquid": true,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 300
+        },
+        {
+          "label": "1 碗",
+          "grams": 250
+        }
+      ],
+      "popularity": 5,
+      "image": "soy_milk.webp",
+      "note": "未加糖纯豆浆",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 175223,
+        "notes": "USDA SR Legacy 无糖原味豆浆"
+      },
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with fresh smooth warm ivory-beige unsweetened Chinese soy milk (300ml).",
+      "en": {
+        "name": "Soy milk (unsweetened)",
+        "aliases": [
+          "Unsweetened soy milk",
+          "Plain soy milk",
+          "Soy milk"
+        ],
+        "units": [
+          "1 cup",
+          "1 bowl"
+        ],
+        "note": "Pure unsweetened soy milk"
+      }
+    },
+    {
+      "key": "tofu",
+      "name": "豆腐",
+      "aliases": [
+        "卤水豆腐",
+        "白豆腐",
+        "鲜豆腐",
+        "石膏豆腐"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 150
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 5,
+      "image": "tofu.webp",
+      "note": null,
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172476,
+        "notes": "USDA SR Legacy 常规新鲜豆腐(硫酸钙点制)"
+      },
+      "image_prompt": "One clean fresh white square block (150g) of regular firm-soft Chinese tofu neatly cut into two thick halves showing fine tender white pores, centered on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Tofu",
+        "aliases": [
+          "Regular tofu",
+          "Medium-firm tofu",
+          "Fresh tofu"
+        ],
+        "units": [
+          "1 block",
+          "1 serving"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "tofu_silken",
+      "name": "嫩豆腐",
+      "aliases": [
+        "内酯豆腐",
+        "南豆腐",
+        "水豆腐",
+        "软豆腐"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 150
+        },
+        {
+          "label": "1 盒",
+          "grams": 300
+        }
+      ],
+      "popularity": 4,
+      "image": "tofu_silken.webp",
+      "note": null,
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174292,
+        "notes": "USDA SR Legacy 软嫩内酯豆腐(silken, soft)"
+      },
+      "image_prompt": "One clean smooth rectangular block (150g) of delicate silky white soft silken tofu (嫩豆腐), gently glistening with moisture, centered on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Silken tofu",
+        "aliases": [
+          "Soft tofu",
+          "Lactone tofu",
+          "Southern tofu"
+        ],
+        "units": [
+          "1 block",
+          "1 pack"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "edamame",
+      "name": "毛豆(煮)",
+      "aliases": [
+        "毛豆",
+        "水煮毛豆",
+        "盐水毛豆",
+        "毛豆仁"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 小碗",
+          "grams": 80
+        }
+      ],
+      "popularity": 4,
+      "image": "edamame.webp",
+      "note": "仅计去荚后毛豆仁重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168411,
+        "notes": "USDA SR Legacy 煮熟去荚毛豆"
+      },
+      "image_prompt": "One serving (100g) of bright green freshly boiled shelled edamame soybeans neatly piled in a small minimalist matte white ceramic bowl.",
+      "en": {
+        "name": "Edamame (boiled)",
+        "aliases": [
+          "Boiled edamame",
+          "Edamame",
+          "Green soybeans (boiled)"
+        ],
+        "units": [
+          "1 serving",
+          "1 small bowl"
+        ],
+        "note": "Shelled edamame beans only"
+      }
+    },
+    {
+      "key": "tofu_firm",
+      "name": "老豆腐",
+      "aliases": [
+        "北豆腐",
+        "硬豆腐",
+        "木棉豆腐",
+        "大豆腐"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 150
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "tofu_firm.webp",
+      "note": "含水量较低，质地紧实高蛋白",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173762,
+        "notes": "USDA SR Legacy 紧实老豆腐(Extra Firm Tofu)"
+      },
+      "image_prompt": "One dense pale cream-white rectangular block (150g) of firm northern Chinese tofu (老豆腐) with distinct coarse cloth-pressed surface texture, centered on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Firm tofu",
+        "aliases": [
+          "Extra-firm tofu",
+          "Northern tofu",
+          "Hard tofu"
+        ],
+        "units": [
+          "1 block",
+          "1 serving"
+        ],
+        "note": "Lower moisture, firm texture, and high in protein"
+      }
+    },
+    {
+      "key": "tofu_frozen",
+      "name": "冻豆腐",
+      "aliases": [
+        "冰豆腐",
+        "火锅冻豆腐"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "4 块",
+          "grams": 80
+        }
+      ],
+      "popularity": 3,
+      "image": "tofu_frozen.webp",
+      "note": "冷冻后解冻沥水状态，适合火锅炖煮",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173762,
+              "name": "老豆腐",
+              "grams": 100
+            }
+          ],
+          "cooked_yield": 0.85,
+          "serving_grams": 100
+        },
+        "notes": "由紧实老豆腐(173762)冷冻解冻挤去约 15% 水分计算"
+      },
+      "image_prompt": "Four pale yellowish-white sponge-like cubes (80g) of thawed Chinese frozen tofu (冻豆腐) showing distinctive airy honeycomb pores, neatly stacked on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Frozen tofu",
+        "aliases": [
+          "Thawed frozen tofu",
+          "Spongy frozen tofu"
+        ],
+        "units": [
+          "1 serving",
+          "4 cubes"
+        ],
+        "note": "Thawed and drained after freezing; ideal for hot pot and stews"
+      }
+    },
+    {
+      "key": "egg_tofu",
+      "name": "鸡蛋豆腐",
+      "aliases": [
+        "日本豆腐",
+        "玉子豆腐",
+        "蛋豆腐"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 条",
+          "grams": 100
+        },
+        {
+          "label": "半条",
+          "grams": 50
+        }
+      ],
+      "popularity": 3,
+      "image": "egg_tofu.webp",
+      "note": "实为鸡蛋与水蒸制的玉子豆腐，不含大豆",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 35
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 62
+            },
+            {
+              "fdc_id": 169698,
+              "name": "淀粉",
+              "grams": 2.2
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.8
+            }
+          ],
+          "cooked_yield": 0.96,
+          "serving_grams": 100
+        },
+        "notes": "按市售典型日本豆腐配方(全蛋液 35% + 水 62% + 淀粉与盐蒸制, 熟制率 0.96)计算"
+      },
+      "image_prompt": "One cylindrical log of silky pale golden-yellow Japanese egg tofu (鸡蛋豆腐, 100g) cleanly sliced into thick smooth round medallions arranged neatly on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Egg tofu",
+        "aliases": [
+          "Japanese egg tofu",
+          "Tamago tofu"
+        ],
+        "units": [
+          "1 tube",
+          "½ tube"
+        ],
+        "note": "Steamed egg and water curd (tamago tofu); contains no soy"
+      }
+    },
+    {
+      "key": "qianye_tofu",
+      "name": "千页豆腐",
+      "aliases": [
+        "千叶豆腐",
+        "百叶豆腐"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "5 片",
+          "grams": 75
+        }
+      ],
+      "popularity": 4,
+      "image": "qianye_tofu.webp",
+      "note": "大豆分离蛋白、淀粉与植物油调制的弹性豆制品",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 174276,
+              "name": "大豆分离蛋白",
+              "grams": 14
+            },
+            {
+              "fdc_id": 169698,
+              "name": "玉米淀粉",
+              "grams": 8
+            },
+            {
+              "fdc_id": 171411,
+              "name": "植物油",
+              "grams": 9
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 68
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.0
+            }
+          ],
+          "cooked_yield": 0.96,
+          "serving_grams": 100
+        },
+        "notes": "按市售典型千页豆腐配方(大豆分离蛋白 14% + 淀粉 8% + 植物油 9% + 水 68% 蒸制)计算"
+      },
+      "image_prompt": "Five clean uniform pale cream-white bouncy rectangular slices (75g) of Chinese qianye tofu (千页豆腐) with smooth finely aerated cut faces arranged neatly on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Qianye tofu (thousand-layer tofu)",
+        "aliases": [
+          "Thousand-layer tofu",
+          "Qianye tofu",
+          "Bouncy soy tofu"
+        ],
+        "units": [
+          "1 serving",
+          "5 slices"
+        ],
+        "note": "Bouncy soy product made from soy protein isolate, starch, and vegetable oil"
+      }
+    },
+    {
+      "key": "fried_tofu",
+      "name": "油豆腐",
+      "aliases": [
+        "豆腐泡",
+        "油豆腐泡",
+        "豆泡",
+        "油果子"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "5 个",
+          "grams": 50
+        }
+      ],
+      "popularity": 4,
+      "image": "fried_tofu.webp",
+      "note": null,
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172451,
+        "notes": "USDA SR Legacy 油炸豆腐泡"
+      },
+      "image_prompt": "Six puffy golden-brown deep-fried Chinese tofu puffs (油豆腐, 60g) with crisp blistered skins, one halved to show the airy spongy interior, neatly piled on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Fried tofu puffs",
+        "aliases": [
+          "Deep-fried tofu",
+          "Tofu puffs",
+          "Oil tofu"
+        ],
+        "units": [
+          "1 serving",
+          "5 puffs"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "tofu_dried_spiced",
+      "name": "香干",
+      "aliases": [
+        "熏干",
+        "五香豆干",
+        "五香香干",
+        "豆干"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 50
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "tofu_dried_spiced.webp",
+      "note": "卤制紧实五香豆干",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 172475,
+              "name": "压制老豆腐",
+              "grams": 100
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 4
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 1
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.8
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 50
+        },
+        "notes": "按紧实豆干(172475)五香酱油卤制收干(熟制率 0.92)计算"
+      },
+      "image_prompt": "Two glossy dark caramel-brown square slabs of Chinese five-spice pressed dried tofu (香干, 100g) with subtle diamond grid surface marks, one sliced into neat strips on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Five-spice dried tofu",
+        "aliases": [
+          "Spiced dried tofu",
+          "Braised firm tofu",
+          "Xianggan"
+        ],
+        "units": [
+          "1 piece",
+          "1 serving"
+        ],
+        "note": "Firm five-spice braised dried tofu"
+      }
+    },
+    {
+      "key": "tofu_dried_plain",
+      "name": "白豆干",
+      "aliases": [
+        "白干",
+        "原味豆干",
+        "豆腐干",
+        "素干"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 50
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "tofu_dried_plain.webp",
+      "note": "未卤制原味压制豆腐干",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172475,
+        "notes": "USDA SR Legacy 高压紧实原味豆腐干(Tofu, raw, firm, calcium sulfate)"
+      },
+      "image_prompt": "Two firm smooth ivory-white square cakes of plain unseasoned Chinese pressed dried tofu (白豆干, 100g) with fine cloth imprint texture, one cut cleanly in half on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Plain dried tofu",
+        "aliases": [
+          "Pressed dried tofu",
+          "White dried tofu",
+          "Unseasoned dried tofu"
+        ],
+        "units": [
+          "1 piece",
+          "1 serving"
+        ],
+        "note": "Unseasoned pressed firm dried tofu"
+      }
+    },
+    {
+      "key": "tofu_skin",
+      "name": "豆腐皮",
+      "aliases": [
+        "千张",
+        "干豆腐",
+        "百叶",
+        "豆皮"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 张",
+          "grams": 60
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "tofu_skin.webp",
+      "note": "压制薄豆腐皮（千张/干豆腐），非油炸",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 172475,
+              "name": "紧实豆腐",
+              "grams": 100
+            }
+          ],
+          "cooked_yield": 0.65,
+          "serving_grams": 60
+        },
+        "notes": "由紧实豆腐(172475)进一步压榨脱水至薄片(产出率 0.65)计算"
+      },
+      "image_prompt": "Neatly folded creamy pale-beige thin pressed Chinese tofu skin sheets (千张 / 豆腐皮, 60g) showing fine woven cloth grain and layered thin edges, resting centered on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Tofu skin sheets (qianzhang)",
+        "aliases": [
+          "Pressed tofu sheets",
+          "Dry tofu sheets",
+          "Bean curd sheets"
+        ],
+        "units": [
+          "1 sheet",
+          "1 serving"
+        ],
+        "note": "Thin pressed tofu sheets (qianzhang), not fried"
+      }
+    },
+    {
+      "key": "yuba_dry",
+      "name": "腐竹(干)",
+      "aliases": [
+        "干腐竹",
+        "腐竹",
+        "干枝竹",
+        "油豆皮(干)"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 30
+        },
+        {
+          "label": "1 根",
+          "grams": 15
+        }
+      ],
+      "popularity": 4,
+      "image": "yuba_dry.webp",
+      "note": "未泡发干重，泡发后约增重至 2.5 倍",
+      "source": {
+        "quality": "measured",
+        "method": "label",
+        "per100": {
+          "kcal": 460,
+          "protein": 45.0,
+          "carbs": 20.0,
+          "fat": 22.0,
+          "fiber": 1.5,
+          "sugar": 3.5,
+          "sodium": 25
+        },
+        "notes": "按市售纯黄豆干腐竹营养成分表均值(蛋白约 45%, 脂肪约 22%, 碳水约 20%)"
+      },
+      "image_prompt": "Several pale golden-yellow brittle crinkled dried Chinese yuba bean curd sticks (干腐竹, 30g) neatly bundled side by side on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Yuba (dried bean curd sticks)",
+        "aliases": [
+          "Dried tofu skin",
+          "Fuzhu",
+          "Bean curd sticks (dried)"
+        ],
+        "units": [
+          "1 serving",
+          "1 stick"
+        ],
+        "note": "Dry weight before soaking; expands to ~2.5x weight when rehydrated"
+      }
+    },
+    {
+      "key": "yuba_soaked",
+      "name": "腐竹(泡发)",
+      "aliases": [
+        "泡发腐竹",
+        "水发腐竹",
+        "鲜腐竹",
+        "熟腐竹"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 小碗",
+          "grams": 80
+        }
+      ],
+      "popularity": 3,
+      "image": "yuba_soaked.webp",
+      "note": "清水泡发沥干重，约 40 g 干腐竹泡发得 100 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "yuba_dry",
+              "grams": 40
+            },
+            {
+              "fdc_id": 173647,
+              "name": "泡发吸水",
+              "grams": 60
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 100
+        },
+        "notes": "按干腐竹(yuba_dry)清水泡发 2.5 倍增重计算"
+      },
+      "image_prompt": "One serving (100g) of soft glistening pale creamy-yellow soaked rehydrated Chinese yuba bean curd strips cut into neat diagonal segments, arranged in a small minimalist matte white ceramic bowl.",
+      "en": {
+        "name": "Yuba (soaked)",
+        "aliases": [
+          "Rehydrated yuba",
+          "Soaked bean curd sticks",
+          "Fresh yuba"
+        ],
+        "units": [
+          "1 serving",
+          "1 small bowl"
+        ],
+        "note": "Water-soaked and drained; ~40 g dry yuba yields 100 g"
+      }
+    },
+    {
+      "key": "suji",
+      "name": "素鸡",
+      "aliases": [
+        "素鸡卷",
+        "卤素鸡",
+        "白素鸡"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "3 片",
+          "grams": 75
+        }
+      ],
+      "popularity": 3,
+      "image": "suji.webp",
+      "note": "豆皮压制卤煮成型，含少量油与酱油",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 172475,
+              "name": "紧实豆腐皮胚",
+              "grams": 90
+            },
+            {
+              "fdc_id": 171411,
+              "name": "植物油",
+              "grams": 4.5
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 4
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 1.5
+            }
+          ],
+          "cooked_yield": 0.95,
+          "serving_grams": 100
+        },
+        "notes": "按豆皮卷扎压制并经轻油卤煮(熟制率 0.95)配方计算"
+      },
+      "image_prompt": "Four neat oval cross-section slices (100g) of glossy light amber-brown Chinese braised vegetarian mock-chicken tofu roll (素鸡) showing subtle spiral layers inside, arranged cleanly on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Suji (mock chicken tofu roll)",
+        "aliases": [
+          "Vegetarian mock chicken",
+          "Braised tofu roll",
+          "Suji"
+        ],
+        "units": [
+          "1 serving",
+          "3 slices"
+        ],
+        "note": "Pressed tofu skin roll braised with a little oil and soy sauce"
+      }
+    },
+    {
+      "key": "doufunao",
+      "name": "豆腐脑",
+      "aliases": [
+        "豆花",
+        "咸豆腐脑",
+        "甜豆腐脑",
+        "豆腐花"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 300
+        },
+        {
+          "label": "1 小碗",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "doufunao.webp",
+      "note": "按常见咸口带少量卤汁计（甜口加糖浆热量略高）",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 174292,
+              "name": "嫩豆腐脑胚",
+              "grams": 60
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 35
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 2.5
+            },
+            {
+              "fdc_id": 169698,
+              "name": "淀粉",
+              "grams": 1.5
+            },
+            {
+              "fdc_id": 171016,
+              "name": "香油",
+              "grams": 0.5
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.5
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 300
+        },
+        "notes": "按家常咸口豆腐脑配方(嫩豆花 60% 配清卤汤汁)计算"
+      },
+      "image_prompt": "One bowl (300g) of silky trembling pure white Chinese soft tofu pudding (豆腐脑) ladled in delicate layered curds bathed in glossy translucent amber savory gravy with a tiny sprinkle of chopped green scallions in a minimalist matte white ceramic bowl.",
+      "en": {
+        "name": "Doufunao (tofu pudding)",
+        "aliases": [
+          "Tofu pudding",
+          "Douhua",
+          "Savory tofu pudding"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Savory style with light gravy (sweet syrup style is slightly higher in calories)"
+      }
+    },
+    {
+      "key": "stinky_tofu",
+      "name": "臭豆腐(油炸)",
+      "aliases": [
+        "臭豆腐",
+        "炸臭豆腐",
+        "长沙臭豆腐"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "4 块",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "stinky_tofu.webp",
+      "note": "油炸臭豆腐，含吸油及少量酱汁",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 172475,
+              "name": "老豆腐胚",
+              "grams": 100
+            },
+            {
+              "fdc_id": 171411,
+              "name": "植物油(吸油)",
+              "grams": 12
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油调味汁",
+              "grams": 3
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.0
+            }
+          ],
+          "cooked_yield": 0.9,
+          "serving_grams": 150
+        },
+        "notes": "按老豆腐发酵后油炸吸油 12% 并配少量咸鲜汁(熟制率 0.90)计算"
+      },
+      "image_prompt": "Four crispy deep-fried dark golden-charcoal square pieces of Chinese street-style stinky tofu (油炸臭豆腐, 100g) punctured at the center and lightly topped with glossy chili-garlic sauce and tiny green cilantro specks on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Stinky tofu (fried)",
+        "aliases": [
+          "Fried stinky tofu",
+          "Stinky tofu",
+          "Changsha stinky tofu"
+        ],
+        "units": [
+          "1 serving",
+          "4 pieces"
+        ],
+        "note": "Deep-fried stinky tofu with absorbed oil and light sauce"
+      }
+    },
+    {
+      "key": "fermented_tofu",
+      "name": "腐乳",
+      "aliases": [
+        "豆腐乳",
+        "红腐乳",
+        "白腐乳",
+        "南乳"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 15
+        },
+        {
+          "label": "半块",
+          "grams": 8
+        }
+      ],
+      "popularity": 3,
+      "image": "fermented_tofu.webp",
+      "note": "钠含量很高，宜少量佐餐",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174280,
+        "notes": "USDA SR Legacy 盐渍发酵豆腐乳(fuyu)"
+      },
+      "image_prompt": "One neat glistening crimson-red square cube (15g) of creamy Chinese fermented red bean curd (腐乳) resting centered in a small minimalist matte white ceramic condiment dish.",
+      "en": {
+        "name": "Fermented tofu (furu)",
+        "aliases": [
+          "Fermented bean curd",
+          "Preserved tofu",
+          "Furu"
+        ],
+        "units": [
+          "1 cube",
+          "½ cube"
+        ],
+        "note": "Very high in sodium; best used sparingly as a condiment"
+      }
+    },
+    {
+      "key": "natto",
+      "name": "纳豆",
+      "aliases": [
+        "日式纳豆",
+        "发酵黄豆"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 盒",
+          "grams": 50
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "natto.webp",
+      "note": null,
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172443,
+        "notes": "USDA SR Legacy 纳豆(Natto)"
+      },
+      "image_prompt": "One serving (50g) of glossy caramel-brown fermented Japanese natto soybeans lightly coated with delicate silky sheen neatly piled in a small minimalist matte white ceramic bowl.",
+      "en": {
+        "name": "Natto",
+        "aliases": [
+          "Japanese natto",
+          "Fermented soybeans"
+        ],
+        "units": [
+          "1 pack",
+          "1 serving"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "okara",
+      "name": "豆渣",
+      "aliases": [
+        "豆腐渣",
+        "黄豆渣",
+        "豆浆渣"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 小碗",
+          "grams": 80
+        }
+      ],
+      "popularity": 2,
+      "image": "okara.webp",
+      "note": "现磨豆浆滤出的湿豆渣",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172452,
+        "notes": "USDA SR Legacy 鲜湿豆渣(Okara)"
+      },
+      "image_prompt": "One serving (100g) of soft fluffy moist pale cream-white soy pulp (豆渣 / okara) neatly mounded in a small minimalist matte white ceramic bowl.",
+      "en": {
+        "name": "Okara (soy pulp)",
+        "aliases": [
+          "Soybean pulp",
+          "Tofu pulp",
+          "Okara"
+        ],
+        "units": [
+          "1 serving",
+          "1 small bowl"
+        ],
+        "note": "Wet soy pulp strained from freshly ground soy milk"
+      }
+    },
+    {
+      "key": "soy_milk_sweet",
+      "name": "甜豆浆",
+      "aliases": [
+        "加糖豆浆",
+        "有糖豆浆",
+        "早餐甜豆浆"
+      ],
+      "category": "soy",
+      "liquid": true,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 300
+        },
+        {
+          "label": "1 碗",
+          "grams": 250
+        }
+      ],
+      "popularity": 4,
+      "image": "soy_milk.webp",
+      "note": "含添加糖的甜口豆浆",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2705404,
+        "notes": "USDA Survey (FNDDS) 加糖甜豆浆, 与无糖豆浆共用图片"
+      },
+      "en": {
+        "name": "Soy milk (sweetened)",
+        "aliases": [
+          "Sweetened soy milk",
+          "Sweet soy milk"
+        ],
+        "units": [
+          "1 cup",
+          "1 bowl"
+        ],
+        "note": "Sweetened soy milk with added sugar"
+      }
+    },
+    {
+      "key": "black_soy_milk",
+      "name": "黑豆浆",
+      "aliases": [
+        "不加糖黑豆浆",
+        "现磨黑豆浆",
+        "黑豆豆浆"
+      ],
+      "category": "soy",
+      "liquid": true,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 300
+        },
+        {
+          "label": "1 碗",
+          "grams": 250
+        }
+      ],
+      "popularity": 3,
+      "image": "black_soy_milk.webp",
+      "note": "未加糖现磨黑豆浆，干豆与水约 1:9",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 174270,
+              "name": "干黑大豆",
+              "grams": 10
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 90
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 300
+        },
+        "notes": "按无糖现磨破壁黑豆浆干豆与水 1:9 比例计算(黑大豆与黄大豆营养相近)"
+      },
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with smooth velvety pale lavender-grey fresh Chinese black soybean milk (黑豆浆, 300ml).",
+      "en": {
+        "name": "Black soy milk",
+        "aliases": [
+          "Unsweetened black soy milk",
+          "Black bean soy milk"
+        ],
+        "units": [
+          "1 cup",
+          "1 bowl"
+        ],
+        "note": "Unsweetened freshly ground black soy milk (~1:9 dry beans to water)"
+      }
+    },
+    {
+      "key": "soy_milk_powder",
+      "name": "豆浆粉(干)",
+      "aliases": [
+        "纯豆浆粉",
+        "速溶豆浆粉",
+        "不加糖豆浆粉",
+        "豆浆粉"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 条",
+          "grams": 25
+        },
+        {
+          "label": "1 勺",
+          "grams": 15
+        }
+      ],
+      "popularity": 3,
+      "image": "soy_milk_powder.webp",
+      "note": "未冲泡纯豆浆干粉（无添加糖）",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174274,
+        "notes": "USDA SR Legacy 熟制全脂大豆粉(对应无糖纯豆浆粉)"
+      },
+      "image_prompt": "One serving (25g) of fine soft pale golden-cream instant soy milk powder neatly heaped in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Soy milk powder (dry)",
+        "aliases": [
+          "Instant soy milk powder",
+          "Soy milk powder",
+          "Pure soy milk powder"
+        ],
+        "units": [
+          "1 packet",
+          "1 scoop"
+        ],
+        "note": "Unprepared pure soy milk powder with no added sugar"
+      }
+    },
+    {
+      "key": "edamame_raw",
+      "name": "毛豆(生)",
+      "aliases": [
+        "生毛豆",
+        "生毛豆仁",
+        "鲜毛豆"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 小碗",
+          "grams": 80
+        }
+      ],
+      "popularity": 3,
+      "image": "edamame_raw.webp",
+      "note": "去荚后生毛豆仁重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168410,
+        "notes": "USDA SR Legacy 未烹调生毛豆仁"
+      },
+      "image_prompt": "One serving (100g) of fresh raw matte pale-green shelled edamame soybeans neatly gathered in a small minimalist matte white ceramic bowl.",
+      "en": {
+        "name": "Edamame (raw)",
+        "aliases": [
+          "Raw edamame",
+          "Fresh edamame",
+          "Green soybeans (raw)"
+        ],
+        "units": [
+          "1 serving",
+          "1 small bowl"
+        ],
+        "note": "Shelled raw edamame beans only"
+      }
+    },
+    {
+      "key": "soybean_dry",
+      "name": "黄豆(干)",
+      "aliases": [
+        "干黄豆",
+        "生黄豆",
+        "大豆(干)"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 30
+        },
+        {
+          "label": "1 份",
+          "grams": 50
+        }
+      ],
+      "popularity": 3,
+      "image": "soybean_dry.webp",
+      "note": "未泡发干重，煮熟约增重至 2.4 倍",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174270,
+        "notes": "USDA SR Legacy 成熟干黄豆"
+      },
+      "image_prompt": "One portion (50g) of plump dry smooth pale-yellow whole mature soybeans neatly gathered in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Soybeans (dried)",
+        "aliases": [
+          "Dried soybeans",
+          "Dry yellow soybeans",
+          "Raw soybeans"
+        ],
+        "units": [
+          "1 handful",
+          "1 serving"
+        ],
+        "note": "Dry weight before soaking; expands to ~2.4x weight when cooked"
+      }
+    },
+    {
+      "key": "soybean_cooked",
+      "name": "黄豆(煮)",
+      "aliases": [
+        "黄豆",
+        "熟黄豆",
+        "水煮黄豆",
+        "五香黄豆"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 小碗",
+          "grams": 80
+        }
+      ],
+      "popularity": 3,
+      "image": "soybean_cooked.webp",
+      "note": null,
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174271,
+        "notes": "USDA SR Legacy 无盐水煮熟黄豆"
+      },
+      "image_prompt": "One serving (100g) of tender glossy plump boiled yellow soybeans neatly heaped in a small minimalist matte white ceramic bowl.",
+      "en": {
+        "name": "Soybeans (boiled)",
+        "aliases": [
+          "Boiled soybeans",
+          "Cooked soybeans",
+          "Yellow soybeans"
+        ],
+        "units": [
+          "1 serving",
+          "1 small bowl"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "black_bean_cooked",
+      "name": "黑豆(煮)",
+      "aliases": [
+        "黑豆",
+        "熟黑豆",
+        "煮黑豆"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 小碗",
+          "grams": 80
+        }
+      ],
+      "popularity": 3,
+      "image": "black_bean_cooked.webp",
+      "note": "水煮熟重，干黑豆热量约 341 千卡/100 g",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173735,
+        "notes": "USDA SR Legacy 无盐水煮熟黑豆"
+      },
+      "image_prompt": "One serving (100g) of plump glossy tender boiled black beans neatly piled in a small minimalist matte white ceramic bowl.",
+      "en": {
+        "name": "Black beans (boiled)",
+        "aliases": [
+          "Boiled black beans",
+          "Cooked black beans",
+          "Black beans"
+        ],
+        "units": [
+          "1 serving",
+          "1 small bowl"
+        ],
+        "note": "Boiled weight; dry black beans are ~341 kcal per 100 g"
+      }
+    },
+    {
+      "key": "red_bean_dry",
+      "name": "红豆(干)",
+      "aliases": [
+        "干红豆",
+        "生红豆",
+        "赤小豆(干)"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 30
+        },
+        {
+          "label": "1 份",
+          "grams": 50
+        }
+      ],
+      "popularity": 3,
+      "image": "red_bean_dry.webp",
+      "note": "未泡发干重，煮熟约增重至 2.5 倍",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173727,
+        "notes": "USDA SR Legacy 成熟干红豆(Adzuki beans, raw)"
+      },
+      "image_prompt": "One portion (50g) of small glossy deep burgundy-red dry adzuki beans neatly gathered in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Red beans (dried)",
+        "aliases": [
+          "Adzuki beans (dried)",
+          "Dried red beans",
+          "Dried adzuki beans"
+        ],
+        "units": [
+          "1 handful",
+          "1 serving"
+        ],
+        "note": "Dry weight before soaking; expands to ~2.5x weight when cooked"
+      }
+    },
+    {
+      "key": "red_bean_cooked",
+      "name": "红豆(煮)",
+      "aliases": [
+        "红豆",
+        "熟红豆",
+        "红小豆",
+        "煮红豆"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 小碗",
+          "grams": 80
+        }
+      ],
+      "popularity": 4,
+      "image": "red_bean_cooked.webp",
+      "note": "无糖无盐水煮熟红豆（不含糖浆）",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173728,
+        "notes": "USDA SR Legacy 无盐水煮熟红豆(Adzuki beans, cooked)"
+      },
+      "image_prompt": "One serving (100g) of soft plump freshly boiled maroon-red adzuki beans with slightly cracked tender skins neatly served in a small minimalist matte white ceramic bowl.",
+      "en": {
+        "name": "Red beans (boiled)",
+        "aliases": [
+          "Adzuki beans (boiled)",
+          "Boiled red beans",
+          "Red beans"
+        ],
+        "units": [
+          "1 serving",
+          "1 small bowl"
+        ],
+        "note": "Unsweetened, unsalted boiled red beans (no syrup)"
+      }
+    },
+    {
+      "key": "mung_bean_dry",
+      "name": "绿豆(干)",
+      "aliases": [
+        "绿豆",
+        "干绿豆",
+        "生绿豆"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 30
+        },
+        {
+          "label": "1 份",
+          "grams": 50
+        }
+      ],
+      "popularity": 4,
+      "image": "mung_bean_dry.webp",
+      "note": "未泡发干重，煮熟约增重至 3 倍",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174256,
+        "notes": "USDA SR Legacy 成熟干绿豆(Mung beans, raw)"
+      },
+      "image_prompt": "One portion (50g) of tiny glossy olive-green dry whole mung beans neatly gathered in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Mung beans (dried)",
+        "aliases": [
+          "Dried mung beans",
+          "Mung beans",
+          "Green gram (dried)"
+        ],
+        "units": [
+          "1 handful",
+          "1 serving"
+        ],
+        "note": "Dry weight before soaking; expands to ~3x weight when cooked"
+      }
+    },
+    {
+      "key": "chickpea_cooked",
+      "name": "鹰嘴豆(煮)",
+      "aliases": [
+        "鹰嘴豆",
+        "熟鹰嘴豆",
+        "水煮鹰嘴豆"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 小碗",
+          "grams": 80
+        }
+      ],
+      "popularity": 4,
+      "image": "chickpea_cooked.webp",
+      "note": "水煮沥干熟重，干重热量约 378 千卡/100 g",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173757,
+        "notes": "USDA SR Legacy 无盐水煮熟鹰嘴豆"
+      },
+      "image_prompt": "One serving (100g) of plump warm golden-beige boiled whole chickpeas neatly mounded in a small minimalist matte white ceramic bowl.",
+      "en": {
+        "name": "Chickpeas (boiled)",
+        "aliases": [
+          "Garbanzo beans (boiled)",
+          "Cooked chickpeas",
+          "Chickpeas"
+        ],
+        "units": [
+          "1 serving",
+          "1 small bowl"
+        ],
+        "note": "Boiled and drained; dry chickpeas are ~378 kcal per 100 g"
+      }
+    },
+    {
+      "key": "kidney_bean_cooked",
+      "name": "红芸豆(煮)",
+      "aliases": [
+        "红腰豆",
+        "芸豆(煮)",
+        "熟红芸豆",
+        "熟红腰豆"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 小碗",
+          "grams": 80
+        }
+      ],
+      "popularity": 3,
+      "image": "kidney_bean_cooked.webp",
+      "note": "水煮沥干熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 175194,
+        "notes": "USDA SR Legacy 无盐水煮红芸豆(红腰豆)"
+      },
+      "image_prompt": "One serving (100g) of glossy plump deep mahogany-red boiled kidney beans neatly filled in a small minimalist matte white ceramic bowl.",
+      "en": {
+        "name": "Red kidney beans (boiled)",
+        "aliases": [
+          "Kidney beans (boiled)",
+          "Cooked kidney beans",
+          "Red kidney beans"
+        ],
+        "units": [
+          "1 serving",
+          "1 small bowl"
+        ],
+        "note": "Boiled and drained cooked weight"
+      }
+    },
+    {
+      "key": "lentil_cooked",
+      "name": "小扁豆(煮)",
+      "aliases": [
+        "小扁豆",
+        "熟小扁豆",
+        "扁豆(煮)",
+        "红扁豆"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 小碗",
+          "grams": 80
+        }
+      ],
+      "popularity": 3,
+      "image": "lentil_cooked.webp",
+      "note": "水煮沥干熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172421,
+        "notes": "USDA SR Legacy 无盐水煮熟小扁豆"
+      },
+      "image_prompt": "One serving (100g) of tender cooked brownish-green lentils neatly heaped in a small minimalist matte white ceramic bowl.",
+      "en": {
+        "name": "Lentils (boiled)",
+        "aliases": [
+          "Boiled lentils",
+          "Cooked lentils",
+          "Lentils"
+        ],
+        "units": [
+          "1 serving",
+          "1 small bowl"
+        ],
+        "note": "Boiled and drained cooked weight"
+      }
+    },
+    {
+      "key": "pea_dry",
+      "name": "豌豆(干)",
+      "aliases": [
+        "干豌豆",
+        "黄豌豆",
+        "干青豌豆"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 30
+        },
+        {
+          "label": "1 份",
+          "grams": 50
+        }
+      ],
+      "popularity": 2,
+      "image": "pea_dry.webp",
+      "note": "成熟干燥豌豆重，非新鲜青豌豆",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172428,
+        "notes": "USDA SR Legacy 成熟干豌豆(去皮干青豌豆)"
+      },
+      "image_prompt": "One portion (50g) of dry matte pale-green split peas neatly heaped in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Peas (dried)",
+        "aliases": [
+          "Dried peas",
+          "Split peas (dried)",
+          "Dry green peas"
+        ],
+        "units": [
+          "1 handful",
+          "1 serving"
+        ],
+        "note": "Mature dried peas, not fresh green peas"
+      }
+    },
+    {
+      "key": "broad_bean_cooked",
+      "name": "蚕豆(熟)",
+      "aliases": [
+        "熟蚕豆",
+        "水煮蚕豆",
+        "胡豆"
+      ],
+      "category": "soy",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 小碗",
+          "grams": 80
+        }
+      ],
+      "popularity": 3,
+      "image": "broad_bean_cooked.webp",
+      "note": "去壳水煮熟重，非油炸",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173753,
+        "notes": "USDA SR Legacy 无盐水煮熟蚕豆"
+      },
+      "image_prompt": "One serving (100g) of tender boiled light olive-tan broad beans (fava beans) neatly served in a small minimalist matte white ceramic bowl.",
+      "en": {
+        "name": "Broad beans (cooked)",
+        "aliases": [
+          "Fava beans (cooked)",
+          "Boiled broad beans",
+          "Fava beans"
+        ],
+        "units": [
+          "1 serving",
+          "1 small bowl"
+        ],
+        "note": "Shelled and boiled weight, not fried"
+      }
+    }
+  ]
+}

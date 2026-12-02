@@ -1,0 +1,6 @@
+# Ignored local raw data and review sheets (per docs/handoff/food-library.md §5)
+raw/
+review/
+__pycache__/
+*.pyc
+.DS_Store

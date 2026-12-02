@@ -1,0 +1,3395 @@
+{
+  "category": "fruit",
+  "items": [
+    {
+      "key": "apple",
+      "name": "苹果",
+      "aliases": [
+        "红苹果",
+        "红富士苹果",
+        "富士苹果",
+        "冰糖心苹果"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 200
+        },
+        {
+          "label": "1 个(小)",
+          "grams": 150
+        }
+      ],
+      "popularity": 5,
+      "image": "apple.webp",
+      "image_prompt": "One crisp fresh glossy crimson-red Fuji apple (200g) with subtle warm yellow striping and a small brown stem, resting cleanly on the seamless background.",
+      "note": "去核可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171688,
+        "notes": "USDA SR Legacy 带皮新鲜生苹果"
+      },
+      "en": {
+        "name": "Apple",
+        "aliases": [
+          "Red apple",
+          "Fuji apple"
+        ],
+        "units": [
+          "1 apple",
+          "1 small apple"
+        ],
+        "note": "Cored edible portion"
+      }
+    },
+    {
+      "key": "banana",
+      "name": "香蕉",
+      "aliases": [
+        "小米蕉",
+        "皇帝蕉",
+        "大香蕉",
+        "熟香蕉"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 根",
+          "grams": 120
+        },
+        {
+          "label": "1 根(小)",
+          "grams": 80
+        }
+      ],
+      "popularity": 5,
+      "image": "banana.webp",
+      "image_prompt": "One ripe bright yellow medium banana (120g edible flesh) neatly peeled halfway back revealing smooth creamy ivory flesh, resting cleanly on the seamless background.",
+      "note": "去皮可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173944,
+        "notes": "USDA SR Legacy 新鲜生香蕉"
+      },
+      "en": {
+        "name": "Banana",
+        "aliases": [
+          "Ripe banana",
+          "Fresh banana"
+        ],
+        "units": [
+          "1 banana",
+          "1 small banana"
+        ],
+        "note": "Peeled edible flesh"
+      }
+    },
+    {
+      "key": "orange",
+      "name": "橙子",
+      "aliases": [
+        "脐橙",
+        "赣南脐橙",
+        "甜橙",
+        "冰糖橙"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 150
+        },
+        {
+          "label": "1 个(大)",
+          "grams": 220
+        }
+      ],
+      "popularity": 5,
+      "image": "orange.webp",
+      "image_prompt": "One fresh vibrant bright-orange navel orange (150g edible portion) with one clean plump half cut open beside it showing juicy translucent orange segments on the seamless background.",
+      "note": "去皮可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169097,
+        "notes": "USDA SR Legacy 新鲜生甜橙果肉"
+      },
+      "en": {
+        "name": "Orange",
+        "aliases": [
+          "Navel orange",
+          "Sweet orange",
+          "Fresh orange"
+        ],
+        "units": [
+          "1 orange",
+          "1 large orange"
+        ],
+        "note": "Peeled edible flesh"
+      }
+    },
+    {
+      "key": "grape",
+      "name": "葡萄",
+      "aliases": [
+        "巨峰葡萄",
+        "紫葡萄",
+        "红提",
+        "夏黑葡萄"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 串",
+          "grams": 150
+        },
+        {
+          "label": "10 颗",
+          "grams": 80
+        }
+      ],
+      "popularity": 5,
+      "image": "grape.webp",
+      "image_prompt": "One compact fresh bunch (150g) of plump dusty deep-purple table grapes glistening softly with natural bloom on a small green stem, resting cleanly on the seamless background.",
+      "note": "去梗去籽可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174683,
+        "notes": "USDA SR Legacy 新鲜生欧亚种葡萄(red or green European type)"
+      },
+      "en": {
+        "name": "Grapes",
+        "aliases": [
+          "Purple grapes",
+          "Red grapes",
+          "Kyoho grapes",
+          "Grape"
+        ],
+        "units": [
+          "1 bunch",
+          "10 grapes"
+        ],
+        "note": "Stemmed, seedless edible portion"
+      }
+    },
+    {
+      "key": "watermelon",
+      "name": "西瓜",
+      "aliases": [
+        "红瓤西瓜",
+        "麒麟瓜",
+        "无籽西瓜",
+        "冰西瓜"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 300
+        },
+        {
+          "label": "1 份",
+          "grams": 200
+        }
+      ],
+      "popularity": 5,
+      "image": "watermelon.webp",
+      "image_prompt": "One crisp juicy triangular slice (300g edible flesh) of vibrant ruby-red ripe watermelon with a neat thin dark-green rind resting on a minimalist round matte white ceramic plate.",
+      "note": "去皮去籽可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167765,
+        "notes": "USDA SR Legacy 新鲜生西瓜果肉"
+      },
+      "en": {
+        "name": "Watermelon",
+        "aliases": [
+          "Fresh watermelon",
+          "Seedless watermelon",
+          "Red watermelon"
+        ],
+        "units": [
+          "1 wedge",
+          "1 serving"
+        ],
+        "note": "Rindless, seedless edible flesh"
+      }
+    },
+    {
+      "key": "strawberry",
+      "name": "草莓",
+      "aliases": [
+        "红颜草莓",
+        "奶油草莓",
+        "鲜草莓"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "5 颗",
+          "grams": 100
+        }
+      ],
+      "popularity": 5,
+      "image": "strawberry.webp",
+      "image_prompt": "One serving (150g, about 8 berries) of fresh plump glossy bright-red ripe strawberries with tiny golden seeds and fresh green leaf caps arranged neatly in a minimalist matte white ceramic bowl.",
+      "note": "去蒂可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167762,
+        "notes": "USDA SR Legacy 新鲜生草莓"
+      },
+      "en": {
+        "name": "Strawberries",
+        "aliases": [
+          "Fresh strawberries",
+          "Strawberry"
+        ],
+        "units": [
+          "1 serving",
+          "5 berries"
+        ],
+        "note": "Hulled edible portion"
+      }
+    },
+    {
+      "key": "blueberry",
+      "name": "蓝莓",
+      "aliases": [
+        "鲜蓝莓",
+        "大蓝莓",
+        "花青素蓝莓"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 盒",
+          "grams": 125
+        },
+        {
+          "label": "1 小把",
+          "grams": 50
+        }
+      ],
+      "popularity": 5,
+      "image": "blueberry.webp",
+      "image_prompt": "One standard serving (125g) of plump round deep indigo-blue fresh blueberries dusted with delicate pale silvery natural bloom heaped in a small minimalist matte white ceramic bowl.",
+      "note": "新鲜整果",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171711,
+        "notes": "USDA SR Legacy 新鲜生蓝莓"
+      },
+      "en": {
+        "name": "Blueberries",
+        "aliases": [
+          "Fresh blueberries",
+          "Blueberry"
+        ],
+        "units": [
+          "1 box",
+          "1 small handful"
+        ],
+        "note": "Fresh whole fruit"
+      }
+    },
+    {
+      "key": "kiwi",
+      "name": "猕猴桃",
+      "aliases": [
+        "奇异果",
+        "绿心猕猴桃",
+        "金果奇异果",
+        "红心猕猴桃"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 80
+        },
+        {
+          "label": "2 个",
+          "grams": 160
+        }
+      ],
+      "popularity": 5,
+      "image": "kiwi.webp",
+      "image_prompt": "One fresh ripe fuzzy brown kiwifruit (80g) cleanly sliced in half showing vivid translucent emerald-green flesh with radiating white core and ring of tiny black seeds on the seamless background.",
+      "note": "去皮可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168153,
+        "notes": "USDA SR Legacy 新鲜生绿心猕猴桃"
+      },
+      "en": {
+        "name": "Kiwi",
+        "aliases": [
+          "Kiwifruit",
+          "Green kiwi",
+          "Chinese gooseberry"
+        ],
+        "units": [
+          "1 kiwi",
+          "2 kiwis"
+        ],
+        "note": "Peeled edible flesh"
+      }
+    },
+    {
+      "key": "avocado",
+      "name": "牛油果",
+      "aliases": [
+        "鳄梨",
+        "酪梨",
+        "油梨"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "半个",
+          "grams": 70
+        },
+        {
+          "label": "1 个",
+          "grams": 140
+        }
+      ],
+      "popularity": 4,
+      "image": "avocado.webp",
+      "image_prompt": "Half of a fresh ripe dark pebbly-skinned Hass avocado (70g flesh) cleanly pitted revealing smooth buttery pale chartreuse-green flesh resting on a minimalist round matte white ceramic plate.",
+      "note": "去皮去核可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171705,
+        "notes": "USDA SR Legacy 新鲜生牛油果果肉"
+      },
+      "en": {
+        "name": "Avocado",
+        "aliases": [
+          "Fresh avocado",
+          "Alligator pear"
+        ],
+        "units": [
+          "½ avocado",
+          "1 avocado"
+        ],
+        "note": "Peeled, pitted edible flesh"
+      }
+    },
+    {
+      "key": "dragon_fruit",
+      "name": "火龙果",
+      "aliases": [
+        "红心火龙果",
+        "白心火龙果",
+        "仙蜜果"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "半个",
+          "grams": 160
+        },
+        {
+          "label": "1 个",
+          "grams": 320
+        }
+      ],
+      "popularity": 4,
+      "image": "dragon_fruit.webp",
+      "image_prompt": "Half of a fresh pink-skinned dragon fruit (pitaya, 160g portion) neatly sliced open lengthwise showing bright speckled white flesh with tiny black seeds, plus a few neat bite-sized cubes beside it on a minimalist round matte white ceramic plate.",
+      "note": "去皮可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2709234,
+        "notes": "USDA Survey (FNDDS) 新鲜火龙果果肉"
+      },
+      "en": {
+        "name": "Dragon fruit",
+        "aliases": [
+          "Pitaya",
+          "Red dragon fruit",
+          "White dragon fruit"
+        ],
+        "units": [
+          "½ dragon fruit",
+          "1 dragon fruit"
+        ],
+        "note": "Peeled edible flesh"
+      }
+    },
+    {
+      "key": "mango",
+      "name": "芒果",
+      "aliases": [
+        "青芒",
+        "台农芒",
+        "大青芒",
+        "芒果肉"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 180
+        },
+        {
+          "label": "半个",
+          "grams": 90
+        }
+      ],
+      "popularity": 4,
+      "image": "mango.webp",
+      "image_prompt": "One fresh ripe golden-yellow mango (180g) neatly scored and diced into a classic hedgehog-cut cheek showing bright juicy golden-orange flesh cubes, resting on a minimalist round matte white ceramic plate.",
+      "note": "去皮去核可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169910,
+        "notes": "USDA SR Legacy 新鲜芒果果肉"
+      },
+      "en": {
+        "name": "Mango",
+        "aliases": [
+          "Fresh mango",
+          "Ripe mango",
+          "Mango flesh"
+        ],
+        "units": [
+          "1 medium mango",
+          "½ mango"
+        ],
+        "note": "Peeled, pitted edible flesh"
+      }
+    },
+    {
+      "key": "green_apple",
+      "name": "青苹果",
+      "aliases": [
+        "青蛇果",
+        "脆青苹果",
+        "酸苹果"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 180
+        },
+        {
+          "label": "1 个(小)",
+          "grams": 140
+        }
+      ],
+      "popularity": 4,
+      "image": "green_apple.webp",
+      "image_prompt": "One crisp fresh glossy bright-green Granny Smith apple (180g) with subtle pale lenticels and a slender stem resting cleanly on the seamless background.",
+      "note": "去核可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 1750342,
+        "notes": "USDA Foundation Foods 带皮新鲜生青苹果(Granny Smith)"
+      },
+      "en": {
+        "name": "Green apple",
+        "aliases": [
+          "Granny Smith apple",
+          "Tart apple",
+          "Crisp green apple"
+        ],
+        "units": [
+          "1 apple",
+          "1 small apple"
+        ],
+        "note": "Cored edible portion"
+      }
+    },
+    {
+      "key": "pear",
+      "name": "梨",
+      "aliases": [
+        "雪梨",
+        "香梨",
+        "鸭梨",
+        "皇冠梨",
+        "库尔勒香梨"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 200
+        },
+        {
+          "label": "1 个(小)",
+          "grams": 140
+        }
+      ],
+      "popularity": 5,
+      "image": "pear.webp",
+      "image_prompt": "One crisp fresh plump round pale golden-yellow Chinese snow pear (雪梨, 200g) with a crisp white quarter slice laid beside it on the seamless background.",
+      "note": "去皮去核可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168177,
+        "notes": "USDA SR Legacy 新鲜生亚洲雪梨(Asian pear)"
+      },
+      "en": {
+        "name": "Pear",
+        "aliases": [
+          "Asian pear",
+          "Snow pear",
+          "Korla pear",
+          "Chinese pear"
+        ],
+        "units": [
+          "1 pear",
+          "1 small pear"
+        ],
+        "note": "Peeled, cored edible portion"
+      }
+    },
+    {
+      "key": "peach",
+      "name": "桃子",
+      "aliases": [
+        "水蜜桃",
+        "毛桃",
+        "脆桃",
+        "白桃"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 180
+        },
+        {
+          "label": "1 个(大)",
+          "grams": 250
+        }
+      ],
+      "popularity": 5,
+      "image": "peach.webp",
+      "image_prompt": "One fresh ripe velvety rosy-blush cream-pink Chinese honey peach (水蜜桃, 180g) with a clean juicy pale wedge beside it resting on the seamless background.",
+      "note": "去核可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169928,
+        "notes": "USDA SR Legacy 新鲜生桃子"
+      },
+      "en": {
+        "name": "Peach",
+        "aliases": [
+          "White peach",
+          "Juicy peach",
+          "Fresh peach"
+        ],
+        "units": [
+          "1 peach",
+          "1 large peach"
+        ],
+        "note": "Pitted edible flesh"
+      }
+    },
+    {
+      "key": "nectarine",
+      "name": "油桃",
+      "aliases": [
+        "甜油桃",
+        "光桃",
+        "李光桃"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 140
+        },
+        {
+          "label": "2 个",
+          "grams": 280
+        }
+      ],
+      "popularity": 4,
+      "image": "nectarine.webp",
+      "image_prompt": "One fresh smooth glossy crimson-and-gold skin nectarine (油桃, 140g) cleanly halved revealing juicy golden-yellow firm flesh on the seamless background.",
+      "note": "去核可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169914,
+        "notes": "USDA SR Legacy 新鲜生油桃"
+      },
+      "en": {
+        "name": "Nectarine",
+        "aliases": [
+          "Sweet nectarine",
+          "Fresh nectarine"
+        ],
+        "units": [
+          "1 nectarine",
+          "2 nectarines"
+        ],
+        "note": "Pitted edible portion"
+      }
+    },
+    {
+      "key": "yellow_peach",
+      "name": "黄桃",
+      "aliases": [
+        "鲜黄桃",
+        "黄金桃",
+        "黄肉桃"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 180
+        },
+        {
+          "label": "半个",
+          "grams": 90
+        }
+      ],
+      "popularity": 4,
+      "image": "yellow_peach.webp",
+      "image_prompt": "One fresh ripe golden-amber yellow peach (黄桃, 180g) cleanly sliced open revealing vibrant rich orange-yellow juicy flesh resting on a minimalist round matte white ceramic plate.",
+      "note": "去核可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 325430,
+        "notes": "USDA Foundation Foods 新鲜生黄桃"
+      },
+      "en": {
+        "name": "Yellow peach",
+        "aliases": [
+          "Fresh yellow peach",
+          "Golden peach"
+        ],
+        "units": [
+          "1 peach",
+          "½ peach"
+        ],
+        "note": "Pitted edible flesh"
+      }
+    },
+    {
+      "key": "flat_peach",
+      "name": "蟠桃",
+      "aliases": [
+        "扁桃",
+        "水蜜蟠桃",
+        "油蟠桃"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 120
+        },
+        {
+          "label": "2 个",
+          "grams": 240
+        }
+      ],
+      "popularity": 3,
+      "image": "flat_peach.webp",
+      "image_prompt": "Two fresh ripe flat saucer-shaped rosy-blush Chinese flat peaches (蟠桃, 120g each) with dimpled centers resting neatly on the seamless background.",
+      "note": "去核可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169928,
+        "notes": "USDA SR Legacy 新鲜生桃子(蟠桃为桃的扁果变种)"
+      },
+      "en": {
+        "name": "Flat peach",
+        "aliases": [
+          "Donut peach",
+          "Saturn peach",
+          "Pantao"
+        ],
+        "units": [
+          "1 peach",
+          "2 peaches"
+        ],
+        "note": "Pitted edible portion"
+      }
+    },
+    {
+      "key": "plum",
+      "name": "李子",
+      "aliases": [
+        "脆李",
+        "青李",
+        "红李",
+        "蜂糖李"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "2 个",
+          "grams": 100
+        },
+        {
+          "label": "1 个",
+          "grams": 50
+        }
+      ],
+      "popularity": 4,
+      "image": "plum.webp",
+      "image_prompt": "Two fresh plump glossy ruby-red and amber-blushed plums (李子, 100g) dusted with soft natural bloom, one neatly halved showing crisp golden flesh, on the seamless background.",
+      "note": "去核可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169949,
+        "notes": "USDA SR Legacy 新鲜生李子"
+      },
+      "en": {
+        "name": "Plum",
+        "aliases": [
+          "Fresh plum",
+          "Crisp plum",
+          "Green plum",
+          "Red plum"
+        ],
+        "units": [
+          "2 plums",
+          "1 plum"
+        ],
+        "note": "Pitted edible portion"
+      }
+    },
+    {
+      "key": "fresh_prune",
+      "name": "西梅",
+      "aliases": [
+        "鲜西梅",
+        "法兰西西梅",
+        "黑布林",
+        "紫李"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "4 个",
+          "grams": 100
+        },
+        {
+          "label": "1 个",
+          "grams": 25
+        }
+      ],
+      "popularity": 4,
+      "image": "fresh_prune.webp",
+      "image_prompt": "Four fresh oval deep violet-blue ripe fresh prune plums (鲜西梅, 100g) coated in silvery bloom, with one halved revealing juicy amber-gold flesh, on the seamless background.",
+      "note": "去核新鲜生果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2710837,
+        "notes": "USDA Foundation Foods 带皮新鲜生黑紫李/鲜西梅"
+      },
+      "en": {
+        "name": "Fresh prune",
+        "aliases": [
+          "Purple plum",
+          "French prune",
+          "Black plum",
+          "Sugar plum"
+        ],
+        "units": [
+          "4 plums",
+          "1 plum"
+        ],
+        "note": "Pitted fresh raw flesh"
+      }
+    },
+    {
+      "key": "apricot",
+      "name": "杏",
+      "aliases": [
+        "杏子",
+        "鲜杏",
+        "黄杏",
+        "小白杏"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "3 个",
+          "grams": 105
+        },
+        {
+          "label": "1 个",
+          "grams": 35
+        }
+      ],
+      "popularity": 3,
+      "image": "apricot.webp",
+      "image_prompt": "Three fresh ripe velvety warm apricot-orange Chinese apricots (杏, 105g) with gentle rosy cheek blush, one neatly halved showing golden flesh, on the seamless background.",
+      "note": "去核可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171697,
+        "notes": "USDA SR Legacy 新鲜生杏"
+      },
+      "en": {
+        "name": "Apricot",
+        "aliases": [
+          "Fresh apricot",
+          "Yellow apricot"
+        ],
+        "units": [
+          "3 apricots",
+          "1 apricot"
+        ],
+        "note": "Pitted edible portion"
+      }
+    },
+    {
+      "key": "cherry",
+      "name": "樱桃",
+      "aliases": [
+        "车厘子",
+        "大樱桃",
+        "甜樱桃",
+        "黑车厘子"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "10 颗",
+          "grams": 90
+        }
+      ],
+      "popularity": 5,
+      "image": "cherry.webp",
+      "image_prompt": "Ten plump glossy deep mahogany-red sweet cherries (车厘子, 100g) with crisp slender green stems neatly arranged in a small minimalist matte white ceramic bowl.",
+      "note": "去核可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171719,
+        "notes": "USDA SR Legacy 新鲜生甜樱桃/车厘子"
+      },
+      "en": {
+        "name": "Cherries",
+        "aliases": [
+          "Sweet cherries",
+          "Fresh cherries",
+          "Cherry"
+        ],
+        "units": [
+          "1 serving",
+          "10 cherries"
+        ],
+        "note": "Pitted edible flesh"
+      }
+    },
+    {
+      "key": "loquat",
+      "name": "枇杷",
+      "aliases": [
+        "鲜枇杷",
+        "白沙枇杷",
+        "黄枇杷"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "4 个",
+          "grams": 100
+        },
+        {
+          "label": "1 个",
+          "grams": 25
+        }
+      ],
+      "popularity": 3,
+      "image": "loquat.webp",
+      "image_prompt": "Four fresh plump oval warm golden-orange loquats (枇杷, 100g) with one partially peeled revealing juicy pale apricot flesh resting neatly on the seamless background.",
+      "note": "去皮去核可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169908,
+        "notes": "USDA SR Legacy 新鲜生枇杷"
+      },
+      "en": {
+        "name": "Loquat",
+        "aliases": [
+          "Fresh loquat",
+          "Japanese medlar",
+          "Pipa fruit"
+        ],
+        "units": [
+          "4 loquats",
+          "1 loquat"
+        ],
+        "note": "Peeled, pitted edible flesh"
+      }
+    },
+    {
+      "key": "waxberry",
+      "name": "杨梅",
+      "aliases": [
+        "鲜杨梅",
+        "东魁杨梅",
+        "荸荠杨梅"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "8 颗",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "waxberry.webp",
+      "image_prompt": "Eight fresh plump round deep crimson-maroon Chinese bayberries (杨梅, 100g) covered in glistening juicy pebbled nubs neatly arranged in a small minimalist matte white ceramic bowl.",
+      "note": "去核可食果肉",
+      "source": {
+        "quality": "estimated",
+        "method": "estimate",
+        "per100": {
+          "kcal": 30,
+          "protein": 0.8,
+          "carbs": 6.7,
+          "fat": 0.2,
+          "fiber": 1.0,
+          "sugar": 5.5,
+          "sodium": 1
+        },
+        "notes": "USDA 无杨梅条目, 按公开植物营养资料典型鲜杨梅(Myrica rubra)去核果肉估算"
+      },
+      "en": {
+        "name": "Chinese bayberry (yangmei)",
+        "aliases": [
+          "Waxberry",
+          "Yangmei",
+          "Yumberry"
+        ],
+        "units": [
+          "1 serving",
+          "8 berries"
+        ],
+        "note": "Pitted edible flesh"
+      }
+    },
+    {
+      "key": "fresh_jujube",
+      "name": "冬枣",
+      "aliases": [
+        "鲜冬枣",
+        "鲜枣",
+        "脆枣",
+        "青枣"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "5 颗",
+          "grams": 100
+        },
+        {
+          "label": "1 颗",
+          "grams": 20
+        }
+      ],
+      "popularity": 5,
+      "image": "fresh_jujube.webp",
+      "image_prompt": "Five crisp glossy round light-green Chinese winter jujubes (冬枣, 100g) blushed with warm russet-red patches, one halved revealing crisp creamy-white flesh, on the seamless background.",
+      "note": "去核可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168151,
+        "notes": "USDA SR Legacy 新鲜生鲜枣/冬枣(jujube, raw)"
+      },
+      "en": {
+        "name": "Winter jujube (fresh)",
+        "aliases": [
+          "Fresh jujube",
+          "Chinese date (fresh)",
+          "Crisp jujube",
+          "Dongzao"
+        ],
+        "units": [
+          "5 jujubes",
+          "1 jujube"
+        ],
+        "note": "Pitted edible flesh"
+      }
+    },
+    {
+      "key": "dried_jujube",
+      "name": "红枣(干)",
+      "aliases": [
+        "红枣",
+        "干红枣",
+        "大枣",
+        "灰枣",
+        "和田枣"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "3 颗",
+          "grams": 30
+        },
+        {
+          "label": "1 颗",
+          "grams": 10
+        }
+      ],
+      "popularity": 5,
+      "image": "dried_jujube.webp",
+      "image_prompt": "Three plump wrinkled glossy deep ruby-mahogany dried Chinese red jujube dates (干红枣, 30g) neatly arranged on a small minimalist matte white ceramic dish.",
+      "note": "去核干果可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168152,
+        "notes": "USDA SR Legacy 中国干红枣(dried Chinese jujube)"
+      },
+      "en": {
+        "name": "Red dates (dried)",
+        "aliases": [
+          "Dried jujubes",
+          "Chinese red dates",
+          "Jujube (dried)"
+        ],
+        "units": [
+          "3 dates",
+          "1 date"
+        ],
+        "note": "Pitted dried edible portion"
+      }
+    },
+    {
+      "key": "hawthorn",
+      "name": "山楂",
+      "aliases": [
+        "鲜山楂",
+        "红果",
+        "山里红"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "5 颗",
+          "grams": 60
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "hawthorn.webp",
+      "image_prompt": "Six fresh bright scarlet-red round Chinese hawthorn berries (鲜山楂, 60g) speckled with tiny pale dots and neat calyx bases, one halved cleanly, on the seamless background.",
+      "note": "去核鲜果肉",
+      "source": {
+        "quality": "estimated",
+        "method": "estimate",
+        "per100": {
+          "kcal": 95,
+          "protein": 0.5,
+          "carbs": 22.0,
+          "fat": 0.6,
+          "fiber": 3.1,
+          "sugar": 14.0,
+          "sodium": 5
+        },
+        "notes": "USDA 无中国山楂条目, 按公开植物成分资料典型鲜山楂(Crataegus pinnatifida)去核果肉估算"
+      },
+      "en": {
+        "name": "Hawthorn berry",
+        "aliases": [
+          "Chinese hawthorn",
+          "Haw berry",
+          "Shanzha"
+        ],
+        "units": [
+          "5 berries",
+          "1 serving"
+        ],
+        "note": "Pitted fresh flesh"
+      }
+    },
+    {
+      "key": "persimmon",
+      "name": "柿子",
+      "aliases": [
+        "软柿子",
+        "甜柿",
+        "磨盘柿",
+        "火晶柿"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 150
+        },
+        {
+          "label": "1 个(小)",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "persimmon.webp",
+      "image_prompt": "One ripe glossy vivid reddish-orange soft Chinese persimmon (柿子, 150g) with a dark star-shaped green calyx neatly halved revealing luscious translucent amber flesh on a minimalist round matte white ceramic plate.",
+      "note": "去皮去蒂可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169941,
+        "notes": "USDA SR Legacy 新鲜生东亚柿子(Japanese persimmon)"
+      },
+      "en": {
+        "name": "Persimmon",
+        "aliases": [
+          "Soft persimmon",
+          "Asian persimmon",
+          "Hachiya persimmon"
+        ],
+        "units": [
+          "1 persimmon",
+          "1 small persimmon"
+        ],
+        "note": "Peeled, stemmed edible flesh"
+      }
+    },
+    {
+      "key": "crisp_persimmon",
+      "name": "脆柿",
+      "aliases": [
+        "脆柿子",
+        "阳丰脆柿",
+        "硬柿子",
+        "甜脆柿"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 160
+        },
+        {
+          "label": "半个",
+          "grams": 80
+        }
+      ],
+      "popularity": 4,
+      "image": "crisp_persimmon.webp",
+      "image_prompt": "One firm smooth flat-round bright tangerine-orange crisp Fuyu persimmon (脆柿, 160g) with two clean crunchy crisp-edged slices beside it on the seamless background.",
+      "note": "去皮可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169941,
+        "notes": "USDA SR Legacy 新鲜生东亚甜柿(Japanese persimmon)"
+      },
+      "en": {
+        "name": "Crisp persimmon",
+        "aliases": [
+          "Fuyu persimmon",
+          "Sweet crisp persimmon",
+          "Firm persimmon"
+        ],
+        "units": [
+          "1 persimmon",
+          "½ persimmon"
+        ],
+        "note": "Peeled edible flesh"
+      }
+    },
+    {
+      "key": "tangerine",
+      "name": "橘子",
+      "aliases": [
+        "砂糖橘",
+        "蜜橘",
+        "柑橘",
+        "桔子"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "2 个",
+          "grams": 120
+        },
+        {
+          "label": "1 个",
+          "grams": 60
+        }
+      ],
+      "popularity": 5,
+      "image": "tangerine.webp",
+      "image_prompt": "Two fresh bright tangerine-orange Chinese sugar mandarins (砂糖橘, 120g), one neatly peeled into plump juicy bright-orange segments on a minimalist round matte white ceramic plate.",
+      "note": "去皮可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169105,
+        "notes": "USDA SR Legacy 新鲜生橘子/蜜橘(tangerine)"
+      },
+      "en": {
+        "name": "Tangerine",
+        "aliases": [
+          "Mandarin orange",
+          "Satsuma",
+          "Sugar orange"
+        ],
+        "units": [
+          "2 tangerines",
+          "1 tangerine"
+        ],
+        "note": "Peeled edible flesh"
+      }
+    },
+    {
+      "key": "ponkan",
+      "name": "芦柑",
+      "aliases": [
+        "椪柑",
+        "耙耙柑",
+        "春见",
+        "丑橘"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 160
+        },
+        {
+          "label": "1 个(大)",
+          "grams": 220
+        }
+      ],
+      "popularity": 4,
+      "image": "ponkan.webp",
+      "image_prompt": "One plump loose-skinned bright orange Chinese ponkan mandarin (芦柑, 160g) partially peeled open revealing large tender juicy bright-orange segments resting on the seamless background.",
+      "note": "去皮可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168195,
+        "notes": "USDA SR Legacy 新鲜生宽皮柑橘(clementine)"
+      },
+      "en": {
+        "name": "Ponkan mandarin",
+        "aliases": [
+          "Ponkan",
+          "Clementine",
+          "Papagan",
+          "Chinese honey orange"
+        ],
+        "units": [
+          "1 mandarin",
+          "1 large mandarin"
+        ],
+        "note": "Peeled edible flesh"
+      }
+    },
+    {
+      "key": "wogan",
+      "name": "沃柑",
+      "aliases": [
+        "茂谷柑",
+        "皇帝柑",
+        "贡柑",
+        "果冻橙"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 130
+        },
+        {
+          "label": "2 个",
+          "grams": 260
+        }
+      ],
+      "popularity": 4,
+      "image": "wogan.webp",
+      "image_prompt": "One fresh glossy deep vivid-orange smooth-skinned Chinese Wogan tangerine (沃柑, 130g) cleanly halved revealing extra-juicy deep orange glistening pulp on the seamless background.",
+      "note": "去皮可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2710832,
+        "notes": "USDA Foundation Foods 去皮无籽新鲜生沃柑/柑橘(mandarin)"
+      },
+      "en": {
+        "name": "Wogan mandarin",
+        "aliases": [
+          "Orah mandarin",
+          "Murcott tangor",
+          "Sweet mandarin"
+        ],
+        "units": [
+          "1 mandarin",
+          "2 mandarins"
+        ],
+        "note": "Peeled edible flesh"
+      }
+    },
+    {
+      "key": "pomelo",
+      "name": "柚子",
+      "aliases": [
+        "白心柚",
+        "红心柚",
+        "沙田柚",
+        "蜜柚",
+        "文旦"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 瓣",
+          "grams": 80
+        },
+        {
+          "label": "1 份",
+          "grams": 150
+        }
+      ],
+      "popularity": 5,
+      "image": "pomelo.webp",
+      "image_prompt": "Two plump peeled crescent segments (150g) of fresh rosy-pink juicy pomelo (红心柚子) showing glistening pearl-like citrus juice vesicles neatly arranged on a minimalist round matte white ceramic plate.",
+      "note": "去皮去白膜可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167754,
+        "notes": "USDA SR Legacy 新鲜生柚子果肉(pummelo)"
+      },
+      "en": {
+        "name": "Pomelo",
+        "aliases": [
+          "Pummelo",
+          "Honey pomelo",
+          "Chinese grapefruit",
+          "Red pomelo"
+        ],
+        "units": [
+          "1 segment",
+          "1 serving"
+        ],
+        "note": "Peeled, membrane-free edible flesh"
+      }
+    },
+    {
+      "key": "grapefruit",
+      "name": "西柚",
+      "aliases": [
+        "葡萄柚",
+        "红西柚",
+        "红心西柚"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "半个",
+          "grams": 125
+        },
+        {
+          "label": "1 个",
+          "grams": 250
+        }
+      ],
+      "popularity": 4,
+      "image": "grapefruit.webp",
+      "image_prompt": "Half of a fresh ripe pink-red grapefruit (红心西柚, 125g edible flesh) cleanly cut crosswise showing vibrant ruby-coral glistening citrus segments resting on a minimalist round matte white ceramic plate.",
+      "note": "去皮可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174673,
+        "notes": "USDA SR Legacy 新鲜生红肉葡萄柚/西柚"
+      },
+      "en": {
+        "name": "Grapefruit",
+        "aliases": [
+          "Red grapefruit",
+          "Pink grapefruit",
+          "Ruby grapefruit"
+        ],
+        "units": [
+          "½ grapefruit",
+          "1 grapefruit"
+        ],
+        "note": "Peeled edible flesh"
+      }
+    },
+    {
+      "key": "lemon",
+      "name": "柠檬",
+      "aliases": [
+        "黄柠檬",
+        "鲜柠檬",
+        "柠檬片"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 片",
+          "grams": 10
+        },
+        {
+          "label": "半个",
+          "grams": 30
+        },
+        {
+          "label": "1 个",
+          "grams": 60
+        }
+      ],
+      "popularity": 4,
+      "image": "lemon.webp",
+      "image_prompt": "One fresh glossy bright sunshine-yellow lemon with two clean translucent round slices laid beside it resting cleanly on the seamless background.",
+      "note": "去皮果肉计重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167746,
+        "notes": "USDA SR Legacy 去皮新鲜生柠檬果肉"
+      },
+      "en": {
+        "name": "Lemon",
+        "aliases": [
+          "Yellow lemon",
+          "Fresh lemon",
+          "Lemon slice"
+        ],
+        "units": [
+          "1 slice",
+          "½ lemon",
+          "1 lemon"
+        ],
+        "note": "Peeled flesh weight"
+      }
+    },
+    {
+      "key": "lime",
+      "name": "青柠",
+      "aliases": [
+        "青柠檬",
+        "香水柠檬",
+        "小青柠",
+        "莱姆"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "半个",
+          "grams": 30
+        },
+        {
+          "label": "1 个",
+          "grams": 60
+        }
+      ],
+      "popularity": 3,
+      "image": "lime.webp",
+      "image_prompt": "One fresh vibrant emerald-green glossy lime cleanly halved showing crisp translucent pale lime-green juicy citrus segments on the seamless background.",
+      "note": "去皮果肉计重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168155,
+        "notes": "USDA SR Legacy 新鲜生青柠"
+      },
+      "en": {
+        "name": "Lime",
+        "aliases": [
+          "Green lime",
+          "Fresh lime",
+          "Key lime"
+        ],
+        "units": [
+          "½ lime",
+          "1 lime"
+        ],
+        "note": "Peeled flesh weight"
+      }
+    },
+    {
+      "key": "kumquat",
+      "name": "金桔",
+      "aliases": [
+        "金橘",
+        "脆皮金桔",
+        "滑皮金桔"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "5 颗",
+          "grams": 80
+        },
+        {
+          "label": "1 颗",
+          "grams": 16
+        }
+      ],
+      "popularity": 3,
+      "image": "kumquat.webp",
+      "image_prompt": "Five fresh glossy oval golden-orange kumquats (金桔, 80g) with one cleanly halved showing fragrant thick bright peel and tiny juicy segments on the seamless background.",
+      "note": "带皮整颗可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168154,
+        "notes": "USDA SR Legacy 新鲜生金桔"
+      },
+      "en": {
+        "name": "Kumquat",
+        "aliases": [
+          "Fresh kumquat",
+          "Sweet kumquat"
+        ],
+        "units": [
+          "5 kumquats",
+          "1 kumquat"
+        ],
+        "note": "Whole edible fruit with peel"
+      }
+    },
+    {
+      "key": "green_grape",
+      "name": "青提",
+      "aliases": [
+        "阳光玫瑰",
+        "阳光玫瑰葡萄",
+        "绿葡萄",
+        "无籽青提"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 串",
+          "grams": 150
+        },
+        {
+          "label": "10 颗",
+          "grams": 100
+        }
+      ],
+      "popularity": 5,
+      "image": "green_grape.webp",
+      "image_prompt": "One crisp fresh compact cluster (150g) of plump translucent emerald-green Shine Muscat seedless grapes (青提 / 阳光玫瑰) resting cleanly on the seamless background.",
+      "note": "去梗可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2346413,
+        "notes": "USDA Foundation Foods 新鲜生无籽青提(green seedless grapes)"
+      },
+      "en": {
+        "name": "Green grapes",
+        "aliases": [
+          "Shine Muscat grapes",
+          "Green seedless grapes",
+          "White grapes"
+        ],
+        "units": [
+          "1 bunch",
+          "10 grapes"
+        ],
+        "note": "Stemmed edible portion"
+      }
+    },
+    {
+      "key": "raspberry",
+      "name": "树莓",
+      "aliases": [
+        "覆盆子",
+        "红树莓",
+        "木莓"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 盒",
+          "grams": 100
+        },
+        {
+          "label": "1 小把",
+          "grams": 50
+        }
+      ],
+      "popularity": 3,
+      "image": "raspberry.webp",
+      "image_prompt": "One neat serving (100g) of delicate velvety bright ruby-red fresh raspberries neatly piled in a small minimalist matte white ceramic bowl.",
+      "note": "新鲜整果",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167755,
+        "notes": "USDA SR Legacy 新鲜生树莓"
+      },
+      "en": {
+        "name": "Raspberries",
+        "aliases": [
+          "Red raspberries",
+          "Fresh raspberries",
+          "Raspberry"
+        ],
+        "units": [
+          "1 box",
+          "1 small handful"
+        ],
+        "note": "Fresh whole fruit"
+      }
+    },
+    {
+      "key": "blackberry",
+      "name": "黑莓",
+      "aliases": [
+        "鲜黑莓",
+        "黑树莓"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 盒",
+          "grams": 100
+        },
+        {
+          "label": "1 小把",
+          "grams": 50
+        }
+      ],
+      "popularity": 3,
+      "image": "blackberry.webp",
+      "image_prompt": "One neat serving (100g) of plump glossy jet-black fresh blackberries with gleaming jewel-like drupelets heaped in a small minimalist matte white ceramic bowl.",
+      "note": "新鲜整果",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173946,
+        "notes": "USDA SR Legacy 新鲜生黑莓"
+      },
+      "en": {
+        "name": "Blackberries",
+        "aliases": [
+          "Fresh blackberries",
+          "Blackberry"
+        ],
+        "units": [
+          "1 box",
+          "1 small handful"
+        ],
+        "note": "Fresh whole fruit"
+      }
+    },
+    {
+      "key": "mulberry",
+      "name": "桑葚",
+      "aliases": [
+        "桑椹",
+        "桑果",
+        "黑桑葚",
+        "鲜桑葚"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 小把",
+          "grams": 50
+        }
+      ],
+      "popularity": 3,
+      "image": "mulberry.webp",
+      "image_prompt": "One neat serving (100g) of ripe elongated glossy deep purple-black fresh mulberries (桑葚) resting in a small minimalist matte white ceramic bowl.",
+      "note": "新鲜整果",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169913,
+        "notes": "USDA SR Legacy 新鲜生桑葚"
+      },
+      "en": {
+        "name": "Mulberries",
+        "aliases": [
+          "Black mulberries",
+          "Fresh mulberries",
+          "Mulberry"
+        ],
+        "units": [
+          "1 serving",
+          "1 small handful"
+        ],
+        "note": "Fresh whole fruit"
+      }
+    },
+    {
+      "key": "cranberry_dried",
+      "name": "蔓越莓干",
+      "aliases": [
+        "蔓越莓",
+        "干蔓越莓",
+        "蔓越莓果干"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小把",
+          "grams": 25
+        },
+        {
+          "label": "1 勺",
+          "grams": 15
+        }
+      ],
+      "popularity": 4,
+      "image": "cranberry_dried.webp",
+      "image_prompt": "One small handful (25g) of chewy glossy ruby-red dried cranberries neatly clustered in a small minimalist matte white ceramic dish.",
+      "note": "市售加糖蔓越莓果干",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171723,
+        "notes": "USDA SR Legacy 蔓越莓果干(sweetened dried cranberries)"
+      },
+      "en": {
+        "name": "Cranberries (dried)",
+        "aliases": [
+          "Dried cranberries",
+          "Sweetened dried cranberries"
+        ],
+        "units": [
+          "1 small handful",
+          "1 tablespoon"
+        ],
+        "note": "Store-bought sweetened dried cranberries"
+      }
+    },
+    {
+      "key": "blueberry_dried",
+      "name": "蓝莓干",
+      "aliases": [
+        "干蓝莓",
+        "蓝莓果干"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小把",
+          "grams": 25
+        },
+        {
+          "label": "1 勺",
+          "grams": 15
+        }
+      ],
+      "popularity": 3,
+      "image": "blueberry_dried.webp",
+      "image_prompt": "One small handful (25g) of heavily wrinkled, matte, dehydrated dark purple-black dried blueberries (蓝莓干, visibly shriveled like raisins, NOT plump fresh berries) neatly piled in a small minimalist matte white ceramic saucer.",
+      "note": "加糖蓝莓果干",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168158,
+        "notes": "USDA SR Legacy 蓝莓果干(sweetened dried blueberries)"
+      },
+      "en": {
+        "name": "Blueberries (dried)",
+        "aliases": [
+          "Dried blueberries",
+          "Sweetened dried blueberries"
+        ],
+        "units": [
+          "1 small handful",
+          "1 tablespoon"
+        ],
+        "note": "Sweetened dried blueberries"
+      }
+    },
+    {
+      "key": "raisin",
+      "name": "葡萄干",
+      "aliases": [
+        "提子干",
+        "新疆葡萄干",
+        "绿葡萄干",
+        "黑加仑葡萄干"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小把",
+          "grams": 25
+        },
+        {
+          "label": "1 勺",
+          "grams": 15
+        }
+      ],
+      "popularity": 4,
+      "image": "raisin.webp",
+      "image_prompt": "One small handful (25g) of wrinkled chewy deep amber-brown seedless raisins neatly piled in a small minimalist matte white ceramic dish.",
+      "note": "自然晾晒无核葡萄干",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168165,
+        "notes": "USDA SR Legacy 无核葡萄干(dark seedless raisins)"
+      },
+      "en": {
+        "name": "Raisins",
+        "aliases": [
+          "Seedless raisins",
+          "Dried grapes",
+          "Green raisins",
+          "Sultanas"
+        ],
+        "units": [
+          "1 small handful",
+          "1 tablespoon"
+        ],
+        "note": "Sun-dried seedless raisins"
+      }
+    },
+    {
+      "key": "fig_fresh",
+      "name": "无花果(鲜)",
+      "aliases": [
+        "无花果",
+        "鲜无花果",
+        "波姬红无花果"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "2 个",
+          "grams": 100
+        },
+        {
+          "label": "1 个",
+          "grams": 50
+        }
+      ],
+      "popularity": 4,
+      "image": "fig_fresh.webp",
+      "image_prompt": "Two fresh teardrop-shaped purple-green ripe figs (鲜无花果, 100g), one cleanly halved lengthwise revealing luscious jammy rosy-red seeded interior, on a minimalist round matte white ceramic plate.",
+      "note": "新鲜整果",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173021,
+        "notes": "USDA SR Legacy 新鲜生无花果"
+      },
+      "en": {
+        "name": "Fig (fresh)",
+        "aliases": [
+          "Fresh figs",
+          "Fresh fig",
+          "Fig"
+        ],
+        "units": [
+          "2 figs",
+          "1 fig"
+        ],
+        "note": "Fresh whole fruit"
+      }
+    },
+    {
+      "key": "fig_dried",
+      "name": "无花果(干)",
+      "aliases": [
+        "无花果干",
+        "干无花果"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "2 个",
+          "grams": 40
+        },
+        {
+          "label": "1 个",
+          "grams": 20
+        }
+      ],
+      "popularity": 3,
+      "image": "fig_dried.webp",
+      "image_prompt": "Three chewy flattened golden-tan dried whole figs (干无花果, 40g) with one torn open revealing sweet amber seeded interior on a small minimalist matte white ceramic dish.",
+      "note": "自然晾晒干果",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174665,
+        "notes": "USDA SR Legacy 干无花果"
+      },
+      "en": {
+        "name": "Fig (dried)",
+        "aliases": [
+          "Dried figs",
+          "Dried fig"
+        ],
+        "units": [
+          "2 figs",
+          "1 fig"
+        ],
+        "note": "Sun-dried fruit"
+      }
+    },
+    {
+      "key": "pineapple",
+      "name": "菠萝",
+      "aliases": [
+        "凤梨",
+        "金钻凤梨",
+        "鲜菠萝",
+        "菠萝块"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 块",
+          "grams": 80
+        }
+      ],
+      "popularity": 5,
+      "image": "pineapple.webp",
+      "image_prompt": "One serving (150g) of crisp juicy golden-yellow fresh pineapple chunks neatly piled on a minimalist round matte white ceramic plate.",
+      "note": "去皮去眼可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169124,
+        "notes": "USDA SR Legacy 新鲜生菠萝果肉"
+      },
+      "en": {
+        "name": "Pineapple",
+        "aliases": [
+          "Fresh pineapple",
+          "Pineapple chunks",
+          "Golden pineapple"
+        ],
+        "units": [
+          "1 serving",
+          "1 piece"
+        ],
+        "note": "Peeled, trimmed edible flesh"
+      }
+    },
+    {
+      "key": "papaya",
+      "name": "木瓜",
+      "aliases": [
+        "番木瓜",
+        "红心木瓜",
+        "青木瓜"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "半个",
+          "grams": 200
+        },
+        {
+          "label": "1 份",
+          "grams": 150
+        }
+      ],
+      "popularity": 4,
+      "image": "papaya.webp",
+      "image_prompt": "Half of a ripe papaya cleanly peeled and seeded showing vibrant silky salmon-orange flesh alongside neat bite-sized cubes (200g) on a minimalist round matte white ceramic plate.",
+      "note": "去皮去籽可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169926,
+        "notes": "USDA SR Legacy 新鲜生木瓜果肉"
+      },
+      "en": {
+        "name": "Papaya",
+        "aliases": [
+          "Fresh papaya",
+          "Red papaya",
+          "Pawpaw"
+        ],
+        "units": [
+          "½ papaya",
+          "1 serving"
+        ],
+        "note": "Peeled, seeded edible flesh"
+      }
+    },
+    {
+      "key": "durian",
+      "name": "榴莲",
+      "aliases": [
+        "金枕榴莲",
+        "猫山王榴莲",
+        "榴莲肉",
+        "鲜榴莲"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 房",
+          "grams": 100
+        },
+        {
+          "label": "1 块",
+          "grams": 80
+        }
+      ],
+      "popularity": 5,
+      "image": "durian.webp",
+      "image_prompt": "One plump rich creamy pale golden-yellow fresh durian lobe (榴莲肉, 100g) with smooth custardy folds neatly resting on a minimalist round matte white ceramic plate.",
+      "note": "去壳去核可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168192,
+        "notes": "USDA SR Legacy 生榴莲果肉(durian, raw or frozen)"
+      },
+      "en": {
+        "name": "Durian",
+        "aliases": [
+          "Fresh durian",
+          "Durian flesh"
+        ],
+        "units": [
+          "1 pod",
+          "1 piece"
+        ],
+        "note": "Pitted and shelled edible flesh"
+      }
+    },
+    {
+      "key": "mangosteen",
+      "name": "山竹",
+      "aliases": [
+        "山竹果",
+        "莽吉柿",
+        "凤果"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "3 个",
+          "grams": 105
+        },
+        {
+          "label": "1 个",
+          "grams": 35
+        }
+      ],
+      "popularity": 4,
+      "image": "mangosteen.webp",
+      "image_prompt": "Three ripe dark-purple mangosteens with one neatly opened revealing glistening snow-white segmented garlic-like fruit flesh (105g edible flesh) on a minimalist round matte white ceramic plate.",
+      "note": "去厚壳去核可食白色果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169090,
+        "notes": "USDA SR Legacy 山竹果肉(与鲜山竹碳水及热量一致)"
+      },
+      "en": {
+        "name": "Mangosteen",
+        "aliases": [
+          "Fresh mangosteen",
+          "Purple mangosteen"
+        ],
+        "units": [
+          "3 mangosteens",
+          "1 mangosteen"
+        ],
+        "note": "Shelled, pitted edible white flesh"
+      }
+    },
+    {
+      "key": "lychee",
+      "name": "荔枝",
+      "aliases": [
+        "妃子笑",
+        "桂味荔枝",
+        "鲜荔枝",
+        "荔枝肉"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "5 颗",
+          "grams": 75
+        },
+        {
+          "label": "1 颗",
+          "grams": 15
+        }
+      ],
+      "popularity": 5,
+      "image": "lychee.webp",
+      "image_prompt": "Five fresh ripe bumpy crimson-pink lychees (荔枝), two neatly peeled revealing glossy translucent pearl-white juicy flesh, arranged on a minimalist round matte white ceramic plate.",
+      "note": "去壳去核可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169086,
+        "notes": "USDA SR Legacy 新鲜生荔枝果肉"
+      },
+      "en": {
+        "name": "Lychee",
+        "aliases": [
+          "Litchi",
+          "Fresh lychee",
+          "Lychees"
+        ],
+        "units": [
+          "5 lychees",
+          "1 lychee"
+        ],
+        "note": "Peeled, pitted edible flesh"
+      }
+    },
+    {
+      "key": "longan",
+      "name": "龙眼",
+      "aliases": [
+        "桂圆",
+        "鲜桂圆",
+        "鲜龙眼",
+        "石硖龙眼"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "10 颗",
+          "grams": 80
+        },
+        {
+          "label": "1 颗",
+          "grams": 8
+        }
+      ],
+      "popularity": 4,
+      "image": "longan.webp",
+      "image_prompt": "Ten fresh small round smooth tan-brown longans (鲜龙眼), several peeled revealing glossy translucent juicy white flesh around dark shiny seeds, on a minimalist round matte white ceramic plate.",
+      "note": "去壳去核可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169089,
+        "notes": "USDA SR Legacy 新鲜生龙眼果肉"
+      },
+      "en": {
+        "name": "Longan",
+        "aliases": [
+          "Fresh longan",
+          "Dragon eye fruit",
+          "Longans"
+        ],
+        "units": [
+          "10 longans",
+          "1 longan"
+        ],
+        "note": "Peeled, pitted edible flesh"
+      }
+    },
+    {
+      "key": "guava",
+      "name": "番石榴",
+      "aliases": [
+        "芭乐",
+        "红心芭乐",
+        "白心芭乐"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 150
+        },
+        {
+          "label": "半个",
+          "grams": 75
+        }
+      ],
+      "popularity": 4,
+      "image": "guava.webp",
+      "image_prompt": "One fresh crisp pale-green round guava (番石榴 / 芭乐, 150g) cleanly halved revealing vibrant rosy-pink flesh dotted with tiny pale seeds resting on the seamless background.",
+      "note": "去蒂可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173044,
+        "notes": "USDA SR Legacy 新鲜生番石榴"
+      },
+      "en": {
+        "name": "Guava",
+        "aliases": [
+          "Pink guava",
+          "White guava",
+          "Fresh guava"
+        ],
+        "units": [
+          "1 guava",
+          "½ guava"
+        ],
+        "note": "Stemmed edible portion"
+      }
+    },
+    {
+      "key": "passion_fruit",
+      "name": "百香果",
+      "aliases": [
+        "鸡蛋果",
+        "西番莲",
+        "黄金百香果",
+        "紫百香果"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 20
+        },
+        {
+          "label": "2 个",
+          "grams": 40
+        }
+      ],
+      "popularity": 4,
+      "image": "passion_fruit.webp",
+      "image_prompt": "One fresh ripe deep purple-burgundy passion fruit cleanly cut in half revealing vibrant glistening golden-orange aromatic pulp and dark seeds resting on a minimalist round matte white ceramic plate.",
+      "note": "去硬壳可食果肉及籽",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169108,
+        "notes": "USDA SR Legacy 新鲜生紫百香果果肉"
+      },
+      "en": {
+        "name": "Passion fruit",
+        "aliases": [
+          "Purple passion fruit",
+          "Golden passion fruit",
+          "Maracuya"
+        ],
+        "units": [
+          "1 fruit",
+          "2 fruits"
+        ],
+        "note": "Edible pulp and seeds without hard shell"
+      }
+    },
+    {
+      "key": "sweetsop",
+      "name": "释迦果",
+      "aliases": [
+        "番荔枝",
+        "凤梨释迦",
+        "佛头果"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "半个",
+          "grams": 120
+        },
+        {
+          "label": "1 个",
+          "grams": 240
+        }
+      ],
+      "popularity": 3,
+      "image": "sweetsop.webp",
+      "image_prompt": "Half of a fresh ripe bumpy pale-green Chinese sweetsop (释迦果, 120g edible flesh) neatly split open showing creamy snow-white custardy segmented flesh on a minimalist round matte white ceramic plate.",
+      "note": "去皮去籽可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168175,
+        "notes": "USDA SR Legacy 新鲜生释迦果/番荔枝(sugar-apple)"
+      },
+      "en": {
+        "name": "Sugar apple (sweetsop)",
+        "aliases": [
+          "Sweetsop",
+          "Custard apple",
+          "Atemoya"
+        ],
+        "units": [
+          "½ fruit",
+          "1 fruit"
+        ],
+        "note": "Peeled, seeded edible flesh"
+      }
+    },
+    {
+      "key": "starfruit",
+      "name": "杨桃",
+      "aliases": [
+        "阳桃",
+        "五敛子",
+        "鲜杨桃"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 100
+        },
+        {
+          "label": "1 份",
+          "grams": 150
+        }
+      ],
+      "popularity": 3,
+      "image": "starfruit.webp",
+      "image_prompt": "One fresh glossy golden-green five-ridged starfruit (杨桃, 100g) with three crisp translucent five-pointed star slices fanned beside it on the seamless background.",
+      "note": "去棱边可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171715,
+        "notes": "USDA SR Legacy 新鲜生杨桃(carambola)"
+      },
+      "en": {
+        "name": "Starfruit",
+        "aliases": [
+          "Carambola",
+          "Star fruit",
+          "Fresh starfruit"
+        ],
+        "units": [
+          "1 starfruit",
+          "1 serving"
+        ],
+        "note": "Trimmed edible portion"
+      }
+    },
+    {
+      "key": "wax_apple",
+      "name": "莲雾",
+      "aliases": [
+        "黑金刚莲雾",
+        "洋蒲桃",
+        "雾莲"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 80
+        },
+        {
+          "label": "2 个",
+          "grams": 160
+        }
+      ],
+      "popularity": 3,
+      "image": "wax_apple.webp",
+      "image_prompt": "Two fresh glossy waxy bell-shaped deep ruby-rose Chinese wax apples (莲雾, 160g), one neatly halved showing crisp snowy spongy flesh, resting on the seamless background.",
+      "note": "新鲜整果",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168171,
+        "notes": "USDA SR Legacy 新鲜生蒲桃属莲雾近缘果(rose-apple, 营养与鲜莲雾高度一致)"
+      },
+      "en": {
+        "name": "Wax apple",
+        "aliases": [
+          "Java apple",
+          "Rose apple",
+          "Bell fruit"
+        ],
+        "units": [
+          "1 fruit",
+          "2 fruits"
+        ],
+        "note": "Fresh whole fruit"
+      }
+    },
+    {
+      "key": "jackfruit",
+      "name": "菠萝蜜",
+      "aliases": [
+        "木菠萝",
+        "树菠萝",
+        "菠萝蜜果肉"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "3 瓣",
+          "grams": 90
+        }
+      ],
+      "popularity": 4,
+      "image": "jackfruit.webp",
+      "image_prompt": "Three plump glossy vibrant golden-yellow pitted fresh jackfruit bulbs (菠萝蜜果肉, 100g) neatly arranged on a minimalist round matte white ceramic plate.",
+      "note": "去核可食黄色果苞",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174687,
+        "notes": "USDA SR Legacy 新鲜生菠萝蜜果肉"
+      },
+      "en": {
+        "name": "Jackfruit",
+        "aliases": [
+          "Fresh jackfruit",
+          "Ripe jackfruit",
+          "Jackfruit pods"
+        ],
+        "units": [
+          "1 serving",
+          "3 pods"
+        ],
+        "note": "Pitted edible yellow pods"
+      }
+    },
+    {
+      "key": "rambutan",
+      "name": "红毛丹",
+      "aliases": [
+        "毛荔枝",
+        "韶子",
+        "鲜红毛丹"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "5 颗",
+          "grams": 75
+        },
+        {
+          "label": "1 颗",
+          "grams": 15
+        }
+      ],
+      "popularity": 3,
+      "image": "rambutan.webp",
+      "image_prompt": "Five fresh vibrant scarlet-red hairy-skinned rambutans (红毛丹), two peeled cleanly revealing glossy translucent white oval flesh, on a minimalist round matte white ceramic plate.",
+      "note": "去皮去核可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168167,
+        "notes": "USDA SR Legacy 红毛丹果肉(rambutan)"
+      },
+      "en": {
+        "name": "Rambutan",
+        "aliases": [
+          "Fresh rambutan",
+          "Rambutans"
+        ],
+        "units": [
+          "5 rambutans",
+          "1 rambutan"
+        ],
+        "note": "Peeled, pitted edible flesh"
+      }
+    },
+    {
+      "key": "cantaloupe",
+      "name": "哈密瓜",
+      "aliases": [
+        "网纹瓜",
+        "西州蜜",
+        "伽师瓜",
+        "密瓜"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 200
+        },
+        {
+          "label": "1 份",
+          "grams": 150
+        }
+      ],
+      "popularity": 5,
+      "image": "cantaloupe.webp",
+      "image_prompt": "One crisp juicy crescent wedge (200g edible flesh) of bright salmon-orange ripe Hami cantaloupe melon with a thin netted pale-tan rind resting on a minimalist round matte white ceramic plate.",
+      "note": "去皮去籽可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169092,
+        "notes": "USDA SR Legacy 新鲜生哈密瓜/橙肉网纹甜瓜(cantaloupe)"
+      },
+      "en": {
+        "name": "Cantaloupe",
+        "aliases": [
+          "Hami melon",
+          "Muskmelon",
+          "Rockmelon"
+        ],
+        "units": [
+          "1 wedge",
+          "1 serving"
+        ],
+        "note": "Peeled, seeded edible flesh"
+      }
+    },
+    {
+      "key": "honeydew_melon",
+      "name": "香瓜",
+      "aliases": [
+        "甜瓜",
+        "白兰瓜",
+        "脆甜瓜",
+        "绿宝甜瓜"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "半个",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "honeydew_melon.webp",
+      "image_prompt": "One crisp juicy pale celadon-green honeydew melon wedge and neat cubes (150g edible flesh) resting cleanly on a minimalist round matte white ceramic plate.",
+      "note": "去皮去籽可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169911,
+        "notes": "USDA SR Legacy 新鲜生香瓜/蜜瓜(honeydew melon)"
+      },
+      "en": {
+        "name": "Honeydew melon",
+        "aliases": [
+          "Honeydew",
+          "Sweet melon",
+          "Asian melon"
+        ],
+        "units": [
+          "1 serving",
+          "½ melon"
+        ],
+        "note": "Peeled, seeded edible flesh"
+      }
+    },
+    {
+      "key": "yangjiaomi_melon",
+      "name": "羊角蜜",
+      "aliases": [
+        "羊角蜜甜瓜",
+        "羊角脆",
+        "长甜瓜"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "半根",
+          "grams": 180
+        },
+        {
+          "label": "1 根",
+          "grams": 360
+        }
+      ],
+      "popularity": 4,
+      "image": "yangjiaomi_melon.webp",
+      "image_prompt": "Half of a crisp fresh elongated pale-gray-green tapered Chinese Yangjiaomi melon (羊角蜜, 180g) sliced lengthwise revealing delicate pale jade-green flesh and creamy center on a minimalist round matte white ceramic plate.",
+      "note": "可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169093,
+        "notes": "USDA SR Legacy 新鲜生薄皮甜瓜(casaba melon, 甜瓜同种低热清爽品种)"
+      },
+      "en": {
+        "name": "Yangjiaomi melon",
+        "aliases": [
+          "Chinese crisp melon",
+          "Ram horn sweet melon",
+          "Long sweet melon"
+        ],
+        "units": [
+          "½ melon",
+          "1 melon"
+        ],
+        "note": "Edible flesh"
+      }
+    },
+    {
+      "key": "sugarcane",
+      "name": "甘蔗",
+      "aliases": [
+        "黑皮甘蔗",
+        "青皮甘蔗",
+        "竹蔗",
+        "果蔗"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 节",
+          "grams": 100
+        },
+        {
+          "label": "2 节",
+          "grams": 200
+        }
+      ],
+      "popularity": 3,
+      "image": "sugarcane.webp",
+      "image_prompt": "Four cleanly peeled pale creamy-yellow cylindrical juicy sugarcane segments (甘蔗节, 100g edible) neatly stacked beside one short unpeeled dark-purple cane stalk on a minimalist round matte white ceramic plate.",
+      "note": "按嚼食可吸取汁液计重，不含吐出蔗渣",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2710606,
+        "notes": "USDA Survey (FNDDS) 鲜甘蔗汁(嚼食甘蔗可食部分即甘蔗汁液)"
+      },
+      "en": {
+        "name": "Sugarcane",
+        "aliases": [
+          "Fresh sugarcane",
+          "Sugar cane"
+        ],
+        "units": [
+          "1 section",
+          "2 sections"
+        ],
+        "note": "Chewed juice weight only; excludes spit-out fiber"
+      }
+    },
+    {
+      "key": "pomegranate",
+      "name": "石榴",
+      "aliases": [
+        "软籽石榴",
+        "石榴籽",
+        "红石榴",
+        "甜石榴"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 个(籽)",
+          "grams": 150
+        }
+      ],
+      "popularity": 4,
+      "image": "pomegranate.webp",
+      "image_prompt": "One serving (100g) of gleaming jewel-like translucent ruby-red fresh pomegranate arils neatly heaped in a small minimalist matte white ceramic bowl.",
+      "note": "仅计剥出可食石榴籽重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169134,
+        "notes": "USDA SR Legacy 新鲜生石榴籽"
+      },
+      "en": {
+        "name": "Pomegranate",
+        "aliases": [
+          "Pomegranate seeds",
+          "Pomegranate arils",
+          "Fresh pomegranate"
+        ],
+        "units": [
+          "1 serving",
+          "1 fruit (seeds)"
+        ],
+        "note": "Edible peeled seeds (arils) only"
+      }
+    },
+    {
+      "key": "date_dried",
+      "name": "椰枣",
+      "aliases": [
+        "海枣",
+        "伊拉克蜜枣",
+        "黑椰枣",
+        "阿拉伯椰枣"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "2 颗",
+          "grams": 40
+        },
+        {
+          "label": "1 颗",
+          "grams": 20
+        }
+      ],
+      "popularity": 4,
+      "image": "date_dried.webp",
+      "image_prompt": "Three plump glossy dark caramel-brown wrinkled Medjool dates (椰枣, 40g) resting neatly on a small minimalist matte white ceramic dish.",
+      "note": "去核干果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168191,
+        "notes": "USDA SR Legacy 帝王椰枣(Medjool dates)"
+      },
+      "en": {
+        "name": "Dates (dried)",
+        "aliases": [
+          "Medjool dates",
+          "Dried dates",
+          "Palm dates",
+          "Dates"
+        ],
+        "units": [
+          "2 dates",
+          "1 date"
+        ],
+        "note": "Pitted dried flesh"
+      }
+    },
+    {
+      "key": "dried_persimmon",
+      "name": "柿饼",
+      "aliases": [
+        "霜降柿饼",
+        "流心柿饼",
+        "干柿子",
+        "柿子饼"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 50
+        },
+        {
+          "label": "2 个",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "dried_persimmon.webp",
+      "image_prompt": "One plump flattened amber-orange Chinese dried persimmon cake (柿饼, 50g) lightly dusted with natural white frost sugar, cleanly halved showing jammy deep-orange center, on a minimalist round matte white ceramic dish.",
+      "note": "自然霜降风干柿饼",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169942,
+        "notes": "USDA SR Legacy 干柿饼(dried Japanese persimmon)"
+      },
+      "en": {
+        "name": "Persimmon (dried)",
+        "aliases": [
+          "Dried persimmon",
+          "Shibing",
+          "Hoshigaki"
+        ],
+        "units": [
+          "1 piece",
+          "2 pieces"
+        ],
+        "note": "Naturally air-dried persimmon with sugar frost"
+      }
+    },
+    {
+      "key": "dried_mango",
+      "name": "芒果干",
+      "aliases": [
+        "干芒果",
+        "厚切芒果干",
+        "芒果肉干"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 30
+        },
+        {
+          "label": "2 片",
+          "grams": 30
+        }
+      ],
+      "popularity": 4,
+      "image": "dried_mango.webp",
+      "image_prompt": "Three chewy matte golden-orange thick-sliced dried mango strips (芒果干, 30g) neatly overlapped on a minimalist round matte white ceramic plate.",
+      "note": "市售厚切芒果果干",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169091,
+        "notes": "USDA SR Legacy 芒果果干(dried sweetened mango)"
+      },
+      "en": {
+        "name": "Mango (dried)",
+        "aliases": [
+          "Dried mango",
+          "Dried mango slices",
+          "Sweetened dried mango"
+        ],
+        "units": [
+          "1 serving",
+          "2 slices"
+        ],
+        "note": "Store-bought thick-cut dried mango"
+      }
+    },
+    {
+      "key": "freeze_dried_strawberry",
+      "name": "冻干草莓",
+      "aliases": [
+        "草莓干",
+        "草莓脆",
+        "冻干草莓干"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 25
+        },
+        {
+          "label": "5 颗",
+          "grams": 15
+        }
+      ],
+      "popularity": 4,
+      "image": "freeze_dried_strawberry.webp",
+      "image_prompt": "Six crisp airy matte crimson-red whole freeze-dried strawberries (冻干草莓, 25g) with one broken cleanly showing dry porous pink interior in a small minimalist matte white ceramic dish.",
+      "note": "无添加真空冻干整颗草莓",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "strawberry",
+              "grams": 1000
+            }
+          ],
+          "cooked_yield": 0.095,
+          "serving_grams": 25
+        },
+        "notes": "按新鲜草莓(USDA 167762)真空冷冻干燥脱去 90.5% 水分(得率 0.095)计算"
+      },
+      "en": {
+        "name": "Strawberries (freeze-dried)",
+        "aliases": [
+          "Freeze-dried strawberries",
+          "Dried strawberries",
+          "Crispy strawberries"
+        ],
+        "units": [
+          "1 serving",
+          "5 berries"
+        ],
+        "note": "Vacuum freeze-dried whole strawberries; no additives"
+      }
+    },
+    {
+      "key": "dried_apple",
+      "name": "苹果干",
+      "aliases": [
+        "苹果脆片",
+        "脱水苹果干",
+        "烤苹果片"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 30
+        },
+        {
+          "label": "5 片",
+          "grams": 25
+        }
+      ],
+      "popularity": 3,
+      "image": "dried_apple.webp",
+      "image_prompt": "Six crisp wrinkled pale golden-cream ring-shaped dried apple slices (苹果干, 30g) neatly fanned on a minimalist round matte white ceramic plate.",
+      "note": "无额外裹糖烘干苹果片",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171691,
+        "notes": "USDA SR Legacy 苹果干(dried apples, uncooked)"
+      },
+      "en": {
+        "name": "Apple (dried)",
+        "aliases": [
+          "Dried apples",
+          "Apple chips",
+          "Dried apple slices"
+        ],
+        "units": [
+          "1 serving",
+          "5 slices"
+        ],
+        "note": "Oven-dried apple slices; no added sugar coating"
+      }
+    },
+    {
+      "key": "dried_apricot",
+      "name": "杏干",
+      "aliases": [
+        "杏脯",
+        "干杏",
+        "新疆杏干"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "4 颗",
+          "grams": 30
+        },
+        {
+          "label": "1 份",
+          "grams": 40
+        }
+      ],
+      "popularity": 3,
+      "image": "dried_apricot.webp",
+      "image_prompt": "Five plump chewy warm amber-orange flattened dried apricot halves (杏干, 30g) neatly arranged on a small minimalist matte white ceramic dish.",
+      "note": "去核干果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173941,
+        "notes": "USDA SR Legacy 杏干(dried apricots, uncooked)"
+      },
+      "en": {
+        "name": "Apricot (dried)",
+        "aliases": [
+          "Dried apricots",
+          "Dried apricot"
+        ],
+        "units": [
+          "4 apricots",
+          "1 serving"
+        ],
+        "note": "Pitted dried flesh"
+      }
+    },
+    {
+      "key": "longan_dried",
+      "name": "桂圆干",
+      "aliases": [
+        "龙眼干",
+        "干桂圆",
+        "桂圆肉"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小把",
+          "grams": 25
+        },
+        {
+          "label": "5 颗",
+          "grams": 15
+        }
+      ],
+      "popularity": 4,
+      "image": "longan_dried.webp",
+      "image_prompt": "One small handful (25g) of chewy wrinkled dark golden-amber pitted dried longan flesh pieces (桂圆肉) neatly gathered in a small minimalist matte white ceramic dish.",
+      "note": "去壳去核干桂圆肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169907,
+        "notes": "USDA SR Legacy 干桂圆肉(dried longans)"
+      },
+      "en": {
+        "name": "Longan (dried)",
+        "aliases": [
+          "Dried longan",
+          "Dried longans",
+          "Dried dragon eye"
+        ],
+        "units": [
+          "1 small handful",
+          "5 pieces"
+        ],
+        "note": "Peeled, pitted dried longan flesh"
+      }
+    },
+    {
+      "key": "goji_berry",
+      "name": "枸杞(干)",
+      "aliases": [
+        "枸杞",
+        "宁夏枸杞",
+        "红枸杞",
+        "枸杞子"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 勺",
+          "grams": 10
+        },
+        {
+          "label": "1 小把",
+          "grams": 15
+        }
+      ],
+      "popularity": 4,
+      "image": "goji_berry.webp",
+      "image_prompt": "One neat spoonful mound (10g) of vibrant dried crimson-red wrinkled oval goji berries (干枸杞) in a small minimalist matte white ceramic dish.",
+      "note": "干重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173032,
+        "notes": "USDA SR Legacy 干红枸杞(dried goji berries)"
+      },
+      "en": {
+        "name": "Goji berries (dried)",
+        "aliases": [
+          "Goji berries",
+          "Wolfberries",
+          "Dried wolfberries",
+          "Gouqi"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 small handful"
+        ],
+        "note": "Dry weight"
+      }
+    },
+    {
+      "key": "smoked_plum",
+      "name": "乌梅(干)",
+      "aliases": [
+        "乌梅",
+        "熏乌梅",
+        "酸梅干"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "3 颗",
+          "grams": 20
+        },
+        {
+          "label": "1 份",
+          "grams": 30
+        }
+      ],
+      "popularity": 3,
+      "image": "smoked_plum.webp",
+      "image_prompt": "Four wrinkled matte charcoal-black smoked dried Chinese plums (乌梅, 20g) neatly grouped in a small minimalist matte white ceramic dish.",
+      "note": "去核干果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168162,
+        "notes": "USDA SR Legacy 干梅/西梅干(dried prunes, 李属干梅营养组成相近)"
+      },
+      "en": {
+        "name": "Smoked plum (dried)",
+        "aliases": [
+          "Wumei",
+          "Dark plum",
+          "Chinese smoked plum"
+        ],
+        "units": [
+          "3 plums",
+          "1 serving"
+        ],
+        "note": "Pitted dried flesh"
+      }
+    },
+    {
+      "key": "salted_plum",
+      "name": "话梅",
+      "aliases": [
+        "咸话梅",
+        "奶油话梅",
+        "九制话梅",
+        "话梅肉"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "3 颗",
+          "grams": 15
+        },
+        {
+          "label": "1 份",
+          "grams": 25
+        }
+      ],
+      "popularity": 3,
+      "image": "salted_plum.webp",
+      "image_prompt": "Four wrinkled pale tan-brown Chinese preserved salted plums (话梅, 15g) lightly dusted with fine frosty salty-sweet powder in a small minimalist matte white ceramic dish.",
+      "note": "去核可食果肉，含盐糖腌渍，钠含量高",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 168162,
+              "name": "梅子干",
+              "grams": 75
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 18
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 7
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 15
+        },
+        "notes": "按传统盐糖腌渍话梅肉配比(干梅肉 75% + 糖 18% + 盐 7%)计算"
+      },
+      "en": {
+        "name": "Salted preserved plum (huamei)",
+        "aliases": [
+          "Huamei",
+          "Li hing mui",
+          "Salted plum",
+          "Preserved plum"
+        ],
+        "units": [
+          "3 plums",
+          "1 serving"
+        ],
+        "note": "Pitted edible flesh cured with salt and sugar; high sodium"
+      }
+    },
+    {
+      "key": "dried_durian",
+      "name": "榴莲干",
+      "aliases": [
+        "冻干榴莲",
+        "榴莲脆",
+        "冻干榴莲块"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小包",
+          "grams": 30
+        },
+        {
+          "label": "3 块",
+          "grams": 25
+        }
+      ],
+      "popularity": 4,
+      "image": "dried_durian.webp",
+      "image_prompt": "Four crisp chunky pale creamy-yellow porous freeze-dried durian blocks (冻干榴莲, 30g) neatly arranged on a small minimalist matte white ceramic plate.",
+      "note": "真空冻干原味榴莲果肉块",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "durian",
+              "grams": 1000
+            }
+          ],
+          "cooked_yield": 0.36,
+          "serving_grams": 30
+        },
+        "notes": "按鲜榴莲果肉(USDA 168192)真空冷冻干燥脱去水分(得率 0.36)计算"
+      },
+      "en": {
+        "name": "Durian (freeze-dried)",
+        "aliases": [
+          "Freeze-dried durian",
+          "Dried durian",
+          "Crispy durian"
+        ],
+        "units": [
+          "1 packet",
+          "3 pieces"
+        ],
+        "note": "Plain vacuum freeze-dried durian chunks"
+      }
+    },
+    {
+      "key": "banana_chips",
+      "name": "香蕉片",
+      "aliases": [
+        "香蕉脆片",
+        "烤香蕉片",
+        "脆香蕉片"
+      ],
+      "category": "fruit",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 30
+        },
+        {
+          "label": "1 小把",
+          "grams": 25
+        }
+      ],
+      "popularity": 3,
+      "image": "banana_chips.webp",
+      "image_prompt": "One small handful (30g) of crisp golden-yellow thinly sliced crunchy banana chips neatly clustered in a small minimalist matte white ceramic dish.",
+      "note": "市售油炸/低温脆化香蕉片，脂肪含量较高",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168849,
+        "notes": "USDA SR Legacy 脆香蕉片(banana chips)"
+      },
+      "en": {
+        "name": "Banana chips",
+        "aliases": [
+          "Crispy banana chips",
+          "Dried banana chips",
+          "Fried banana chips"
+        ],
+        "units": [
+          "1 serving",
+          "1 small handful"
+        ],
+        "note": "Store-bought fried or vacuum-fried banana chips; high in fat"
+      }
+    }
+  ]
+}

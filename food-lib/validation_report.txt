@@ -1,0 +1,81 @@
+=== Kilo Food Library Validation Report ===
+Mode: full | Schema version: 3
+Foods: 1088 | English covered: 1088 / 1088 | v2 invariance check: PASS (food-lib/raw/foods_v2_baseline.json)
+Unique images: 1057 (shared: 31)
+Images total size: 7348.7 KB (7.18 MB / 20.00 MB limit)
+Existing 64 keys present: 64 / 64
+Quality breakdown: {'measured': 580, 'calculated': 502, 'estimated': 6}
+Category counts: {'staple': 99, 'pastry': 70, 'meat': 90, 'seafood': 50, 'egg_dairy': 45, 'soy': 35, 'vegetable': 121, 'fruit': 75, 'nut': 30, 'dish': 206, 'soup': 30, 'takeout': 82, 'snack': 50, 'drink': 60, 'condiment': 30, 'supplement': 15}
+Errors: 0 | Warnings: 68
+
+--- WARNINGS ---
+  WARN:  [energy] corn (玉米(煮)): reported 96 kcal vs 4P+4C+9F+7A=111.1 kcal (diff=15.1, 15.7%)
+  WARN:  [polyphone] croissant (牛角包) -> niujiaobao: contains 角(jiao/jue)
+  WARN:  [energy] oat_bran (燕麦麸皮): reported 246 kcal vs 4P+4C+9F+7A=397.0 kcal (diff=151.0, 61.4%)
+  WARN:  [energy] wheat_bran (小麦麸皮): reported 216 kcal vs 4P+4C+9F+7A=358.2 kcal (diff=142.2, 65.8%)
+  WARN:  [polyphone] zhagao (炸糕) -> zhagao: contains 炸(zha)
+  WARN:  [polyphone] duck_blood (鸭血(熟)) -> yaxue: contains 血(xue/xie)
+  WARN:  [polyphone] chicken_fried_meat (炸鸡肉(去骨)) -> zhajirou: contains 炸(zha)
+  WARN:  [polyphone] pork_blood (猪血(熟)) -> zhuxue: contains 血(xue/xie)
+  WARN:  [polyphone] clam (蛤蜊(熟)) -> geli: contains 蛤(ge/ha)
+  WARN:  [polyphone] prawn_fried (天妇罗炸虾) -> tianfuluozhaxia: contains 炸(zha)
+  WARN:  [sugar-claim] greek_yogurt (希腊酸奶(无糖)): sugar=3.2g/100g (>0.5) with claim ['希腊酸奶(无糖)']
+  WARN:  [polyphone] lentil_cooked (小扁豆(煮)) -> xiaobiandou: contains 扁(bian/pian)
+  WARN:  [polyphone] stinky_tofu (臭豆腐(油炸)) -> choudoufu: contains 臭(chou/xiu)
+  WARN:  [polyphone] tomato (番茄) -> fanqie: contains 茄(qie/jia)
+  WARN:  [polyphone] eggplant_raw (茄子(生)) -> qiezi: contains 茄(qie/jia)
+  WARN:  [polyphone] eggplant_steamed (茄子(蒸)) -> qiezi: contains 茄(qie/jia)
+  WARN:  [polyphone] kimchi (泡菜) -> paocai: contains 泡(pao)
+  WARN:  [energy] laver_dried (紫菜(干)): reported 298 kcal vs 4P+4C+9F+7A=372.8 kcal (diff=74.8, 25.1%)
+  WARN:  [energy] shiitake_dried (香菇(干)): reported 296 kcal vs 4P+4C+9F+7A=349.0 kcal (diff=53.0, 17.9%)
+  WARN:  [energy] soybean_sprouts (黄豆芽): reported 81 kcal vs 4P+4C+9F+7A=100.5 kcal (diff=19.5, 24.1%)
+  WARN:  [energy] wood_ear_dried (木耳(干)): reported 284 kcal vs 4P+4C+9F+7A=335.1 kcal (diff=51.1, 18.0%)
+  WARN:  [polyphone] houttuynia (折耳根) -> zheergen: contains 折(zhe/she)
+  WARN:  [polyphone] hyacinth_bean (扁豆角) -> biandoujiao: contains 扁(bian/pian), 角(jiao/jue)
+  WARN:  [energy] tremella_dried (银耳(干)): reported 284 kcal vs 4P+4C+9F+7A=335.1 kcal (diff=51.1, 18.0%)
+  WARN:  [energy] morel_dried (羊肚菌(干)): reported 282 kcal vs 4P+4C+9F+7A=346.0 kcal (diff=64.0, 22.7%)
+  WARN:  [polyphone] cranberry_dried (蔓越莓干) -> manyuemeigan: contains 蔓(man/wan)
+  WARN:  [energy] lemon (柠檬): reported 29 kcal vs 4P+4C+9F+7A=44.3 kcal (diff=15.3, 52.8%)
+  WARN:  [polyphone] yangjiaomi_melon (羊角蜜) -> yangjiaomi: contains 角(jiao/jue)
+  WARN:  [energy] lime (青柠): reported 30 kcal vs 4P+4C+9F+7A=46.6 kcal (diff=16.6, 55.3%)
+  WARN:  [polyphone] braised_eggplant (红烧茄子) -> hongshaoqiezi: contains 茄(qie/jia)
+  WARN:  [polyphone] minced_pork_eggplant (肉末茄子) -> roumoqiezi: contains 茄(qie/jia)
+  WARN:  [polyphone] pickled_chili_chicken_feet (泡椒凤爪) -> paojiaofengzhao: contains 泡(pao)
+  WARN:  [polyphone] spicy_stir_fried_clams (辣炒花蛤) -> lachaohuage: contains 蛤(ge/ha)
+  WARN:  [polyphone] tomato_beef_brisket (番茄牛腩) -> fanqieniunan: contains 茄(qie/jia)
+  WARN:  [polyphone] tomato_egg (番茄炒蛋) -> fanqiechaodan: contains 茄(qie/jia)
+  WARN:  [polyphone] yuxiang_eggplant (鱼香茄子) -> yuxiangqiezi: contains 茄(qie/jia)
+  WARN:  [polyphone] cold_eggplant (凉拌茄子) -> liangbanqiezi: contains 茄(qie/jia)
+  WARN:  [polyphone] minced_pork_beans (肉末豆角) -> roumodoujiao: contains 角(jiao/jue)
+  WARN:  [polyphone] roasted_garlic_eggplant (蒜蓉烤茄子) -> suanrongkaoqiezi: contains 茄(qie/jia)
+  WARN:  [polyphone] cold_houttuynia (凉拌折耳根) -> liangbanzheergen: contains 折(zhe/she)
+  WARN:  [polyphone] tomato_egg_soup (番茄蛋花汤) -> fanqiedanhuatang: contains 茄(qie/jia)
+  WARN:  [polyphone] clam_winter_melon_soup (蛤蜊冬瓜汤) -> gelidongguatang: contains 蛤(ge/ha)
+  WARN:  [polyphone] chongqing_xiaomian (重庆小面) -> chongqingxiaomian: contains 重(zhong/chong)
+  WARN:  [polyphone] crispy_chicken_wrap (炸鸡肉卷) -> zhajiroujuan: contains 炸(zha)
+  WARN:  [polyphone] fried_chicken_nuggets (炸鸡块) -> zhajikuai: contains 炸(zha)
+  WARN:  [polyphone] fried_chicken_wings (炸鸡翅) -> zhajichi: contains 炸(zha)
+  WARN:  [polyphone] spaghetti_bolognese (番茄肉酱意面) -> fanqieroujiangyimian: contains 茄(qie/jia)
+  WARN:  [polyphone] tomato_egg_rice_bowl (番茄炒蛋盖饭) -> fanqiechaodangaifan: contains 茄(qie/jia)
+  WARN:  [polyphone] zhajiangmian (炸酱面) -> zhajiangmian: contains 炸(zha)
+  WARN:  [polyphone] braised_bean_noodle (豆角焖面) -> doujiaomenmian: contains 角(jiao/jue)
+  WARN:  [polyphone] fried_chicken_drumstick (脆皮炸鸡腿) -> cuipizhajitui: contains 炸(zha)
+  WARN:  [polyphone] butter_cookie (曲奇饼干) -> quqibinggan: contains 曲(qu)
+  WARN:  [polyphone] cream_puff (泡芙) -> paofu: contains 泡(pao)
+  WARN:  [polyphone] sparkling_water (气泡水(无糖)) -> qipaoshui: contains 泡(pao)
+  WARN:  [polyphone] mango_pomelo_sago (杨枝甘露) -> yangzhiganlu: contains 露(lu/lou)
+  WARN:  [polyphone] sparkling_wine (起泡酒(香槟)) -> qipaojiu: contains 泡(pao)
+  WARN:  [polyphone] tomato_juice (番茄汁) -> fanqiezhi: contains 茄(qie/jia)
+  WARN:  [polyphone] walnut_drink (核桃露) -> hetaolu: contains 露(lu/lou)
+  WARN:  [energy] vinegar (陈醋): reported 21 kcal vs 4P+4C+9F+7A=3.6 kcal (diff=17.4, 82.9%)
+  WARN:  [polyphone] ketchup (番茄酱) -> fanqiejiang: contains 茄(qie/jia)
+  WARN:  [energy] bcaa_powder (支链氨基酸粉): reported 340 kcal vs 4P+4C+9F+7A=0.0 kcal (diff=340.0, 100.0%)
+  WARN:  [polyphone] protein_cookie (蛋白曲奇) -> danbaiquqi: contains 曲(qu)
+  WARN:  [estimated] basa_raw (巴沙鱼(生)): USDA 无越南巴沙鱼柳(Pangasius)官方条目; 依据公开水产成分研究(Food Sci Nutr 2015, 冻巴沙鱼柳蛋白 12.5–14.5 g/100 g)与常见市售冻鱼柳营养区间估算
+  WARN:  [estimated] jellyfish (海蜇皮): 宏量参考 USDA 168129 盐渍海蜇实测, 钠按清水充分漂洗脱盐后的即食海蜇皮常见区间估算(未漂洗原值 9,690 mg)
+  WARN:  [estimated] houttuynia (折耳根): USDA 无鱼腥草条目, 按公开植物成分资料典型鲜折耳根(Houttuynia cordata)可食根茎估算
+  WARN:  [estimated] lily_bulb (百合(鲜)): USDA 无鲜食用百合条目, 按公开植物营养文献典型鲜百合(Lilium davidii)每 100 g 含约 37 g 碳水与 3.2 g 蛋白估算
+  WARN:  [estimated] waxberry (杨梅): USDA 无杨梅条目, 按公开植物营养资料典型鲜杨梅(Myrica rubra)去核果肉估算
+  WARN:  [estimated] hawthorn (山楂): USDA 无中国山楂条目, 按公开植物成分资料典型鲜山楂(Crataegus pinnatifida)去核果肉估算
+
+RESULT: PASS (0 errors)

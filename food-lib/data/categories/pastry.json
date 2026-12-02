@@ -1,0 +1,5978 @@
+{
+  "category": "pastry",
+  "items": [
+    {
+      "key": "baozi_pork",
+      "name": "肉包",
+      "aliases": [
+        "猪肉包",
+        "鲜肉包",
+        "猪肉大葱包",
+        "肉包子"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 80
+        },
+        {
+          "label": "1 个(小)",
+          "grams": 50
+        }
+      ],
+      "popularity": 5,
+      "image": "baozi_pork.webp",
+      "note": "家常猪肉白菜/葱姜馅，面皮约占 55%",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 50
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 25
+            },
+            {
+              "fdc_id": 168372,
+              "name": "猪肉馅(84%瘦)",
+              "grams": 40
+            },
+            {
+              "fdc_id": 169979,
+              "name": "大白菜",
+              "grams": 15
+            },
+            {
+              "fdc_id": 170005,
+              "name": "大葱",
+              "grams": 5
+            },
+            {
+              "fdc_id": 169231,
+              "name": "生姜",
+              "grams": 2
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 4
+            },
+            {
+              "fdc_id": 171016,
+              "name": "香油",
+              "grams": 2
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.6
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 80
+        },
+        "notes": "按常见鲜肉大包皮馅比例及蒸制熟制率 0.98 计算"
+      },
+      "image_prompt": "One freshly steamed plump Chinese white wheat pork bun (肉包, 80g) with classic pleated spiral folds on top, broken slightly open on one side showing savory minced pork filling, centered on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Pork baozi (steamed pork bun)",
+        "aliases": [
+          "Steamed pork bun",
+          "Pork bun",
+          "Baozi"
+        ],
+        "units": [
+          "1 bun",
+          "1 small bun"
+        ],
+        "note": "Home-style pork and cabbage/scallion filling; wrapper is ~55% by weight"
+      }
+    },
+    {
+      "key": "jianbing",
+      "name": "煎饼果子",
+      "aliases": [
+        "杂粮煎饼",
+        "煎饼",
+        "鸡蛋煎饼"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 套",
+          "grams": 220
+        },
+        {
+          "label": "半套",
+          "grams": 110
+        }
+      ],
+      "popularity": 5,
+      "image": "jianbing.webp",
+      "note": "含 1 个鸡蛋、薄脆和甜面酱，用油约 15 g（含薄脆吸油）",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "面粉",
+              "grams": 45
+            },
+            {
+              "fdc_id": 174256,
+              "name": "绿豆面",
+              "grams": 15
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 65
+            },
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 50
+            },
+            {
+              "fdc_id": 172802,
+              "name": "薄脆面皮",
+              "grams": 22
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 15
+            },
+            {
+              "fdc_id": 172886,
+              "name": "甜面酱",
+              "grams": 12
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 8
+            },
+            {
+              "fdc_id": 169249,
+              "name": "生菜",
+              "grams": 15
+            }
+          ],
+          "cooked_yield": 0.88,
+          "serving_grams": 220
+        },
+        "notes": "按标准单蛋薄脆煎饼果子配方, 铁板摊制失水率约 12%"
+      },
+      "image_prompt": "One folded Chinese street-style savory crepe (煎饼果子, 220g) with golden-brown egg-coated thin grain pancake folded neatly in half, showing a peek of crisp golden fried cracker, fresh green lettuce, chopped scallions, and dark savory sweet bean sauce inside, centered on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Jianbing (Chinese savory crepe)",
+        "aliases": [
+          "Jianbing guozi",
+          "Chinese street crepe",
+          "Savory egg crepe"
+        ],
+        "units": [
+          "1 crepe",
+          "½ crepe"
+        ],
+        "note": "Includes 1 egg, crispy cracker, and sweet bean sauce; ~15 g oil including frying"
+      }
+    },
+    {
+      "key": "youtiao",
+      "name": "油条",
+      "aliases": [
+        "炸油条",
+        "老油条",
+        "大油条",
+        "油炸鬼"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 根",
+          "grams": 60
+        },
+        {
+          "label": "半根",
+          "grams": 30
+        }
+      ],
+      "popularity": 5,
+      "image": "youtiao.webp",
+      "note": "油炸面点，吸油约 18%",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 42
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 27
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 10.5
+            },
+            {
+              "fdc_id": 172804,
+              "name": "泡打粉",
+              "grams": 1.2
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.8
+            }
+          ],
+          "cooked_yield": 0.78,
+          "serving_grams": 60
+        },
+        "notes": "按传统油条面团配比及油炸吸油率约 17%、熟制率 0.78 计算"
+      },
+      "image_prompt": "One freshly deep-fried crispy golden-brown Chinese twisted dough stick (油条, 60g) with airy blistered crust, slightly broken in the middle showing porous tender interior, resting neatly on a minimalist oblong matte white ceramic plate.",
+      "en": {
+        "name": "Youtiao (Chinese fried dough stick)",
+        "aliases": [
+          "Fried dough stick",
+          "Chinese cruller",
+          "Youtiao"
+        ],
+        "units": [
+          "1 stick",
+          "½ stick"
+        ],
+        "note": "Deep-fried dough pastry; absorbs ~18% oil"
+      }
+    },
+    {
+      "key": "jiaozi_pork",
+      "name": "水饺(猪肉白菜)",
+      "aliases": [
+        "猪肉白菜水饺",
+        "猪肉白菜饺子",
+        "水饺",
+        "猪肉水饺"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 20
+        },
+        {
+          "label": "1 份(10 个)",
+          "grams": 200
+        },
+        {
+          "label": "1 份(15 个)",
+          "grams": 300
+        }
+      ],
+      "popularity": 5,
+      "image": "jiaozi_pork.webp",
+      "note": "煮熟沥汤计重，猪肉白菜馅，皮馅约各占一半",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 68
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 28
+            },
+            {
+              "fdc_id": 168372,
+              "name": "猪肉馅(84%瘦)",
+              "grams": 78
+            },
+            {
+              "fdc_id": 169979,
+              "name": "大白菜",
+              "grams": 35
+            },
+            {
+              "fdc_id": 170005,
+              "name": "大葱",
+              "grams": 10
+            },
+            {
+              "fdc_id": 169231,
+              "name": "生姜",
+              "grams": 3
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 8
+            },
+            {
+              "fdc_id": 171016,
+              "name": "香油",
+              "grams": 4
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.5
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 200
+        },
+        "notes": "按家常猪肉白菜水饺皮馅比及水煮熟制率 0.98 计算"
+      },
+      "image_prompt": "One serving (10 plump crescent-shaped boiled white wheat dumplings, 水饺, 200g) with smooth glossy pleated edges arranged neatly on a minimalist round matte white ceramic plate, with one dumpling neatly cut in half revealing juicy minced pork and cabbage filling.",
+      "en": {
+        "name": "Boiled pork dumplings (cabbage)",
+        "aliases": [
+          "Pork and cabbage dumplings",
+          "Jiaozi",
+          "Boiled dumplings"
+        ],
+        "units": [
+          "1 dumpling",
+          "1 serving (10 pcs)",
+          "1 serving (15 pcs)"
+        ],
+        "note": "Boiled and drained; pork and napa cabbage filling, roughly equal wrapper and filling"
+      }
+    },
+    {
+      "key": "guotie",
+      "name": "煎饺",
+      "aliases": [
+        "锅贴",
+        "猪肉锅贴",
+        "鲜肉煎饺",
+        "生煎饺"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 25
+        },
+        {
+          "label": "1 份(6 个)",
+          "grams": 150
+        },
+        {
+          "label": "1 份(8 个)",
+          "grams": 200
+        }
+      ],
+      "popularity": 5,
+      "image": "guotie.webp",
+      "note": "平底锅油煎脆底，每份约用油 8 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 52
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 26
+            },
+            {
+              "fdc_id": 168372,
+              "name": "猪肉馅(84%瘦)",
+              "grams": 60
+            },
+            {
+              "fdc_id": 169979,
+              "name": "大白菜",
+              "grams": 32
+            },
+            {
+              "fdc_id": 170005,
+              "name": "大葱",
+              "grams": 8
+            },
+            {
+              "fdc_id": 169231,
+              "name": "生姜",
+              "grams": 2
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 8
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 6
+            },
+            {
+              "fdc_id": 171016,
+              "name": "香油",
+              "grams": 3
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.2
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 150
+        },
+        "notes": "按家常油煎锅贴配方(6 个约 150 g, 煎制用油 8 g, 熟制率 0.92)计算"
+      },
+      "image_prompt": "One serving (6 golden-bottomed pan-fried Chinese potsticker dumplings, 煎饺/锅贴, 150g) arranged in a neat row showing crisp amber-brown caramelized bottoms and pale tender pleated tops on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Pan-fried pork dumplings (guotie)",
+        "aliases": [
+          "Potstickers",
+          "Guotie",
+          "Pan-fried dumplings",
+          "Gyoza"
+        ],
+        "units": [
+          "1 dumpling",
+          "1 serving (6 pcs)",
+          "1 serving (8 pcs)"
+        ],
+        "note": "Pan-fried for a crispy bottom; ~8 g oil per serving"
+      }
+    },
+    {
+      "key": "baozi_veg",
+      "name": "菜包",
+      "aliases": [
+        "素包",
+        "香菇青菜包",
+        "青菜包",
+        "素菜包"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 80
+        },
+        {
+          "label": "1 个(小)",
+          "grams": 55
+        }
+      ],
+      "popularity": 5,
+      "image": "baozi_veg.webp",
+      "note": "家常青菜香菇豆腐馅，拌馅用油约 3 g/个",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 48
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 24
+            },
+            {
+              "ref": "bokchoy_raw",
+              "grams": 35
+            },
+            {
+              "fdc_id": 169242,
+              "name": "鲜香菇",
+              "grams": 15
+            },
+            {
+              "fdc_id": 172476,
+              "name": "豆腐",
+              "grams": 15
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 3
+            },
+            {
+              "fdc_id": 171016,
+              "name": "香油",
+              "grams": 1.5
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 3
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.6
+            }
+          ],
+          "cooked_yield": 0.96,
+          "serving_grams": 80
+        },
+        "notes": "按常见香菇青菜素包皮馅比例及蒸制熟制率 0.96 计算"
+      },
+      "image_prompt": "One freshly steamed fluffy white Chinese vegetable bun (菜包, 80g) with neat spiral pleats, gently broken open to reveal vibrant emerald-green chopped bok choy and diced shiitake mushroom filling inside, resting on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Vegetable baozi (steamed veggie bun)",
+        "aliases": [
+          "Steamed vegetable bun",
+          "Bok choy shiitake bun",
+          "Caibao"
+        ],
+        "units": [
+          "1 bun",
+          "1 small bun"
+        ],
+        "note": "Bok choy, shiitake, and tofu filling; ~3 g oil per bun"
+      }
+    },
+    {
+      "key": "baozi_red_bean",
+      "name": "豆沙包",
+      "aliases": [
+        "红豆沙包",
+        "红豆包",
+        "豆沙包子"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 75
+        },
+        {
+          "label": "1 个(小)",
+          "grams": 50
+        }
+      ],
+      "popularity": 5,
+      "image": "baozi_red_bean.webp",
+      "note": "甜红豆沙馅，面皮约占 60%",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 44
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 22
+            },
+            {
+              "fdc_id": 2710309,
+              "name": "甜红豆沙",
+              "grams": 42
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 2
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 2
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 75
+        },
+        "notes": "按常见豆沙包皮馅比及蒸制熟制率 0.98 计算"
+      },
+      "image_prompt": "One plump freshly steamed round white Chinese red bean bun (豆沙包, 75g) cleanly torn slightly open on one side exposing smooth glossy dark reddish-brown sweet adzuki bean paste filling, centered on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Red bean baozi (steamed red bean bun)",
+        "aliases": [
+          "Red bean bun",
+          "Sweet red bean bun",
+          "Dousha bao"
+        ],
+        "units": [
+          "1 bun",
+          "1 small bun"
+        ],
+        "note": "Sweet red bean paste filling; wrapper is ~60% by weight"
+      }
+    },
+    {
+      "key": "baozi_custard",
+      "name": "奶黄包",
+      "aliases": [
+        "奶皇包",
+        "港式奶黄包"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 50
+        },
+        {
+          "label": "1 笼(3 个)",
+          "grams": 150
+        }
+      ],
+      "popularity": 4,
+      "image": "baozi_custard.webp",
+      "note": "蛋黄黄油奶香馅，含糖与黄油",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 45
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 20
+            },
+            {
+              "fdc_id": 172184,
+              "name": "鸡蛋黄",
+              "grams": 18
+            },
+            {
+              "ref": "milk",
+              "grams": 25
+            },
+            {
+              "fdc_id": 173430,
+              "name": "无盐黄油",
+              "grams": 12
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 14
+            },
+            {
+              "fdc_id": 169698,
+              "name": "玉米淀粉",
+              "grams": 6
+            },
+            {
+              "fdc_id": 170876,
+              "name": "全脂奶粉",
+              "grams": 6
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 50
+        },
+        "notes": "按港式蒸奶黄包经典皮馅配方(熟制率 0.98)计算"
+      },
+      "image_prompt": "Two soft small steamed white Cantonese custard buns (奶黄包, 50g each) on a minimalist round matte white ceramic plate, with one bun gently broken in half revealing rich velvety golden-yellow sweet egg custard filling.",
+      "en": {
+        "name": "Custard baozi (naihuang bao)",
+        "aliases": [
+          "Steamed custard bun",
+          "Cantonese custard bun",
+          "Naihuang bao"
+        ],
+        "units": [
+          "1 bun",
+          "1 steamer (3 pcs)"
+        ],
+        "note": "Rich egg yolk and butter custard filling; contains sugar and butter"
+      }
+    },
+    {
+      "key": "baozi_char_siu",
+      "name": "叉烧包",
+      "aliases": [
+        "广式叉烧包",
+        "蜜汁叉烧包"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 65
+        },
+        {
+          "label": "1 笼(3 个)",
+          "grams": 195
+        }
+      ],
+      "popularity": 4,
+      "image": "baozi_char_siu.webp",
+      "note": "蜜汁叉烧肉馅，微甜带酱汁",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 48
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 24
+            },
+            {
+              "fdc_id": 167843,
+              "name": "猪梅花肉(生)",
+              "grams": 32
+            },
+            {
+              "fdc_id": 172886,
+              "name": "叉烧酱/海鲜酱",
+              "grams": 10
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 7
+            },
+            {
+              "fdc_id": 174529,
+              "name": "蚝油",
+              "grams": 4
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 4
+            },
+            {
+              "fdc_id": 169698,
+              "name": "玉米淀粉",
+              "grams": 2
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 2
+            }
+          ],
+          "cooked_yield": 0.97,
+          "serving_grams": 65
+        },
+        "notes": "按广式开口叉烧包皮馅配比(熟制率 0.97)计算"
+      },
+      "image_prompt": "One fluffy snow-white steamed Cantonese char siu bao (叉烧包, 65g) with its signature three-way split blooming top peeking glossy dark caramelized roasted BBQ pork filling inside, centered on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Char siu bao (BBQ pork bun)",
+        "aliases": [
+          "Steamed BBQ pork bun",
+          "Cantonese BBQ pork bun",
+          "Char siu bun"
+        ],
+        "units": [
+          "1 bun",
+          "1 steamer (3 pcs)"
+        ],
+        "note": "Honey-glazed BBQ pork filling; lightly sweet and saucy"
+      }
+    },
+    {
+      "key": "baozi_jiangrou",
+      "name": "酱肉包",
+      "aliases": [
+        "老面酱肉包",
+        "酱香肉包"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 85
+        },
+        {
+          "label": "1 个(小)",
+          "grams": 55
+        }
+      ],
+      "popularity": 4,
+      "image": "baozi_jiangrou.webp",
+      "note": "酱炒猪五花/前腿肉丁馅，口味较咸香",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 48
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 24
+            },
+            {
+              "fdc_id": 167843,
+              "name": "猪前腿肉(生)",
+              "grams": 42
+            },
+            {
+              "fdc_id": 172886,
+              "name": "甜面酱",
+              "grams": 10
+            },
+            {
+              "fdc_id": 170005,
+              "name": "大葱",
+              "grams": 10
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 5
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 4
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 2
+            },
+            {
+              "fdc_id": 169231,
+              "name": "生姜",
+              "grams": 2
+            }
+          ],
+          "cooked_yield": 0.96,
+          "serving_grams": 85
+        },
+        "notes": "按常见酱肉大包皮馅配比及酱料炒馅熟制率 0.96 计算"
+      },
+      "image_prompt": "One plump steamed white wheat Chinese braised soy-pork bun (酱肉包, 85g) with pleated crown, broken slightly open showing glossy dark brown diced pork in savory sweet bean paste filling, resting on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Braised pork baozi (jiangrou bao)",
+        "aliases": [
+          "Savory sauce pork bun",
+          "Jiangrou bao",
+          "Soy-braised pork bun"
+        ],
+        "units": [
+          "1 bun",
+          "1 small bun"
+        ],
+        "note": "Savory sauce-braised diced pork belly/shoulder filling"
+      }
+    },
+    {
+      "key": "xiaolongbao",
+      "name": "小笼包",
+      "aliases": [
+        "鲜肉小笼包",
+        "小笼汤包",
+        "上海小笼包"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 25
+        },
+        {
+          "label": "1 笼(6 个)",
+          "grams": 150
+        },
+        {
+          "label": "1 笼(8 个)",
+          "grams": 200
+        }
+      ],
+      "popularity": 5,
+      "image": "xiaolongbao.webp",
+      "note": "薄皮带肉汤馅，鲜肉约占 45%",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 42
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水(含皮冻汤汁)",
+              "grams": 55
+            },
+            {
+              "fdc_id": 168372,
+              "name": "猪肉馅(84%瘦)",
+              "grams": 68
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 6
+            },
+            {
+              "fdc_id": 169231,
+              "name": "生姜",
+              "grams": 3
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 7
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 3
+            },
+            {
+              "fdc_id": 171016,
+              "name": "香油",
+              "grams": 2
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.2
+            }
+          ],
+          "cooked_yield": 0.96,
+          "serving_grams": 150
+        },
+        "notes": "按江南鲜肉小笼包薄皮高汤馅配比(熟制率 0.96)计算"
+      },
+      "image_prompt": "One serving (6 delicate thin-skinned steamed Shanghai xiaolongbao soup dumplings, 小笼包, 150g) with intricate tight top pleats and translucent glistening pale dough showing hints of rich broth inside, neatly arranged on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Xiaolongbao (soup dumplings)",
+        "aliases": [
+          "Shanghai soup dumplings",
+          "Soup dumplings",
+          "Steamed soup dumplings"
+        ],
+        "units": [
+          "1 dumpling",
+          "1 steamer (6 pcs)",
+          "1 steamer (8 pcs)"
+        ],
+        "note": "Thin wrapper with savory soup filling; ~45% fresh pork"
+      }
+    },
+    {
+      "key": "guantangbao",
+      "name": "灌汤包",
+      "aliases": [
+        "开封灌汤包",
+        "汤包",
+        "鲜肉灌汤包"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 30
+        },
+        {
+          "label": "1 笼(6 个)",
+          "grams": 180
+        },
+        {
+          "label": "1 笼(8 个)",
+          "grams": 240
+        }
+      ],
+      "popularity": 4,
+      "image": "guantangbao.webp",
+      "note": "皮薄汤多，含肉皮冻高汤馅",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 38
+            },
+            {
+              "fdc_id": 174536,
+              "name": "肉皮冻高汤",
+              "grams": 68
+            },
+            {
+              "fdc_id": 168372,
+              "name": "猪肉馅(84%瘦)",
+              "grams": 62
+            },
+            {
+              "fdc_id": 170005,
+              "name": "大葱",
+              "grams": 6
+            },
+            {
+              "fdc_id": 169231,
+              "name": "生姜",
+              "grams": 3
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 7
+            },
+            {
+              "fdc_id": 171016,
+              "name": "香油",
+              "grams": 3
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.3
+            }
+          ],
+          "cooked_yield": 0.96,
+          "serving_grams": 180
+        },
+        "notes": "按传统灌汤包高汤馅比例(熟制率 0.96)计算"
+      },
+      "image_prompt": "One serving (6 plump slightly sagging thin-skinned Chinese soup-filled steamed buns, 灌汤包, 180g) heavy with savory amber broth visible through delicate pleated dough, neatly arranged on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Guantangbao (broth-filled soup buns)",
+        "aliases": [
+          "Kaifeng soup dumplings",
+          "Tangbao",
+          "Broth soup buns"
+        ],
+        "units": [
+          "1 dumpling",
+          "1 steamer (6 pcs)",
+          "1 steamer (8 pcs)"
+        ],
+        "note": "Thin skin packed with rich pork-skin aspic broth filling"
+      }
+    },
+    {
+      "key": "shengjianbao",
+      "name": "生煎包",
+      "aliases": [
+        "生煎",
+        "上海生煎",
+        "生煎馒头"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 40
+        },
+        {
+          "label": "1 份(4 个)",
+          "grams": 160
+        },
+        {
+          "label": "1 份(6 个)",
+          "grams": 240
+        }
+      ],
+      "popularity": 5,
+      "image": "shengjianbao.webp",
+      "note": "油煎脆底鲜肉馅，每份 4 个（160 g）煎制用油约 10 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 56
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水(含皮冻)",
+              "grams": 44
+            },
+            {
+              "fdc_id": 168372,
+              "name": "猪肉馅(84%瘦)",
+              "grams": 58
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 10
+            },
+            {
+              "fdc_id": 170150,
+              "name": "芝麻",
+              "grams": 3
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 5
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 6
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 2
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.1
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 160
+        },
+        "notes": "按上海鲜肉生煎包油煎脆底配方(4 个约 160 g, 熟制率 0.92)计算"
+      },
+      "image_prompt": "One serving (4 plump pan-fried Shanghai shengjianbao pork buns, 生煎包, 160g) with crisp toasted golden-brown bottoms, fluffy white tops sprinkled with toasted sesame seeds and fresh chopped green scallions, arranged neatly on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Shengjianbao (pan-fried pork buns)",
+        "aliases": [
+          "Shanghai pan-fried buns",
+          "Shengjian",
+          "Pan-fried soup buns"
+        ],
+        "units": [
+          "1 bun",
+          "1 serving (4 pcs)",
+          "1 serving (6 pcs)"
+        ],
+        "note": "Crispy pan-fried pork buns; ~10 g oil per 4-piece (160 g) serving"
+      }
+    },
+    {
+      "key": "shaomai_sticky_rice",
+      "name": "烧卖(糯米)",
+      "aliases": [
+        "糯米烧卖",
+        "纸皮烧卖",
+        "江南烧卖"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 55
+        },
+        {
+          "label": "1 份(3 个)",
+          "grams": 165
+        }
+      ],
+      "popularity": 3,
+      "image": "shaomai_sticky_rice.webp",
+      "note": "熟糯米配香菇肉丁酱油炒馅，薄面皮",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "薄面皮面粉",
+              "grams": 22
+            },
+            {
+              "fdc_id": 173647,
+              "name": "和面水",
+              "grams": 10
+            },
+            {
+              "fdc_id": 169711,
+              "name": "熟糯米",
+              "grams": 95
+            },
+            {
+              "fdc_id": 168372,
+              "name": "猪肉丁(84%瘦)",
+              "grams": 18
+            },
+            {
+              "fdc_id": 169242,
+              "name": "鲜香菇",
+              "grams": 15
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 5
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 8
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 2
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.6
+            }
+          ],
+          "cooked_yield": 0.96,
+          "serving_grams": 165
+        },
+        "notes": "按江南纸皮糯米烧卖配方(熟糯米酱油炒馅+薄面皮, 熟制率 0.96)计算"
+      },
+      "image_prompt": "Three freshly steamed Jiangnan glutinous rice shumai dumplings (糯米烧卖, 55g each) with thin gathered open-topped pleated wheat wrappers overflowing with glossy amber soy-seasoned sticky rice, diced shiitake mushrooms, and minced pork, centered on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Sticky rice shaomai",
+        "aliases": [
+          "Glutinous rice shaomai",
+          "Jiangnan shaomai",
+          "Paper-thin shaomai"
+        ],
+        "units": [
+          "1 dumpling",
+          "1 serving (3 pcs)"
+        ],
+        "note": "Thin wrapper filled with soy-seasoned sticky rice, shiitake, and diced pork"
+      }
+    },
+    {
+      "key": "shaomai_pork",
+      "name": "烧卖(鲜肉)",
+      "aliases": [
+        "鲜肉烧卖",
+        "猪肉烧卖",
+        "内蒙烧卖",
+        "烧卖"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 35
+        },
+        {
+          "label": "1 笼(6 个)",
+          "grams": 210
+        }
+      ],
+      "popularity": 4,
+      "image": "shaomai_pork.webp",
+      "note": "薄皮鲜肉大葱馅，无糯米",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 42
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 22
+            },
+            {
+              "fdc_id": 168372,
+              "name": "猪肉馅(84%瘦)",
+              "grams": 90
+            },
+            {
+              "fdc_id": 170005,
+              "name": "大葱",
+              "grams": 20
+            },
+            {
+              "fdc_id": 169231,
+              "name": "生姜",
+              "grams": 4
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 8
+            },
+            {
+              "fdc_id": 171016,
+              "name": "香油",
+              "grams": 5
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.5
+            }
+          ],
+          "cooked_yield": 0.94,
+          "serving_grams": 175
+        },
+        "notes": "按北方鲜肉烧卖配方(肉馅为主配大葱, 熟制率 0.94)计算"
+      },
+      "image_prompt": "Five steamed northern Chinese minced-pork shumai (鲜肉烧卖, 35g each) with delicate translucent fluted wheat skins pinched at the waist and ruffled lotus-edge tops showing juicy savory pork-scallion filling inside, neatly arranged on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Pork shaomai (northern style)",
+        "aliases": [
+          "Northern pork shaomai",
+          "Inner Mongolian shaomai",
+          "Pork and scallion shaomai"
+        ],
+        "units": [
+          "1 dumpling",
+          "1 steamer (6 pcs)"
+        ],
+        "note": "Thin wrapper with fresh pork and scallion filling; no sticky rice"
+      }
+    },
+    {
+      "key": "zhengjiao_pork",
+      "name": "蒸饺(猪肉)",
+      "aliases": [
+        "猪肉蒸饺",
+        "鲜肉蒸饺",
+        "沙县蒸饺",
+        "蒸饺"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 20
+        },
+        {
+          "label": "1 笼(8 个)",
+          "grams": 160
+        },
+        {
+          "label": "1 笼(10 个)",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "zhengjiao_pork.webp",
+      "note": "烫面薄皮蒸制，猪肉葱姜馅",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 56
+            },
+            {
+              "fdc_id": 173647,
+              "name": "烫面水",
+              "grams": 30
+            },
+            {
+              "fdc_id": 168372,
+              "name": "猪肉馅(84%瘦)",
+              "grams": 65
+            },
+            {
+              "fdc_id": 169979,
+              "name": "大白菜",
+              "grams": 25
+            },
+            {
+              "fdc_id": 170005,
+              "name": "大葱",
+              "grams": 8
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 7
+            },
+            {
+              "fdc_id": 171016,
+              "name": "香油",
+              "grams": 4
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.2
+            }
+          ],
+          "cooked_yield": 0.96,
+          "serving_grams": 160
+        },
+        "notes": "按小吃店鲜肉蒸饺配比及蒸制熟制率 0.96 计算"
+      },
+      "image_prompt": "One serving (8 slender crescent-shaped steamed Chinese pork dumplings, 蒸饺, 160g) with slightly translucent glistening pleated hot-water dough wrappers neatly arranged in a circle on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Steamed pork dumplings (zhengjiao)",
+        "aliases": [
+          "Zhengjiao",
+          "Steamed dumplings",
+          "Shaxian steamed dumplings"
+        ],
+        "units": [
+          "1 dumpling",
+          "1 steamer (8 pcs)",
+          "1 steamer (10 pcs)"
+        ],
+        "note": "Steamed thin hot-water dough with pork, scallion, and ginger filling"
+      }
+    },
+    {
+      "key": "har_gow",
+      "name": "虾饺",
+      "aliases": [
+        "水晶虾饺",
+        "广式虾饺",
+        "虾饺皇"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 30
+        },
+        {
+          "label": "1 笼(4 个)",
+          "grams": 120
+        }
+      ],
+      "popularity": 4,
+      "image": "har_gow.webp",
+      "note": "水晶澄面皮，整颗鲜虾仁配少量竹笋与肥肉",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169698,
+              "name": "澄面/淀粉",
+              "grams": 24
+            },
+            {
+              "fdc_id": 169717,
+              "name": "木薯淀粉",
+              "grams": 10
+            },
+            {
+              "fdc_id": 173647,
+              "name": "沸水",
+              "grams": 36
+            },
+            {
+              "fdc_id": 175179,
+              "name": "鲜虾仁(生)",
+              "grams": 55
+            },
+            {
+              "fdc_id": 169210,
+              "name": "竹笋",
+              "grams": 10
+            },
+            {
+              "fdc_id": 171401,
+              "name": "猪油",
+              "grams": 4
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 1.5
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.8
+            }
+          ],
+          "cooked_yield": 0.96,
+          "serving_grams": 120
+        },
+        "notes": "按广式水晶虾饺澄面皮+鲜虾仁配比(4 个约 120 g, 熟制率 0.96)计算"
+      },
+      "image_prompt": "Four steamed Cantonese crystal shrimp dumplings (虾饺, 30g each) with delicate glossy translucent pleated starch wrappers showing bright coral-pink whole shrimp inside, neatly arranged on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Har gow (crystal shrimp dumplings)",
+        "aliases": [
+          "Cantonese shrimp dumplings",
+          "Crystal shrimp dumplings",
+          "Shrimp dumplings"
+        ],
+        "units": [
+          "1 dumpling",
+          "1 steamer (4 pcs)"
+        ],
+        "note": "Translucent wheat-starch wrapper with whole shrimp, bamboo shoot, and pork fat"
+      }
+    },
+    {
+      "key": "siu_mai_cantonese",
+      "name": "干蒸烧卖",
+      "aliases": [
+        "广式烧卖",
+        "蟹籽烧卖",
+        "虾仁烧卖"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 30
+        },
+        {
+          "label": "1 笼(4 个)",
+          "grams": 120
+        }
+      ],
+      "popularity": 4,
+      "image": "siu_mai_cantonese.webp",
+      "note": "广式黄色碱水皮，鲜猪肉与虾仁香菇馅",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "烧卖皮面粉",
+              "grams": 18
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 8
+            },
+            {
+              "fdc_id": 168372,
+              "name": "猪肉馅(84%瘦)",
+              "grams": 58
+            },
+            {
+              "fdc_id": 175179,
+              "name": "鲜虾仁(生)",
+              "grams": 28
+            },
+            {
+              "fdc_id": 169242,
+              "name": "鲜香菇",
+              "grams": 12
+            },
+            {
+              "fdc_id": 171016,
+              "name": "香油",
+              "grams": 2
+            },
+            {
+              "fdc_id": 174529,
+              "name": "蚝油",
+              "grams": 4
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 2
+            },
+            {
+              "fdc_id": 169698,
+              "name": "玉米淀粉",
+              "grams": 3
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.8
+            }
+          ],
+          "cooked_yield": 0.94,
+          "serving_grams": 120
+        },
+        "notes": "按广式茶楼鲜肉虾仁干蒸烧卖配方(4 个约 120 g, 熟制率 0.94)计算"
+      },
+      "image_prompt": "Four steamed Cantonese pork-and-shrimp siu mai dumplings (干蒸烧卖, 30g each) wrapped in vibrant golden-yellow thin pleated skins with open tops showing firm seasoned pork and diced shrimp garnished with tiny orange roe dots, centered on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Cantonese siu mai (pork and shrimp)",
+        "aliases": [
+          "Siu mai",
+          "Dim sum siu mai",
+          "Pork and shrimp shumai"
+        ],
+        "units": [
+          "1 dumpling",
+          "1 steamer (4 pcs)"
+        ],
+        "note": "Cantonese yellow alkaline wrapper with pork, shrimp, and shiitake filling"
+      }
+    },
+    {
+      "key": "changfen_egg",
+      "name": "肠粉(鸡蛋)",
+      "aliases": [
+        "鸡蛋肠粉",
+        "蛋肠粉",
+        "广式肠粉",
+        "肠粉"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 250
+        },
+        {
+          "label": "1 小份",
+          "grams": 180
+        }
+      ],
+      "popularity": 5,
+      "image": "changfen_egg.webp",
+      "note": "粘米粉浆蒸制，含 1 个鸡蛋、少量生菜与甜豉油",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169714,
+              "name": "粘米粉",
+              "grams": 55
+            },
+            {
+              "fdc_id": 169698,
+              "name": "淀粉",
+              "grams": 8
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 135
+            },
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 50
+            },
+            {
+              "fdc_id": 169249,
+              "name": "生菜",
+              "grams": 20
+            },
+            {
+              "fdc_id": 174277,
+              "name": "豉油/酱油",
+              "grams": 12
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 5
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 2
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 4
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 250
+        },
+        "notes": "按广式街头单蛋肠粉配方(含豉油与刷油 5 g, 熟制率 0.92)计算"
+      },
+      "image_prompt": "One serving (250g) of freshly steamed Cantonese egg rice noodle rolls (鸡蛋肠粉): silky glistening folded translucent white rice sheets streaked with tender golden cooked egg and green lettuce leaves, drizzled with light amber sweet soy sauce and chopped scallions on a minimalist oval matte white ceramic plate.",
+      "en": {
+        "name": "Cheung fun (egg rice noodle rolls)",
+        "aliases": [
+          "Egg rice noodle roll",
+          "Cantonese rice roll",
+          "Cheung fun"
+        ],
+        "units": [
+          "1 serving",
+          "1 small serving"
+        ],
+        "note": "Steamed rice batter with 1 egg, a little lettuce, and sweet soy sauce"
+      }
+    },
+    {
+      "key": "changfen_pork",
+      "name": "肠粉(鲜肉)",
+      "aliases": [
+        "鲜肉肠粉",
+        "瘦肉肠粉",
+        "猪肉肠粉"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 260
+        },
+        {
+          "label": "1 小份",
+          "grams": 190
+        }
+      ],
+      "popularity": 4,
+      "image": "changfen_pork.webp",
+      "note": "粘米粉浆蒸制，含腌瘦猪肉末与甜豉油",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169714,
+              "name": "粘米粉",
+              "grams": 55
+            },
+            {
+              "fdc_id": 169698,
+              "name": "淀粉",
+              "grams": 8
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 135
+            },
+            {
+              "fdc_id": 168238,
+              "name": "猪瘦肉末(生)",
+              "grams": 55
+            },
+            {
+              "fdc_id": 169249,
+              "name": "生菜",
+              "grams": 20
+            },
+            {
+              "fdc_id": 174277,
+              "name": "豉油/酱油",
+              "grams": 14
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 5
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 2
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 4
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 260
+        },
+        "notes": "按广式鲜肉肠粉配方(含瘦肉末 55 g 与豉油, 熟制率 0.92)计算"
+      },
+      "image_prompt": "One serving (260g) of freshly steamed Cantonese minced-pork rice noodle rolls (鲜肉肠粉): glossy folded milky-white delicate rice crepe sheets filled with tender savory minced pork and crisp green lettuce, bathed in clear dark-amber sweet soy sauce on a minimalist oval matte white ceramic plate.",
+      "en": {
+        "name": "Cheung fun (pork rice noodle rolls)",
+        "aliases": [
+          "Pork rice noodle roll",
+          "Minced pork cheung fun",
+          "Steamed pork rice rolls"
+        ],
+        "units": [
+          "1 serving",
+          "1 small serving"
+        ],
+        "note": "Steamed rice batter with marinated minced lean pork and sweet soy sauce"
+      }
+    },
+    {
+      "key": "changfen_shrimp",
+      "name": "肠粉(鲜虾)",
+      "aliases": [
+        "鲜虾肠粉",
+        "虾仁肠粉"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 250
+        },
+        {
+          "label": "1 小份",
+          "grams": 180
+        }
+      ],
+      "popularity": 4,
+      "image": "changfen_shrimp.webp",
+      "note": "粘米粉浆蒸制，含整颗鲜虾仁与甜豉油",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169714,
+              "name": "粘米粉",
+              "grams": 52
+            },
+            {
+              "fdc_id": 169698,
+              "name": "淀粉",
+              "grams": 8
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 130
+            },
+            {
+              "fdc_id": 175179,
+              "name": "鲜虾仁(生)",
+              "grams": 60
+            },
+            {
+              "fdc_id": 169249,
+              "name": "生菜",
+              "grams": 15
+            },
+            {
+              "fdc_id": 174277,
+              "name": "豉油/酱油",
+              "grams": 12
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 4
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 2
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 4
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 250
+        },
+        "notes": "按广式鲜虾肠粉配方(含虾仁 60 g 与豉油, 熟制率 0.92)计算"
+      },
+      "image_prompt": "One serving (250g) of steamed Cantonese fresh shrimp rice noodle rolls (鲜虾肠粉): three neat glossy translucent white rice noodle rolls revealing plump coral-pink whole shrimp beneath the silky wrapper, drizzled with amber sweet soy sauce on a minimalist oval matte white ceramic plate.",
+      "en": {
+        "name": "Cheung fun (shrimp rice noodle rolls)",
+        "aliases": [
+          "Shrimp rice noodle roll",
+          "Prawn cheung fun",
+          "Steamed shrimp rice rolls"
+        ],
+        "units": [
+          "1 serving",
+          "1 small serving"
+        ],
+        "note": "Steamed rice batter with whole fresh shrimp and sweet soy sauce"
+      }
+    },
+    {
+      "key": "mala_cake",
+      "name": "马拉糕",
+      "aliases": [
+        "广式马拉糕",
+        "古法马拉糕"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 80
+        },
+        {
+          "label": "1 份(2 块)",
+          "grams": 160
+        }
+      ],
+      "popularity": 3,
+      "image": "mala_cake.webp",
+      "note": "红糖鸡蛋蒸制松软糕点，含少量食用油与炼乳",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 45
+            },
+            {
+              "fdc_id": 168833,
+              "name": "红糖",
+              "grams": 25
+            },
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 38
+            },
+            {
+              "ref": "milk",
+              "grams": 25
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 12
+            },
+            {
+              "fdc_id": 171275,
+              "name": "炼乳",
+              "grams": 8
+            },
+            {
+              "fdc_id": 172804,
+              "name": "泡打粉",
+              "grams": 2
+            }
+          ],
+          "cooked_yield": 0.94,
+          "serving_grams": 80
+        },
+        "notes": "按广式红糖马拉糕配方(熟制率 0.94)计算"
+      },
+      "image_prompt": "One thick triangular wedge (80g) of steamed Cantonese caramel-brown sponge cake (马拉糕) with soft airy honeycombed crumb and smooth domed golden-amber top, resting neatly on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Cantonese sponge cake (ma lai go)",
+        "aliases": [
+          "Ma lai go",
+          "Malay sponge cake",
+          "Steamed brown sugar cake"
+        ],
+        "units": [
+          "1 piece",
+          "1 serving (2 pcs)"
+        ],
+        "note": "Fluffy steamed brown-sugar egg cake with a little oil and condensed milk"
+      }
+    },
+    {
+      "key": "turnip_cake",
+      "name": "萝卜糕",
+      "aliases": [
+        "广式萝卜糕",
+        "香煎萝卜糕"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 60
+        },
+        {
+          "label": "1 份(3 块)",
+          "grams": 180
+        }
+      ],
+      "popularity": 4,
+      "image": "turnip_cake.webp",
+      "note": "白萝卜丝与粘米粉蒸后香煎，含腊肠虾米，每份 3 块（180 g）用油约 6 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 168451,
+              "name": "白萝卜",
+              "grams": 120
+            },
+            {
+              "fdc_id": 169714,
+              "name": "粘米粉",
+              "grams": 38
+            },
+            {
+              "fdc_id": 169698,
+              "name": "玉米淀粉",
+              "grams": 6
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 40
+            },
+            {
+              "ref": "cantonese_sausage",
+              "grams": 14
+            },
+            {
+              "fdc_id": 2706366,
+              "name": "干虾米",
+              "grams": 4
+            },
+            {
+              "fdc_id": 169242,
+              "name": "鲜香菇",
+              "grams": 10
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 6
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.0
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 1.5
+            }
+          ],
+          "cooked_yield": 0.84,
+          "serving_grams": 180
+        },
+        "notes": "按广式香煎萝卜糕配方(3 块约 180 g, 煎油 6 g, 熟制率 0.84)计算"
+      },
+      "image_prompt": "Three thick rectangular slices (180g total) of pan-fried Cantonese daikon turnip cake (萝卜糕) with crisp golden-brown seared crusts and tender creamy white radish-flecked interior studded with tiny pink sausage and mushroom bits, arranged neatly on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Turnip cake (lo bak go)",
+        "aliases": [
+          "Lo bak go",
+          "Daikon radish cake",
+          "Cantonese turnip cake"
+        ],
+        "units": [
+          "1 piece",
+          "1 serving (3 pcs)"
+        ],
+        "note": "Steamed then pan-fried daikon cake with lap cheong, dried shrimp; ~6 g oil/3 pcs (180 g)"
+      }
+    },
+    {
+      "key": "taro_cake",
+      "name": "芋头糕",
+      "aliases": [
+        "广式芋头糕",
+        "香煎芋头糕"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 65
+        },
+        {
+          "label": "1 份(3 块)",
+          "grams": 195
+        }
+      ],
+      "popularity": 3,
+      "image": "taro_cake.webp",
+      "note": "荔浦芋头丁与粘米粉蒸后油煎，含腊肠虾米，每份 3 块（195 g）用油约 6 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169308,
+              "name": "芋头",
+              "grams": 110
+            },
+            {
+              "fdc_id": 169714,
+              "name": "粘米粉",
+              "grams": 40
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 55
+            },
+            {
+              "ref": "cantonese_sausage",
+              "grams": 14
+            },
+            {
+              "fdc_id": 2706366,
+              "name": "干虾米",
+              "grams": 4
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 6
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 4
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.0
+            }
+          ],
+          "cooked_yield": 0.86,
+          "serving_grams": 195
+        },
+        "notes": "按广式香煎芋头糕配方(3 块约 195 g, 煎油 6 g, 熟制率 0.86)计算"
+      },
+      "image_prompt": "Three rectangular slices (195g total) of pan-fried Cantonese taro cake (芋头糕) with lightly crisped golden-brown exteriors and visible lilac-flecked tender taro cubes studded with diced sausage and green scallion bits, neatly stacked on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Taro cake (wu tau go)",
+        "aliases": [
+          "Wu tau go",
+          "Cantonese taro cake",
+          "Pan-fried taro cake"
+        ],
+        "units": [
+          "1 piece",
+          "1 serving (3 pcs)"
+        ],
+        "note": "Steamed then pan-fried taro cake with lap cheong, dried shrimp; ~6 g oil/3 pcs (195 g)"
+      }
+    },
+    {
+      "key": "baozi_liusha",
+      "name": "流沙包",
+      "aliases": [
+        "黄金流沙包",
+        "咸蛋黄流沙包",
+        "奶黄流沙包"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 55
+        },
+        {
+          "label": "1 笼(3 个)",
+          "grams": 165
+        }
+      ],
+      "popularity": 4,
+      "image": "baozi_liusha.webp",
+      "note": "咸蛋黄与黄油炼乳流心馅，油脂和糖较高",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 44
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 22
+            },
+            {
+              "fdc_id": 173436,
+              "name": "咸蛋黄",
+              "grams": 18
+            },
+            {
+              "fdc_id": 173430,
+              "name": "无盐黄油",
+              "grams": 16
+            },
+            {
+              "fdc_id": 171275,
+              "name": "炼乳",
+              "grams": 12
+            },
+            {
+              "fdc_id": 170876,
+              "name": "全脂奶粉",
+              "grams": 8
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 12
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 55
+        },
+        "notes": "按广式咸蛋黄流沙包经典配方(熟制率 0.98)计算"
+      },
+      "image_prompt": "Two smooth soft steamed white Cantonese salted-egg-yolk lava buns (流沙包, 55g each) on a minimalist round matte white ceramic plate, with one bun gently torn open revealing glossy molten sandy-orange golden salted egg custard flowing gently out.",
+      "en": {
+        "name": "Salted egg yolk custard bun (liusha bao)",
+        "aliases": [
+          "Liusha bao",
+          "Molten custard bun",
+          "Golden lava bun"
+        ],
+        "units": [
+          "1 bun",
+          "1 steamer (3 pcs)"
+        ],
+        "note": "Molten salted egg yolk, butter, and condensed milk filling; high in fat and sugar"
+      }
+    },
+    {
+      "key": "jiaozi_chive_egg",
+      "name": "水饺(韭菜鸡蛋)",
+      "aliases": [
+        "韭菜鸡蛋水饺",
+        "韭菜鸡蛋饺子",
+        "素三鲜水饺"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 20
+        },
+        {
+          "label": "1 份(10 个)",
+          "grams": 200
+        },
+        {
+          "label": "1 份(15 个)",
+          "grams": 300
+        }
+      ],
+      "popularity": 5,
+      "image": "jiaozi_chive_egg.webp",
+      "note": "煮熟沥汤计重，炒蛋配韭菜虾皮粉条，每份 10 个（200 g）拌馅用油约 11 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 66
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 33
+            },
+            {
+              "fdc_id": 169994,
+              "name": "韭菜",
+              "grams": 65
+            },
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 55
+            },
+            {
+              "fdc_id": 2706366,
+              "name": "干虾皮",
+              "grams": 5
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 8
+            },
+            {
+              "fdc_id": 171016,
+              "name": "香油",
+              "grams": 3
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.6
+            },
+            {
+              "ref": "glass_noodles",
+              "grams": 15
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 200
+        },
+        "notes": "按家常韭菜鸡蛋水饺配比及水煮熟制率 0.98 计算"
+      },
+      "image_prompt": "One serving (10 boiled Chinese chive-and-egg dumplings, 韭菜鸡蛋水饺, 200g) with delicate translucent pale white wrappers showing subtle emerald-green interior hue, one dumpling neatly halved showing bright green chopped chives and yellow scrambled egg bits on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Boiled dumplings (chive and egg)",
+        "aliases": [
+          "Chive and egg dumplings",
+          "Vegetarian jiaozi",
+          "Garlic chive egg dumplings"
+        ],
+        "units": [
+          "1 dumpling",
+          "1 serving (10 pcs)",
+          "1 serving (15 pcs)"
+        ],
+        "note": "Boiled and drained; egg, chive, dried shrimp, vermicelli; ~11 g oil/10 pcs (200 g)"
+      }
+    },
+    {
+      "key": "jiaozi_pork_scallion",
+      "name": "水饺(猪肉大葱)",
+      "aliases": [
+        "猪肉大葱水饺",
+        "猪肉大葱饺子"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 20
+        },
+        {
+          "label": "1 份(10 个)",
+          "grams": 200
+        },
+        {
+          "label": "1 份(15 个)",
+          "grams": 300
+        }
+      ],
+      "popularity": 4,
+      "image": "jiaozi_pork.webp",
+      "note": "煮熟沥汤计重，猪肉大葱馅",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 65
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 32
+            },
+            {
+              "fdc_id": 168372,
+              "name": "猪肉馅(84%瘦)",
+              "grams": 82
+            },
+            {
+              "fdc_id": 170005,
+              "name": "大葱",
+              "grams": 38
+            },
+            {
+              "fdc_id": 169231,
+              "name": "生姜",
+              "grams": 3
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 8
+            },
+            {
+              "fdc_id": 171016,
+              "name": "香油",
+              "grams": 4
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.5
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 200
+        },
+        "notes": "按家常猪肉大葱水饺配比及水煮熟制率 0.98 计算, 与水饺(猪肉白菜)共用图片"
+      },
+      "en": {
+        "name": "Boiled pork dumplings (scallion)",
+        "aliases": [
+          "Pork and scallion dumplings",
+          "Pork green onion jiaozi"
+        ],
+        "units": [
+          "1 dumpling",
+          "1 serving (10 pcs)",
+          "1 serving (15 pcs)"
+        ],
+        "note": "Boiled and drained; pork and green onion filling"
+      }
+    },
+    {
+      "key": "jiaozi_sanxian",
+      "name": "水饺(三鲜)",
+      "aliases": [
+        "三鲜水饺",
+        "三鲜饺子",
+        "虾仁三鲜水饺"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 20
+        },
+        {
+          "label": "1 份(10 个)",
+          "grams": 200
+        },
+        {
+          "label": "1 份(15 个)",
+          "grams": 300
+        }
+      ],
+      "popularity": 4,
+      "image": "jiaozi_sanxian.webp",
+      "note": "煮熟沥汤计重，猪肉虾仁韭菜鸡蛋三鲜馅",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 65
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 32
+            },
+            {
+              "fdc_id": 168372,
+              "name": "猪肉馅(84%瘦)",
+              "grams": 55
+            },
+            {
+              "fdc_id": 175179,
+              "name": "鲜虾仁(生)",
+              "grams": 30
+            },
+            {
+              "fdc_id": 169994,
+              "name": "韭菜",
+              "grams": 25
+            },
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 18
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 6
+            },
+            {
+              "fdc_id": 171016,
+              "name": "香油",
+              "grams": 4
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.5
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 200
+        },
+        "notes": "按北方三鲜水饺(猪肉+虾仁+韭菜鸡蛋)配比及水煮熟制率 0.98 计算"
+      },
+      "image_prompt": "One serving (10 freshly boiled plump white Chinese sanxian dumplings, 三鲜水饺, 200g) neatly arranged on a minimalist round matte white ceramic plate, with one dumpling cleanly cut open showing pink shrimp, savory pork, and bright green chive filling.",
+      "en": {
+        "name": "Boiled dumplings (three-delicacy)",
+        "aliases": [
+          "Sanxian dumplings",
+          "Pork shrimp chive dumplings",
+          "Three-delicacy jiaozi"
+        ],
+        "units": [
+          "1 dumpling",
+          "1 serving (10 pcs)",
+          "1 serving (15 pcs)"
+        ],
+        "note": "Boiled and drained; pork, shrimp, chive, and egg filling"
+      }
+    },
+    {
+      "key": "jiaozi_beef_onion",
+      "name": "水饺(牛肉洋葱)",
+      "aliases": [
+        "牛肉洋葱水饺",
+        "牛肉水饺",
+        "牛肉饺子"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 20
+        },
+        {
+          "label": "1 份(10 个)",
+          "grams": 200
+        },
+        {
+          "label": "1 份(15 个)",
+          "grams": 300
+        }
+      ],
+      "popularity": 4,
+      "image": "jiaozi_pork.webp",
+      "note": "煮熟沥汤计重，牛肉洋葱胡萝卜馅",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 65
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 32
+            },
+            {
+              "fdc_id": 171796,
+              "name": "牛肉馅(85%瘦)",
+              "grams": 75
+            },
+            {
+              "fdc_id": 170000,
+              "name": "洋葱",
+              "grams": 38
+            },
+            {
+              "fdc_id": 170393,
+              "name": "胡萝卜",
+              "grams": 12
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 8
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 5
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.5
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 200
+        },
+        "notes": "按家常牛肉洋葱水饺配比及水煮熟制率 0.98 计算, 与水饺(猪肉白菜)共用图片"
+      },
+      "en": {
+        "name": "Boiled beef dumplings (onion)",
+        "aliases": [
+          "Beef and onion dumplings",
+          "Beef jiaozi",
+          "Boiled beef dumplings"
+        ],
+        "units": [
+          "1 dumpling",
+          "1 serving (10 pcs)",
+          "1 serving (15 pcs)"
+        ],
+        "note": "Boiled and drained; beef, onion, and carrot filling"
+      }
+    },
+    {
+      "key": "jiaozi_corn_pork",
+      "name": "水饺(玉米猪肉)",
+      "aliases": [
+        "玉米猪肉水饺",
+        "玉米鲜肉水饺",
+        "玉米饺子"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 20
+        },
+        {
+          "label": "1 份(10 个)",
+          "grams": 200
+        },
+        {
+          "label": "1 份(15 个)",
+          "grams": 300
+        }
+      ],
+      "popularity": 4,
+      "image": "jiaozi_corn_pork.webp",
+      "note": "煮熟沥汤计重，鲜猪肉配甜玉米粒馅",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 65
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 32
+            },
+            {
+              "fdc_id": 168372,
+              "name": "猪肉馅(84%瘦)",
+              "grams": 68
+            },
+            {
+              "fdc_id": 169998,
+              "name": "甜玉米粒",
+              "grams": 42
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 6
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 7
+            },
+            {
+              "fdc_id": 171016,
+              "name": "香油",
+              "grams": 3
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.5
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 200
+        },
+        "notes": "按常见甜玉米鲜肉水饺配比及水煮熟制率 0.98 计算"
+      },
+      "image_prompt": "One serving (10 boiled plump white Chinese corn-and-pork dumplings, 玉米猪肉水饺, 200g) on a minimalist round matte white ceramic plate, with one dumpling neatly sliced open showcasing juicy minced pork studded with bright golden-yellow sweet corn kernels.",
+      "en": {
+        "name": "Boiled pork dumplings (sweet corn)",
+        "aliases": [
+          "Pork and corn dumplings",
+          "Corn pork jiaozi"
+        ],
+        "units": [
+          "1 dumpling",
+          "1 serving (10 pcs)",
+          "1 serving (15 pcs)"
+        ],
+        "note": "Boiled and drained; fresh pork and sweet corn filling"
+      }
+    },
+    {
+      "key": "chaoshou_chili",
+      "name": "红油抄手",
+      "aliases": [
+        "抄手(红油)",
+        "四川抄手",
+        "麻辣抄手"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 250
+        },
+        {
+          "label": "1 小碗",
+          "grams": 180
+        }
+      ],
+      "popularity": 4,
+      "image": "chaoshou_chili.webp",
+      "note": "含红油调味底料（红油约 14 g），约 10–12 只鲜肉抄手",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "抄手皮面粉",
+              "grams": 55
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水(含少量底汤)",
+              "grams": 70
+            },
+            {
+              "fdc_id": 168372,
+              "name": "猪肉馅(84%瘦)",
+              "grams": 75
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 14
+            },
+            {
+              "fdc_id": 171319,
+              "name": "辣椒面",
+              "grams": 3
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 12
+            },
+            {
+              "fdc_id": 173469,
+              "name": "醋",
+              "grams": 6
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 3
+            },
+            {
+              "fdc_id": 169230,
+              "name": "蒜泥",
+              "grams": 4
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 6
+            },
+            {
+              "fdc_id": 170150,
+              "name": "白芝麻",
+              "grams": 2
+            }
+          ],
+          "cooked_yield": 1.02,
+          "serving_grams": 250
+        },
+        "notes": "按川味红油抄手配方(含红油 14 g 及复合酱汁, 成品约 255 g)计算"
+      },
+      "image_prompt": "One bowl (250g) of Sichuan pork wontons in spicy crimson chili oil (红油抄手): silky folded white wontons glistening in vibrant glossy red chili oil sauce topped with toasted sesame seeds and fresh chopped green scallions in a minimalist matte white ceramic bowl.",
+      "en": {
+        "name": "Sichuan chili oil wontons (hongyou chaoshou)",
+        "aliases": [
+          "Hongyou chaoshou",
+          "Red oil wontons",
+          "Spicy Sichuan wontons"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "10-12 pork wontons in spicy chili oil sauce (~14 g chili oil)"
+      }
+    },
+    {
+      "key": "huntun_small",
+      "name": "鲜肉小馄饨",
+      "aliases": [
+        "小馄饨",
+        "馄饨(鲜肉小馄饨)",
+        "千里香馄饨",
+        "清汤小馄饨"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 350
+        },
+        {
+          "label": "1 小碗",
+          "grams": 250
+        }
+      ],
+      "popularity": 5,
+      "image": "huntun_small.webp",
+      "note": "含清汤、紫菜葱花与约 12 只薄皮鲜肉小馄饨，淋少量香油",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "清汤水",
+              "grams": 220
+            },
+            {
+              "fdc_id": 169761,
+              "name": "薄馄饨皮面粉",
+              "grams": 42
+            },
+            {
+              "fdc_id": 168372,
+              "name": "猪肉馅(84%瘦)",
+              "grams": 42
+            },
+            {
+              "fdc_id": 171287,
+              "name": "蛋皮丝",
+              "grams": 12
+            },
+            {
+              "fdc_id": 2709988,
+              "name": "干紫菜",
+              "grams": 2
+            },
+            {
+              "fdc_id": 2706366,
+              "name": "干虾皮",
+              "grams": 3
+            },
+            {
+              "fdc_id": 171016,
+              "name": "香油",
+              "grams": 3
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 6
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 2.0
+            }
+          ],
+          "cooked_yield": 1.05,
+          "serving_grams": 350
+        },
+        "notes": "按街头清汤鲜肉小馄饨整碗含汤配比(成品约 349 g)计算"
+      },
+      "image_prompt": "One bowl (350g) of delicate small Chinese pork wontons in clear savory broth (鲜肉小馄饨): translucent wispy thin-skinned mini wontons floating with dark green laver seaweed, golden egg strips, and chopped green scallions in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Small pork wonton soup",
+        "aliases": [
+          "Wonton soup",
+          "Clear broth wonton soup",
+          "Mini pork wontons"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Clear broth with laver, scallions, ~12 thin-skin pork wontons, and light sesame oil"
+      }
+    },
+    {
+      "key": "huntun_large",
+      "name": "大馄饨(荠菜鲜肉)",
+      "aliases": [
+        "荠菜鲜肉大馄饨",
+        "荠菜大馄饨",
+        "大馄饨",
+        "菜肉大馄饨"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 25
+        },
+        {
+          "label": "1 碗(8 个)",
+          "grams": 200
+        },
+        {
+          "label": "1 碗(10 个)",
+          "grams": 250
+        }
+      ],
+      "popularity": 4,
+      "image": "huntun_large.webp",
+      "note": "煮熟沥汤计重（不含清汤），荠菜猪肉大馅",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "馄饨皮面粉",
+              "grams": 62
+            },
+            {
+              "fdc_id": 173647,
+              "name": "和面水",
+              "grams": 30
+            },
+            {
+              "fdc_id": 168372,
+              "name": "猪肉馅(84%瘦)",
+              "grams": 60
+            },
+            {
+              "fdc_id": 169256,
+              "name": "荠菜/绿叶菜",
+              "grams": 55
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 7
+            },
+            {
+              "fdc_id": 171016,
+              "name": "香油",
+              "grams": 4
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.5
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 200
+        },
+        "notes": "按江南荠菜鲜肉大馄饨煮熟沥汤配比(熟制率 0.98)计算"
+      },
+      "image_prompt": "One serving (8 plump pillowy boiled Shanghai shepherd's-purse and pork large wontons, 荠菜鲜肉大馄饨, 200g) with delicate silky folded wrappers showing dark emerald-green vegetable and meat filling inside, neatly plated on a minimalist shallow matte white ceramic bowl-plate.",
+      "en": {
+        "name": "Large wontons (shepherd's purse and pork)",
+        "aliases": [
+          "Shepherd's purse pork wontons",
+          "Large Chinese wontons",
+          "Shanghai wontons"
+        ],
+        "units": [
+          "1 wonton",
+          "1 bowl (8 pcs)",
+          "1 bowl (10 pcs)"
+        ],
+        "note": "Boiled and drained (excludes broth); generous shepherd's purse and pork filling"
+      }
+    },
+    {
+      "key": "wonton_shrimp",
+      "name": "鲜虾云吞",
+      "aliases": [
+        "广式鲜虾云吞",
+        "虾仁云吞",
+        "云吞"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 22
+        },
+        {
+          "label": "1 份(6 个)",
+          "grams": 132
+        },
+        {
+          "label": "1 份(8 个)",
+          "grams": 176
+        }
+      ],
+      "popularity": 4,
+      "image": "wonton_shrimp.webp",
+      "note": "煮熟沥汤计重（不含清汤），广式碱水薄皮配整虾与鲜猪肉",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "云吞皮面粉",
+              "grams": 44
+            },
+            {
+              "fdc_id": 171287,
+              "name": "全蛋液(和面)",
+              "grams": 10
+            },
+            {
+              "fdc_id": 173647,
+              "name": "和面水",
+              "grams": 14
+            },
+            {
+              "fdc_id": 175179,
+              "name": "鲜虾仁(生)",
+              "grams": 58
+            },
+            {
+              "fdc_id": 168372,
+              "name": "猪肉馅(84%瘦)",
+              "grams": 42
+            },
+            {
+              "fdc_id": 171016,
+              "name": "香油",
+              "grams": 2
+            },
+            {
+              "fdc_id": 174529,
+              "name": "蚝油",
+              "grams": 4
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.2
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 176
+        },
+        "notes": "按广式鲜虾云吞煮熟沥汤配比(熟制率 0.98)计算"
+      },
+      "image_prompt": "Six glistening boiled Cantonese shrimp wontons (鲜虾云吞, 132g) with silky pale-yellow ruffled goldfish-tail wrappers revealing coral-pink whole shrimp and pork filling inside, neatly arranged in a minimalist shallow matte white ceramic bowl.",
+      "en": {
+        "name": "Cantonese shrimp wontons",
+        "aliases": [
+          "Shrimp wontons",
+          "Prawn wontons",
+          "Shrimp and pork wontons"
+        ],
+        "units": [
+          "1 wonton",
+          "1 serving (6 pcs)",
+          "1 serving (8 pcs)"
+        ],
+        "note": "Boiled and drained (excludes broth); Cantonese alkaline wrapper, whole shrimp and pork"
+      }
+    },
+    {
+      "key": "shouzhuabing",
+      "name": "手抓饼(原味)",
+      "aliases": [
+        "手抓饼",
+        "台湾手抓饼",
+        "原味手抓饼"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 张",
+          "grams": 100
+        },
+        {
+          "label": "半张",
+          "grams": 50
+        }
+      ],
+      "popularity": 5,
+      "image": "shouzhuabing.webp",
+      "note": "开酥多层煎饼，饼坯含起酥油/植物油约 16 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 62
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 35
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 16
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 5
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.0
+            }
+          ],
+          "cooked_yield": 0.84,
+          "serving_grams": 100
+        },
+        "notes": "按常见市售及早餐摊原味手抓饼油酥配比及煎制失水(熟制率 0.84)计算"
+      },
+      "image_prompt": "One freshly pan-fried golden flaky layered plain Chinese scallion hand-grabbed pancake (原味手抓饼, 100g) lightly fluffed to show crisp papery golden layers and specks of green scallion, resting on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Shouzhuabing (flaky pancake, plain)",
+        "aliases": [
+          "Taiwanese flaky pancake",
+          "Hand-grabbed pancake",
+          "Shouzhuabing"
+        ],
+        "units": [
+          "1 pancake",
+          "½ pancake"
+        ],
+        "note": "Flaky layered griddle pancake; dough contains ~16 g shortening/oil"
+      }
+    },
+    {
+      "key": "shouzhuabing_egg_sausage",
+      "name": "手抓饼(加蛋加肠)",
+      "aliases": [
+        "手抓饼加蛋加肠",
+        "加蛋加肠手抓饼",
+        "全套手抓饼"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 套",
+          "grams": 210
+        },
+        {
+          "label": "半套",
+          "grams": 105
+        }
+      ],
+      "popularity": 5,
+      "image": "shouzhuabing_egg_sausage.webp",
+      "note": "含 1 张手抓饼、1 个鸡蛋、1 根烤肠、生菜及甜面酱/番茄酱",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 60
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 34
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 18
+            },
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 50
+            },
+            {
+              "fdc_id": 172964,
+              "name": "烤肠/热狗肠",
+              "grams": 45
+            },
+            {
+              "fdc_id": 169249,
+              "name": "生菜",
+              "grams": 20
+            },
+            {
+              "fdc_id": 172886,
+              "name": "甜面酱",
+              "grams": 10
+            },
+            {
+              "fdc_id": 168556,
+              "name": "番茄沙司",
+              "grams": 8
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.8
+            }
+          ],
+          "cooked_yield": 0.86,
+          "serving_grams": 210
+        },
+        "notes": "按早餐摊手抓饼加蛋加烤肠全套配比(熟制率 0.86)计算"
+      },
+      "image_prompt": "One loaded folded golden flaky Chinese street pancake (手抓饼加蛋加肠, 210g) stuffed with a pan-fried egg, sliced glossy browned pork sausage, crisp green lettuce leaf, and savory sweet-chili glaze peeking from the open edge on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Shouzhuabing (egg and sausage)",
+        "aliases": [
+          "Flaky pancake with egg and sausage",
+          "Taiwanese pancake combo"
+        ],
+        "units": [
+          "1 pancake",
+          "½ pancake"
+        ],
+        "note": "Includes 1 flaky pancake, 1 egg, 1 sausage, lettuce, and sweet bean sauce/ketchup"
+      }
+    },
+    {
+      "key": "congyoubing",
+      "name": "葱油饼",
+      "aliases": [
+        "老上海葱油饼",
+        "香葱油饼",
+        "千层葱油饼"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 张",
+          "grams": 100
+        },
+        {
+          "label": "半张",
+          "grams": 50
+        }
+      ],
+      "popularity": 5,
+      "image": "congyoubing.webp",
+      "note": "含油酥与煎制用油约 12 g/张",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 62
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 36
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 14
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 12
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.2
+            }
+          ],
+          "cooked_yield": 0.82,
+          "serving_grams": 100
+        },
+        "notes": "按家常及早餐摊葱油饼(含油酥及平底锅煎制用油 12 g, 熟制率 0.82)计算"
+      },
+      "image_prompt": "One round pan-fried crispy golden Chinese scallion pancake (葱油饼, 100g) neatly cut into four triangular wedges showing flaky layered golden-brown blistered crust generously flecked with bright green scallions, arranged on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Scallion pancake (congyoubing)",
+        "aliases": [
+          "Green onion pancake",
+          "Congyoubing",
+          "Chinese scallion pancake"
+        ],
+        "units": [
+          "1 pancake",
+          "½ pancake"
+        ],
+        "note": "Includes flaky oil paste and pan-frying oil (~12 g per pancake)"
+      }
+    },
+    {
+      "key": "jidan_guanbing",
+      "name": "鸡蛋灌饼",
+      "aliases": [
+        "灌饼",
+        "加蛋灌饼"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 套",
+          "grams": 190
+        },
+        {
+          "label": "半套",
+          "grams": 95
+        }
+      ],
+      "popularity": 5,
+      "image": "jidan_guanbing.webp",
+      "note": "酥脆油面饼灌入 1 个鸡蛋，配生菜与甜面酱，用油约 14 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 68
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 40
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 14
+            },
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 50
+            },
+            {
+              "fdc_id": 169249,
+              "name": "生菜",
+              "grams": 22
+            },
+            {
+              "fdc_id": 172886,
+              "name": "甜面酱",
+              "grams": 12
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 6
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.0
+            }
+          ],
+          "cooked_yield": 0.88,
+          "serving_grams": 190
+        },
+        "notes": "按标准单蛋鸡蛋灌饼配比(含油酥与煎油 14 g, 熟制率 0.88)计算"
+      },
+      "image_prompt": "One folded crispy blistered golden-brown Chinese egg-stuffed pancake (鸡蛋灌饼, 190g) sliced gently to show fluffy yellow egg baked directly inside the flaky crust with crisp green lettuce and dark savory bean sauce, resting on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Egg-stuffed pancake (jidan guanbing)",
+        "aliases": [
+          "Jidan guanbing",
+          "Chinese egg pancake",
+          "Egg-filled flatbread"
+        ],
+        "units": [
+          "1 pancake",
+          "½ pancake"
+        ],
+        "note": "Crispy layered pancake stuffed with 1 egg, lettuce, sweet bean sauce; ~14 g oil"
+      }
+    },
+    {
+      "key": "jiangxiangbing",
+      "name": "酱香饼",
+      "aliases": [
+        "土家酱香饼",
+        "香辣酱香饼"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 块",
+          "grams": 50
+        }
+      ],
+      "popularity": 4,
+      "image": "jiangxiangbing.webp",
+      "note": "刷咸甜香辣秘制酱料并撒芝麻葱花，煎制用油约 14 g/份",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 85
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 52
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 14
+            },
+            {
+              "fdc_id": 172886,
+              "name": "甜面酱/豆瓣酱",
+              "grams": 18
+            },
+            {
+              "fdc_id": 170150,
+              "name": "白芝麻",
+              "grams": 4
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 6
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.2
+            }
+          ],
+          "cooked_yield": 0.84,
+          "serving_grams": 150
+        },
+        "notes": "按土家酱香饼单人份配比(含油酥煎油与刷酱, 熟制率 0.84)计算"
+      },
+      "image_prompt": "One serving (150g, several bite-sized golden cut squares) of Tujia savory glazed crispy flatbread (酱香饼) brushed with glossy reddish-brown sweet-spicy bean sauce and generously sprinkled with white sesame seeds and chopped green scallions on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Jiangxiangbing (spicy glazed flatbread)",
+        "aliases": [
+          "Tujia savory flatbread",
+          "Savory sauce flatbread",
+          "Jiangxiangbing"
+        ],
+        "units": [
+          "1 serving",
+          "1 piece"
+        ],
+        "note": "Brushed with savory-spicy sauce, sesame, and scallions; ~14 g frying oil/serving"
+      }
+    },
+    {
+      "key": "meigancai_bing",
+      "name": "梅干菜扣肉饼",
+      "aliases": [
+        "梅干菜烧饼",
+        "梅干菜饼",
+        "缙云烧饼"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 120
+        },
+        {
+          "label": "半个",
+          "grams": 60
+        }
+      ],
+      "popularity": 4,
+      "image": "meigancai_bing.webp",
+      "note": "炉烤薄脆大饼，夹梅干菜与五花肉末，含猪肉油脂",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 68
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 34
+            },
+            {
+              "ref": "pork_belly_raw",
+              "grams": 22
+            },
+            {
+              "fdc_id": 169279,
+              "name": "梅干菜/腌菜",
+              "grams": 22
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 4
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 5
+            },
+            {
+              "fdc_id": 170150,
+              "name": "白芝麻",
+              "grams": 3
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.5
+            }
+          ],
+          "cooked_yield": 0.76,
+          "serving_grams": 120
+        },
+        "notes": "按炭烤梅干菜扣肉锅盔/烧饼干烤失水(熟制率 0.76)计算"
+      },
+      "image_prompt": "One large thin crisp oval oven-baked Chinese flatbread (梅干菜扣肉饼, 120g) with blistered golden-brown sesame-studded crust broken partially open to show dark savory preserved mustard greens and caramelized pork bits inside, centered on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Preserved mustard pork flatbread (meigancai bing)",
+        "aliases": [
+          "Jinyun shaobing",
+          "Meigancai flatbread",
+          "Pickled mustard pork biscuit"
+        ],
+        "units": [
+          "1 flatbread",
+          "½ flatbread"
+        ],
+        "note": "Oven-baked thin crispy flatbread stuffed with preserved mustard and minced pork belly"
+      }
+    },
+    {
+      "key": "roujiamo",
+      "name": "肉夹馍(腊汁)",
+      "aliases": [
+        "肉夹馍",
+        "腊汁肉夹馍",
+        "西安肉夹馍",
+        "白吉馍夹肉"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 180
+        },
+        {
+          "label": "1 个(纯瘦)",
+          "grams": 170
+        }
+      ],
+      "popularity": 5,
+      "image": "roujiamo.webp",
+      "note": "烤白吉馍夹肥瘦相间腊汁卤肉并淋少量卤汁",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "白吉馍面粉",
+              "grams": 68
+            },
+            {
+              "fdc_id": 173647,
+              "name": "和面水",
+              "grams": 34
+            },
+            {
+              "fdc_id": 167843,
+              "name": "猪前腿/五花肉(生)",
+              "grams": 78
+            },
+            {
+              "fdc_id": 174277,
+              "name": "卤汁酱油",
+              "grams": 10
+            },
+            {
+              "fdc_id": 173647,
+              "name": "卤肉汁水",
+              "grams": 20
+            },
+            {
+              "fdc_id": 169655,
+              "name": "冰糖",
+              "grams": 2
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.8
+            }
+          ],
+          "cooked_yield": 0.84,
+          "serving_grams": 180
+        },
+        "notes": "按西安经典肥瘦相间腊汁肉夹馍(白吉馍约 100 g + 卤肉 80 g)配方计算"
+      },
+      "image_prompt": "One iconic Xi'an roasted crispy flatbread sandwich (腊汁肉夹馍, 180g): pale golden seared round baijimo bun with concentric grill rings generously stuffed with glistening chopped tender braised pork overflowing slightly from the side, resting on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Roujiamo (braised pork flatbread)",
+        "aliases": [
+          "Chinese hamburger",
+          "Xi'an pork burger",
+          "Roujiamo"
+        ],
+        "units": [
+          "1 flatbread",
+          "1 flatbread (lean)"
+        ],
+        "note": "Baked baiji flatbread stuffed with braised fatty-lean pork and light braising sauce"
+      }
+    },
+    {
+      "key": "lvrou_huoshao",
+      "name": "驴肉火烧",
+      "aliases": [
+        "河间驴肉火烧",
+        "保定驴肉火烧"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 140
+        },
+        {
+          "label": "1 个(大)",
+          "grams": 180
+        }
+      ],
+      "popularity": 4,
+      "image": "lvrou_huoshao.webp",
+      "note": "酥皮烤火烧夹五香卤驴肉与青椒碎",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 56
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 28
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 9
+            },
+            {
+              "fdc_id": 175086,
+              "name": "瘦驴肉/马科瘦肉(生)",
+              "grams": 62
+            },
+            {
+              "fdc_id": 170427,
+              "name": "青椒",
+              "grams": 8
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 6
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.8
+            }
+          ],
+          "cooked_yield": 0.82,
+          "serving_grams": 140
+        },
+        "notes": "按河间长方形酥皮驴肉火烧配方(以同科马肉 175086 近似瘦驴肉, 熟制率 0.82)计算"
+      },
+      "image_prompt": "One golden crispy rectangular layered Chinese baked flatbread sandwich (驴肉火烧, 140g) sliced horizontally and stuffed generously with tender thinly sliced dark brown braised donkey meat and finely chopped green bell pepper, centered on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Lvrou huoshao (donkey meat flatbread)",
+        "aliases": [
+          "Donkey burger",
+          "Hejian donkey flatbread",
+          "Baoding donkey flatbread"
+        ],
+        "units": [
+          "1 flatbread",
+          "1 large flatbread"
+        ],
+        "note": "Flaky baked huoshao flatbread stuffed with five-spice braised donkey meat and chili"
+      }
+    },
+    {
+      "key": "jiucai_hezi",
+      "name": "韭菜盒子",
+      "aliases": [
+        "韭菜鸡蛋盒子",
+        "煎韭菜盒子"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 110
+        },
+        {
+          "label": "1 个(小)",
+          "grams": 75
+        }
+      ],
+      "popularity": 4,
+      "image": "jiucai_hezi.webp",
+      "note": "半月形油煎面饼，韭菜鸡蛋粉丝虾皮馅，煎制用油约 8 g/个",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 42
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 24
+            },
+            {
+              "fdc_id": 169994,
+              "name": "韭菜",
+              "grams": 35
+            },
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 28
+            },
+            {
+              "fdc_id": 174258,
+              "name": "干粉丝",
+              "grams": 5
+            },
+            {
+              "fdc_id": 2706366,
+              "name": "干虾皮",
+              "grams": 3
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 8
+            },
+            {
+              "fdc_id": 171016,
+              "name": "香油",
+              "grams": 2
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.9
+            }
+          ],
+          "cooked_yield": 0.84,
+          "serving_grams": 110
+        },
+        "notes": "按家常油煎韭菜盒子配方(1 个约 110 g, 含煎油 8 g, 熟制率 0.84)计算"
+      },
+      "image_prompt": "One large golden-brown pan-fried crescent-shaped Chinese chive pocket pie (韭菜盒子, 110g) with crisp crimped braided edge, cleanly cut in half revealing vibrant green chopped chives, golden scrambled egg, and translucent vermicelli inside, resting on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Chinese chive pocket (jiucai hezi)",
+        "aliases": [
+          "Jiucai hezi",
+          "Chive box",
+          "Pan-fried chive pie"
+        ],
+        "units": [
+          "1 pocket",
+          "1 small pocket"
+        ],
+        "note": "Half-moon pan-fried pie with chive, egg, vermicelli, dried shrimp; ~8 g oil/pc"
+      }
+    },
+    {
+      "key": "xianbing_beef",
+      "name": "馅饼(牛肉)",
+      "aliases": [
+        "牛肉馅饼",
+        "牛肉大葱馅饼",
+        "清真牛肉饼"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 120
+        },
+        {
+          "label": "1 个(小)",
+          "grams": 85
+        }
+      ],
+      "popularity": 4,
+      "image": "xianbing_beef.webp",
+      "note": "平底锅油煎薄皮牛肉洋葱大葱馅饼，用油约 8 g/个",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 44
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 26
+            },
+            {
+              "fdc_id": 171796,
+              "name": "牛肉馅(85%瘦)",
+              "grams": 48
+            },
+            {
+              "fdc_id": 170005,
+              "name": "大葱",
+              "grams": 18
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 8
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 5
+            },
+            {
+              "fdc_id": 171016,
+              "name": "香油",
+              "grams": 2
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.9
+            }
+          ],
+          "cooked_yield": 0.84,
+          "serving_grams": 120
+        },
+        "notes": "按家常油煎牛肉馅饼配比(1 个约 120 g, 含煎油 8 g, 熟制率 0.84)计算"
+      },
+      "image_prompt": "One round pan-fried golden-brown Chinese beef flatbread pie (牛肉馅饼, 120g) neatly cut in half and stacked slightly to showcase juicy savory dark-brown minced beef and scallion filling inside a crisp thin seared crust on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Pan-fried beef pie (xianbing)",
+        "aliases": [
+          "Beef xianbing",
+          "Chinese beef pie",
+          "Beef stuffed flatbread"
+        ],
+        "units": [
+          "1 pie",
+          "1 small pie"
+        ],
+        "note": "Pan-fried thin-crust beef, onion, and scallion pie; ~8 g oil each"
+      }
+    },
+    {
+      "key": "xianbing_pork",
+      "name": "馅饼(猪肉大葱)",
+      "aliases": [
+        "猪肉大葱馅饼",
+        "猪肉馅饼",
+        "鲜肉馅饼",
+        "馅饼"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 120
+        },
+        {
+          "label": "1 个(小)",
+          "grams": 85
+        }
+      ],
+      "popularity": 4,
+      "image": "xianbing_pork.webp",
+      "note": "平底锅油煎薄皮猪肉大葱馅饼，用油约 8 g/个",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 44
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 26
+            },
+            {
+              "fdc_id": 168372,
+              "name": "猪肉馅(84%瘦)",
+              "grams": 48
+            },
+            {
+              "fdc_id": 170005,
+              "name": "大葱",
+              "grams": 18
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 8
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 5
+            },
+            {
+              "fdc_id": 171016,
+              "name": "香油",
+              "grams": 2
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.9
+            }
+          ],
+          "cooked_yield": 0.84,
+          "serving_grams": 120
+        },
+        "notes": "按家常油煎猪肉大葱馅饼配比(1 个约 120 g, 含煎油 8 g, 熟制率 0.84)计算"
+      },
+      "image_prompt": "One round pan-fried crispy golden-brown Chinese pork-and-scallion meat pie (猪肉大葱馅饼, 120g) cleanly halved showing tender pale savory pork and chopped scallion filling tucked inside thin golden crust on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Pan-fried pork pie (xianbing)",
+        "aliases": [
+          "Pork xianbing",
+          "Chinese pork meat pie",
+          "Pork stuffed flatbread"
+        ],
+        "units": [
+          "1 pie",
+          "1 small pie"
+        ],
+        "note": "Pan-fried thin-crust pork and scallion pie; ~8 g oil each"
+      }
+    },
+    {
+      "key": "shaobing_sesame",
+      "name": "烧饼(芝麻)",
+      "aliases": [
+        "芝麻烧饼",
+        "老北京芝麻烧饼",
+        "麻酱烧饼"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 80
+        },
+        {
+          "label": "1 个(大)",
+          "grams": 110
+        }
+      ],
+      "popularity": 4,
+      "image": "shaobing_sesame.webp",
+      "note": "多层麻酱椒盐烤烧饼，表面沾满熟白芝麻",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 56
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 32
+            },
+            {
+              "fdc_id": 170189,
+              "name": "芝麻酱",
+              "grams": 7
+            },
+            {
+              "fdc_id": 170150,
+              "name": "白芝麻",
+              "grams": 5
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 3
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.9
+            }
+          ],
+          "cooked_yield": 0.85,
+          "serving_grams": 80
+        },
+        "notes": "按老北京麻酱芝麻烤烧饼配比(烘焙熟制率 0.85)计算"
+      },
+      "image_prompt": "One plump round oven-baked Beijing sesame flatbread bun (芝麻烧饼, 80g) with crisp golden-amber dome densely crusted with toasted white sesame seeds and flaky layered sides, centered on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Sesame shaobing (baked flatbread)",
+        "aliases": [
+          "Sesame paste shaobing",
+          "Beijing sesame flatbread",
+          "Shaobing"
+        ],
+        "units": [
+          "1 flatbread",
+          "1 large flatbread"
+        ],
+        "note": "Layered sesame-paste and spiced salt baked flatbread coated in white sesame"
+      }
+    },
+    {
+      "key": "tang_huoshao",
+      "name": "糖火烧",
+      "aliases": [
+        "红糖火烧",
+        "麻酱糖火烧",
+        "老北京糖火烧"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 70
+        },
+        {
+          "label": "1 个(大)",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "tang_huoshao.webp",
+      "note": "红糖与芝麻酱多层酥烤点心，糖油密度较高",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 42
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 24
+            },
+            {
+              "fdc_id": 168833,
+              "name": "红糖",
+              "grams": 15
+            },
+            {
+              "fdc_id": 170189,
+              "name": "芝麻酱",
+              "grams": 8
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 2
+            }
+          ],
+          "cooked_yield": 0.86,
+          "serving_grams": 70
+        },
+        "notes": "按老北京红糖麻酱糖火烧配方(烘焙熟制率 0.86)计算"
+      },
+      "image_prompt": "One thick round deep-caramel brown baked Beijing brown-sugar sesame pastry bun (糖火烧, 70g) neatly broken slightly on one side revealing dense flaky swirling layers of rich brown sugar and sesame paste, resting on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Tang huoshao (brown sugar sesame pastry)",
+        "aliases": [
+          "Brown sugar huoshao",
+          "Beijing sweet sesame pastry",
+          "Tang huoshao"
+        ],
+        "units": [
+          "1 pastry",
+          "1 large pastry"
+        ],
+        "note": "Flaky baked pastry layered with brown sugar and sesame paste; high in sugar and oil"
+      }
+    },
+    {
+      "key": "youbing",
+      "name": "油饼",
+      "aliases": [
+        "炸油饼",
+        "老北京油饼",
+        "葱花油饼"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 张",
+          "grams": 100
+        },
+        {
+          "label": "半张",
+          "grams": 50
+        }
+      ],
+      "popularity": 4,
+      "image": "youbing.webp",
+      "note": "油炸发面圆饼，吸油约 16%",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 66
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 42
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 17
+            },
+            {
+              "fdc_id": 175043,
+              "name": "干酵母",
+              "grams": 0.8
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.2
+            }
+          ],
+          "cooked_yield": 0.78,
+          "serving_grams": 100
+        },
+        "notes": "按传统油炸油饼配方(吸油约 16%, 熟制率 0.78)计算"
+      },
+      "image_prompt": "One freshly deep-fried round puffed golden-brown Chinese fried dough flatbread (油饼, 100g) with three signature parallel slash holes across its crisp blistered surface, centered on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Youbing (fried flatbread)",
+        "aliases": [
+          "Chinese fried flatbread",
+          "Beijing youbing",
+          "Deep-fried dough cake"
+        ],
+        "units": [
+          "1 flatbread",
+          "½ flatbread"
+        ],
+        "note": "Deep-fried leavened round flatbread; absorbs ~16% oil"
+      }
+    },
+    {
+      "key": "tang_youbing",
+      "name": "糖油饼",
+      "aliases": [
+        "红糖油饼",
+        "老北京糖油饼"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 张",
+          "grams": 110
+        },
+        {
+          "label": "半张",
+          "grams": 55
+        }
+      ],
+      "popularity": 3,
+      "image": "tang_youbing.webp",
+      "note": "表层裹红糖面皮的油炸面饼，含糖与吸油较高",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 64
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 40
+            },
+            {
+              "fdc_id": 168833,
+              "name": "红糖",
+              "grams": 18
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 18
+            },
+            {
+              "fdc_id": 175043,
+              "name": "干酵母",
+              "grams": 0.8
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.6
+            }
+          ],
+          "cooked_yield": 0.78,
+          "serving_grams": 110
+        },
+        "notes": "按老北京红糖糖油饼油炸配方(熟制率 0.78)计算"
+      },
+      "image_prompt": "One freshly fried round Beijing brown-sugar fried dough cake (糖油饼, 110g) showing a crisp dark caramelized mahogany-brown sweet top crust contrasted against a puffed golden-yellow fried dough base on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Tang youbing (brown sugar fried flatbread)",
+        "aliases": [
+          "Beijing brown sugar fried cake",
+          "Sweet fried flatbread",
+          "Tang youbing"
+        ],
+        "units": [
+          "1 flatbread",
+          "½ flatbread"
+        ],
+        "note": "Deep-fried flatbread topped with brown-sugar crust; high in sugar and oil"
+      }
+    },
+    {
+      "key": "matuan",
+      "name": "麻团(芝麻球)",
+      "aliases": [
+        "麻团",
+        "芝麻球",
+        "豆沙麻团",
+        "炸麻圆",
+        "煎堆"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 55
+        },
+        {
+          "label": "1 个(大)",
+          "grams": 80
+        }
+      ],
+      "popularity": 4,
+      "image": "matuan.webp",
+      "note": "糯米粉包裹豆沙馅裹白芝麻油炸，吸油约 12%",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169714,
+              "name": "糯米粉",
+              "grams": 32
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 22
+            },
+            {
+              "fdc_id": 2710309,
+              "name": "甜红豆沙",
+              "grams": 18
+            },
+            {
+              "fdc_id": 170150,
+              "name": "白芝麻",
+              "grams": 6
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 5
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 8
+            }
+          ],
+          "cooked_yield": 0.88,
+          "serving_grams": 55
+        },
+        "notes": "按传统豆沙麻团油炸配方(熟制率 0.88)计算"
+      },
+      "image_prompt": "Two crisp golden-brown hollow puffed deep-fried Chinese sesame glutinous rice balls (麻团, 55g each) evenly coated in toasted white sesame seeds, with one gently cut open revealing chewy mochi wall and dark red bean paste inside, on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Fried sesame ball (jian dui)",
+        "aliases": [
+          "Jian dui",
+          "Matuan",
+          "Sesame ball",
+          "Jin deui"
+        ],
+        "units": [
+          "1 ball",
+          "1 large ball"
+        ],
+        "note": "Deep-fried glutinous rice ball with red bean paste and white sesame; ~12% oil"
+      }
+    },
+    {
+      "key": "zhagao",
+      "name": "炸糕",
+      "aliases": [
+        "油糕",
+        "黄米油糕",
+        "豆沙炸糕",
+        "奶油炸糕",
+        "耳朵眼炸糕"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 65
+        },
+        {
+          "label": "1 个(大)",
+          "grams": 90
+        }
+      ],
+      "popularity": 3,
+      "image": "zhagao.webp",
+      "note": "糯米/烫面裹豆沙馅油炸，吸油约 14%",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169714,
+              "name": "糯米粉",
+              "grams": 36
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 26
+            },
+            {
+              "fdc_id": 2710309,
+              "name": "甜红豆沙",
+              "grams": 22
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 4
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 10
+            }
+          ],
+          "cooked_yield": 0.88,
+          "serving_grams": 65
+        },
+        "notes": "按传统豆沙炸糕/油糕油炸配方(熟制率 0.88)计算"
+      },
+      "image_prompt": "Two plump flat-round golden-brown deep-fried Chinese glutinous rice cakes (炸糕, 65g each) with blistered crispy crust, one broken open exposing chewy translucent white rice-dough layer and glossy dark sweet red bean filling on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Zhagao (fried glutinous rice cake)",
+        "aliases": [
+          "Fried sweet rice cake",
+          "Yougao",
+          "Tianjin fried dough cake"
+        ],
+        "units": [
+          "1 cake",
+          "1 large cake"
+        ],
+        "note": "Deep-fried glutinous rice or scalded dough cake with red bean paste; ~14% oil"
+      }
+    },
+    {
+      "key": "guokui_pork",
+      "name": "锅盔(鲜肉)",
+      "aliases": [
+        "鲜肉锅盔",
+        "荆州锅盔",
+        "军屯锅盔",
+        "锅盔"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 130
+        },
+        {
+          "label": "半个",
+          "grams": 65
+        }
+      ],
+      "popularity": 4,
+      "image": "guokui_pork.webp",
+      "note": "炭火炉烤酥脆肉末大薄饼，含猪肉馅与起酥油",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 76
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 38
+            },
+            {
+              "fdc_id": 168372,
+              "name": "猪肉馅(84%瘦)",
+              "grams": 32
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 8
+            },
+            {
+              "fdc_id": 170150,
+              "name": "白芝麻",
+              "grams": 4
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 6
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 4
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.0
+            }
+          ],
+          "cooked_yield": 0.77,
+          "serving_grams": 130
+        },
+        "notes": "按荆州/军屯鲜肉烤锅盔配方(烘焙干烤熟制率 0.77)计算"
+      },
+      "image_prompt": "One large crispy golden-brown flaky oven-baked Chinese pork flatbread (鲜肉锅盔, 130g) studded with toasted sesame seeds and charred crisp bubbles, broken slightly to reveal thin savory spiced pork layer inside, resting on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Pork guokui (crispy baked flatbread)",
+        "aliases": [
+          "Guokui",
+          "Jingzhou guokui",
+          "Juntun guokui",
+          "Crispy pork flatbread"
+        ],
+        "units": [
+          "1 flatbread",
+          "½ flatbread"
+        ],
+        "note": "Charcoal-baked crispy thin pork flatbread; contains minced pork and shortening"
+      }
+    },
+    {
+      "key": "cifantuan",
+      "name": "粢饭团",
+      "aliases": [
+        "糯米饭团",
+        "上海粢饭团",
+        "台湾饭团",
+        "油条饭团"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 220
+        },
+        {
+          "label": "1 个(大)",
+          "grams": 280
+        }
+      ],
+      "popularity": 5,
+      "image": "cifantuan.webp",
+      "note": "熟糯米包裹油条、肉松、榨菜与卤蛋半颗",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169711,
+              "name": "熟糯米",
+              "grams": 135
+            },
+            {
+              "fdc_id": 169761,
+              "name": "油条面粉部分",
+              "grams": 24
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 9
+            },
+            {
+              "fdc_id": 2705865,
+              "name": "肉松/肉脯",
+              "grams": 18
+            },
+            {
+              "ref": "egg",
+              "grams": 25
+            },
+            {
+              "fdc_id": 169890,
+              "name": "榨菜",
+              "grams": 14
+            },
+            {
+              "fdc_id": 170150,
+              "name": "黑芝麻",
+              "grams": 3
+            }
+          ],
+          "cooked_yield": 0.94,
+          "serving_grams": 220
+        },
+        "notes": "按经典咸口粢饭团(熟糯米 150 g + 半根油条等效 + 肉松 + 半颗蛋 + 榨菜)计算"
+      },
+      "image_prompt": "One hearty oblong hand-rolled Chinese sticky rice roll (粢饭团, 220g) cleanly sliced diagonally in half showing glossy chewy white glutinous rice tightly wrapped around crispy golden fried dough stick, fluffy pork floss, pickled mustard, and egg inside on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Cifantuan (sticky rice roll)",
+        "aliases": [
+          "Shanghai rice roll",
+          "Taiwanese fantuan",
+          "Chinese breakfast rice roll"
+        ],
+        "units": [
+          "1 roll",
+          "1 large roll"
+        ],
+        "note": "Sticky rice roll stuffed with youtiao, pork floss, pickled mustard, and half braised egg"
+      }
+    },
+    {
+      "key": "cifangao",
+      "name": "粢饭糕",
+      "aliases": [
+        "炸粢饭糕",
+        "上海粢饭糕"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 90
+        },
+        {
+          "label": "1 块(小)",
+          "grams": 60
+        }
+      ],
+      "popularity": 3,
+      "image": "cifangao.webp",
+      "note": "米饭压块油炸至外脆里糯，吸油约 12%",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice",
+              "grams": 88
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 12
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.9
+            }
+          ],
+          "cooked_yield": 0.88,
+          "serving_grams": 90
+        },
+        "notes": "按上海早餐炸粢饭糕(熟米饭压块油炸吸油约 12%, 熟制率 0.88)计算"
+      },
+      "image_prompt": "One thick golden-yellow crispy deep-fried rectangular Chinese rice cake block (粢饭糕, 90g) with crunchy textured puffed-grain crust, slightly broken on one corner revealing tender white steamed rice grains inside, centered on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Cifangao (fried rice cake block)",
+        "aliases": [
+          "Shanghai fried rice cake",
+          "Crispy fried rice block",
+          "Cifangao"
+        ],
+        "units": [
+          "1 piece",
+          "1 small piece"
+        ],
+        "note": "Pressed rice block deep-fried until crispy outside and chewy inside; ~12% oil"
+      }
+    },
+    {
+      "key": "chicken_wrap",
+      "name": "鸡肉卷饼",
+      "aliases": [
+        "老北京鸡肉卷",
+        "墨西哥鸡肉卷",
+        "鸡肉卷"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 卷",
+          "grams": 210
+        },
+        {
+          "label": "半卷",
+          "grams": 105
+        }
+      ],
+      "popularity": 4,
+      "image": "chicken_wrap.webp",
+      "note": "薄面饼卷香煎鸡肉条、生菜黄瓜与少量沙拉酱/甜面酱",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 167535,
+              "name": "小麦卷饼皮",
+              "grams": 60
+            },
+            {
+              "ref": "chicken_breast_raw",
+              "grams": 85
+            },
+            {
+              "fdc_id": 169249,
+              "name": "生菜",
+              "grams": 25
+            },
+            {
+              "fdc_id": 168409,
+              "name": "黄瓜",
+              "grams": 25
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 6
+            },
+            {
+              "fdc_id": 171009,
+              "name": "沙拉酱",
+              "grams": 10
+            },
+            {
+              "fdc_id": 172886,
+              "name": "甜面酱",
+              "grams": 8
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.7
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 210
+        },
+        "notes": "按常见嫩烤/香煎鸡肉卷饼单卷配比(熟制率 0.92)计算"
+      },
+      "image_prompt": "One toasted golden wheat tortilla chicken wrap (鸡肉卷饼, 210g) cleanly cut diagonally in half and propped neatly showing juicy seared chicken breast strips, crisp green lettuce, cucumber batons, and creamy sauce inside on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Pan-seared chicken wrap",
+        "aliases": [
+          "Beijing-style chicken wrap",
+          "Chicken tortilla wrap",
+          "Grilled chicken wrap"
+        ],
+        "units": [
+          "1 wrap",
+          "½ wrap"
+        ],
+        "note": "Tortilla wrap with pan-seared chicken, lettuce, cucumber, light mayo/sweet bean sauce"
+      }
+    },
+    {
+      "key": "scallion_egg_pancake",
+      "name": "葱花鸡蛋饼",
+      "aliases": [
+        "家常鸡蛋饼",
+        "葱花蛋饼",
+        "蛋饼"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 张",
+          "grams": 140
+        },
+        {
+          "label": "半张",
+          "grams": 70
+        }
+      ],
+      "popularity": 4,
+      "image": "scallion_egg_pancake.webp",
+      "note": "家常面糊配 1 个鸡蛋与香葱摊制，用油约 6 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 45
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 60
+            },
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 50
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 12
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 6
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.8
+            }
+          ],
+          "cooked_yield": 0.82,
+          "serving_grams": 140
+        },
+        "notes": "按家常单蛋葱花软煎饼配方(用油 6 g, 熟制率 0.82)计算"
+      },
+      "image_prompt": "One soft pan-fried golden-yellow home-style Chinese scallion egg pancake (葱花鸡蛋饼, 140g) neatly rolled and sliced into thick spirals speckled with fresh bright green chopped scallions, centered on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Scallion egg pancake",
+        "aliases": [
+          "Home-style egg pancake",
+          "Chinese egg crepe",
+          "Danbing"
+        ],
+        "units": [
+          "1 pancake",
+          "½ pancake"
+        ],
+        "note": "Home-style batter pancake with 1 egg and scallions; ~6 g oil"
+      }
+    },
+    {
+      "key": "pumpkin_cake",
+      "name": "南瓜饼",
+      "aliases": [
+        "香煎南瓜饼",
+        "糯米南瓜饼",
+        "豆沙南瓜饼"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 55
+        },
+        {
+          "label": "1 份(3 个)",
+          "grams": 165
+        }
+      ],
+      "popularity": 4,
+      "image": "pumpkin_cake.webp",
+      "note": "蒸熟南瓜泥和糯米粉加糖油煎，沾少量白芝麻",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 168448,
+              "name": "南瓜",
+              "grams": 85
+            },
+            {
+              "fdc_id": 169714,
+              "name": "糯米粉",
+              "grams": 55
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 10
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 12
+            },
+            {
+              "fdc_id": 170150,
+              "name": "白芝麻",
+              "grams": 4
+            }
+          ],
+          "cooked_yield": 0.86,
+          "serving_grams": 165
+        },
+        "notes": "按常见香煎糯米南瓜饼配方(3 个约 165 g, 煎油 12 g, 熟制率 0.86)计算"
+      },
+      "image_prompt": "Three plump round pan-fried golden-orange Chinese pumpkin glutinous rice cakes (南瓜饼, 55g each) with lightly crisp caramelized surfaces dotted with toasted white sesame seeds, neatly arranged on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Pan-fried pumpkin rice cake",
+        "aliases": [
+          "Chinese pumpkin cake",
+          "Glutinous pumpkin pancake",
+          "Nangua bing"
+        ],
+        "units": [
+          "1 cake",
+          "1 serving (3 pcs)"
+        ],
+        "note": "Pan-fried steamed pumpkin and glutinous rice cake with sugar and light white sesame"
+      }
+    },
+    {
+      "key": "sweet_potato_cake",
+      "name": "红薯饼",
+      "aliases": [
+        "地瓜饼",
+        "香煎红薯饼",
+        "番薯饼"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 55
+        },
+        {
+          "label": "1 份(3 个)",
+          "grams": 165
+        }
+      ],
+      "popularity": 3,
+      "image": "sweet_potato_cake.webp",
+      "note": "蒸熟红薯泥和糯米粉加少量糖油煎",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 168482,
+              "name": "红薯(生)",
+              "grams": 95
+            },
+            {
+              "fdc_id": 169714,
+              "name": "糯米粉",
+              "grams": 45
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 8
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 12
+            },
+            {
+              "fdc_id": 170150,
+              "name": "白芝麻",
+              "grams": 4
+            }
+          ],
+          "cooked_yield": 0.86,
+          "serving_grams": 165
+        },
+        "notes": "按家常香煎红薯糯米饼配方(3 个约 165 g, 煎油 12 g, 熟制率 0.86)计算"
+      },
+      "image_prompt": "Three warm golden-amber pan-fried round Chinese sweet potato cakes (红薯饼, 55g each) studded with toasted sesame seeds, with one gently broken showing tender vibrant orange sweet potato interior, arranged on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Pan-fried sweet potato rice cake",
+        "aliases": [
+          "Chinese sweet potato cake",
+          "Glutinous sweet potato pancake",
+          "Hongshu bing"
+        ],
+        "units": [
+          "1 cake",
+          "1 serving (3 pcs)"
+        ],
+        "note": "Pan-fried steamed sweet potato and glutinous rice cake with light sugar"
+      }
+    },
+    {
+      "key": "corn_pancake",
+      "name": "玉米烙",
+      "aliases": [
+        "黄金玉米烙",
+        "香脆玉米烙"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 块",
+          "grams": 50
+        }
+      ],
+      "popularity": 3,
+      "image": "corn_pancake.webp",
+      "note": "甜玉米粒裹玉米淀粉宽油煎烙，撒少量白糖，吸油约 16 g/份",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169998,
+              "name": "甜玉米粒",
+              "grams": 120
+            },
+            {
+              "fdc_id": 169698,
+              "name": "玉米淀粉",
+              "grams": 30
+            },
+            {
+              "fdc_id": 169714,
+              "name": "糯米粉",
+              "grams": 10
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 16
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 6
+            }
+          ],
+          "cooked_yield": 0.84,
+          "serving_grams": 150
+        },
+        "notes": "按餐厅黄金玉米烙宽油煎炸配方(每份吸油约 16 g, 熟制率 0.84)计算"
+      },
+      "image_prompt": "One serving (150g, four crisp triangular wedges) of golden-yellow fried crispy Chinese sweet corn pancake (玉米烙) made of tightly bound glistening sweet corn kernels with delicate lacy crispy starch crust and a light dusting of fine sugar on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Crispy fried corn pancake (yumi lao)",
+        "aliases": [
+          "Yumi lao",
+          "Golden corn pancake",
+          "Chinese fried corn cake"
+        ],
+        "units": [
+          "1 serving",
+          "1 piece"
+        ],
+        "note": "Sweet corn coated in cornstarch, shallow-fried with light sugar; ~16 g oil/serving"
+      }
+    },
+    {
+      "key": "spring_roll",
+      "name": "春卷(油炸)",
+      "aliases": [
+        "炸春卷",
+        "春卷",
+        "三丝春卷"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 根",
+          "grams": 40
+        },
+        {
+          "label": "1 份(3 根)",
+          "grams": 120
+        }
+      ],
+      "popularity": 4,
+      "image": "spring_roll.webp",
+      "note": "油炸薄酥皮，白菜香菇肉丝馅，吸油约 12%",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "春卷皮面粉",
+              "grams": 32
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 18
+            },
+            {
+              "fdc_id": 169979,
+              "name": "大白菜",
+              "grams": 38
+            },
+            {
+              "fdc_id": 168238,
+              "name": "猪瘦肉丝(生)",
+              "grams": 22
+            },
+            {
+              "fdc_id": 169242,
+              "name": "鲜香菇",
+              "grams": 14
+            },
+            {
+              "fdc_id": 170393,
+              "name": "胡萝卜",
+              "grams": 10
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 15
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 4
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.8
+            }
+          ],
+          "cooked_yield": 0.8,
+          "serving_grams": 120
+        },
+        "notes": "按传统油炸三丝春卷配比(3 根约 120 g, 吸油约 12%, 熟制率 0.80)计算"
+      },
+      "image_prompt": "Three crisp golden-brown deep-fried cylindrical Chinese spring rolls (炸春卷, 40g each) with blistered flaky paper-thin wrappers, one cut diagonally revealing shredded cabbage, carrot, shiitake, and pork filling, arranged on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Spring roll (deep-fried)",
+        "aliases": [
+          "Fried spring roll",
+          "Chinese spring roll",
+          "Crispy spring roll"
+        ],
+        "units": [
+          "1 roll",
+          "1 serving (3 pcs)"
+        ],
+        "note": "Deep-fried crispy thin wrapper with cabbage, shiitake, and shredded pork; ~12% oil"
+      }
+    },
+    {
+      "key": "chive_egg_pancake",
+      "name": "韭菜鸡蛋煎饼",
+      "aliases": [
+        "韭菜鸡蛋饼",
+        "韭菜蛋饼"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 张",
+          "grams": 150
+        },
+        {
+          "label": "半张",
+          "grams": 75
+        }
+      ],
+      "popularity": 4,
+      "image": "chive_egg_pancake.webp",
+      "note": "面糊拌切碎韭菜与 1 个鸡蛋平底锅少油摊制，用油约 7 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 45
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 60
+            },
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 50
+            },
+            {
+              "fdc_id": 169994,
+              "name": "韭菜",
+              "grams": 35
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 7
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.9
+            }
+          ],
+          "cooked_yield": 0.82,
+          "serving_grams": 150
+        },
+        "notes": "按家常韭菜鸡蛋糊塌子/软煎饼配比(用油 7 g, 熟制率 0.82)计算"
+      },
+      "image_prompt": "One golden pan-fried home-style Chinese chive and egg batter pancake (韭菜鸡蛋煎饼, 150g) cut into neat quarters showing tender egg-yellow pancake generously flecked with fresh green chopped chives and lightly crisped edges on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Chive and egg pancake",
+        "aliases": [
+          "Garlic chive egg pancake",
+          "Chinese chive crepe"
+        ],
+        "units": [
+          "1 pancake",
+          "½ pancake"
+        ],
+        "note": "Pan-fried batter pancake with chopped garlic chives and 1 egg; ~7 g oil"
+      }
+    },
+    {
+      "key": "radish_cake_fried",
+      "name": "萝卜丝饼",
+      "aliases": [
+        "油墩子",
+        "香煎萝卜丝饼",
+        "萝卜丝油端子"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 75
+        },
+        {
+          "label": "1 份(2 个)",
+          "grams": 150
+        }
+      ],
+      "popularity": 3,
+      "image": "radish_cake_fried.webp",
+      "note": "白萝卜丝裹面糊油炸/半煎炸，吸油约 14%",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 168451,
+              "name": "白萝卜",
+              "grams": 75
+            },
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 46
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 40
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 8
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 20
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.2
+            }
+          ],
+          "cooked_yield": 0.8,
+          "serving_grams": 150
+        },
+        "notes": "按江南街头油墩子/萝卜丝饼油炸配方(2 个约 150 g, 吸油 20 g, 熟制率 0.80)计算"
+      },
+      "image_prompt": "Two crispy golden-brown deep-fried round Chinese shredded-radish fritters (萝卜丝饼/油墩子, 75g each) with craggy crunchy exterior, one broken slightly showing tender translucent white radish strips and green scallion inside, on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Fried shredded radish fritter (youdunzi)",
+        "aliases": [
+          "Youdunzi",
+          "Fried radish cake",
+          "Daikon fritter"
+        ],
+        "units": [
+          "1 fritter",
+          "1 serving (2 pcs)"
+        ],
+        "note": "Deep-fried or shallow-fried shredded daikon batter fritter; absorbs ~14% oil"
+      }
+    },
+    {
+      "key": "qiancengbing",
+      "name": "千层饼",
+      "aliases": [
+        "发面千层饼",
+        "椒盐千层饼",
+        "家常千层饼"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 100
+        },
+        {
+          "label": "1 份",
+          "grams": 150
+        }
+      ],
+      "popularity": 3,
+      "image": "qiancengbing.webp",
+      "note": "多层油酥椒盐煎烤发面大饼，含油约 9 g/100 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 76
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 44
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 10
+            },
+            {
+              "fdc_id": 170150,
+              "name": "白芝麻",
+              "grams": 3
+            },
+            {
+              "fdc_id": 175043,
+              "name": "干酵母",
+              "grams": 0.8
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.1
+            }
+          ],
+          "cooked_yield": 0.82,
+          "serving_grams": 100
+        },
+        "notes": "按家常椒盐千层饼油酥配比及煎烤失水(熟制率 0.82)计算"
+      },
+      "image_prompt": "Two thick golden-brown triangular wedges (100g total) of Chinese multi-layered flaky flatbread (千层饼) with sesame-topped crisp crust and distinct tender stacked flaky interior layers visible along the cut sides, centered on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Thousand-layer flatbread (qiancengbing)",
+        "aliases": [
+          "Qiancengbing",
+          "Layered Chinese flatbread",
+          "Multi-layer pancake"
+        ],
+        "units": [
+          "1 piece",
+          "1 serving"
+        ],
+        "note": "Multi-layered spiced-salt leavened flatbread; ~9 g oil per 100 g"
+      }
+    },
+    {
+      "key": "jianbing_sausage",
+      "name": "杂粮煎饼(加烤肠)",
+      "aliases": [
+        "煎饼果子加烤肠",
+        "烤肠杂粮煎饼",
+        "加肠煎饼"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 套",
+          "grams": 270
+        },
+        {
+          "label": "半套",
+          "grams": 135
+        }
+      ],
+      "popularity": 4,
+      "image": "jianbing_sausage.webp",
+      "note": "杂粮煎饼含 1 个鸡蛋、薄脆、1 根烤肠、生菜及甜面酱",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 45
+            },
+            {
+              "fdc_id": 174256,
+              "name": "绿豆面",
+              "grams": 15
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 65
+            },
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 50
+            },
+            {
+              "fdc_id": 172964,
+              "name": "烤肠/热狗肠",
+              "grams": 50
+            },
+            {
+              "fdc_id": 169761,
+              "name": "薄脆面皮等效",
+              "grams": 18
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 16
+            },
+            {
+              "fdc_id": 172886,
+              "name": "甜面酱",
+              "grams": 14
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 8
+            },
+            {
+              "fdc_id": 169249,
+              "name": "生菜",
+              "grams": 18
+            }
+          ],
+          "cooked_yield": 0.89,
+          "serving_grams": 270
+        },
+        "notes": "按早餐摊杂粮煎饼加蛋加薄脆加烤肠整套配比(熟制率 0.89)计算"
+      },
+      "image_prompt": "One hearty folded golden Chinese multigrain street crepe (杂粮煎饼加烤肠, 270g) neatly halved showing a glossy grilled pork sausage, crispy golden fried cracker, cooked egg layer, crisp green lettuce, and savory dark bean sauce tucked inside on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Jianbing with grilled sausage",
+        "aliases": [
+          "Multigrain jianbing with sausage",
+          "Sausage jianbing",
+          "Savory crepe with sausage"
+        ],
+        "units": [
+          "1 crepe",
+          "½ crepe"
+        ],
+        "note": "Multigrain jianbing with 1 egg, crispy cracker, 1 sausage, lettuce, sweet bean sauce"
+      }
+    },
+    {
+      "key": "danhonggao",
+      "name": "蛋烘糕",
+      "aliases": [
+        "成都蛋烘糕",
+        "奶油蛋烘糕"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 45
+        },
+        {
+          "label": "1 份(2 个)",
+          "grams": 90
+        }
+      ],
+      "popularity": 3,
+      "image": "danhonggao.webp",
+      "note": "蛋奶面糊铜锅烘烤对折，含少量甜奶油或果酱夹心",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 36
+            },
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 26
+            },
+            {
+              "ref": "milk",
+              "grams": 30
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 12
+            },
+            {
+              "fdc_id": 170859,
+              "name": "淡奶油",
+              "grams": 10
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 3
+            },
+            {
+              "fdc_id": 172804,
+              "name": "泡打粉",
+              "grams": 0.8
+            }
+          ],
+          "cooked_yield": 0.82,
+          "serving_grams": 90
+        },
+        "notes": "按成都街头甜口蛋烘糕配方(2 个约 90 g, 熟制率 0.82)计算"
+      },
+      "image_prompt": "Two folded crescent-shaped golden-brown Chengdu egg pancakes (蛋烘糕, 45g each) with crisp lacy golden edges and soft puffy honeycombed interior lightly filled with pale vanilla cream, resting neatly on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Danhonggao (Chengdu egg griddle cake)",
+        "aliases": [
+          "Chengdu egg pancake",
+          "Egg griddle cake",
+          "Danhonggao"
+        ],
+        "units": [
+          "1 cake",
+          "1 serving (2 pcs)"
+        ],
+        "note": "Copper-griddled folded egg-milk batter cake with light sweet cream or jam filling"
+      }
+    },
+    {
+      "key": "waffle",
+      "name": "华夫饼",
+      "aliases": [
+        "原味华夫饼",
+        "比利时华夫饼",
+        "格子松饼"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 75
+        },
+        {
+          "label": "1 份(2 块)",
+          "grams": 150
+        }
+      ],
+      "popularity": 4,
+      "image": "waffle.webp",
+      "note": "原味无糖浆，含黄油、牛奶与鸡蛋",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 54
+            },
+            {
+              "ref": "milk",
+              "grams": 58
+            },
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 30
+            },
+            {
+              "fdc_id": 173430,
+              "name": "无盐黄油",
+              "grams": 14
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 10
+            },
+            {
+              "fdc_id": 172804,
+              "name": "泡打粉",
+              "grams": 2
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.4
+            }
+          ],
+          "cooked_yield": 0.86,
+          "serving_grams": 75
+        },
+        "notes": "按经典原味现烤华夫饼配方(不含糖浆, 烘烤失水熟制率 0.86)计算"
+      },
+      "image_prompt": "One crisp golden-brown round classic plain Belgian waffle (华夫饼, 75g) with deep geometric square pockets and lightly caramelized edges, no syrup or toppings, centered on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Waffle (plain)",
+        "aliases": [
+          "Plain waffle",
+          "Belgian waffle",
+          "Waffle"
+        ],
+        "units": [
+          "1 waffle",
+          "1 serving (2 pcs)"
+        ],
+        "note": "Plain without syrup; made with butter, milk, and eggs"
+      }
+    },
+    {
+      "key": "pancake_american",
+      "name": "美式松饼",
+      "aliases": [
+        "松饼",
+        "原味松饼",
+        "厚松饼"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 片",
+          "grams": 55
+        },
+        {
+          "label": "1 份(2 片)",
+          "grams": 110
+        }
+      ],
+      "popularity": 4,
+      "image": "pancake_american.webp",
+      "note": "原味无糖浆与黄油顶饰，含牛奶、鸡蛋与少量黄油",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 48
+            },
+            {
+              "ref": "milk",
+              "grams": 76
+            },
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 28
+            },
+            {
+              "fdc_id": 173430,
+              "name": "无盐黄油",
+              "grams": 7
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 8
+            },
+            {
+              "fdc_id": 172804,
+              "name": "泡打粉",
+              "grams": 2
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.4
+            }
+          ],
+          "cooked_yield": 0.88,
+          "serving_grams": 110
+        },
+        "notes": "按经典美式原味煎松饼配方(不含淋酱, 熟制率 0.88)计算"
+      },
+      "image_prompt": "A neat stack of two fluffy round golden-brown plain American buttermilk pancakes (美式松饼, 110g total) with evenly browned smooth surfaces and airy tender edges, no syrup or butter pat, centered on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "American pancake (plain)",
+        "aliases": [
+          "Plain pancake",
+          "Buttermilk pancake",
+          "Flapjack"
+        ],
+        "units": [
+          "1 pancake",
+          "1 serving (2 pcs)"
+        ],
+        "note": "Plain without syrup or butter topping; made with milk, egg, and light butter"
+      }
+    },
+    {
+      "key": "crepe",
+      "name": "可丽饼",
+      "aliases": [
+        "法式可丽饼",
+        "原味可丽饼",
+        "班戟皮"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 张",
+          "grams": 55
+        },
+        {
+          "label": "1 份(2 张)",
+          "grams": 110
+        }
+      ],
+      "popularity": 3,
+      "image": "crepe.webp",
+      "note": "原味法式蛋奶薄饼，不含额外奶油水果馅料",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2708342,
+        "notes": "USDA Survey (FNDDS) 原味法式可丽饼(Crepe, plain)"
+      },
+      "image_prompt": "Two thin delicate pale-golden plain French crepes (可丽饼, 110g total) with delicate lacy browned speckles neatly folded into soft triangles, no toppings, resting on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "French crepe (plain)",
+        "aliases": [
+          "Plain crepe",
+          "Crepe",
+          "French pancake"
+        ],
+        "units": [
+          "1 crepe",
+          "1 serving (2 pcs)"
+        ],
+        "note": "Plain French egg-milk crepe; excludes cream and fruit fillings"
+      }
+    },
+    {
+      "key": "french_toast",
+      "name": "法式吐司",
+      "aliases": [
+        "西多士",
+        "法式西多士",
+        "厚蛋吐司"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 片",
+          "grams": 65
+        },
+        {
+          "label": "1 份(2 片)",
+          "grams": 130
+        }
+      ],
+      "popularity": 4,
+      "image": "french_toast.webp",
+      "note": "原味蛋奶液浸泡煎制吐司，不含额外糖浆",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2708335,
+        "notes": "USDA Survey (FNDDS) 原味法式吐司(French toast, plain)"
+      },
+      "image_prompt": "One thick golden pan-fried slice of plain French toast (法式吐司, 65g) cleanly cut diagonally into two neat triangles showing rich egg-browned custardy crust and fluffy pale interior, no syrup, centered on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "French toast (plain)",
+        "aliases": [
+          "French toast",
+          "Plain French toast",
+          "Eggy bread"
+        ],
+        "units": [
+          "1 slice",
+          "1 serving (2 slices)"
+        ],
+        "note": "Plain egg-and-milk soaked pan-fried toast; excludes syrup"
+      }
+    },
+    {
+      "key": "cheese_baked_toast",
+      "name": "芝士焗吐司",
+      "aliases": [
+        "岩烧乳酪吐司",
+        "烤芝士吐司",
+        "焗芝士吐司"
+      ],
+      "category": "pastry",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 片",
+          "grams": 80
+        },
+        {
+          "label": "半片",
+          "grams": 40
+        }
+      ],
+      "popularity": 3,
+      "image": "cheese_baked_toast.webp",
+      "note": "厚白吐司涂黄油铺马苏里拉芝士烘烤",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 172818,
+              "name": "白吐司面包",
+              "grams": 48
+            },
+            {
+              "fdc_id": 170845,
+              "name": "马苏里拉芝士",
+              "grams": 25
+            },
+            {
+              "fdc_id": 173430,
+              "name": "无盐黄油",
+              "grams": 6
+            },
+            {
+              "fdc_id": 171275,
+              "name": "炼乳",
+              "grams": 5
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 80
+        },
+        "notes": "按烘焙坊芝士焗吐司单片配比(白吐司+马苏里拉芝士+黄油炼乳, 烘烤熟制率 0.92)计算"
+      },
+      "image_prompt": "One thick slice of oven-baked golden cheese toast (芝士焗吐司, 80g) topped with bubbly melted pale-yellow mozzarella cheese blistered with rich amber-brown caramelized spots on crisp golden bread crust, centered on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Baked cheese toast",
+        "aliases": [
+          "Cheese toast",
+          "Melted cheese toast",
+          "Lava cheese toast"
+        ],
+        "units": [
+          "1 slice",
+          "½ slice"
+        ],
+        "note": "Thick white toast spread with butter and baked with mozzarella cheese"
+      }
+    }
+  ]
+}

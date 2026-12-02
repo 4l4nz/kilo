@@ -1,0 +1,1395 @@
+{
+  "category": "nut",
+  "items": [
+    {
+      "key": "almond",
+      "name": "杏仁",
+      "aliases": [
+        "巴旦木",
+        "美国大杏仁",
+        "原味杏仁",
+        "扁桃仁"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小把",
+          "grams": 25
+        },
+        {
+          "label": "10 颗",
+          "grams": 12
+        }
+      ],
+      "popularity": 5,
+      "image": "almond.webp",
+      "note": "去壳原味果仁",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170567,
+        "notes": "USDA SR Legacy 原味甜杏仁(巴旦木)"
+      },
+      "image_prompt": "One small handful (25g, about 20 pieces) of plump warm-brown whole almonds with natural grooved skins neatly clustered in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Almonds",
+        "aliases": [
+          "Raw almonds",
+          "Roasted almonds",
+          "Almond"
+        ],
+        "units": [
+          "1 small handful",
+          "10 almonds"
+        ],
+        "note": "Shelled plain kernels"
+      }
+    },
+    {
+      "key": "walnut",
+      "name": "核桃",
+      "aliases": [
+        "核桃仁",
+        "原味核桃",
+        "生核桃仁",
+        "纸皮核桃仁"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小把",
+          "grams": 25
+        },
+        {
+          "label": "2 个(果仁)",
+          "grams": 15
+        }
+      ],
+      "popularity": 5,
+      "image": "walnut.webp",
+      "note": "去壳核桃仁可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170187,
+        "notes": "USDA SR Legacy 干核桃仁(English walnuts)"
+      },
+      "image_prompt": "One small handful (25g) of golden-tan whole English walnut halves showing crisp brain-like ridges neatly arranged in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Walnuts",
+        "aliases": [
+          "Walnut kernels",
+          "Raw walnuts",
+          "English walnuts"
+        ],
+        "units": [
+          "1 small handful",
+          "2 walnuts (kernels)"
+        ],
+        "note": "Shelled edible walnut kernels"
+      }
+    },
+    {
+      "key": "peanut",
+      "name": "花生(烤)",
+      "aliases": [
+        "花生",
+        "烤花生",
+        "熟花生",
+        "干烤花生米"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小把",
+          "grams": 25
+        },
+        {
+          "label": "15 颗",
+          "grams": 15
+        }
+      ],
+      "popularity": 5,
+      "image": "peanut.webp",
+      "note": "去壳干烤花生仁，非油炸",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173806,
+        "notes": "USDA SR Legacy 原味无盐干烤花生仁"
+      },
+      "image_prompt": "One small handful (25g) of golden-tan dry-roasted blanched peanut kernels and halves with lightly toasted speckles neatly clustered in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Peanuts (roasted)",
+        "aliases": [
+          "Dry-roasted peanuts",
+          "Roasted peanuts",
+          "Peanuts"
+        ],
+        "units": [
+          "1 small handful",
+          "15 peanuts"
+        ],
+        "note": "Shelled dry-roasted peanuts, not fried"
+      }
+    },
+    {
+      "key": "peanut_boiled",
+      "name": "花生(水煮)",
+      "aliases": [
+        "水煮花生",
+        "五香煮花生",
+        "盐水花生"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小把",
+          "grams": 30
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "peanut_boiled.webp",
+      "note": "仅计去壳可食花生仁重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174260,
+        "notes": "USDA SR Legacy 盐水煮花生仁"
+      },
+      "image_prompt": "One serving (100g) of plump moist pale-pinkish boiled Chinese peanuts neatly shelled in a small minimalist matte white ceramic bowl, with a couple of wet beige shells tucked neatly at the rim.",
+      "en": {
+        "name": "Peanuts (boiled)",
+        "aliases": [
+          "Boiled peanuts",
+          "Salted boiled peanuts"
+        ],
+        "units": [
+          "1 small handful",
+          "1 serving"
+        ],
+        "note": "Shelled edible peanut kernels only"
+      }
+    },
+    {
+      "key": "peanut_raw",
+      "name": "花生(生)",
+      "aliases": [
+        "生花生",
+        "生花生米",
+        "花生米(生)"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小把",
+          "grams": 25
+        },
+        {
+          "label": "1 份",
+          "grams": 50
+        }
+      ],
+      "popularity": 3,
+      "image": "peanut_raw.webp",
+      "note": "去壳生花生米重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172430,
+        "notes": "USDA SR Legacy 去壳生花生仁"
+      },
+      "image_prompt": "One small handful (25g) of raw red-skinned Chinese peanut kernels neatly gathered in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Peanuts (raw)",
+        "aliases": [
+          "Raw peanuts",
+          "Uncooked peanuts"
+        ],
+        "units": [
+          "1 small handful",
+          "1 serving"
+        ],
+        "note": "Shelled raw peanut kernels"
+      }
+    },
+    {
+      "key": "cashew",
+      "name": "腰果",
+      "aliases": [
+        "烤腰果",
+        "原味腰果",
+        "炭烤腰果"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小把",
+          "grams": 25
+        },
+        {
+          "label": "10 颗",
+          "grams": 15
+        }
+      ],
+      "popularity": 4,
+      "image": "cashew.webp",
+      "note": "原味干烤腰果仁",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170571,
+        "notes": "USDA SR Legacy 原味无盐干烤腰果"
+      },
+      "image_prompt": "One small handful (25g, about 15 pieces) of plump golden-beige dry-roasted whole cashew nuts neatly clustered in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Cashews",
+        "aliases": [
+          "Roasted cashews",
+          "Plain cashews",
+          "Cashew nuts"
+        ],
+        "units": [
+          "1 small handful",
+          "10 cashews"
+        ],
+        "note": "Plain dry-roasted cashew kernels"
+      }
+    },
+    {
+      "key": "pistachio",
+      "name": "开心果",
+      "aliases": [
+        "原味开心果",
+        "开心果仁",
+        "烤开心果"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小把",
+          "grams": 25
+        },
+        {
+          "label": "15 颗",
+          "grams": 15
+        }
+      ],
+      "popularity": 4,
+      "image": "pistachio.webp",
+      "note": "仅计去壳果仁可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170185,
+        "notes": "USDA SR Legacy 原味无盐干烤开心果仁"
+      },
+      "image_prompt": "One small handful (25g) of vibrant pale-green and purplish-skinned roasted shelled pistachio kernels neatly gathered in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Pistachios",
+        "aliases": [
+          "Roasted pistachios",
+          "Shelled pistachios",
+          "Pistachio nuts"
+        ],
+        "units": [
+          "1 small handful",
+          "15 pistachios"
+        ],
+        "note": "Shelled edible kernels only"
+      }
+    },
+    {
+      "key": "macadamia",
+      "name": "夏威夷果",
+      "aliases": [
+        "澳洲坚果",
+        "夏威夷果仁",
+        "奶油夏威夷果"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小把",
+          "grams": 25
+        },
+        {
+          "label": "5 颗",
+          "grams": 15
+        }
+      ],
+      "popularity": 4,
+      "image": "macadamia.webp",
+      "note": "仅计去壳果仁可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170179,
+        "notes": "USDA SR Legacy 原味无盐干烤夏威夷果仁"
+      },
+      "image_prompt": "One small handful (25g, about 8 plump round pieces) of creamy pale ivory-golden roasted whole macadamia nut kernels neatly gathered in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Macadamia nuts",
+        "aliases": [
+          "Macadamias",
+          "Roasted macadamia nuts"
+        ],
+        "units": [
+          "1 small handful",
+          "5 macadamias"
+        ],
+        "note": "Shelled edible kernels only"
+      }
+    },
+    {
+      "key": "pecan",
+      "name": "碧根果",
+      "aliases": [
+        "山核桃",
+        "长寿果",
+        "碧根果仁",
+        "美国山核桃"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小把",
+          "grams": 25
+        },
+        {
+          "label": "5 颗",
+          "grams": 15
+        }
+      ],
+      "popularity": 4,
+      "image": "pecan.webp",
+      "note": "仅计去壳果仁可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170183,
+        "notes": "USDA SR Legacy 原味无盐干烤碧根果仁"
+      },
+      "image_prompt": "One small handful (25g) of rich reddish-brown elongated roasted whole pecan halves with clean longitudinal grooves neatly gathered in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Pecans",
+        "aliases": [
+          "Pecan nuts",
+          "Roasted pecans",
+          "Pecan halves"
+        ],
+        "units": [
+          "1 small handful",
+          "5 pecans"
+        ],
+        "note": "Shelled edible kernels only"
+      }
+    },
+    {
+      "key": "hazelnut",
+      "name": "榛子",
+      "aliases": [
+        "榛子仁",
+        "烤榛子",
+        "东北榛子"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小把",
+          "grams": 25
+        },
+        {
+          "label": "15 颗",
+          "grams": 20
+        }
+      ],
+      "popularity": 3,
+      "image": "hazelnut.webp",
+      "note": "仅计去壳果仁可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170583,
+        "notes": "USDA SR Legacy 原味无盐干烤榛子仁"
+      },
+      "image_prompt": "One small handful (25g) of round glossy light golden-brown dry-roasted shelled hazelnut kernels neatly clustered in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Hazelnuts",
+        "aliases": [
+          "Roasted hazelnuts",
+          "Filberts",
+          "Hazelnut kernels"
+        ],
+        "units": [
+          "1 small handful",
+          "15 hazelnuts"
+        ],
+        "note": "Shelled edible kernels only"
+      }
+    },
+    {
+      "key": "pine_nut",
+      "name": "松子",
+      "aliases": [
+        "松子仁",
+        "开口松子",
+        "东北松子",
+        "红松子"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小把",
+          "grams": 20
+        },
+        {
+          "label": "1 勺",
+          "grams": 10
+        }
+      ],
+      "popularity": 3,
+      "image": "pine_nut.webp",
+      "note": "仅计去壳果仁可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170591,
+        "notes": "USDA SR Legacy 干松子仁"
+      },
+      "image_prompt": "One small handful (20g) of smooth plump pale ivory teardrop-shaped shelled pine nut kernels neatly piled in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Pine nuts",
+        "aliases": [
+          "Pine nut kernels",
+          "Pignoli"
+        ],
+        "units": [
+          "1 small handful",
+          "1 tablespoon"
+        ],
+        "note": "Shelled edible kernels only"
+      }
+    },
+    {
+      "key": "brazil_nut",
+      "name": "巴西坚果",
+      "aliases": [
+        "巴西果",
+        "鲍鱼果",
+        "巴西栗"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "2 颗",
+          "grams": 10
+        },
+        {
+          "label": "1 小把",
+          "grams": 25
+        }
+      ],
+      "popularity": 2,
+      "image": "brazil_nut.webp",
+      "note": "去壳果仁，富硒，建议每日 1–2 颗",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170569,
+        "notes": "USDA SR Legacy 干巴西坚果仁"
+      },
+      "image_prompt": "Five large smooth crescent-shaped shelled Brazil nuts (25g) with creamy white meat and thin flaky brown skin traces arranged neatly in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Brazil nuts",
+        "aliases": [
+          "Shelled Brazil nuts",
+          "Brazil nut kernels"
+        ],
+        "units": [
+          "2 nuts",
+          "1 small handful"
+        ],
+        "note": "Shelled kernels; rich in selenium, 1-2 nuts per day recommended"
+      }
+    },
+    {
+      "key": "chestnut_roasted",
+      "name": "板栗(糖炒)",
+      "aliases": [
+        "糖炒板栗",
+        "烤板栗",
+        "栗子",
+        "炒栗子"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "5 颗",
+          "grams": 50
+        }
+      ],
+      "popularity": 4,
+      "image": "chestnut_roasted.webp",
+      "note": "仅计去壳栗肉可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170573,
+        "notes": "USDA SR Legacy 中国烤板栗肉"
+      },
+      "image_prompt": "One serving (100g) of glossy golden-yellow peeled Chinese roasted chestnuts with light caramelized edges neatly piled in a small minimalist matte white ceramic bowl.",
+      "en": {
+        "name": "Sugar-roasted chestnuts",
+        "aliases": [
+          "Roasted chestnuts",
+          "Chestnuts"
+        ],
+        "units": [
+          "1 serving",
+          "5 chestnuts"
+        ],
+        "note": "Shelled edible chestnut meat only"
+      }
+    },
+    {
+      "key": "chestnut_boiled",
+      "name": "板栗(水煮)",
+      "aliases": [
+        "水煮板栗",
+        "熟板栗仁",
+        "蒸板栗",
+        "即食甘栗仁"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 袋",
+          "grams": 80
+        },
+        {
+          "label": "5 颗",
+          "grams": 50
+        }
+      ],
+      "popularity": 3,
+      "image": "chestnut_boiled.webp",
+      "note": "去壳蒸煮栗肉可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170166,
+        "notes": "USDA SR Legacy 中国蒸煮板栗肉"
+      },
+      "image_prompt": "One serving (80g) of soft tender matte golden-yellow steamed peeled Chinese chestnut kernels neatly arranged in a small minimalist matte white ceramic bowl.",
+      "en": {
+        "name": "Chestnuts (boiled)",
+        "aliases": [
+          "Boiled chestnuts",
+          "Steamed chestnuts"
+        ],
+        "units": [
+          "1 bag",
+          "5 chestnuts"
+        ],
+        "note": "Shelled steamed or boiled edible chestnut meat"
+      }
+    },
+    {
+      "key": "ginkgo_nut",
+      "name": "白果",
+      "aliases": [
+        "银杏果",
+        "白果仁",
+        "烤白果"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "10 颗",
+          "grams": 20
+        },
+        {
+          "label": "1 份",
+          "grams": 50
+        }
+      ],
+      "popularity": 2,
+      "image": "ginkgo_nut.webp",
+      "note": "去壳果仁，须彻底熟食且单次不宜过量",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170584,
+        "notes": "USDA SR Legacy 去壳白果仁(银杏果)"
+      },
+      "image_prompt": "Ten translucent pale jade-yellow peeled oval ginkgo nut kernels (20g) with smooth glossy sheen neatly arranged in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Ginkgo nuts",
+        "aliases": [
+          "Ginkgo seeds",
+          "Baiguo"
+        ],
+        "units": [
+          "10 nuts",
+          "1 serving"
+        ],
+        "note": "Shelled kernels; must be thoroughly cooked and eaten in moderation"
+      }
+    },
+    {
+      "key": "sunflower_seed",
+      "name": "瓜子(葵花籽)",
+      "aliases": [
+        "葵花籽",
+        "瓜子",
+        "原味瓜子",
+        "瓜子仁"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小把",
+          "grams": 20
+        },
+        {
+          "label": "1 份",
+          "grams": 50
+        }
+      ],
+      "popularity": 5,
+      "image": "sunflower_seed.webp",
+      "note": "仅计去壳瓜子仁重（带壳约 2 倍重）",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170563,
+        "notes": "USDA SR Legacy 原味无盐干烤葵花籽仁"
+      },
+      "image_prompt": "One small handful (20g) of plump grey-beige dry-roasted shelled sunflower seed kernels neatly heaped in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Sunflower seeds (kernels)",
+        "aliases": [
+          "Sunflower seeds",
+          "Roasted sunflower seeds"
+        ],
+        "units": [
+          "1 small handful",
+          "1 serving"
+        ],
+        "note": "Shelled kernels only (in-shell weight is ~2x)"
+      }
+    },
+    {
+      "key": "pumpkin_seed",
+      "name": "南瓜籽",
+      "aliases": [
+        "南瓜籽仁",
+        "白瓜子",
+        "烤南瓜籽"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小把",
+          "grams": 20
+        },
+        {
+          "label": "1 勺",
+          "grams": 10
+        }
+      ],
+      "popularity": 4,
+      "image": "pumpkin_seed.webp",
+      "note": "仅计去壳南瓜籽仁重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170557,
+        "notes": "USDA SR Legacy 原味无盐烤南瓜籽仁"
+      },
+      "image_prompt": "One small handful (20g) of flat oval deep olive-green dry-roasted shelled pumpkin seed kernels (pepitas) neatly piled in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Pumpkin seeds",
+        "aliases": [
+          "Pepitas",
+          "Roasted pumpkin seeds",
+          "Pumpkin seed kernels"
+        ],
+        "units": [
+          "1 small handful",
+          "1 tablespoon"
+        ],
+        "note": "Shelled pumpkin seed kernels only"
+      }
+    },
+    {
+      "key": "watermelon_seed",
+      "name": "西瓜籽",
+      "aliases": [
+        "黑瓜子",
+        "西瓜子",
+        "打瓜子",
+        "西瓜籽仁"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小把",
+          "grams": 20
+        },
+        {
+          "label": "1 份",
+          "grams": 50
+        }
+      ],
+      "popularity": 3,
+      "image": "watermelon_seed.webp",
+      "note": "仅计去壳果仁重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169407,
+        "notes": "USDA SR Legacy 干西瓜籽仁"
+      },
+      "image_prompt": "One small handful (20g) of small flat teardrop-shaped creamy ivory-beige shelled watermelon seed kernels neatly gathered in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Watermelon seeds",
+        "aliases": [
+          "Watermelon seed kernels",
+          "Roasted watermelon seeds"
+        ],
+        "units": [
+          "1 small handful",
+          "1 serving"
+        ],
+        "note": "Shelled kernels only"
+      }
+    },
+    {
+      "key": "black_sesame",
+      "name": "黑芝麻",
+      "aliases": [
+        "熟黑芝麻",
+        "烤黑芝麻",
+        "黑芝麻粒"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 10
+        },
+        {
+          "label": "1 份",
+          "grams": 20
+        }
+      ],
+      "popularity": 4,
+      "image": "black_sesame.webp",
+      "note": null,
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170150,
+        "notes": "USDA SR Legacy 整粒干芝麻(对应黑芝麻)"
+      },
+      "image_prompt": "One tablespoon (10g) of tiny glossy jet-black whole roasted black sesame seeds neatly mounded in a tiny minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Black sesame seeds",
+        "aliases": [
+          "Roasted black sesame",
+          "Black sesame"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 serving"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "white_sesame",
+      "name": "白芝麻",
+      "aliases": [
+        "熟白芝麻",
+        "烤白芝麻",
+        "芝麻"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 10
+        },
+        {
+          "label": "1 份",
+          "grams": 20
+        }
+      ],
+      "popularity": 3,
+      "image": "white_sesame.webp",
+      "note": null,
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170151,
+        "notes": "USDA SR Legacy 烘焙整粒芝麻(对应熟白芝麻)"
+      },
+      "image_prompt": "One tablespoon (10g) of tiny warm toasted golden-ivory white sesame seeds neatly mounded in a tiny minimalist matte white ceramic dish.",
+      "en": {
+        "name": "White sesame seeds",
+        "aliases": [
+          "Sesame seeds",
+          "Roasted sesame seeds",
+          "White sesame"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 serving"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "chia_seed",
+      "name": "奇亚籽",
+      "aliases": [
+        "鼠尾草籽",
+        "黑奇亚籽",
+        "白奇亚籽"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 12
+        },
+        {
+          "label": "1 份",
+          "grams": 15
+        }
+      ],
+      "popularity": 4,
+      "image": "chia_seed.webp",
+      "note": "干籽重，泡水后吸水膨胀",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2707590,
+        "notes": "USDA Survey (FNDDS) 干奇亚籽"
+      },
+      "image_prompt": "One tablespoon (12g) of tiny speckled charcoal-grey, black, and white dry chia seeds neatly mounded in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Chia seeds",
+        "aliases": [
+          "Dry chia seeds",
+          "Black chia seeds"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 serving"
+        ],
+        "note": "Dry seed weight; absorbs water and swells when soaked"
+      }
+    },
+    {
+      "key": "flax_seed",
+      "name": "亚麻籽",
+      "aliases": [
+        "熟亚麻籽",
+        "亚麻籽粉",
+        "胡麻籽"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 10
+        },
+        {
+          "label": "1 份",
+          "grams": 15
+        }
+      ],
+      "popularity": 3,
+      "image": "flax_seed.webp",
+      "note": null,
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169414,
+        "notes": "USDA SR Legacy 整粒亚麻籽"
+      },
+      "image_prompt": "One tablespoon (10g) of glossy smooth flat reddish-amber brown flaxseeds neatly mounded in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Flaxseeds",
+        "aliases": [
+          "Flax seeds",
+          "Linseeds",
+          "Whole flaxseeds"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 serving"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "hemp_seed",
+      "name": "汉麻籽",
+      "aliases": [
+        "火麻仁",
+        "大麻籽",
+        "去壳汉麻籽"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 10
+        },
+        {
+          "label": "1 份",
+          "grams": 20
+        }
+      ],
+      "popularity": 2,
+      "image": "hemp_seed.webp",
+      "note": null,
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170148,
+        "notes": "USDA SR Legacy 去壳汉麻籽仁"
+      },
+      "image_prompt": "One tablespoon (10g) of tiny soft creamy white-and-pale-green hulled hemp seed hearts neatly mounded in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Hemp seeds",
+        "aliases": [
+          "Hemp hearts",
+          "Shelled hemp seeds"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 serving"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "daily_mixed_nuts",
+      "name": "每日坚果",
+      "aliases": [
+        "混合坚果",
+        "综合坚果",
+        "混合每日坚果",
+        "坚果果干"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小包",
+          "grams": 25
+        },
+        {
+          "label": "1 把",
+          "grams": 30
+        }
+      ],
+      "popularity": 5,
+      "image": "daily_mixed_nuts.webp",
+      "note": "约 70% 原味坚果搭配 30% 蔓越莓干与葡萄干",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 170567,
+              "name": "杏仁",
+              "grams": 20
+            },
+            {
+              "fdc_id": 170187,
+              "name": "核桃仁",
+              "grams": 20
+            },
+            {
+              "fdc_id": 170571,
+              "name": "腰果",
+              "grams": 15
+            },
+            {
+              "fdc_id": 170583,
+              "name": "榛子仁",
+              "grams": 15
+            },
+            {
+              "fdc_id": 171723,
+              "name": "蔓越莓干",
+              "grams": 15
+            },
+            {
+              "fdc_id": 168165,
+              "name": "葡萄干",
+              "grams": 15
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 25
+        },
+        "notes": "按常见每日坚果小包装约 70% 原味坚果(杏仁/核桃/腰果/榛子) + 30% 果干(蔓越莓干/葡萄干)配比计算"
+      },
+      "image_prompt": "One daily pack portion (25g) of mixed roasted almonds, walnut halves, whole cashews, hazelnuts, ruby-red dried cranberries, and dark raisins neatly blended in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Mixed nuts with dried fruit",
+        "aliases": [
+          "Daily mixed nuts",
+          "Trail mix",
+          "Mixed nuts pack"
+        ],
+        "units": [
+          "1 packet",
+          "1 handful"
+        ],
+        "note": "~70% plain nuts and 30% dried cranberries and raisins"
+      }
+    },
+    {
+      "key": "coconut_meat",
+      "name": "椰子肉(鲜)",
+      "aliases": [
+        "鲜椰肉",
+        "椰肉",
+        "生椰子肉",
+        "老椰肉"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 50
+        },
+        {
+          "label": "1 块",
+          "grams": 30
+        }
+      ],
+      "popularity": 3,
+      "image": "coconut_meat.webp",
+      "note": "去硬壳后的新鲜白色椰肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170169,
+        "notes": "USDA SR Legacy 新鲜生椰子肉"
+      },
+      "image_prompt": "Several clean fresh pure-white thick curved chunks (50g) of raw coconut meat showing subtle dark brown thin outer skin edges resting neatly on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Coconut meat (fresh)",
+        "aliases": [
+          "Fresh coconut",
+          "Raw coconut meat",
+          "Coconut flesh"
+        ],
+        "units": [
+          "1 serving",
+          "1 piece"
+        ],
+        "note": "Fresh white coconut meat removed from hard shell"
+      }
+    },
+    {
+      "key": "coconut_shredded",
+      "name": "椰蓉(干)",
+      "aliases": [
+        "干椰蓉",
+        "不加糖椰蓉",
+        "椰丝",
+        "椰子片"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 10
+        },
+        {
+          "label": "1 份",
+          "grams": 25
+        }
+      ],
+      "popularity": 2,
+      "image": "coconut_shredded.webp",
+      "note": "不额外加糖干椰蓉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170170,
+        "notes": "USDA SR Legacy 无糖干椰蓉"
+      },
+      "image_prompt": "One portion (25g) of fine snowy-white desiccated unsweetened shredded coconut flakes neatly heaped in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Shredded coconut (dried)",
+        "aliases": [
+          "Desiccated coconut",
+          "Unsweetened shredded coconut",
+          "Coconut flakes"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 serving"
+        ],
+        "note": "Dried shredded coconut with no added sugar"
+      }
+    },
+    {
+      "key": "lotus_seed_dry",
+      "name": "莲子(干)",
+      "aliases": [
+        "干莲子",
+        "白莲子",
+        "湘莲",
+        "莲子"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 30
+        },
+        {
+          "label": "1 把",
+          "grams": 20
+        }
+      ],
+      "popularity": 3,
+      "image": "lotus_seed_dry.webp",
+      "note": "去芯干莲子重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170149,
+        "notes": "USDA SR Legacy 干莲子"
+      },
+      "image_prompt": "One portion (30g) of smooth oval creamy pale-ivory dried white lotus seeds neatly gathered in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Lotus seeds (dried)",
+        "aliases": [
+          "Dried lotus seeds",
+          "Lotus seeds",
+          "White lotus seeds"
+        ],
+        "units": [
+          "1 serving",
+          "1 handful"
+        ],
+        "note": "Cored dry lotus seed weight"
+      }
+    },
+    {
+      "key": "amber_walnut",
+      "name": "琥珀核桃",
+      "aliases": [
+        "琥珀核桃仁",
+        "糖衣核桃",
+        "蜜汁核桃"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小把",
+          "grams": 25
+        },
+        {
+          "label": "1 份",
+          "grams": 50
+        }
+      ],
+      "popularity": 3,
+      "image": "amber_walnut.webp",
+      "note": "裹糖烤制核桃仁，含添加糖",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170593,
+        "notes": "USDA SR Legacy 裹糖琥珀核桃仁"
+      },
+      "image_prompt": "One small handful (25g) of glossy amber-caramelized Chinese sugar-glazed walnut halves (琥珀核桃) lightly speckled with toasted white sesame seeds in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Candied walnuts",
+        "aliases": [
+          "Amber walnuts",
+          "Glazed walnuts",
+          "Honey-roasted walnuts"
+        ],
+        "units": [
+          "1 small handful",
+          "1 serving"
+        ],
+        "note": "Sugar-coated roasted walnuts; contains added sugar"
+      }
+    },
+    {
+      "key": "coated_peanut",
+      "name": "鱼皮花生",
+      "aliases": [
+        "裹衣花生",
+        "多味花生",
+        "酥皮花生"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小把",
+          "grams": 25
+        },
+        {
+          "label": "1 份",
+          "grams": 50
+        }
+      ],
+      "popularity": 3,
+      "image": "coated_peanut.webp",
+      "note": "面粉糖油裹衣烘焙花生零食",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173806,
+              "name": "烤花生仁",
+              "grams": 55
+            },
+            {
+              "fdc_id": 169761,
+              "name": "面粉",
+              "grams": 25
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 8
+            },
+            {
+              "fdc_id": 171411,
+              "name": "植物油",
+              "grams": 8
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 3
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1
+            }
+          ],
+          "cooked_yield": 0.96,
+          "serving_grams": 25
+        },
+        "notes": "按常见鱼皮花生配比(花生仁 55% + 烘焙小麦糖油酥壳 45%, 熟制率 0.96)计算"
+      },
+      "image_prompt": "One small handful (25g) of round crispy golden-tan flour-coated Chinese cracker peanuts (鱼皮花生) with smooth lightly speckled crunchy shells neatly gathered in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Flour-coated peanuts",
+        "aliases": [
+          "Cracker peanuts",
+          "Coated peanuts",
+          "Japanese-style peanuts"
+        ],
+        "units": [
+          "1 small handful",
+          "1 serving"
+        ],
+        "note": "Baked peanut snack coated with flour, sugar, and oil"
+      }
+    },
+    {
+      "key": "roasted_chickpea",
+      "name": "烤鹰嘴豆",
+      "aliases": [
+        "香酥鹰嘴豆",
+        "烤鹰嘴豆零食",
+        "干烤鹰嘴豆"
+      ],
+      "category": "nut",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小把",
+          "grams": 25
+        },
+        {
+          "label": "1 份",
+          "grams": 50
+        }
+      ],
+      "popularity": 3,
+      "image": "roasted_chickpea.webp",
+      "note": "无油或微油干烤即食脆豆",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2779255,
+        "notes": "USDA Foundation 膨化干烤脆鹰嘴豆"
+      },
+      "image_prompt": "One small handful (25g) of crunchy golden-amber dry-roasted chickpeas with lightly blistered crisp texture neatly clustered in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Roasted chickpeas",
+        "aliases": [
+          "Crispy chickpeas",
+          "Dry-roasted chickpeas",
+          "Chickpea snack"
+        ],
+        "units": [
+          "1 small handful",
+          "1 serving"
+        ],
+        "note": "Ready-to-eat dry-roasted crispy chickpeas with little or no oil"
+      }
+    }
+  ]
+}

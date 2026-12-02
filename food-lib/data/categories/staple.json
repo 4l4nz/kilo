@@ -1,0 +1,5217 @@
+{
+  "category": "staple",
+  "items": [
+    {
+      "key": "rice",
+      "name": "米饭",
+      "aliases": [
+        "白米饭",
+        "大米饭",
+        "蒸米饭",
+        "白饭"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 150
+        },
+        {
+          "label": "1 小碗",
+          "grams": 100
+        },
+        {
+          "label": "1 大碗",
+          "grams": 220
+        }
+      ],
+      "popularity": 5,
+      "image": "rice.webp",
+      "note": null,
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168878,
+        "notes": "USDA SR Legacy 熟白米饭(长粒, 未加盐)"
+      },
+      "image_prompt": "A single small minimalist matte white ceramic bowl filled with one standard home portion (150g) of fluffy freshly steamed Chinese white rice.",
+      "en": {
+        "name": "Steamed rice",
+        "aliases": [
+          "White rice",
+          "Plain rice",
+          "Cooked rice"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl",
+          "1 large bowl"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "rice_raw",
+      "name": "大米(生)",
+      "aliases": [
+        "大米",
+        "生大米",
+        "白米",
+        "粳米"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 75
+        },
+        {
+          "label": "1 量杯",
+          "grams": 150
+        }
+      ],
+      "popularity": 4,
+      "image": "rice_raw.webp",
+      "note": "生干重，约煮出 2.2 倍重熟米饭",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168877,
+        "notes": "USDA SR Legacy 生白大米"
+      },
+      "image_prompt": "One small portion (75g) of raw uncooked polished white short-grain rice grains neatly gathered in a small minimalist matte white ceramic bowl.",
+      "en": {
+        "name": "White rice (raw)",
+        "aliases": [
+          "Uncooked white rice",
+          "Raw rice",
+          "Dry white rice"
+        ],
+        "units": [
+          "1 serving",
+          "1 measuring cup"
+        ],
+        "note": "Dry raw weight; yields ~2.2x weight in cooked rice"
+      }
+    },
+    {
+      "key": "brown_rice",
+      "name": "糙米饭",
+      "aliases": [
+        "熟糙米",
+        "煮糙米",
+        "糙米米饭"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 150
+        },
+        {
+          "label": "1 小碗",
+          "grams": 100
+        },
+        {
+          "label": "1 大碗",
+          "grams": 220
+        }
+      ],
+      "popularity": 5,
+      "image": "brown_rice.webp",
+      "image_prompt": "One small minimalist matte white ceramic bowl filled with one standard serving (150g) of fluffy freshly steamed warm light-brown whole-grain brown rice.",
+      "note": "全谷物蒸熟米饭，保留米糠层",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169704,
+        "notes": "USDA SR Legacy 熟糙米饭(长粒, 未加盐)"
+      },
+      "en": {
+        "name": "Brown rice (cooked)",
+        "aliases": [
+          "Steamed brown rice",
+          "Cooked brown rice",
+          "Brown rice"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl",
+          "1 large bowl"
+        ],
+        "note": "Steamed whole-grain rice with bran layer intact"
+      }
+    },
+    {
+      "key": "brown_rice_raw",
+      "name": "糙米(生)",
+      "aliases": [
+        "糙米",
+        "生糙米",
+        "干糙米"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 75
+        },
+        {
+          "label": "1 量杯",
+          "grams": 150
+        }
+      ],
+      "popularity": 4,
+      "image": "brown_rice_raw.webp",
+      "image_prompt": "One portion (75g) of raw uncooked tan-beige whole-grain brown rice neatly heaped in a small minimalist matte white ceramic bowl.",
+      "note": "生干重，约煮出 2.3 倍重熟糙米饭",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169703,
+        "notes": "USDA SR Legacy 生糙米(长粒)"
+      },
+      "en": {
+        "name": "Brown rice (raw)",
+        "aliases": [
+          "Uncooked brown rice",
+          "Raw brown rice",
+          "Dry brown rice"
+        ],
+        "units": [
+          "1 serving",
+          "1 measuring cup"
+        ],
+        "note": "Dry raw weight; yields ~2.3x weight in cooked brown rice"
+      }
+    },
+    {
+      "key": "black_rice_raw",
+      "name": "黑米(生)",
+      "aliases": [
+        "黑米",
+        "生黑米",
+        "干黑米",
+        "黑粳米"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 75
+        },
+        {
+          "label": "1 量杯",
+          "grams": 150
+        }
+      ],
+      "popularity": 4,
+      "image": "black_rice_raw.webp",
+      "image_prompt": "One portion (75g) of raw uncooked glossy jet-black Chinese black rice grains neatly piled in a small minimalist matte white ceramic bowl.",
+      "note": "生干重，富含花青素与膳食纤维",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2710825,
+        "notes": "USDA Foundation Foods 未强化生黑米"
+      },
+      "en": {
+        "name": "Black rice (raw)",
+        "aliases": [
+          "Uncooked black rice",
+          "Raw black rice",
+          "Forbidden rice (raw)"
+        ],
+        "units": [
+          "1 serving",
+          "1 measuring cup"
+        ],
+        "note": "Dry raw weight; rich in anthocyanins and dietary fiber"
+      }
+    },
+    {
+      "key": "black_rice",
+      "name": "黑米饭",
+      "aliases": [
+        "熟黑米",
+        "蒸黑米饭",
+        "煮黑米"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 150
+        },
+        {
+          "label": "1 小碗",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "black_rice.webp",
+      "image_prompt": "One small minimalist matte white ceramic bowl filled with one serving (150g) of freshly steamed glossy deep dark purple-black cooked black rice.",
+      "note": "不加油盐蒸熟黑米饭",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "black_rice_raw",
+              "grams": 100
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 180
+            }
+          ],
+          "cooked_yield": 0.95,
+          "serving_grams": 150
+        },
+        "notes": "100 g 生黑米加 180 g 水蒸熟(熟制率 0.95, 出品约 266 g 熟黑米饭)"
+      },
+      "en": {
+        "name": "Black rice (cooked)",
+        "aliases": [
+          "Steamed black rice",
+          "Cooked black rice",
+          "Forbidden rice (cooked)"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Steamed black rice with no added oil or salt"
+      }
+    },
+    {
+      "key": "purple_rice",
+      "name": "紫米饭",
+      "aliases": [
+        "紫米",
+        "黑糯米饭",
+        "血糯米饭",
+        "蒸紫米"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 150
+        },
+        {
+          "label": "1 小碗",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "black_rice.webp",
+      "note": "软糯无糖蒸熟紫米饭",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "black_rice_raw",
+              "grams": 50
+            },
+            {
+              "fdc_id": 168883,
+              "name": "生糯米",
+              "grams": 50
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 170
+            }
+          ],
+          "cooked_yield": 0.95,
+          "serving_grams": 150
+        },
+        "notes": "按常见紫米/黑糯米口感以 1:1 黑米与糯米配水蒸熟计算(出品约 256 g)"
+      },
+      "en": {
+        "name": "Purple rice (cooked)",
+        "aliases": [
+          "Steamed purple rice",
+          "Black glutinous rice (cooked)",
+          "Purple sticky rice"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Soft, sticky unsweetened steamed purple rice"
+      }
+    },
+    {
+      "key": "glutinous_rice_raw",
+      "name": "糯米(生)",
+      "aliases": [
+        "糯米",
+        "生糯米",
+        "江米",
+        "圆糯米"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 75
+        },
+        {
+          "label": "1 量杯",
+          "grams": 150
+        }
+      ],
+      "popularity": 3,
+      "image": "glutinous_rice_raw.webp",
+      "image_prompt": "One portion (75g) of raw uncooked opaque milky-white short-grain glutinous rice grains neatly gathered in a small minimalist matte white ceramic bowl.",
+      "note": "生干重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168883,
+        "notes": "USDA SR Legacy 生白糯米"
+      },
+      "en": {
+        "name": "Glutinous rice (raw)",
+        "aliases": [
+          "Sticky rice (raw)",
+          "Sweet rice (raw)",
+          "Uncooked glutinous rice"
+        ],
+        "units": [
+          "1 serving",
+          "1 measuring cup"
+        ],
+        "note": "Dry raw weight"
+      }
+    },
+    {
+      "key": "glutinous_rice",
+      "name": "糯米饭",
+      "aliases": [
+        "熟糯米",
+        "蒸糯米饭",
+        "白糯米饭"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 150
+        },
+        {
+          "label": "1 小碗",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "glutinous_rice.webp",
+      "image_prompt": "One small minimalist matte white ceramic bowl filled with one serving (150g) of glossy plump sticky freshly steamed white glutinous rice.",
+      "note": "原味蒸熟糯米饭，未加油糖",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169711,
+        "notes": "USDA SR Legacy 熟白糯米饭(未加盐)"
+      },
+      "en": {
+        "name": "Glutinous rice (cooked)",
+        "aliases": [
+          "Sticky rice",
+          "Steamed sticky rice",
+          "Sweet rice (cooked)"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Plain steamed glutinous rice; no added oil or sugar"
+      }
+    },
+    {
+      "key": "multigrain_rice",
+      "name": "杂粮饭",
+      "aliases": [
+        "粗粮饭",
+        "五谷杂粮饭",
+        "三色糙米饭",
+        "糙米杂粮饭"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 150
+        },
+        {
+          "label": "1 小碗",
+          "grams": 100
+        },
+        {
+          "label": "1 大碗",
+          "grams": 220
+        }
+      ],
+      "popularity": 5,
+      "image": "multigrain_rice.webp",
+      "image_prompt": "One small minimalist matte white ceramic bowl filled with one serving (150g) of freshly steamed Chinese multigrain rice showing a colorful mix of fluffy white rice, tan brown rice, dark purple-black rice, and oat grains.",
+      "note": "大米与糙米、黑米、燕麦混合蒸制",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice_raw",
+              "grams": 40
+            },
+            {
+              "ref": "brown_rice_raw",
+              "grams": 30
+            },
+            {
+              "ref": "black_rice_raw",
+              "grams": 15
+            },
+            {
+              "ref": "oats",
+              "grams": 15
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 175
+            }
+          ],
+          "cooked_yield": 0.94,
+          "serving_grams": 150
+        },
+        "notes": "常见健身杂粮饭配比(40%大米+30%糙米+15%黑米+15%燕麦, 加水蒸熟约 259 g)"
+      },
+      "en": {
+        "name": "Multigrain rice (cooked)",
+        "aliases": [
+          "Mixed grain rice",
+          "Steamed multigrain rice",
+          "Multigrain rice"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl",
+          "1 large bowl"
+        ],
+        "note": "Steamed blend of white rice, brown rice, black rice, and oats"
+      }
+    },
+    {
+      "key": "congee",
+      "name": "白粥",
+      "aliases": [
+        "大米粥",
+        "白米粥",
+        "稀饭",
+        "白稀饭"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 250
+        },
+        {
+          "label": "1 小碗",
+          "grams": 180
+        },
+        {
+          "label": "1 大碗",
+          "grams": 350
+        }
+      ],
+      "popularity": 5,
+      "image": "congee.webp",
+      "image_prompt": "One minimalist matte white ceramic bowl filled with one serving (250g) of warm creamy glistening white Chinese rice congee with soft blossomed rice grains.",
+      "note": "家常稠度原味白米粥，含米汤计重",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice_raw",
+              "grams": 13
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 100
+            }
+          ],
+          "cooked_yield": 0.885,
+          "serving_grams": 250
+        },
+        "notes": "按家常米水比约 1:8 慢熬白粥(成品约 100 g, 稠度适中, 无油无盐)计算"
+      },
+      "en": {
+        "name": "Plain rice congee",
+        "aliases": [
+          "White rice congee",
+          "Rice porridge",
+          "Congee"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl",
+          "1 large bowl"
+        ],
+        "note": "Home-style plain white rice congee; includes liquid"
+      }
+    },
+    {
+      "key": "millet_raw",
+      "name": "小米(生)",
+      "aliases": [
+        "小米",
+        "生小米",
+        "黄小米",
+        "干小米"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 50
+        },
+        {
+          "label": "1 量杯",
+          "grams": 150
+        }
+      ],
+      "popularity": 4,
+      "image": "millet_raw.webp",
+      "image_prompt": "One portion (50g) of raw uncooked bright golden-yellow tiny round Chinese millet grains neatly heaped in a small minimalist matte white ceramic bowl.",
+      "note": "生干重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169702,
+        "notes": "USDA SR Legacy 生黄小米"
+      },
+      "en": {
+        "name": "Millet (raw)",
+        "aliases": [
+          "Raw millet",
+          "Dry millet",
+          "Yellow millet (raw)"
+        ],
+        "units": [
+          "1 serving",
+          "1 measuring cup"
+        ],
+        "note": "Dry raw weight"
+      }
+    },
+    {
+      "key": "millet_rice",
+      "name": "小米饭",
+      "aliases": [
+        "二米饭",
+        "焖小米饭",
+        "熟小米"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 150
+        },
+        {
+          "label": "1 小碗",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "millet_rice.webp",
+      "image_prompt": "One small minimalist matte white ceramic bowl filled with one serving (150g) of fluffy freshly steamed warm golden-yellow cooked millet.",
+      "note": "原味焖熟黄小米饭",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168871,
+        "notes": "USDA SR Legacy 熟小米饭"
+      },
+      "en": {
+        "name": "Millet (cooked)",
+        "aliases": [
+          "Steamed millet",
+          "Cooked millet",
+          "Millet rice"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Plain steamed yellow millet"
+      }
+    },
+    {
+      "key": "millet_congee",
+      "name": "小米粥",
+      "aliases": [
+        "黄小米粥",
+        "熬小米粥",
+        "小米稀饭"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 250
+        },
+        {
+          "label": "1 小碗",
+          "grams": 180
+        }
+      ],
+      "popularity": 5,
+      "image": "millet_congee.webp",
+      "image_prompt": "One minimalist matte white ceramic bowl filled with one serving (250g) of warm smooth golden-yellow Chinese millet porridge with a silky glossy surface.",
+      "note": "原味无糖家常小米粥，含汤汁计重",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "millet_raw",
+              "grams": 13
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 100
+            }
+          ],
+          "cooked_yield": 0.885,
+          "serving_grams": 250
+        },
+        "notes": "按家常米水比约 1:8 熬制原味黄小米粥(无糖无盐)计算"
+      },
+      "en": {
+        "name": "Millet congee",
+        "aliases": [
+          "Millet porridge",
+          "Yellow millet congee",
+          "Xiaomi zhou"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Plain unsweetened home-style millet congee; includes liquid"
+      }
+    },
+    {
+      "key": "black_rice_congee",
+      "name": "黑米粥",
+      "aliases": [
+        "黑米稀饭",
+        "紫米粥",
+        "血糯米粥"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 250
+        },
+        {
+          "label": "1 小碗",
+          "grams": 180
+        }
+      ],
+      "popularity": 3,
+      "image": "black_rice_congee.webp",
+      "image_prompt": "One minimalist matte white ceramic bowl filled with one serving (250g) of rich glossy deep purple-black Chinese black rice porridge with soft tender whole grains.",
+      "note": "原味无糖黑米粥，含汤汁计重",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "black_rice_raw",
+              "grams": 14
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 100
+            }
+          ],
+          "cooked_yield": 0.88,
+          "serving_grams": 250
+        },
+        "notes": "按原味无糖黑米粥(米水比约 1:7, 慢煮收稠)计算"
+      },
+      "en": {
+        "name": "Black rice congee",
+        "aliases": [
+          "Black rice porridge",
+          "Purple rice congee",
+          "Heimi zhou"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Plain unsweetened black rice congee; includes liquid"
+      }
+    },
+    {
+      "key": "multigrain_congee",
+      "name": "杂粮粥",
+      "aliases": [
+        "五谷杂粮粥",
+        "粗粮粥",
+        "二米粥"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 250
+        },
+        {
+          "label": "1 小碗",
+          "grams": 180
+        }
+      ],
+      "popularity": 4,
+      "image": "multigrain_congee.webp",
+      "image_prompt": "One minimalist matte white ceramic bowl filled with one serving (250g) of warm hearty Chinese multigrain congee showing soft white rice, yellow millet, brown rice, and dark black rice grains in pale creamy-purple broth.",
+      "note": "多种谷物混合熬制，原味无糖",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice_raw",
+              "grams": 5
+            },
+            {
+              "ref": "millet_raw",
+              "grams": 4
+            },
+            {
+              "ref": "brown_rice_raw",
+              "grams": 3
+            },
+            {
+              "ref": "black_rice_raw",
+              "grams": 2
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 100
+            }
+          ],
+          "cooked_yield": 0.88,
+          "serving_grams": 250
+        },
+        "notes": "按常见大米、小米、糙米、黑米混合无糖杂粮粥(米水比约 1:7)计算"
+      },
+      "en": {
+        "name": "Multigrain congee",
+        "aliases": [
+          "Mixed grain porridge",
+          "Multigrain porridge",
+          "Whole-grain congee"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Simmered mixed whole grains; plain and unsweetened"
+      }
+    },
+    {
+      "key": "babao_congee",
+      "name": "八宝粥",
+      "aliases": [
+        "腊八粥",
+        "杂豆粥",
+        "八宝稀饭"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 250
+        },
+        {
+          "label": "1 罐",
+          "grams": 360
+        }
+      ],
+      "popularity": 4,
+      "image": "babao_congee.webp",
+      "image_prompt": "One minimalist matte white ceramic bowl filled with one serving (250g) of rich thick reddish-brown Chinese eight-treasure porridge (babao zhou) visibly studded with soft red beans, glutinous rice, black rice, lotus seeds, and red jujube pieces.",
+      "note": "含谷物、杂豆、红枣莲子及少量添糖",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "glutinous_rice_raw",
+              "grams": 5
+            },
+            {
+              "ref": "black_rice_raw",
+              "grams": 2
+            },
+            {
+              "ref": "millet_raw",
+              "grams": 2
+            },
+            {
+              "fdc_id": 173727,
+              "name": "生红小豆",
+              "grams": 2.5
+            },
+            {
+              "fdc_id": 174256,
+              "name": "生绿豆",
+              "grams": 2
+            },
+            {
+              "fdc_id": 170149,
+              "name": "干莲子",
+              "grams": 1.5
+            },
+            {
+              "fdc_id": 168152,
+              "name": "干红枣",
+              "grams": 2
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 2
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 95
+            }
+          ],
+          "cooked_yield": 0.9,
+          "serving_grams": 250
+        },
+        "notes": "按经典杂豆杂粮微甜八宝粥(含糯米、黑米、小米、红豆、绿豆、莲子、红枣及少量糖)计算"
+      },
+      "en": {
+        "name": "Eight-treasure congee (babao zhou)",
+        "aliases": [
+          "Babao zhou",
+          "Eight-treasure porridge",
+          "Laba congee"
+        ],
+        "units": [
+          "1 bowl",
+          "1 can"
+        ],
+        "note": "Grains, mixed beans, red dates, lotus seeds, and light added sugar"
+      }
+    },
+    {
+      "key": "pumpkin_congee",
+      "name": "南瓜粥",
+      "aliases": [
+        "小米南瓜粥",
+        "南瓜小米粥",
+        "南瓜稀饭"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 250
+        },
+        {
+          "label": "1 小碗",
+          "grams": 180
+        }
+      ],
+      "popularity": 4,
+      "image": "pumpkin_congee.webp",
+      "image_prompt": "One minimalist matte white ceramic bowl filled with one serving (250g) of warm velvety bright golden-orange Chinese pumpkin rice porridge with tender soft orange pumpkin chunks.",
+      "note": "原味不额外加糖，含南瓜块与米汤",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice_raw",
+              "grams": 8
+            },
+            {
+              "ref": "millet_raw",
+              "grams": 4
+            },
+            {
+              "fdc_id": 168448,
+              "name": "生南瓜",
+              "grams": 30
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 80
+            }
+          ],
+          "cooked_yield": 0.88,
+          "serving_grams": 250
+        },
+        "notes": "按家常大米小米配老南瓜熬制原味无糖南瓜粥计算"
+      },
+      "en": {
+        "name": "Pumpkin congee",
+        "aliases": [
+          "Pumpkin rice porridge",
+          "Pumpkin millet congee",
+          "Pumpkin porridge"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Plain with no added sugar; includes pumpkin chunks and liquid"
+      }
+    },
+    {
+      "key": "cornmeal_porridge",
+      "name": "玉米糊",
+      "aliases": [
+        "玉米面粥",
+        "玉米碴粥",
+        "棒子面粥",
+        "玉米羹(无糖)"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 250
+        },
+        {
+          "label": "1 小碗",
+          "grams": 180
+        }
+      ],
+      "popularity": 3,
+      "image": "cornmeal_porridge.webp",
+      "image_prompt": "One minimalist matte white ceramic bowl filled with one serving (250g) of smooth warm sunny-yellow Chinese cornmeal porridge with a gently glossy creamy texture.",
+      "note": "原味无糖玉米面糊",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "cornmeal",
+              "grams": 13
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 100
+            }
+          ],
+          "cooked_yield": 0.885,
+          "serving_grams": 250
+        },
+        "notes": "按北方家常玉米面加水熬制原味无糖玉米糊(粉水比约 1:8)计算"
+      },
+      "en": {
+        "name": "Cornmeal porridge",
+        "aliases": [
+          "Cornmeal mush",
+          "Cornmeal congee",
+          "Chinese cornmeal gruel"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Plain unsweetened cornmeal porridge"
+      }
+    },
+    {
+      "key": "oats",
+      "name": "燕麦片(干)",
+      "aliases": [
+        "燕麦片",
+        "生燕麦片",
+        "即食燕麦片",
+        "燕麦"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 40
+        },
+        {
+          "label": "1 勺",
+          "grams": 15
+        }
+      ],
+      "popularity": 5,
+      "image": "oats.webp",
+      "note": "未冲泡干重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2708489,
+        "notes": "USDA Survey (FNDDS) 原味干燕麦片"
+      },
+      "image_prompt": "One portion (40g) of dry uncooked rolled oat flakes neatly heaped in a small minimalist matte white ceramic bowl.",
+      "en": {
+        "name": "Rolled oats (dry)",
+        "aliases": [
+          "Dry oats",
+          "Instant oats",
+          "Oats"
+        ],
+        "units": [
+          "1 serving",
+          "1 spoon"
+        ],
+        "note": "Dry weight before cooking or soaking"
+      }
+    },
+    {
+      "key": "oatmeal",
+      "name": "燕麦粥",
+      "aliases": [
+        "煮燕麦",
+        "冲泡燕麦",
+        "原味燕麦粥",
+        "燕麦糊"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 250
+        },
+        {
+          "label": "1 小碗",
+          "grams": 180
+        }
+      ],
+      "popularity": 4,
+      "image": "oatmeal.webp",
+      "image_prompt": "One minimalist matte white ceramic bowl filled with one serving (250g) of warm creamy pale beige cooked rolled oatmeal porridge showing soft tender oat flakes.",
+      "note": "清水煮或冲泡原味燕麦，不含奶与糖",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173905,
+        "notes": "USDA SR Legacy 清水煮原味燕麦粥(无盐无糖)"
+      },
+      "en": {
+        "name": "Oatmeal (cooked)",
+        "aliases": [
+          "Oat porridge",
+          "Cooked oats",
+          "Plain oatmeal"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Plain oats cooked or soaked in water; no milk or sugar"
+      }
+    },
+    {
+      "key": "oat_bran",
+      "name": "燕麦麸皮",
+      "aliases": [
+        "即食燕麦麸皮",
+        "燕麦麸",
+        "生燕麦麸皮"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 30
+        },
+        {
+          "label": "1 勺",
+          "grams": 15
+        }
+      ],
+      "popularity": 4,
+      "image": "oat_bran.webp",
+      "image_prompt": "One portion (30g) of dry fine creamy pale-beige raw oat bran powder neatly mounded in a small minimalist matte white ceramic bowl.",
+      "note": "干重，高蛋白高膳食纤维",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168872,
+        "notes": "USDA SR Legacy 原味干燕麦麸皮"
+      },
+      "en": {
+        "name": "Oat bran (dry)",
+        "aliases": [
+          "Oat bran",
+          "Raw oat bran",
+          "Instant oat bran"
+        ],
+        "units": [
+          "1 serving",
+          "1 spoon"
+        ],
+        "note": "Dry weight; high in protein and dietary fiber"
+      }
+    },
+    {
+      "key": "oat_groats",
+      "name": "燕麦米(生)",
+      "aliases": [
+        "燕麦米",
+        "整粒燕麦",
+        "裸燕麦",
+        "钢切燕麦"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 50
+        },
+        {
+          "label": "1 量杯",
+          "grams": 150
+        }
+      ],
+      "popularity": 3,
+      "image": "oat_groats.webp",
+      "image_prompt": "One portion (50g) of raw uncooked pale golden-tan whole oat groat grains neatly gathered in a small minimalist matte white ceramic bowl.",
+      "note": "生干重，完整燕麦粒",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169705,
+        "notes": "USDA SR Legacy 整粒生燕麦米"
+      },
+      "en": {
+        "name": "Oat groats (raw)",
+        "aliases": [
+          "Whole oat groats",
+          "Naked oats",
+          "Steel-cut oats (raw)"
+        ],
+        "units": [
+          "1 serving",
+          "1 measuring cup"
+        ],
+        "note": "Dry raw weight; whole oat kernels"
+      }
+    },
+    {
+      "key": "wheat_bran",
+      "name": "小麦麸皮",
+      "aliases": [
+        "麸皮",
+        "麦麸",
+        "食用麦麸"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 20
+        },
+        {
+          "label": "1 勺",
+          "grams": 10
+        }
+      ],
+      "popularity": 2,
+      "image": "wheat_bran.webp",
+      "image_prompt": "One portion (20g) of dry flaky light reddish-brown natural wheat bran neatly heaped in a small minimalist matte white ceramic bowl.",
+      "note": "干重，极高膳食纤维",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169722,
+        "notes": "USDA SR Legacy 食用原味小麦麸皮"
+      },
+      "en": {
+        "name": "Wheat bran (dry)",
+        "aliases": [
+          "Wheat bran",
+          "Raw wheat bran",
+          "Edible wheat bran"
+        ],
+        "units": [
+          "1 serving",
+          "1 spoon"
+        ],
+        "note": "Dry weight; very high in dietary fiber"
+      }
+    },
+    {
+      "key": "highland_barley_raw",
+      "name": "青稞(干)",
+      "aliases": [
+        "青稞",
+        "青稞米",
+        "生青稞",
+        "裸大麦"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 50
+        },
+        {
+          "label": "1 量杯",
+          "grams": 150
+        }
+      ],
+      "popularity": 3,
+      "image": "highland_barley_raw.webp",
+      "image_prompt": "One portion (50g) of raw uncooked warm golden-tan plump whole Tibetan highland barley grains neatly gathered in a small minimalist matte white ceramic bowl.",
+      "note": "生干重，高膳食纤维全谷物",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170283,
+        "notes": "USDA SR Legacy 全谷大麦仁(青稞属裸大麦, 营养一致)"
+      },
+      "en": {
+        "name": "Highland barley (raw)",
+        "aliases": [
+          "Qingke (raw)",
+          "Tibetan barley (raw)",
+          "Hulless barley (raw)"
+        ],
+        "units": [
+          "1 serving",
+          "1 measuring cup"
+        ],
+        "note": "Dry raw weight; high-fiber whole grain"
+      }
+    },
+    {
+      "key": "highland_barley",
+      "name": "青稞饭",
+      "aliases": [
+        "煮青稞",
+        "熟青稞米",
+        "蒸青稞"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 150
+        },
+        {
+          "label": "1 小碗",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "highland_barley.webp",
+      "image_prompt": "One small minimalist matte white ceramic bowl filled with one serving (150g) of plump freshly cooked chewy light-brown highland barley grains.",
+      "note": "清水煮熟青稞粒，口感弹牙",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "highland_barley_raw",
+              "grams": 100
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 170
+            }
+          ],
+          "cooked_yield": 0.95,
+          "serving_grams": 150
+        },
+        "notes": "100 g 干青稞加 170 g 水煮熟(熟制率 0.95, 出品约 257 g)"
+      },
+      "en": {
+        "name": "Highland barley (cooked)",
+        "aliases": [
+          "Cooked qingke",
+          "Boiled highland barley",
+          "Tibetan barley (cooked)"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Boiled plain highland barley grains; chewy texture"
+      }
+    },
+    {
+      "key": "quinoa_raw",
+      "name": "藜麦(干)",
+      "aliases": [
+        "生藜麦",
+        "三色藜麦(干)",
+        "白藜麦(干)",
+        "藜麦米"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 50
+        },
+        {
+          "label": "1 勺",
+          "grams": 20
+        }
+      ],
+      "popularity": 4,
+      "image": "quinoa_raw.webp",
+      "image_prompt": "One portion (50g) of raw uncooked tri-color quinoa grains (ivory, red, and black tiny round seeds) neatly piled in a small minimalist matte white ceramic bowl.",
+      "note": "生干重，约煮出 3 倍重熟藜麦",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168874,
+        "notes": "USDA SR Legacy 生藜麦"
+      },
+      "en": {
+        "name": "Quinoa (raw)",
+        "aliases": [
+          "Dry quinoa",
+          "Uncooked quinoa",
+          "Tri-color quinoa (raw)"
+        ],
+        "units": [
+          "1 serving",
+          "1 spoon"
+        ],
+        "note": "Dry raw weight; yields ~3x weight when cooked"
+      }
+    },
+    {
+      "key": "quinoa",
+      "name": "藜麦(煮)",
+      "aliases": [
+        "藜麦",
+        "熟藜麦",
+        "三色藜麦",
+        "藜麦饭"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 150
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "quinoa.webp",
+      "image_prompt": "One small minimalist matte white ceramic bowl filled with one serving (150g) of fluffy freshly cooked tri-color quinoa showing tiny curled white germ rings.",
+      "note": "清水煮熟未加油盐",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168917,
+        "notes": "USDA SR Legacy 清水煮熟藜麦"
+      },
+      "en": {
+        "name": "Quinoa (cooked)",
+        "aliases": [
+          "Boiled quinoa",
+          "Cooked quinoa",
+          "Quinoa"
+        ],
+        "units": [
+          "1 bowl",
+          "1 serving"
+        ],
+        "note": "Boiled in plain water; no added oil or salt"
+      }
+    },
+    {
+      "key": "barley_raw",
+      "name": "薏米(干)",
+      "aliases": [
+        "生薏米",
+        "薏仁",
+        "薏苡仁",
+        "大麦仁(干)"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 50
+        },
+        {
+          "label": "1 把",
+          "grams": 30
+        }
+      ],
+      "popularity": 3,
+      "image": "barley_raw.webp",
+      "image_prompt": "One portion (50g) of raw uncooked creamy-white plump oval pearl barley / Job's tears grains with distinct brown center grooves neatly gathered in a small minimalist matte white ceramic bowl.",
+      "note": "生干重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170284,
+        "notes": "USDA SR Legacy 生精白大麦仁(Pearled barley, 与市售脱壳薏米营养高度接近)"
+      },
+      "en": {
+        "name": "Pearl barley (raw)",
+        "aliases": [
+          "Job's tears (raw)",
+          "Coix seed (raw)",
+          "Yimi (raw)"
+        ],
+        "units": [
+          "1 serving",
+          "1 handful"
+        ],
+        "note": "Dry raw weight"
+      }
+    },
+    {
+      "key": "barley",
+      "name": "薏米(煮)",
+      "aliases": [
+        "薏米",
+        "熟薏米",
+        "煮薏米",
+        "熟薏仁"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 150
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "barley.webp",
+      "image_prompt": "One small minimalist matte white ceramic bowl filled with one serving (150g) of plump tender freshly boiled pearl white barley / Job's tears grains.",
+      "note": "清水煮熟沥干计重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170285,
+        "notes": "USDA SR Legacy 清水煮熟精白大麦仁"
+      },
+      "en": {
+        "name": "Pearl barley (boiled)",
+        "aliases": [
+          "Cooked pearl barley",
+          "Job's tears (boiled)",
+          "Coix seed (cooked)"
+        ],
+        "units": [
+          "1 bowl",
+          "1 serving"
+        ],
+        "note": "Boiled in plain water and drained"
+      }
+    },
+    {
+      "key": "sorghum_raw",
+      "name": "高粱米(干)",
+      "aliases": [
+        "高粱米",
+        "生高粱米",
+        "红高粱米"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 50
+        },
+        {
+          "label": "1 量杯",
+          "grams": 150
+        }
+      ],
+      "popularity": 2,
+      "image": "sorghum_raw.webp",
+      "image_prompt": "One portion (50g) of raw uncooked small round reddish-tan Chinese sorghum grains neatly heaped in a small minimalist matte white ceramic bowl.",
+      "note": "生干重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169716,
+        "notes": "USDA SR Legacy 干高粱米"
+      },
+      "en": {
+        "name": "Sorghum grain (raw)",
+        "aliases": [
+          "Raw sorghum",
+          "Dry sorghum",
+          "Red sorghum (raw)"
+        ],
+        "units": [
+          "1 serving",
+          "1 measuring cup"
+        ],
+        "note": "Dry raw weight"
+      }
+    },
+    {
+      "key": "buckwheat_raw",
+      "name": "荞麦米(干)",
+      "aliases": [
+        "荞麦米",
+        "生荞麦",
+        "苦荞米",
+        "荞麦仁"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 50
+        },
+        {
+          "label": "1 量杯",
+          "grams": 150
+        }
+      ],
+      "popularity": 3,
+      "image": "buckwheat_raw.webp",
+      "image_prompt": "One portion (50g) of raw uncooked pale greenish-tan triangular buckwheat groats neatly gathered in a small minimalist matte white ceramic bowl.",
+      "note": "生干重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170286,
+        "notes": "USDA SR Legacy 生荞麦米"
+      },
+      "en": {
+        "name": "Buckwheat groats (raw)",
+        "aliases": [
+          "Raw buckwheat",
+          "Dry buckwheat",
+          "Tartary buckwheat (raw)"
+        ],
+        "units": [
+          "1 serving",
+          "1 measuring cup"
+        ],
+        "note": "Dry raw weight"
+      }
+    },
+    {
+      "key": "corn_grits",
+      "name": "玉米碴(干)",
+      "aliases": [
+        "玉米碴",
+        "玉米糁",
+        "包谷糁",
+        "碎玉米"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 50
+        },
+        {
+          "label": "1 量杯",
+          "grams": 150
+        }
+      ],
+      "popularity": 3,
+      "image": "corn_grits.webp",
+      "image_prompt": "One portion (50g) of dry coarse bright golden-yellow cracked corn grits neatly mounded in a small minimalist matte white ceramic bowl.",
+      "note": "生干重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171670,
+        "notes": "USDA SR Legacy 干黄玉米碴(Corn grits, yellow, dry)"
+      },
+      "en": {
+        "name": "Corn grits (dry)",
+        "aliases": [
+          "Yellow corn grits",
+          "Cracked corn (dry)",
+          "Polenta grits (dry)"
+        ],
+        "units": [
+          "1 serving",
+          "1 measuring cup"
+        ],
+        "note": "Dry raw weight"
+      }
+    },
+    {
+      "key": "cornmeal",
+      "name": "玉米面(干)",
+      "aliases": [
+        "玉米面",
+        "玉米粉",
+        "棒子面",
+        "黄玉米面"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 50
+        },
+        {
+          "label": "1 勺",
+          "grams": 20
+        }
+      ],
+      "popularity": 3,
+      "image": "cornmeal.webp",
+      "image_prompt": "One portion (50g) of dry fine bright golden-yellow whole-grain cornmeal flour neatly piled in a small minimalist matte white ceramic bowl.",
+      "note": "干粉重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169697,
+        "notes": "USDA SR Legacy 全谷黄玉米面"
+      },
+      "en": {
+        "name": "Cornmeal (dry)",
+        "aliases": [
+          "Yellow cornmeal",
+          "Whole-grain cornmeal",
+          "Maize meal"
+        ],
+        "units": [
+          "1 serving",
+          "1 spoon"
+        ],
+        "note": "Dry flour weight"
+      }
+    },
+    {
+      "key": "wheat_flour",
+      "name": "小麦面粉",
+      "aliases": [
+        "面粉",
+        "中筋面粉",
+        "普通面粉",
+        "高筋面粉"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 50
+        },
+        {
+          "label": "1 勺",
+          "grams": 20
+        }
+      ],
+      "popularity": 4,
+      "image": "wheat_flour.webp",
+      "image_prompt": "One portion (50g) of fine soft creamy-white all-purpose wheat flour neatly mounded in a small minimalist matte white ceramic bowl.",
+      "note": "干粉重，烘焙及制作面食基础原料",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169761,
+        "notes": "USDA SR Legacy 中筋小麦白面粉"
+      },
+      "en": {
+        "name": "All-purpose wheat flour",
+        "aliases": [
+          "Wheat flour",
+          "All-purpose flour",
+          "Plain flour",
+          "White flour"
+        ],
+        "units": [
+          "1 serving",
+          "1 spoon"
+        ],
+        "note": "Dry flour weight; staple flour for baking and noodles"
+      }
+    },
+    {
+      "key": "wholewheat_flour",
+      "name": "全麦面粉",
+      "aliases": [
+        "全麦粉",
+        "黑全麦面粉",
+        "全麦面包粉"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 50
+        },
+        {
+          "label": "1 勺",
+          "grams": 20
+        }
+      ],
+      "popularity": 3,
+      "image": "wholewheat_flour.webp",
+      "image_prompt": "One portion (50g) of dry finely milled light tan whole-wheat flour visibly flecked with fine brown bran neatly heaped in a small minimalist matte white ceramic bowl.",
+      "note": "干粉重，含完整麦麸",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168893,
+        "notes": "USDA SR Legacy 全谷全麦面粉"
+      },
+      "en": {
+        "name": "Whole wheat flour",
+        "aliases": [
+          "Wholemeal flour",
+          "Whole-grain wheat flour"
+        ],
+        "units": [
+          "1 serving",
+          "1 spoon"
+        ],
+        "note": "Dry flour weight; includes whole wheat bran"
+      }
+    },
+    {
+      "key": "glutinous_rice_flour",
+      "name": "糯米粉",
+      "aliases": [
+        "水磨糯米粉",
+        "江米粉",
+        "汤圆粉"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 50
+        },
+        {
+          "label": "1 勺",
+          "grams": 20
+        }
+      ],
+      "popularity": 3,
+      "image": "wheat_flour.webp",
+      "note": "干粉重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 1104867,
+        "notes": "USDA Foundation Foods 干糯米粉, 与小麦面粉共用图片"
+      },
+      "en": {
+        "name": "Glutinous rice flour",
+        "aliases": [
+          "Sweet rice flour",
+          "Sticky rice flour",
+          "Mochiko"
+        ],
+        "units": [
+          "1 serving",
+          "1 spoon"
+        ],
+        "note": "Dry flour weight"
+      }
+    },
+    {
+      "key": "noodles",
+      "name": "面条(煮)",
+      "aliases": [
+        "面条",
+        "水煮面条",
+        "挂面(煮)",
+        "白面条(煮)"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 250
+        },
+        {
+          "label": "1 小碗",
+          "grams": 180
+        },
+        {
+          "label": "1 大碗",
+          "grams": 320
+        }
+      ],
+      "popularity": 5,
+      "image": "noodles.webp",
+      "image_prompt": "One minimalist matte white ceramic noodle bowl holding one serving (250g) of freshly boiled glossy off-white Chinese wheat noodles neatly coiled without broth or toppings.",
+      "note": "清水煮熟沥汤纯面条重，不含汤底与浇头",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "小麦面粉",
+              "grams": 31
+            },
+            {
+              "fdc_id": 173647,
+              "name": "煮制吸水",
+              "grams": 68.85
+            },
+            {
+              "fdc_id": 173468,
+              "name": "残留食盐",
+              "grams": 0.15
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 250
+        },
+        "notes": "按 100 g 干挂面煮出约 315 g 沥汤熟面条(含水约 69%, 无油)计算"
+      },
+      "en": {
+        "name": "Wheat noodles (boiled)",
+        "aliases": [
+          "Boiled noodles",
+          "Plain noodles",
+          "Noodles"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl",
+          "1 large bowl"
+        ],
+        "note": "Boiled and drained plain noodles; excludes broth and toppings"
+      }
+    },
+    {
+      "key": "dried_noodles",
+      "name": "挂面(干)",
+      "aliases": [
+        "挂面",
+        "干面条",
+        "龙须面(干)",
+        "白挂面"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 80
+        },
+        {
+          "label": "1 小把",
+          "grams": 50
+        },
+        {
+          "label": "1 大把",
+          "grams": 100
+        }
+      ],
+      "popularity": 5,
+      "image": "dried_noodles.webp",
+      "image_prompt": "One neat bundle (80g) of straight dry uncooked pale ivory Chinese dried wheat noodles (guamian) resting cleanly on a minimalist oval matte white ceramic plate.",
+      "note": "生干重，约煮出 3 倍重熟面条，含一定钠",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "小麦面粉",
+              "grams": 98.5
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.5
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 80
+        },
+        "notes": "按常见中式机制挂面配比(小麦粉 98.5% + 食盐 1.5%, 含水约 12%)计算"
+      },
+      "en": {
+        "name": "Dried wheat noodles",
+        "aliases": [
+          "Dry Chinese noodles",
+          "Guamian (dry)",
+          "Dried noodles"
+        ],
+        "units": [
+          "1 bunch",
+          "1 small bunch",
+          "1 large bunch"
+        ],
+        "note": "Dry raw weight; yields ~3x cooked weight, contains some sodium"
+      }
+    },
+    {
+      "key": "fresh_noodles_raw",
+      "name": "手工面(生)",
+      "aliases": [
+        "鲜面条",
+        "生面条",
+        "手擀面(生)",
+        "切面(生)"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 团",
+          "grams": 150
+        }
+      ],
+      "popularity": 4,
+      "image": "fresh_noodles_raw.webp",
+      "image_prompt": "One neat coiled nest (100g) of fresh raw pale cream handmade Chinese wheat noodles lightly dusted with flour on a minimalist round matte white ceramic plate.",
+      "note": "生湿面条重，约煮出 2.2 倍重熟面",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "小麦面粉",
+              "grams": 74
+            },
+            {
+              "fdc_id": 173647,
+              "name": "和面用水",
+              "grams": 25.5
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.5
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 100
+        },
+        "notes": "按菜场鲜湿切面/手擀面含水率约 26% 配方计算"
+      },
+      "en": {
+        "name": "Fresh wheat noodles (raw)",
+        "aliases": [
+          "Fresh handmade noodles (raw)",
+          "Raw fresh noodles",
+          "Uncooked fresh noodles"
+        ],
+        "units": [
+          "1 serving",
+          "1 bundle"
+        ],
+        "note": "Fresh uncooked weight; yields ~2.2x weight when cooked"
+      }
+    },
+    {
+      "key": "wholewheat_noodles_raw",
+      "name": "全麦面条(干)",
+      "aliases": [
+        "干全麦面",
+        "全麦挂面(干)",
+        "全麦意面(干)"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 80
+        },
+        {
+          "label": "1 小把",
+          "grams": 50
+        }
+      ],
+      "popularity": 4,
+      "image": "wholewheat_noodles_raw.webp",
+      "image_prompt": "One neat bundle (80g) of straight dry uncooked warm tan-brown whole-wheat dried noodles visibly flecked with bran resting on a minimalist matte white ceramic plate.",
+      "note": "生干重，高膳食纤维",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169738,
+        "notes": "USDA SR Legacy 干全麦面条/全麦意面"
+      },
+      "en": {
+        "name": "Whole wheat noodles (dry)",
+        "aliases": [
+          "Dry whole wheat noodles",
+          "Whole wheat pasta (dry)",
+          "Wholemeal noodles (dry)"
+        ],
+        "units": [
+          "1 bunch",
+          "1 small bunch"
+        ],
+        "note": "Dry raw weight; high in dietary fiber"
+      }
+    },
+    {
+      "key": "wholewheat_noodles",
+      "name": "全麦面条(煮)",
+      "aliases": [
+        "全麦面条",
+        "全麦面",
+        "全麦挂面",
+        "全麦意面(煮)"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 200
+        },
+        {
+          "label": "1 小碗",
+          "grams": 150
+        }
+      ],
+      "popularity": 4,
+      "image": "wholewheat_noodles.webp",
+      "image_prompt": "One minimalist matte white ceramic bowl containing one serving (200g) of freshly boiled light brown whole-wheat noodles neatly mounded without sauce.",
+      "note": "清水煮熟沥干重，不含油酱",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168910,
+        "notes": "USDA SR Legacy 清水煮熟全麦面条/意面"
+      },
+      "en": {
+        "name": "Whole wheat noodles (boiled)",
+        "aliases": [
+          "Cooked whole wheat noodles",
+          "Whole wheat pasta (cooked)",
+          "Whole wheat noodles"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Boiled in plain water and drained; no oil or sauce"
+      }
+    },
+    {
+      "key": "soba_noodles_raw",
+      "name": "荞麦面(干)",
+      "aliases": [
+        "干荞麦面",
+        "荞麦挂面(干)",
+        "黑荞麦面(干)"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 80
+        },
+        {
+          "label": "1 块",
+          "grams": 60
+        }
+      ],
+      "popularity": 5,
+      "image": "soba_noodles_raw.webp",
+      "image_prompt": "One neat bundle (80g) of straight dry uncooked earthy grayish-brown buckwheat soba noodles resting cleanly on a minimalist matte white ceramic plate.",
+      "note": "生干重，约煮出 3 倍重熟荞麦面",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168906,
+        "notes": "USDA SR Legacy 干荞麦面(Soba, dry)"
+      },
+      "en": {
+        "name": "Soba noodles (dry)",
+        "aliases": [
+          "Dry buckwheat noodles",
+          "Buckwheat noodles (dry)",
+          "Dry soba"
+        ],
+        "units": [
+          "1 bunch",
+          "1 bundle"
+        ],
+        "note": "Dry raw weight; yields ~3x weight in cooked soba"
+      }
+    },
+    {
+      "key": "soba_noodles",
+      "name": "荞麦面(煮)",
+      "aliases": [
+        "荞麦面",
+        "熟荞麦面",
+        "荞麦挂面",
+        "冷荞麦面"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 220
+        },
+        {
+          "label": "1 小碗",
+          "grams": 160
+        }
+      ],
+      "popularity": 5,
+      "image": "soba_noodles.webp",
+      "image_prompt": "One minimalist matte white ceramic bowl holding one serving (220g) of freshly boiled glistening grayish-brown buckwheat soba noodles neatly swirled without sauce or garnish.",
+      "note": "清水煮熟沥干重，不含蘸汁与拌酱",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168907,
+        "notes": "USDA SR Legacy 清水煮熟荞麦面(Soba, cooked)"
+      },
+      "en": {
+        "name": "Soba noodles (boiled)",
+        "aliases": [
+          "Buckwheat noodles (boiled)",
+          "Cooked soba",
+          "Soba"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Boiled and drained; excludes dipping sauce and dressings"
+      }
+    },
+    {
+      "key": "pasta_raw",
+      "name": "意大利面(干)",
+      "aliases": [
+        "干意面",
+        "意面(干)",
+        "直意面(干)",
+        "通心粉(干)"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 80
+        },
+        {
+          "label": "1 小把",
+          "grams": 60
+        }
+      ],
+      "popularity": 4,
+      "image": "pasta_raw.webp",
+      "image_prompt": "One neat straight bundle (80g) of dry uncooked golden-yellow Italian spaghetti pasta strands resting cleanly on a minimalist matte white ceramic plate.",
+      "note": "生干重，约煮出 2.3 倍重熟意面",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169736,
+        "notes": "USDA SR Legacy 干意大利面(杜兰小麦)"
+      },
+      "en": {
+        "name": "Pasta (dry)",
+        "aliases": [
+          "Dry spaghetti",
+          "Dry macaroni",
+          "Uncooked pasta"
+        ],
+        "units": [
+          "1 bunch",
+          "1 small bunch"
+        ],
+        "note": "Dry raw weight; yields ~2.3x weight when cooked"
+      }
+    },
+    {
+      "key": "pasta",
+      "name": "意大利面(煮)",
+      "aliases": [
+        "意大利面",
+        "意面",
+        "煮意面",
+        "通心粉(煮)"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 200
+        },
+        {
+          "label": "1 小份",
+          "grams": 150
+        }
+      ],
+      "popularity": 4,
+      "image": "pasta.webp",
+      "image_prompt": "One minimalist matte white ceramic shallow bowl holding one serving (200g) of freshly boiled plain golden-yellow Italian spaghetti neatly twirled without sauce.",
+      "note": "清水煮熟沥干纯意面，不含肉酱与橄榄油",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169737,
+        "notes": "USDA SR Legacy 清水煮熟意大利面(无盐)"
+      },
+      "en": {
+        "name": "Pasta (boiled)",
+        "aliases": [
+          "Cooked pasta",
+          "Boiled spaghetti",
+          "Plain pasta"
+        ],
+        "units": [
+          "1 serving",
+          "1 small serving"
+        ],
+        "note": "Boiled plain pasta, drained; no meat sauce or olive oil"
+      }
+    },
+    {
+      "key": "udon",
+      "name": "乌冬面(煮)",
+      "aliases": [
+        "乌冬面",
+        "熟乌冬面",
+        "日式乌冬面",
+        "半干乌冬面"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 200
+        },
+        {
+          "label": "1 袋",
+          "grams": 180
+        }
+      ],
+      "popularity": 4,
+      "image": "udon.webp",
+      "image_prompt": "One minimalist matte white ceramic bowl containing one serving (200g) of thick plump glossy snow-white boiled udon noodles neatly curled without broth.",
+      "note": "熟面沥汤重，不含汤汁与浇头",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "小麦面粉",
+              "grams": 34
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水分",
+              "grams": 65.4
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.6
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 200
+        },
+        "notes": "按市售水煮/熟鲜乌冬面(含水约 65%, 食盐约 0.6%)典型组成计算"
+      },
+      "en": {
+        "name": "Udon noodles (boiled)",
+        "aliases": [
+          "Cooked udon",
+          "Japanese udon",
+          "Udon"
+        ],
+        "units": [
+          "1 bowl",
+          "1 pack"
+        ],
+        "note": "Cooked drained noodles; excludes broth and toppings"
+      }
+    },
+    {
+      "key": "alkaline_noodles",
+      "name": "碱水面(煮)",
+      "aliases": [
+        "碱水面",
+        "碱水湿面",
+        "竹升面(煮)",
+        "热干面面条"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 200
+        },
+        {
+          "label": "1 小碗",
+          "grams": 150
+        }
+      ],
+      "popularity": 3,
+      "image": "alkaline_noodles.webp",
+      "image_prompt": "One minimalist matte white ceramic bowl holding one serving (200g) of freshly boiled springy pale yellow Chinese alkaline wheat noodles neatly heaped without sauce.",
+      "note": "纯碱水面煮熟重，不含麻酱或红油调料",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "小麦面粉",
+              "grams": 38
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水分",
+              "grams": 61.5
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐与食用碱",
+              "grams": 0.5
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 200
+        },
+        "notes": "按中式碱水面煮熟后偏筋道、含水约 62% 比例计算"
+      },
+      "en": {
+        "name": "Alkaline noodles (boiled)",
+        "aliases": [
+          "Jianshui mian (boiled)",
+          "Lye-water noodles",
+          "Jook-sing noodles (boiled)"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Plain boiled alkaline noodles; excludes sesame paste and chili oil"
+      }
+    },
+    {
+      "key": "daoxiao_noodles",
+      "name": "刀削面(煮)",
+      "aliases": [
+        "刀削面",
+        "山西刀削面",
+        "宽面(煮)"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 250
+        },
+        {
+          "label": "1 小碗",
+          "grams": 180
+        }
+      ],
+      "popularity": 3,
+      "image": "daoxiao_noodles.webp",
+      "image_prompt": "One minimalist matte white ceramic bowl filled with one serving (250g) of freshly boiled thick tapered ribbon-like Chinese knife-shaved noodles (daoxiao mian) without sauce or broth.",
+      "note": "纯煮熟沥汤面片重，不含卤汁浇头",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "小麦面粉",
+              "grams": 36
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水分",
+              "grams": 63.7
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.3
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 250
+        },
+        "notes": "按山西刀削面面片较厚、煮熟含水约 64% 比例计算"
+      },
+      "en": {
+        "name": "Knife-cut noodles (boiled)",
+        "aliases": [
+          "Daoxiao mian (boiled)",
+          "Shanxi knife-cut noodles",
+          "Knife-shaved noodles"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Boiled and drained plain noodles; excludes gravy and toppings"
+      }
+    },
+    {
+      "key": "lamian_noodles",
+      "name": "拉面(煮)",
+      "aliases": [
+        "拉面",
+        "手拉面",
+        "拉面条"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 250
+        },
+        {
+          "label": "1 小碗",
+          "grams": 180
+        }
+      ],
+      "popularity": 3,
+      "image": "noodles.webp",
+      "note": "纯煮熟沥汤面条重，不含汤底与浇头",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "小麦面粉",
+              "grams": 33
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水分",
+              "grams": 66.7
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.3
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 250
+        },
+        "notes": "按手工拉面煮熟沥汤(含水约 67%, 无油)计算, 与面条(煮)共用图片"
+      },
+      "en": {
+        "name": "Hand-pulled noodles (boiled)",
+        "aliases": [
+          "Lamian (boiled)",
+          "Pulled wheat noodles",
+          "Chinese hand-pulled noodles"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Boiled and drained plain noodles; excludes broth and toppings"
+      }
+    },
+    {
+      "key": "oat_noodles",
+      "name": "莜面",
+      "aliases": [
+        "莜面栲栳栳",
+        "莜面窝窝",
+        "蒸莜面",
+        "莜面鱼鱼"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 笼",
+          "grams": 200
+        }
+      ],
+      "popularity": 3,
+      "image": "oat_noodles.webp",
+      "image_prompt": "One serving (150g) of steamed pale grayish-beige Chinese honeycomb-style rolled oat noodles (youmian kaolaolao) arranged upright in a tight cluster on a minimalist round matte white ceramic plate.",
+      "note": "原味蒸熟莜面卷，不含蘸卤",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169741,
+              "name": "莜麦粉(燕麦粉)",
+              "grams": 42
+            },
+            {
+              "fdc_id": 173647,
+              "name": "开水和面用水",
+              "grams": 58
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 150
+        },
+        "notes": "按山西/内蒙经典开水烫面蒸制莜面栲栳栳(燕麦粉 42% + 水 58%, 熟制率 0.98)计算"
+      },
+      "en": {
+        "name": "Youmian (steamed oat noodles)",
+        "aliases": [
+          "Steamed oat noodles",
+          "Youmian kaolaolao",
+          "Oat noodle rolls",
+          "Youmian"
+        ],
+        "units": [
+          "1 serving",
+          "1 steamer"
+        ],
+        "note": "Plain steamed oat flour noodle rolls; excludes dipping sauce"
+      }
+    },
+    {
+      "key": "glass_noodles_raw",
+      "name": "粉丝(干)",
+      "aliases": [
+        "干粉丝",
+        "绿豆粉丝(干)",
+        "细粉丝(干)",
+        "银丝粉丝(干)"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 50
+        },
+        {
+          "label": "1 小把",
+          "grams": 30
+        }
+      ],
+      "popularity": 4,
+      "image": "glass_noodles_raw.webp",
+      "image_prompt": "One neat dry translucent silvery-white folded bundle (50g) of uncooked thin Chinese mung bean cellophane glass noodles resting on a minimalist matte white ceramic plate.",
+      "note": "生干重，泡发煮熟约增重 3.5–4 倍",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174258,
+        "notes": "USDA SR Legacy 干绿豆粉丝(Cellophane noodles, dehydrated)"
+      },
+      "en": {
+        "name": "Glass noodles (dry)",
+        "aliases": [
+          "Dry mung bean vermicelli",
+          "Cellophane noodles (dry)",
+          "Bean thread noodles (dry)"
+        ],
+        "units": [
+          "1 bunch",
+          "1 small bunch"
+        ],
+        "note": "Dry raw weight; expands ~3.5-4x when soaked and boiled"
+      }
+    },
+    {
+      "key": "glass_noodles",
+      "name": "粉丝(煮)",
+      "aliases": [
+        "粉丝",
+        "泡发粉丝",
+        "熟粉丝",
+        "绿豆粉丝"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 150
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "glass_noodles.webp",
+      "image_prompt": "One small minimalist matte white ceramic bowl filled with one serving (150g) of freshly boiled glistening crystal-clear translucent thin Chinese glass noodles.",
+      "note": "清水泡发煮熟沥干重，不含油酱",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2708355,
+        "notes": "USDA Survey (FNDDS) 煮熟绿豆粉丝"
+      },
+      "en": {
+        "name": "Glass noodles (boiled)",
+        "aliases": [
+          "Mung bean vermicelli (cooked)",
+          "Cellophane noodles (cooked)",
+          "Bean thread noodles"
+        ],
+        "units": [
+          "1 bowl",
+          "1 serving"
+        ],
+        "note": "Soaked, boiled, and drained; no added oil or sauce"
+      }
+    },
+    {
+      "key": "sweet_potato_vermicelli_raw",
+      "name": "红薯粉条(干)",
+      "aliases": [
+        "粉条(干)",
+        "红薯粉(干)",
+        "干粉条",
+        "宽粉(干)"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 60
+        },
+        {
+          "label": "1 小把",
+          "grams": 40
+        }
+      ],
+      "popularity": 3,
+      "image": "sweet_potato_vermicelli_raw.webp",
+      "image_prompt": "One neat bundle (60g) of dry uncooked dark brownish-gray translucent thick Chinese sweet potato starch vermicelli noodles resting on a minimalist matte white ceramic plate.",
+      "note": "生干重，约煮出 3 倍重熟粉条",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169717,
+        "notes": "USDA SR Legacy 干薯类纯淀粉制品(Tapioca dry, 与纯红薯淀粉干粉条成分一致)"
+      },
+      "en": {
+        "name": "Sweet potato vermicelli (dry)",
+        "aliases": [
+          "Dry sweet potato noodles",
+          "Sweet potato glass noodles (dry)",
+          "Dry fentiao"
+        ],
+        "units": [
+          "1 bunch",
+          "1 small bunch"
+        ],
+        "note": "Dry raw weight; yields ~3x weight when boiled"
+      }
+    },
+    {
+      "key": "sweet_potato_vermicelli",
+      "name": "红薯粉条(煮)",
+      "aliases": [
+        "粉条",
+        "粉条(煮)",
+        "熟粉条",
+        "红薯宽粉(煮)",
+        "红薯粉条"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 180
+        },
+        {
+          "label": "1 份",
+          "grams": 120
+        }
+      ],
+      "popularity": 4,
+      "image": "sweet_potato_vermicelli.webp",
+      "image_prompt": "One minimalist matte white ceramic bowl holding one serving (180g) of freshly boiled glossy chewy translucent brownish-gray thick sweet potato vermicelli noodles.",
+      "note": "清水煮熟沥汤重，不含红油调料",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "sweet_potato_vermicelli_raw",
+              "grams": 32
+            },
+            {
+              "fdc_id": 173647,
+              "name": "煮制吸水",
+              "grams": 68
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 180
+        },
+        "notes": "按干红薯粉条约 1:3.1 吸水煮熟沥干计重(无油无盐)计算"
+      },
+      "en": {
+        "name": "Sweet potato vermicelli (boiled)",
+        "aliases": [
+          "Sweet potato glass noodles",
+          "Cooked sweet potato noodles",
+          "Wide sweet potato noodles"
+        ],
+        "units": [
+          "1 bowl",
+          "1 serving"
+        ],
+        "note": "Boiled and drained; excludes chili oil and seasonings"
+      }
+    },
+    {
+      "key": "rice_noodles_raw",
+      "name": "米粉(干)",
+      "aliases": [
+        "干米粉",
+        "米线(干)",
+        "桂林米粉(干)",
+        "江西米粉(干)"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 把",
+          "grams": 80
+        },
+        {
+          "label": "1 小把",
+          "grams": 50
+        }
+      ],
+      "popularity": 4,
+      "image": "rice_noodles_raw.webp",
+      "image_prompt": "One neat bundle (80g) of straight dry uncooked opaque matte-white round Chinese dried rice noodles resting cleanly on a minimalist matte white ceramic plate.",
+      "note": "生干重，约煮出 3 倍重熟米粉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169742,
+        "notes": "USDA SR Legacy 干大米米粉(Rice noodles, dry)"
+      },
+      "en": {
+        "name": "Rice noodles (dry)",
+        "aliases": [
+          "Dry rice vermicelli",
+          "Dried rice noodles",
+          "Dry mixian"
+        ],
+        "units": [
+          "1 bunch",
+          "1 small bunch"
+        ],
+        "note": "Dry raw weight; yields ~3x weight when boiled"
+      }
+    },
+    {
+      "key": "rice_noodles",
+      "name": "米粉(煮)",
+      "aliases": [
+        "米粉",
+        "米线",
+        "水煮米粉",
+        "熟米粉",
+        "熟米线"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 220
+        },
+        {
+          "label": "1 小碗",
+          "grams": 150
+        }
+      ],
+      "popularity": 5,
+      "image": "rice_noodles.webp",
+      "image_prompt": "One minimalist matte white ceramic bowl filled with one serving (220g) of freshly boiled plump glossy pure-white round Chinese rice noodles neatly coiled without broth.",
+      "note": "清水煮熟沥汤重，不含汤底与浇头",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168914,
+        "notes": "USDA SR Legacy 煮熟大米米粉(Rice noodles, cooked)"
+      },
+      "en": {
+        "name": "Rice noodles (boiled)",
+        "aliases": [
+          "Cooked rice noodles",
+          "Mixian (boiled)",
+          "Rice vermicelli (cooked)"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Boiled and drained; excludes broth and toppings"
+      }
+    },
+    {
+      "key": "hefen",
+      "name": "河粉",
+      "aliases": [
+        "沙河粉",
+        "鲜河粉",
+        "粿条",
+        "宽米粉"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 200
+        },
+        {
+          "label": "1 小份",
+          "grams": 150
+        }
+      ],
+      "popularity": 4,
+      "image": "hefen.webp",
+      "image_prompt": "One serving (200g) of fresh silky glossy translucent-white wide flat Chinese rice noodles (hefen) neatly folded in a minimalist matte white ceramic shallow bowl.",
+      "note": "原味鲜河粉（含微量防粘油），非干炒牛河",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169714,
+              "name": "大米粉",
+              "grams": 36
+            },
+            {
+              "fdc_id": 169698,
+              "name": "淀粉",
+              "grams": 4
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 59
+            },
+            {
+              "fdc_id": 171411,
+              "name": "防粘植物油",
+              "grams": 1
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 200
+        },
+        "notes": "按广式鲜河粉/沙河粉(米浆蒸片并刷极少量防粘油)典型配方计算"
+      },
+      "en": {
+        "name": "Flat rice noodles (hefen)",
+        "aliases": [
+          "Shahe fen",
+          "Hor fun",
+          "Ho fun",
+          "Kway teow"
+        ],
+        "units": [
+          "1 serving",
+          "1 small serving"
+        ],
+        "note": "Plain fresh flat rice noodles with trace non-stick oil; not stir-fried"
+      }
+    },
+    {
+      "key": "nian_gao",
+      "name": "年糕",
+      "aliases": [
+        "水磨年糕",
+        "白年糕",
+        "年糕片",
+        "韩式年糕"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 根",
+          "grams": 60
+        }
+      ],
+      "popularity": 4,
+      "image": "nian_gao.webp",
+      "image_prompt": "One serving (100g) of smooth snow-white diagonally sliced oval Chinese rice cakes (nian gao) neatly fanned out on a minimalist round matte white ceramic plate.",
+      "note": "原味白年糕，未加油炒或淋糖浆",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169714,
+              "name": "晚粳米粉",
+              "grams": 60
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 40
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 100
+        },
+        "notes": "按经典水磨白年糕(粳米粉 60% + 水 40% 蒸制舂压, 熟制率 0.98)计算"
+      },
+      "en": {
+        "name": "Niangao (Chinese rice cake)",
+        "aliases": [
+          "White rice cake",
+          "Sliced rice cakes",
+          "Tteok",
+          "Niangao"
+        ],
+        "units": [
+          "1 serving",
+          "1 stick"
+        ],
+        "note": "Plain white rice cake; not stir-fried in oil or glazed"
+      }
+    },
+    {
+      "key": "liangpi",
+      "name": "凉皮(素)",
+      "aliases": [
+        "凉皮",
+        "米皮",
+        "擀面皮",
+        "酿皮"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 200
+        },
+        {
+          "label": "1 碗",
+          "grams": 250
+        }
+      ],
+      "popularity": 4,
+      "image": "liangpi.webp",
+      "image_prompt": "One serving (200g) of plain freshly sliced glossy pale ivory-translucent wide flat Chinese cold skin noodles (liangpi) neatly piled in a minimalist matte white ceramic bowl without sauce.",
+      "note": "仅计素凉皮本身，不含辣椒油与麻酱",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "小麦面粉",
+              "grams": 34
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 65
+            },
+            {
+              "fdc_id": 171411,
+              "name": "防粘植物油",
+              "grams": 1
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 200
+        },
+        "notes": "按未拌调料的素凉皮面皮(含微量防粘油)配方计算"
+      },
+      "en": {
+        "name": "Liangpi (plain cold skin noodles)",
+        "aliases": [
+          "Cold skin noodles",
+          "Mipi (plain)",
+          "Ganmianpi (plain)"
+        ],
+        "units": [
+          "1 serving",
+          "1 bowl"
+        ],
+        "note": "Plain cold skin noodles only; excludes chili oil and sesame paste"
+      }
+    },
+    {
+      "key": "liangfen",
+      "name": "凉粉",
+      "aliases": [
+        "豌豆凉粉",
+        "绿豆凉粉",
+        "淀粉凉粉",
+        "素凉粉"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 200
+        },
+        {
+          "label": "1 份",
+          "grams": 150
+        }
+      ],
+      "popularity": 3,
+      "image": "liangfen.webp",
+      "image_prompt": "One serving (200g) of plain chilled translucent milky-white Chinese mung bean starch jelly strips (liangfen) neatly arranged in a minimalist matte white ceramic bowl without sauce.",
+      "note": "原味未拌酱凉粉，含水量高热量较低",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 174258,
+              "name": "绿豆/豌豆淀粉",
+              "grams": 13
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 87
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 200
+        },
+        "notes": "按传统淀粉与水约 1:6.7 熬制凝冻原味凉粉(无调料)计算"
+      },
+      "en": {
+        "name": "Liangfen (plain starch jelly)",
+        "aliases": [
+          "Mung bean jelly (plain)",
+          "Pea starch jelly",
+          "Chinese cold jelly"
+        ],
+        "units": [
+          "1 bowl",
+          "1 serving"
+        ],
+        "note": "Plain unsauced starch jelly; high water content and low in calories"
+      }
+    },
+    {
+      "key": "konjac_noodles",
+      "name": "魔芋丝",
+      "aliases": [
+        "魔芋面",
+        "魔芋粉丝",
+        "白魔芋丝"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 袋",
+          "grams": 200
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "konjac_noodles.webp",
+      "image_prompt": "One serving (200g) of drained glossy translucent-white thin konjac shirataki noodles neatly coiled in a small minimalist matte white ceramic bowl.",
+      "note": "沥干水分后的原味魔芋丝，极低热量",
+      "source": {
+        "quality": "measured",
+        "method": "label",
+        "per100": {
+          "kcal": 10,
+          "protein": 0.2,
+          "carbs": 2.5,
+          "fat": 0.0,
+          "fiber": 2.2,
+          "sugar": 0.0,
+          "sodium": 5
+        },
+        "notes": "通用原味水煮白魔芋丝营养标签典型均值(约 97% 水分 + 葡甘聚糖膳食纤维)"
+      },
+      "en": {
+        "name": "Konjac noodles (shirataki)",
+        "aliases": [
+          "Shirataki noodles",
+          "Konjac vermicelli",
+          "Miracle noodles"
+        ],
+        "units": [
+          "1 pack",
+          "1 serving"
+        ],
+        "note": "Drained plain konjac noodles; very low in calories"
+      }
+    },
+    {
+      "key": "konjac_knot",
+      "name": "魔芋结",
+      "aliases": [
+        "水煮魔芋结"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份(6 个)",
+          "grams": 120
+        },
+        {
+          "label": "1 个",
+          "grams": 20
+        }
+      ],
+      "popularity": 4,
+      "image": "konjac_knot.webp",
+      "image_prompt": "One serving (120g, six neat tied bundles) of pale translucent-grayish-white konjac yam noodle knots neatly arranged on a minimalist round matte white ceramic plate.",
+      "note": "沥干水分后的原味魔芋结，极低热量",
+      "source": {
+        "quality": "measured",
+        "method": "label",
+        "per100": {
+          "kcal": 12,
+          "protein": 0.3,
+          "carbs": 2.8,
+          "fat": 0.0,
+          "fiber": 2.4,
+          "sugar": 0.0,
+          "sodium": 8
+        },
+        "notes": "通用原味水煮魔芋结/魔芋块营养标签典型均值(含少量海藻粉或钙凝固剂)"
+      },
+      "en": {
+        "name": "Konjac knots",
+        "aliases": [
+          "Shirataki knots",
+          "Boiled konjac knots"
+        ],
+        "units": [
+          "1 serving (6 pcs)",
+          "1 knot"
+        ],
+        "note": "Drained plain konjac knots; very low in calories"
+      }
+    },
+    {
+      "key": "mantou",
+      "name": "馒头",
+      "aliases": [
+        "白馒头",
+        "大馒头",
+        "蒸馒头",
+        "北方馒头"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 100
+        },
+        {
+          "label": "1 个(小)",
+          "grams": 60
+        },
+        {
+          "label": "1 个(大)",
+          "grams": 150
+        }
+      ],
+      "popularity": 5,
+      "image": "mantou.webp",
+      "image_prompt": "One plump freshly steamed classic round Chinese white wheat mantou bun (100g) with a smooth matte creamy-white domed top centered on a minimalist round matte white ceramic plate.",
+      "note": "原味无糖无油蒸白馒头",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 61
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 38.4
+            },
+            {
+              "fdc_id": 175043,
+              "name": "干酵母",
+              "grams": 0.6
+            }
+          ],
+          "cooked_yield": 0.99,
+          "serving_grams": 100
+        },
+        "notes": "按经典无糖无油北方白馒头配方(粉水比约 100:63, 蒸制熟制率 0.99)计算"
+      },
+      "en": {
+        "name": "Mantou (steamed bun)",
+        "aliases": [
+          "Chinese steamed bun",
+          "Plain steamed bun",
+          "Mantou"
+        ],
+        "units": [
+          "1 bun",
+          "1 small bun",
+          "1 large bun"
+        ],
+        "note": "Plain unsweetened, oil-free steamed wheat bun"
+      }
+    },
+    {
+      "key": "wholewheat_mantou",
+      "name": "全麦馒头",
+      "aliases": [
+        "全麦大馒头",
+        "杂粮馒头",
+        "黑全麦馒头"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 100
+        },
+        {
+          "label": "1 个(小)",
+          "grams": 60
+        }
+      ],
+      "popularity": 4,
+      "image": "wholewheat_mantou.webp",
+      "image_prompt": "One plump freshly steamed round light-brown Chinese whole-wheat mantou bun (100g) speckled with fine wheat bran centered on a minimalist round matte white ceramic plate.",
+      "note": "无糖无油全麦馒头，膳食纤维更丰富",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 168893,
+              "name": "全麦面粉",
+              "grams": 42
+            },
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 20
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 37.4
+            },
+            {
+              "fdc_id": 175043,
+              "name": "干酵母",
+              "grams": 0.6
+            }
+          ],
+          "cooked_yield": 0.99,
+          "serving_grams": 100
+        },
+        "notes": "按常见高比例全麦馒头(约 68% 全麦粉 + 32% 中筋粉, 无糖无油)蒸制配方计算"
+      },
+      "en": {
+        "name": "Whole wheat mantou (steamed bun)",
+        "aliases": [
+          "Whole wheat steamed bun",
+          "Wholemeal mantou",
+          "Multigrain mantou"
+        ],
+        "units": [
+          "1 bun",
+          "1 small bun"
+        ],
+        "note": "Unsweetened, oil-free whole wheat steamed bun; higher in fiber"
+      }
+    },
+    {
+      "key": "corn_mantou",
+      "name": "玉米面馒头",
+      "aliases": [
+        "玉米馒头",
+        "黄馒头",
+        "棒子面馒头"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 100
+        },
+        {
+          "label": "1 个(小)",
+          "grams": 60
+        }
+      ],
+      "popularity": 4,
+      "image": "corn_mantou.webp",
+      "image_prompt": "One plump freshly steamed warm golden-yellow round Chinese cornmeal mantou bun (100g) with a soft finely textured matte surface centered on a minimalist round matte white ceramic plate.",
+      "note": "玉米面与小麦面粉混合蒸制",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169697,
+              "name": "黄玉米面",
+              "grams": 25
+            },
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 36
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 38.4
+            },
+            {
+              "fdc_id": 175043,
+              "name": "干酵母",
+              "grams": 0.6
+            }
+          ],
+          "cooked_yield": 0.99,
+          "serving_grams": 100
+        },
+        "notes": "按家常玉米面馒头(约 40% 玉米面 + 60% 白面粉, 无糖无油)蒸制配方计算"
+      },
+      "en": {
+        "name": "Cornmeal mantou (steamed bun)",
+        "aliases": [
+          "Cornmeal steamed bun",
+          "Yellow mantou",
+          "Corn mantou"
+        ],
+        "units": [
+          "1 bun",
+          "1 small bun"
+        ],
+        "note": "Steamed bun made with cornmeal and wheat flour"
+      }
+    },
+    {
+      "key": "huajuan",
+      "name": "花卷",
+      "aliases": [
+        "葱油花卷",
+        "白花卷",
+        "蒸花卷",
+        "椒盐花卷"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 80
+        },
+        {
+          "label": "1 个(小)",
+          "grams": 50
+        }
+      ],
+      "popularity": 4,
+      "image": "huajuan.webp",
+      "image_prompt": "One freshly steamed Chinese twisted layered white wheat flower roll (huajuan, 80g) speckled with bright green chopped scallions nestled in the folds, centered on a minimalist round matte white ceramic plate.",
+      "note": "夹层抹少量葱油与盐，热量略高于白馒头",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 59
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 35
+            },
+            {
+              "fdc_id": 171411,
+              "name": "植物油",
+              "grams": 3
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 2
+            },
+            {
+              "fdc_id": 175043,
+              "name": "干酵母",
+              "grams": 0.6
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.4
+            }
+          ],
+          "cooked_yield": 0.99,
+          "serving_grams": 80
+        },
+        "notes": "按家常葱油花卷配方(抹少量植物油约 3% 与葱花盐, 蒸制熟制率 0.99)计算"
+      },
+      "en": {
+        "name": "Huajuan (steamed flower roll)",
+        "aliases": [
+          "Steamed scallion roll",
+          "Mandarin roll",
+          "Twisted steamed bun"
+        ],
+        "units": [
+          "1 roll",
+          "1 small roll"
+        ],
+        "note": "Layered with light scallion oil and salt; slightly higher kcal than mantou"
+      }
+    },
+    {
+      "key": "wotou",
+      "name": "玉米窝头",
+      "aliases": [
+        "窝窝头",
+        "窝头",
+        "杂粮窝头",
+        "玉米面窝头"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 80
+        },
+        {
+          "label": "1 个(小)",
+          "grams": 50
+        }
+      ],
+      "popularity": 4,
+      "image": "wotou.webp",
+      "image_prompt": "One classic conical golden-yellow steamed Chinese cornmeal bun (wotou, 80g) standing upright with a rustic matte grain texture centered on a minimalist round matte white ceramic plate.",
+      "note": "粗粮玉米面蒸制，含极少量糖",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169697,
+              "name": "黄玉米面",
+              "grams": 42
+            },
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 18
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 38
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 2
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 80
+        },
+        "notes": "按北方经典玉米面窝窝头(约 70% 玉米面 + 30% 白面粉 + 少量糖)蒸制计算"
+      },
+      "en": {
+        "name": "Wotou (steamed cornmeal bun)",
+        "aliases": [
+          "Wowotou",
+          "Steamed cornmeal cone",
+          "Cornbread bun"
+        ],
+        "units": [
+          "1 bun",
+          "1 small bun"
+        ],
+        "note": "Steamed coarse cornmeal cone with minimal sugar"
+      }
+    },
+    {
+      "key": "fagao",
+      "name": "发糕",
+      "aliases": [
+        "玉米发糕",
+        "米发糕",
+        "蒸发糕",
+        "红糖发糕"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 80
+        },
+        {
+          "label": "1 个",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "fagao.webp",
+      "image_prompt": "One neat thick wedge (80g) of fluffy porous pale golden-yellow steamed Chinese sponge cake bread (fagao) showing airy honeycomb crumb on a minimalist round matte white ceramic plate.",
+      "note": "无油蒸制松软发糕，含约 8% 添加糖",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 45
+            },
+            {
+              "fdc_id": 169697,
+              "name": "黄玉米面",
+              "grams": 10
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 8
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 36.4
+            },
+            {
+              "fdc_id": 175043,
+              "name": "干酵母",
+              "grams": 0.6
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 80
+        },
+        "notes": "按家常微甜松软玉米发糕配方(含糖约 8%, 无油蒸制)计算"
+      },
+      "en": {
+        "name": "Fagao (steamed sponge cake)",
+        "aliases": [
+          "Chinese steamed cake",
+          "Prosperity cake",
+          "Cornmeal fagao"
+        ],
+        "units": [
+          "1 piece",
+          "1 cake"
+        ],
+        "note": "Oil-free steamed sponge cake with ~8% added sugar"
+      }
+    },
+    {
+      "key": "laobing",
+      "name": "烙饼",
+      "aliases": [
+        "家常烙饼",
+        "大饼",
+        "发面饼",
+        "单饼",
+        "饼丝"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 100
+        },
+        {
+          "label": "半张",
+          "grams": 150
+        },
+        {
+          "label": "1 张",
+          "grams": 300
+        }
+      ],
+      "popularity": 4,
+      "image": "laobing.webp",
+      "image_prompt": "Two neat stacked triangular quarters (100g total) of golden pan-griddled flaky layered Chinese flatbread (laobing) with light golden-brown sear spots resting on a minimalist round matte white ceramic plate.",
+      "note": "家常薄油烙制，每 100 g 约含油 5 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 62
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 32.5
+            },
+            {
+              "fdc_id": 171411,
+              "name": "植物油",
+              "grams": 5
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.5
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 100
+        },
+        "notes": "按北方家常分层烙饼(含油约 5%, 平底锅干烙失水约 8%)配方计算"
+      },
+      "en": {
+        "name": "Laobing (pan-fried flatbread)",
+        "aliases": [
+          "Chinese griddled flatbread",
+          "Home-style flatbread",
+          "Laobing"
+        ],
+        "units": [
+          "1 piece",
+          "½ flatbread",
+          "1 flatbread"
+        ],
+        "note": "Home-style pan-griddled flatbread; ~5 g oil per 100 g"
+      }
+    },
+    {
+      "key": "naan_bread",
+      "name": "烤馕",
+      "aliases": [
+        "馕",
+        "新疆馕",
+        "芝麻馕",
+        "馕饼"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "半个",
+          "grams": 100
+        },
+        {
+          "label": "1 个",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "naan_bread.webp",
+      "image_prompt": "Half of a round golden-baked Xinjiang flatbread (naan, 100g) with a raised puffy golden rim, dimpled crispy center, and scattered toasted sesame seeds on a minimalist round matte white ceramic plate.",
+      "note": "传统原味烤馕，干爽耐饱",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171845,
+        "notes": "USDA SR Legacy 原味烤馕(Bread, naan, plain)"
+      },
+      "en": {
+        "name": "Baked naan (plain)",
+        "aliases": [
+          "Xinjiang naan",
+          "Plain naan",
+          "Naan bread",
+          "Sesame naan"
+        ],
+        "units": [
+          "½ naan",
+          "1 naan"
+        ],
+        "note": "Traditional plain baked naan; dry and filling"
+      }
+    },
+    {
+      "key": "wholewheat_bread",
+      "name": "全麦面包",
+      "aliases": [
+        "全麦吐司",
+        "全麦切片面包",
+        "全麦方包"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 片",
+          "grams": 35
+        },
+        {
+          "label": "2 片",
+          "grams": 70
+        }
+      ],
+      "popularity": 5,
+      "image": "wholewheat_bread.webp",
+      "image_prompt": "One neat square slice (35g) of hearty golden-brown whole-wheat sandwich bread with visible coarse wheat bran crumb resting cleanly on a minimalist round matte white ceramic plate.",
+      "note": "常规市售全麦切片吐司",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172688,
+        "notes": "USDA SR Legacy 市售全麦切片面包"
+      },
+      "en": {
+        "name": "Whole wheat bread",
+        "aliases": [
+          "Wholemeal bread",
+          "Whole wheat toast",
+          "Sliced whole wheat bread"
+        ],
+        "units": [
+          "1 slice",
+          "2 slices"
+        ],
+        "note": "Standard store-bought sliced whole wheat bread"
+      }
+    },
+    {
+      "key": "white_bread",
+      "name": "白吐司",
+      "aliases": [
+        "吐司",
+        "白面包",
+        "切片面包",
+        "牛奶吐司",
+        "面包"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 片",
+          "grams": 30
+        },
+        {
+          "label": "2 片",
+          "grams": 60
+        }
+      ],
+      "popularity": 5,
+      "image": "white_bread.webp",
+      "image_prompt": "One neat soft square slice (30g) of classic white sandwich toast bread with a delicate golden crust and pillowy snow-white crumb centered on a minimalist round matte white ceramic plate.",
+      "note": "市售常规白切片面包",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174924,
+        "notes": "USDA SR Legacy 市售白切片吐司面包"
+      },
+      "en": {
+        "name": "White bread",
+        "aliases": [
+          "White toast",
+          "Sliced white bread",
+          "Milk bread"
+        ],
+        "units": [
+          "1 slice",
+          "2 slices"
+        ],
+        "note": "Standard store-bought sliced white bread"
+      }
+    },
+    {
+      "key": "baguette",
+      "name": "法棍",
+      "aliases": [
+        "法式长棍",
+        "法棍面包",
+        "原味法棍"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 段",
+          "grams": 60
+        },
+        {
+          "label": "1 片",
+          "grams": 25
+        },
+        {
+          "label": "半根",
+          "grams": 125
+        }
+      ],
+      "popularity": 4,
+      "image": "baguette.webp",
+      "image_prompt": "Three neat diagonal slices (60g total) of crusty golden-brown French baguette showing open airy cream-colored interior crumb arranged neatly on a minimalist round matte white ceramic plate.",
+      "note": "低脂硬壳面包，几乎不加糖油",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172675,
+        "notes": "USDA SR Legacy 法棍/法式酸种面包"
+      },
+      "en": {
+        "name": "Baguette",
+        "aliases": [
+          "French baguette",
+          "French bread",
+          "Crusty baguette"
+        ],
+        "units": [
+          "1 piece",
+          "1 slice",
+          "½ baguette"
+        ],
+        "note": "Low-fat crusty bread with virtually no added sugar or oil"
+      }
+    },
+    {
+      "key": "bagel",
+      "name": "贝果",
+      "aliases": [
+        "原味贝果",
+        "百吉圈",
+        "白贝果"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 90
+        },
+        {
+          "label": "半个",
+          "grams": 45
+        }
+      ],
+      "popularity": 5,
+      "image": "bagel.webp",
+      "image_prompt": "One classic glossy golden-brown round plain bagel (90g) with a neat center hole and chewy baked crust centered on a minimalist round matte white ceramic plate.",
+      "note": "低脂耐嚼水煮烘烤面包，不含夹馅抹酱",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174899,
+        "notes": "USDA SR Legacy 原味贝果"
+      },
+      "en": {
+        "name": "Bagel (plain)",
+        "aliases": [
+          "Plain bagel",
+          "Bagel",
+          "White bagel"
+        ],
+        "units": [
+          "1 bagel",
+          "½ bagel"
+        ],
+        "note": "Low-fat chewy boiled-and-baked bread; excludes spreads and fillings"
+      }
+    },
+    {
+      "key": "wholewheat_bagel",
+      "name": "全麦贝果",
+      "aliases": [
+        "杂粮贝果",
+        "黑麦贝果",
+        "粗粮贝果"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 90
+        },
+        {
+          "label": "半个",
+          "grams": 45
+        }
+      ],
+      "popularity": 4,
+      "image": "wholewheat_bagel.webp",
+      "image_prompt": "One rustic toasted brown whole-wheat multigrain bagel (90g) lightly topped with rolled oats and dark grain flecks centered on a minimalist round matte white ceramic plate.",
+      "note": "全麦杂粮贝果，低脂高纤维",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171852,
+        "notes": "USDA SR Legacy 杂粮全麦贝果"
+      },
+      "en": {
+        "name": "Whole wheat bagel",
+        "aliases": [
+          "Multigrain bagel",
+          "Wholemeal bagel",
+          "Whole-grain bagel"
+        ],
+        "units": [
+          "1 bagel",
+          "½ bagel"
+        ],
+        "note": "Whole-wheat multigrain bagel; low-fat and high in fiber"
+      }
+    },
+    {
+      "key": "european_bread",
+      "name": "欧包",
+      "aliases": [
+        "软欧包",
+        "硬欧包",
+        "全麦欧包",
+        "杂粮欧包"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个(小)",
+          "grams": 80
+        },
+        {
+          "label": "1 块",
+          "grams": 60
+        },
+        {
+          "label": "1 个",
+          "grams": 120
+        }
+      ],
+      "popularity": 4,
+      "image": "european_bread.webp",
+      "image_prompt": "One small rustic oval artisan whole-grain European boule bread (80g) with a flour-dusted scored dark golden crust and slice showing dense nutty crumb on a minimalist round matte white ceramic plate.",
+      "note": "原味低糖低油全谷欧包，不含奶酪坚果夹馅",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168013,
+        "notes": "USDA SR Legacy 全谷多谷物欧式面包"
+      },
+      "en": {
+        "name": "Whole-grain artisan bread",
+        "aliases": [
+          "European-style bread",
+          "Multigrain country bread",
+          "Rustic whole-grain loaf"
+        ],
+        "units": [
+          "1 small loaf",
+          "1 piece",
+          "1 loaf"
+        ],
+        "note": "Plain low-sugar, low-oil whole-grain artisan bread; no cheese or nut filling"
+      }
+    },
+    {
+      "key": "rye_bread",
+      "name": "黑麦面包",
+      "aliases": [
+        "黑麦吐司",
+        "俄式黑列巴",
+        "列巴"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 片",
+          "grams": 40
+        },
+        {
+          "label": "2 片",
+          "grams": 80
+        }
+      ],
+      "popularity": 4,
+      "image": "rye_bread.webp",
+      "image_prompt": "One neat dense rectangular slice (40g) of dark earthy brown rye bread with a fine rustic texture centered on a minimalist round matte white ceramic plate.",
+      "note": "低 GI 粗粮黑麦面包",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172684,
+        "notes": "USDA SR Legacy 黑麦面包"
+      },
+      "en": {
+        "name": "Rye bread",
+        "aliases": [
+          "Dark rye bread",
+          "Russian rye bread",
+          "Rye toast"
+        ],
+        "units": [
+          "1 slice",
+          "2 slices"
+        ],
+        "note": "Low-GI whole-grain rye bread"
+      }
+    },
+    {
+      "key": "pretzel_bread",
+      "name": "碱水面包",
+      "aliases": [
+        "碱水结",
+        "普雷结",
+        "碱水球",
+        "德式碱水包"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 80
+        },
+        {
+          "label": "1 个(小)",
+          "grams": 50
+        }
+      ],
+      "popularity": 4,
+      "image": "pretzel_bread.webp",
+      "image_prompt": "One glossy deep chestnut-brown baked German soft lye pretzel knot (80g) sprinkled with a few coarse white sea salt crystals resting on a minimalist round matte white ceramic plate.",
+      "note": "原味德式碱水包，不含黄油夹心",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169064,
+        "notes": "USDA SR Legacy 德式软碱水面包(Soft pretzel)"
+      },
+      "en": {
+        "name": "Soft pretzel (German lye bread)",
+        "aliases": [
+          "German pretzel",
+          "Lye roll",
+          "Laugenbrot",
+          "Pretzel bun"
+        ],
+        "units": [
+          "1 pretzel",
+          "1 small pretzel"
+        ],
+        "note": "Plain German lye pretzel bread; no butter filling"
+      }
+    },
+    {
+      "key": "croissant",
+      "name": "牛角包",
+      "aliases": [
+        "可颂",
+        "羊角包",
+        "黄油可颂",
+        "牛角面包"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 55
+        },
+        {
+          "label": "1 个(小)",
+          "grams": 35
+        }
+      ],
+      "popularity": 4,
+      "image": "croissant.webp",
+      "image_prompt": "One flaky golden-brown crescent-shaped French butter croissant (55g) showing crisp laminated honeycomb layers centered on a minimalist round matte white ceramic plate.",
+      "note": "起酥烘焙面包，黄油脂肪含量高（约 21%）",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174987,
+        "notes": "USDA SR Legacy 经典黄油可颂"
+      },
+      "en": {
+        "name": "Croissant",
+        "aliases": [
+          "Butter croissant",
+          "French croissant"
+        ],
+        "units": [
+          "1 croissant",
+          "1 small croissant"
+        ],
+        "note": "Flaky laminated pastry; high in butterfat (~21%)"
+      }
+    },
+    {
+      "key": "wholewheat_tortilla",
+      "name": "全麦卷饼皮",
+      "aliases": [
+        "卷饼皮",
+        "全麦饼皮",
+        "墨西哥卷饼皮"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 张",
+          "grams": 50
+        },
+        {
+          "label": "1 张(小)",
+          "grams": 35
+        }
+      ],
+      "popularity": 4,
+      "image": "wholewheat_tortilla.webp",
+      "image_prompt": "One soft thin round tan speckled whole-wheat flatbread tortilla (50g) lightly blistered and gently folded once in half on a minimalist round matte white ceramic plate.",
+      "note": "单张全麦卷饼皮，不含卷入菜肉酱料",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174081,
+        "notes": "USDA SR Legacy 全麦墨西哥卷饼皮"
+      },
+      "en": {
+        "name": "Whole wheat tortilla",
+        "aliases": [
+          "Whole wheat wrap",
+          "Wholemeal tortilla"
+        ],
+        "units": [
+          "1 tortilla",
+          "1 small tortilla"
+        ],
+        "note": "Plain whole wheat wrap only; excludes fillings and sauces"
+      }
+    },
+    {
+      "key": "corn_tortilla",
+      "name": "玉米饼皮",
+      "aliases": [
+        "墨西哥玉米饼皮",
+        "塔可饼皮",
+        "玉米卷饼皮"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 张",
+          "grams": 30
+        },
+        {
+          "label": "2 张",
+          "grams": 60
+        }
+      ],
+      "popularity": 3,
+      "image": "corn_tortilla.webp",
+      "image_prompt": "Two small thin round pale golden-yellow soft corn tortillas (60g total) gently overlapping on a minimalist round matte white ceramic plate.",
+      "note": "纯玉米粉制作，脂肪含量低于小麦卷饼皮",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 175036,
+        "notes": "USDA SR Legacy 传统玉米饼皮(Corn tortilla)"
+      },
+      "en": {
+        "name": "Corn tortilla",
+        "aliases": [
+          "Mexican corn tortilla",
+          "Taco tortilla",
+          "Corn wrap"
+        ],
+        "units": [
+          "1 tortilla",
+          "2 tortillas"
+        ],
+        "note": "Made from pure corn flour; lower in fat than wheat tortillas"
+      }
+    },
+    {
+      "key": "corn",
+      "name": "玉米(煮)",
+      "aliases": [
+        "玉米",
+        "甜玉米",
+        "水煮玉米",
+        "玉米棒"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 根(可食)",
+          "grams": 150
+        },
+        {
+          "label": "半根(可食)",
+          "grams": 75
+        }
+      ],
+      "popularity": 5,
+      "image": "corn.webp",
+      "image_prompt": "One freshly boiled bright glossy golden-yellow sweet corn cob (about 150g edible kernels) resting neatly in the center of a minimalist oval matte white ceramic plate.",
+      "note": "仅计去芯可食玉米粒重，1 根带芯约 250 g",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169999,
+        "notes": "USDA SR Legacy 水煮黄甜玉米(未加盐)"
+      },
+      "en": {
+        "name": "Sweet corn (boiled)",
+        "aliases": [
+          "Corn on the cob",
+          "Boiled corn",
+          "Corn"
+        ],
+        "units": [
+          "1 ear (edible)",
+          "½ ear (edible)"
+        ],
+        "note": "Edible kernels off the cob only; 1 whole cob is ~250 g"
+      }
+    },
+    {
+      "key": "sweet_corn_kernels",
+      "name": "甜玉米粒",
+      "aliases": [
+        "玉米粒",
+        "即食甜玉米粒",
+        "罐头玉米粒"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 勺",
+          "grams": 25
+        }
+      ],
+      "popularity": 4,
+      "image": "sweet_corn_kernels.webp",
+      "image_prompt": "One serving (100g) of plump bright glistening golden-yellow sweet corn kernels neatly heaped in a small minimalist matte white ceramic bowl.",
+      "note": "沥干熟甜玉米粒，沙拉或炒菜配料",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169347,
+        "notes": "USDA SR Legacy 无盐真空熟甜玉米粒"
+      },
+      "en": {
+        "name": "Sweet corn kernels (cooked)",
+        "aliases": [
+          "Canned sweet corn",
+          "Cooked corn kernels",
+          "Corn kernels"
+        ],
+        "units": [
+          "1 serving",
+          "1 spoon"
+        ],
+        "note": "Drained cooked sweet corn kernels for salads or stir-fries"
+      }
+    },
+    {
+      "key": "waxy_corn",
+      "name": "糯玉米(煮)",
+      "aliases": [
+        "糯玉米",
+        "白糯玉米",
+        "黑糯玉米",
+        "粘玉米"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 根(可食)",
+          "grams": 150
+        },
+        {
+          "label": "半根(可食)",
+          "grams": 75
+        }
+      ],
+      "popularity": 5,
+      "image": "waxy_corn.webp",
+      "image_prompt": "One freshly steamed plump creamy pearly-white Chinese waxy corn cob (about 150g edible kernels) resting neatly on a minimalist oval matte white ceramic plate.",
+      "note": "仅计去芯可食粒重，淀粉含量高于甜玉米",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 168539,
+              "name": "水煮白玉米",
+              "grams": 85
+            },
+            {
+              "fdc_id": 169697,
+              "name": "玉米淀粉质干物质",
+              "grams": 15
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 150
+        },
+        "notes": "国产糯玉米支链淀粉与干物质显著高于美式甜玉米(约 135-145 kcal/100 g), 按熟白玉米折算高淀粉干物质比例计算"
+      },
+      "en": {
+        "name": "Waxy corn (boiled)",
+        "aliases": [
+          "Glutinous corn",
+          "Sticky corn",
+          "Chinese waxy corn"
+        ],
+        "units": [
+          "1 ear (edible)",
+          "½ ear (edible)"
+        ],
+        "note": "Edible kernels off the cob only; starchier than sweet corn"
+      }
+    },
+    {
+      "key": "sweet_potato",
+      "name": "红薯(蒸)",
+      "aliases": [
+        "红薯",
+        "地瓜",
+        "番薯",
+        "蒸红薯",
+        "白薯"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 200
+        },
+        {
+          "label": "1 个(小)",
+          "grams": 120
+        }
+      ],
+      "popularity": 5,
+      "image": "sweet_potato.webp",
+      "image_prompt": "One freshly steamed reddish-skinned Chinese sweet potato (200g) cleanly halved lengthwise revealing vibrant soft golden-orange flesh centered on a minimalist round matte white ceramic plate.",
+      "note": "去皮可食部分，蒸熟或水煮",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168483,
+        "notes": "USDA SR Legacy 带皮蒸烤熟红薯可食果肉(未加盐)"
+      },
+      "en": {
+        "name": "Sweet potato (steamed)",
+        "aliases": [
+          "Steamed sweet potato",
+          "Boiled sweet potato",
+          "Sweet potato"
+        ],
+        "units": [
+          "1 medium sweet potato",
+          "1 small sweet potato"
+        ],
+        "note": "Peeled edible flesh; steamed or boiled"
+      }
+    },
+    {
+      "key": "roasted_sweet_potato",
+      "name": "烤红薯",
+      "aliases": [
+        "烤地瓜",
+        "烤番薯",
+        "蜜薯(烤)"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 200
+        },
+        {
+          "label": "1 个(小)",
+          "grams": 120
+        }
+      ],
+      "popularity": 5,
+      "image": "roasted_sweet_potato.webp",
+      "image_prompt": "One freshly oven-roasted Chinese sweet potato (200g) with lightly blistered caramelized brown skin gently split open revealing steaming glistening honey-amber orange flesh on a minimalist round matte white ceramic plate.",
+      "note": "去皮可食部分，烘烤失水后热量高于蒸红薯",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 168482,
+              "name": "生红薯",
+              "grams": 135
+            }
+          ],
+          "cooked_yield": 0.74,
+          "serving_grams": 200
+        },
+        "notes": "按炭火/烤箱烤红薯失水约 26%(熟制率 0.74)浓缩糖分与热量计算"
+      },
+      "en": {
+        "name": "Sweet potato (roasted)",
+        "aliases": [
+          "Roasted sweet potato",
+          "Baked sweet potato"
+        ],
+        "units": [
+          "1 medium sweet potato",
+          "1 small sweet potato"
+        ],
+        "note": "Peeled edible flesh; higher in calories than steamed due to moisture loss"
+      }
+    },
+    {
+      "key": "purple_sweet_potato",
+      "name": "紫薯(蒸)",
+      "aliases": [
+        "紫薯",
+        "蒸紫薯",
+        "紫心番薯",
+        "紫地瓜"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 150
+        },
+        {
+          "label": "1 个(小)",
+          "grams": 100
+        }
+      ],
+      "popularity": 5,
+      "image": "purple_sweet_potato.webp",
+      "image_prompt": "One freshly steamed Chinese purple sweet potato (150g) sliced in half showing vivid velvety deep royal-purple flesh centered on a minimalist round matte white ceramic plate.",
+      "note": "去皮可食部分，口感偏干面，富含花青素",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 168482,
+              "name": "生红薯基底",
+              "grams": 118
+            }
+          ],
+          "cooked_yield": 0.85,
+          "serving_grams": 150
+        },
+        "notes": "国产紫薯干物质略高于橙肉红薯, 按生红薯(168482)蒸制浓缩率 0.85(约 101 kcal/100 g)计算"
+      },
+      "en": {
+        "name": "Purple sweet potato (steamed)",
+        "aliases": [
+          "Steamed purple sweet potato",
+          "Purple sweet potato",
+          "Purple yam (steamed)"
+        ],
+        "units": [
+          "1 medium sweet potato",
+          "1 small sweet potato"
+        ],
+        "note": "Peeled edible flesh; drier texture, rich in anthocyanins"
+      }
+    },
+    {
+      "key": "potato",
+      "name": "土豆(蒸)",
+      "aliases": [
+        "土豆",
+        "马铃薯",
+        "蒸土豆",
+        "煮土豆",
+        "洋芋"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 150
+        },
+        {
+          "label": "1 个(大)",
+          "grams": 220
+        }
+      ],
+      "popularity": 5,
+      "image": "potato.webp",
+      "image_prompt": "One freshly steamed pale yellow Chinese potato (150g) peeled and cleanly halved showing smooth fluffy pale cream-yellow flesh centered on a minimalist round matte white ceramic plate.",
+      "note": "去皮可食部分，未加油盐",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170438,
+        "notes": "USDA SR Legacy 带皮煮熟去皮土豆(未加盐)"
+      },
+      "en": {
+        "name": "Potato (steamed)",
+        "aliases": [
+          "Steamed potato",
+          "Boiled potato",
+          "Potato"
+        ],
+        "units": [
+          "1 medium potato",
+          "1 large potato"
+        ],
+        "note": "Peeled edible flesh; no added oil or salt"
+      }
+    },
+    {
+      "key": "potato_raw",
+      "name": "土豆(生)",
+      "aliases": [
+        "生土豆",
+        "生马铃薯",
+        "生洋芋"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 180
+        },
+        {
+          "label": "1 个(大)",
+          "grams": 260
+        }
+      ],
+      "popularity": 4,
+      "image": "potato_raw.webp",
+      "image_prompt": "One clean fresh raw medium golden-tan potato (180g) with smooth skin resting directly on the seamless background.",
+      "note": "生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170026,
+        "notes": "USDA SR Legacy 生马铃薯(未烹调)"
+      },
+      "en": {
+        "name": "Potato (raw)",
+        "aliases": [
+          "Raw potato",
+          "Uncooked potato",
+          "White potato (raw)"
+        ],
+        "units": [
+          "1 medium potato",
+          "1 large potato"
+        ],
+        "note": "Raw weight"
+      }
+    },
+    {
+      "key": "mashed_potato",
+      "name": "土豆泥",
+      "aliases": [
+        "原味土豆泥",
+        "马铃薯泥",
+        "薯泥"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 勺",
+          "grams": 60
+        }
+      ],
+      "popularity": 4,
+      "image": "mashed_potato.webp",
+      "image_prompt": "One minimalist matte white ceramic shallow bowl filled with one serving (150g) of fluffy smooth creamy pale ivory whipped mashed potatoes with gentle soft peaks.",
+      "note": "家常加少量牛奶拌制原味土豆泥，不含肉汁与黄油",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170493,
+        "notes": "USDA SR Legacy 家常牛奶原味土豆泥(不加黄油)"
+      },
+      "en": {
+        "name": "Mashed potatoes",
+        "aliases": [
+          "Plain mashed potatoes",
+          "Mashed potato",
+          "Potato mash"
+        ],
+        "units": [
+          "1 serving",
+          "1 scoop"
+        ],
+        "note": "Home-style plain mashed potatoes with a little milk; no butter or gravy"
+      }
+    },
+    {
+      "key": "yam",
+      "name": "山药(蒸)",
+      "aliases": [
+        "山药",
+        "蒸山药",
+        "淮山(蒸)",
+        "铁棍山药(蒸)"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 段",
+          "grams": 100
+        },
+        {
+          "label": "1 根",
+          "grams": 200
+        }
+      ],
+      "popularity": 5,
+      "image": "yam.webp",
+      "image_prompt": "Several neat thick round coins (100g total) of freshly steamed snowy-white Chinese yam with a soft powdery matte texture neatly arranged on a minimalist round matte white ceramic plate.",
+      "note": "去皮可食部分，铁棍山药淀粉略高于普通菜山药",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168433,
+        "notes": "USDA SR Legacy 清蒸山药(Mountain yam, steamed, without salt)"
+      },
+      "en": {
+        "name": "Chinese yam (steamed)",
+        "aliases": [
+          "Steamed Chinese yam",
+          "Mountain yam (steamed)",
+          "Nagaimo (steamed)"
+        ],
+        "units": [
+          "1 section",
+          "1 root"
+        ],
+        "note": "Peeled edible flesh; iron-stick yam is slightly starchier than regular yam"
+      }
+    },
+    {
+      "key": "iron_yam_raw",
+      "name": "铁棍山药(生)",
+      "aliases": [
+        "铁棍山药",
+        "生山药",
+        "淮山(生)",
+        "怀山药(生)"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 根",
+          "grams": 200
+        },
+        {
+          "label": "1 段",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "iron_yam_raw.webp",
+      "image_prompt": "Two clean slender earthy brown rough-skinned fresh raw Chinese iron-stick yam segments (200g) with one cut end revealing dense creamy-white flesh resting on the seamless background.",
+      "note": "去皮生重，铁棍山药干物质含量高于普通菜山药",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170071,
+        "notes": "USDA SR Legacy 高淀粉生山药(Yam, raw)"
+      },
+      "en": {
+        "name": "Iron-stick Chinese yam (raw)",
+        "aliases": [
+          "Raw Chinese yam",
+          "Tiegun shanyao (raw)",
+          "Huai yam (raw)"
+        ],
+        "units": [
+          "1 root",
+          "1 section"
+        ],
+        "note": "Peeled raw weight; higher dry matter than regular Chinese yam"
+      }
+    },
+    {
+      "key": "taro",
+      "name": "芋头(蒸)",
+      "aliases": [
+        "芋头",
+        "荔浦芋头",
+        "毛芋头",
+        "小芋头",
+        "芋艿"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 个(小)",
+          "grams": 60
+        }
+      ],
+      "popularity": 4,
+      "image": "taro.webp",
+      "image_prompt": "Three peeled freshly steamed creamy off-white small Chinese taro roots (100g total) with one halved showing fine pale lavender-flecked starchy flesh on a minimalist round matte white ceramic plate.",
+      "note": "去皮可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168486,
+        "notes": "USDA SR Legacy 清蒸/水煮芋头(未加盐)"
+      },
+      "en": {
+        "name": "Taro (steamed)",
+        "aliases": [
+          "Steamed taro",
+          "Boiled taro",
+          "Taro root (cooked)"
+        ],
+        "units": [
+          "1 serving",
+          "1 small taro"
+        ],
+        "note": "Peeled edible flesh"
+      }
+    },
+    {
+      "key": "chestnut",
+      "name": "板栗仁(熟)",
+      "aliases": [
+        "板栗",
+        "熟板栗",
+        "栗子仁",
+        "糖炒栗子"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小袋",
+          "grams": 80
+        },
+        {
+          "label": "5 颗",
+          "grams": 50
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "chestnut.webp",
+      "image_prompt": "One serving (80g, about 8 plump pieces) of peeled glossy golden-yellow roasted Chinese chestnut kernels neatly piled in a small minimalist matte white ceramic dish.",
+      "note": "仅计去壳可食板栗仁重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170573,
+        "notes": "USDA SR Legacy 熟中国板栗(Chestnuts, chinese, roasted)"
+      },
+      "en": {
+        "name": "Chestnut kernels (cooked)",
+        "aliases": [
+          "Shelled cooked chestnuts",
+          "Ready-to-eat chestnuts",
+          "Chinese chestnut kernels"
+        ],
+        "units": [
+          "1 pouch",
+          "5 chestnuts",
+          "1 serving"
+        ],
+        "note": "Shelled edible chestnut kernels only"
+      }
+    },
+    {
+      "key": "pumpkin",
+      "name": "南瓜(蒸)",
+      "aliases": [
+        "南瓜",
+        "老南瓜",
+        "蒸南瓜",
+        "蜜本南瓜"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 150
+        },
+        {
+          "label": "1 份",
+          "grams": 200
+        }
+      ],
+      "popularity": 5,
+      "image": "pumpkin.webp",
+      "image_prompt": "Three neat crescent-shaped wedges (150g total) of freshly steamed bright tender golden-orange Chinese pumpkin neatly arranged on a minimalist round matte white ceramic plate.",
+      "note": "去皮去籽可食部分，普通老南瓜热量较低",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 168448,
+              "name": "生老南瓜",
+              "grams": 111
+            }
+          ],
+          "cooked_yield": 0.9,
+          "serving_grams": 150
+        },
+        "notes": "按生老南瓜(168448)去皮清蒸轻微失水(熟制率 0.90, 约 29 kcal/100 g)计算"
+      },
+      "en": {
+        "name": "Pumpkin (steamed)",
+        "aliases": [
+          "Steamed pumpkin",
+          "Cooked pumpkin",
+          "Chinese pumpkin (steamed)"
+        ],
+        "units": [
+          "1 piece",
+          "1 serving"
+        ],
+        "note": "Peeled, seeded edible flesh; regular pumpkin is lower in calories"
+      }
+    },
+    {
+      "key": "beibei_pumpkin",
+      "name": "贝贝南瓜(蒸)",
+      "aliases": [
+        "贝贝南瓜",
+        "板栗南瓜",
+        "小南瓜(蒸)",
+        "栗面南瓜"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "半个",
+          "grams": 150
+        },
+        {
+          "label": "1 个",
+          "grams": 300
+        }
+      ],
+      "popularity": 5,
+      "image": "beibei_pumpkin.webp",
+      "image_prompt": "Half of a freshly steamed small dark forest-green skinned Japanese kabocha squash (beibei pumpkin, 150g) seeded to show thick dry dense deep golden-yellow chestnut-like flesh on a minimalist round matte white ceramic plate.",
+      "note": "仅计去籽可食果肉，粉糯热量明显高于普通南瓜",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169295,
+              "name": "生冬南瓜(高甜品种)",
+              "grams": 161
+            }
+          ],
+          "cooked_yield": 0.62,
+          "serving_grams": 150
+        },
+        "notes": "贝贝南瓜属高干物质粉糯栗面小南瓜(约 70-80 kcal/100 g), 按生冬南瓜(169295)折算更高干物质比(0.62)计算"
+      },
+      "en": {
+        "name": "Kabocha squash (steamed)",
+        "aliases": [
+          "Kabocha",
+          "Japanese pumpkin",
+          "Beibei pumpkin"
+        ],
+        "units": [
+          "½ squash",
+          "1 squash"
+        ],
+        "note": "Seeded edible flesh only; starchier and higher in calories than regular pumpkin"
+      }
+    },
+    {
+      "key": "water_chestnut",
+      "name": "荸荠",
+      "aliases": [
+        "马蹄",
+        "地栗",
+        "鲜荸荠"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "5 个",
+          "grams": 80
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "water_chestnut.webp",
+      "image_prompt": "Five peeled crisp snow-white fresh Chinese water chestnuts (80g) with one cut in half neatly arranged in a small minimalist matte white ceramic dish.",
+      "note": "仅计去皮可食果肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170066,
+        "notes": "USDA SR Legacy 鲜中国荸荠/马蹄"
+      },
+      "en": {
+        "name": "Water chestnut",
+        "aliases": [
+          "Chinese water chestnut",
+          "Fresh water chestnuts",
+          "Mati"
+        ],
+        "units": [
+          "5 water chestnuts",
+          "1 serving"
+        ],
+        "note": "Peeled edible flesh only"
+      }
+    },
+    {
+      "key": "cassava",
+      "name": "木薯(蒸)",
+      "aliases": [
+        "木薯",
+        "煮木薯",
+        "树薯",
+        "蒸木薯"
+      ],
+      "category": "staple",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 100
+        },
+        {
+          "label": "1 份",
+          "grams": 150
+        }
+      ],
+      "popularity": 2,
+      "image": "cassava.webp",
+      "image_prompt": "Three neat peeled chunky cylinders (100g total) of freshly steamed waxy pale ivory-yellow cassava root arranged neatly on a minimalist round matte white ceramic plate.",
+      "note": "去皮去芯彻底煮熟可食部分，淀粉密度高",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169985,
+              "name": "生木薯",
+              "grams": 100
+            },
+            {
+              "fdc_id": 173647,
+              "name": "蒸煮吸水",
+              "grams": 10
+            }
+          ],
+          "cooked_yield": 0.96,
+          "serving_grams": 100
+        },
+        "notes": "按去皮生木薯(169985)清蒸水煮(无油无糖)计算"
+      },
+      "en": {
+        "name": "Cassava (steamed)",
+        "aliases": [
+          "Yuca (cooked)",
+          "Manioc (cooked)",
+          "Boiled cassava"
+        ],
+        "units": [
+          "1 piece",
+          "1 serving"
+        ],
+        "note": "Peeled, cored, thoroughly cooked edible flesh; dense in starch"
+      }
+    }
+  ]
+}

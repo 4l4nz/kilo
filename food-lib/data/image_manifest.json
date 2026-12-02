@@ -1,0 +1,4232 @@
+{
+  "images": {
+    "rice": {
+      "generator": "Antigravity image-generator (Google Gemini image generation)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "oats": {
+      "generator": "Antigravity image-generator (Google Gemini image generation)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "baozi_pork": {
+      "generator": "Google AI Studio (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "bokchoy_raw": {
+      "generator": "Google AI Studio (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cashew": {
+      "generator": "Google AI Studio (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chicken_breast": {
+      "generator": "Google AI Studio (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chicken_breast_raw": {
+      "generator": "Google AI Studio (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "clam": {
+      "generator": "Google AI Studio (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "dragon_fruit": {
+      "generator": "Google AI Studio (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "edamame": {
+      "generator": "Google AI Studio (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "egg": {
+      "generator": "Google AI Studio (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "garlic_bokchoy": {
+      "generator": "Google AI Studio (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "huangmenji": {
+      "generator": "Google AI Studio (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "jianbing": {
+      "generator": "Google AI Studio (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "kungpao_chicken": {
+      "generator": "Google AI Studio (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mango": {
+      "generator": "Google AI Studio (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "milk": {
+      "generator": "Google AI Studio (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "milk_tea_half_sugar": {
+      "generator": "Google AI Studio (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pork_belly_raw": {
+      "generator": "Google AI Studio (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "protein_bar": {
+      "generator": "Google AI Studio (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "red_wine": {
+      "generator": "Google AI Studio (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "rice_raw": {
+      "generator": "Google AI Studio (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "salmon_raw": {
+      "generator": "Google AI Studio (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tangyuan_sesame": {
+      "generator": "Google AI Studio (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tofu_silken": {
+      "generator": "Google AI Studio (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tomato": {
+      "generator": "Google AI Studio (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tomato_egg": {
+      "generator": "Google AI Studio (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tomato_egg_soup": {
+      "generator": "Google AI Studio (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "vegetable_oil": {
+      "generator": "Google AI Studio (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "bagel": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beibei_pumpkin": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "corn": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "millet_congee": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "dried_noodles": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mantou": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "brown_rice": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "congee": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "multigrain_rice": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "potato": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pumpkin": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "noodles": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "purple_sweet_potato": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sweet_potato": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "rice_noodles": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "roasted_sweet_potato": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "soba_noodles_raw": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "soba_noodles": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "waxy_corn": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "white_bread": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "wholewheat_bread": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "baozi_veg": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "baozi_red_bean": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "yam": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "changfen_egg": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cifantuan": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "congyoubing": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "huntun_small": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "jiaozi_chive_egg": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "guotie": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "jiaozi_pork": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "jidan_guanbing": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "shouzhuabing": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "roujiamo": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "shengjianbao": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "shouzhuabing_egg_sausage": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "xiaolongbao": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "youtiao": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_shank_cooked": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_lean": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_lean_raw": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chicken_breast_deli": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_sirloin_cooked": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chicken_leg": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chicken_wing_cooked": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chicken_leg_raw": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "grilled_sausage": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "ham_sausage": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pork_lean_raw": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pork_lean_cooked": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pork_tenderloin": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "basa_cooked": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pork_tenderloin_raw": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "fish_white": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "basa_raw": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "roast_duck": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "shrimp": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "shrimp_raw": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tuna_canned_water": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tea_egg": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "egg_fried": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "yogurt": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "salmon": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tofu": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "soy_milk": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "broccoli": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "broccoli_raw": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "carrot_raw": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "button_mushroom": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cherry_tomato": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cucumber": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "enoki_mushroom": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "king_oyster_mushroom": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "green_bell_pepper": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "lettuce": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "shiitake_fresh": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "onion": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "stir_fry_greens": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "spinach": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "wood_ear_hydrated": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "apple": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cherry": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "banana": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cantaloupe": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "durian": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "blueberry": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "dried_jujube": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "green_grape": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "grape": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "fresh_jujube": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "lychee": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "kiwi": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "orange": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pear": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pineapple": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "strawberry": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pomelo": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tangerine": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "watermelon": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "almond": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "daily_mixed_nuts": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "peach": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sunflower_seed": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "walnut": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "peanut": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "black_pepper_beef": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "baizhuo_shrimp": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_skewers": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "boiled_spicy_beef": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "boiled_spicy_pork": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "braised_beef": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "braised_fish": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "braised_eggplant": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "braised_pork_ribs": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "braised_pork": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "braised_prawns": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "braised_tofu": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "broccoli_chicken": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "broccoli_beef": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "broccoli_shrimp": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "celery_pork": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "century_egg_tofu": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chopped_chili_fish_head": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chive_scrambled_eggs": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cold_kelp_shreds": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cold_wood_ear": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cold_yuba": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cola_chicken_wings": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cumin_lamb": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "dapanji": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "dry_fried_green_beans": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "curry_chicken": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "disanxian": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "dry_pot_cauliflower": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "fuqi_feipian": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "garlic_broccoli": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "garlic_vermicelli_shrimp": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "garlic_bolt_pork": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "green_pepper_eggs": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "garlic_water_spinach": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "hand_torn_cabbage": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "hangjiao_beef": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "grilled_spicy_fish": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "home_style_tofu": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "hunan_chili_pork": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "hunan_stir_fry_beef": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "koushuiji": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "guobaorou": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "laziji": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mapo_tofu": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "lemon_boneless_feet": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "minced_pork_eggplant": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "lamb_skewers": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mushu_pork": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "orleans_chicken_wings": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pepper_pork": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "potato_beef_brisket": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pickled_chili_chicken_feet": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "oyster_sauce_lettuce": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "scallion_beef": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "scrambled_egg_beef": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "scallion_lamb": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "shrimp_scrambled_eggs": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "shiitake_steamed_chicken": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "shuizhu_fish": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "shiitake_bokchoy": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "smashed_cucumber": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "spicy_crayfish": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sour_spicy_potato": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "stir_fried_potato_shreds": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sour_soup_beef": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "spicy_stir_fried_clams": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "suancai_fish": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sugar_tomatoes": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "teriyaki_chicken": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sweet_sour_pork": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sweet_sour_ribs": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "vinegar_napa_cabbage": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "vinegar_peanuts": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tomato_beef_brisket": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tiger_skin_peppers": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tofu_gan_pork": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "twice_cooked_pork": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "yuxiang_eggplant": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "white_cut_chicken": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "yuxiang_pork": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "hot_sour_soup": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "lotus_root_rib_soup": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "corn_rib_soup": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mung_bean_soup": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "old_hen_soup": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "winter_melon_rib_soup": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_burger": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_ho_fun": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "seaweed_egg_soup": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_noodle": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chongqing_xiaomian": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "bibimbap": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "char_siu_rice": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chicken_burger": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "babao_congee": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "baguette": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "black_rice": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "black_rice_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "brown_rice_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chestnut": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "corn_mantou": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "croissant": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "european_bread": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "fresh_noodles_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "glass_noodles": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "glass_noodles_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "hefen": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "huajuan": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "iron_yam_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "konjac_knot": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "konjac_noodles": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "laobing": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "liangpi": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mashed_potato": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "millet_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "multigrain_congee": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "naan_bread": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "nian_gao": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "oat_bran": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "oatmeal": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pasta": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pasta_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "potato_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pretzel_bread": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pumpkin_congee": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "quinoa": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "quinoa_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "rice_noodles_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "rye_bread": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sweet_corn_kernels": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sweet_potato_vermicelli": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "taro": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "udon": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "wheat_flour": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "wholewheat_bagel": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "wholewheat_mantou": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "wholewheat_noodles": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "wholewheat_noodles_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "wholewheat_tortilla": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "wotou": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "alkaline_noodles": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "barley": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "barley_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "black_rice_congee": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "buckwheat_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "corn_grits": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "corn_tortilla": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cornmeal": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cornmeal_porridge": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "daoxiao_noodles": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "fagao": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "glutinous_rice": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "glutinous_rice_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "highland_barley": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "highland_barley_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "liangfen": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "millet_rice": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "oat_groats": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "oat_noodles": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sweet_potato_vermicelli_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "water_chestnut": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "wholewheat_flour": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cassava": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sorghum_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "wheat_bran": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "baozi_char_siu": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "baozi_custard": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "baozi_jiangrou": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "baozi_liusha": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "changfen_pork": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "changfen_shrimp": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chaoshou_chili": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chicken_wrap": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chive_egg_pancake": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "french_toast": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "guantangbao": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "guokui_pork": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "har_gow": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "huntun_large": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "jianbing_sausage": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "jiangxiangbing": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "jiaozi_corn_pork": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "jiaozi_sanxian": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "jiucai_hezi": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "lvrou_huoshao": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "matuan": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "meigancai_bing": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pancake_american": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pumpkin_cake": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "scallion_egg_pancake": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "shaobing_sesame": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "shaomai_pork": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "shaomai_sticky_rice": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "siu_mai_cantonese": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "spring_roll": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "turnip_cake": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "waffle": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "wonton_shrimp": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "xianbing_beef": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "xianbing_pork": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "youbing": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "zhengjiao_pork": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cheese_baked_toast": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cifangao": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "corn_pancake": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "crepe": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "danhonggao": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mala_cake": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "qiancengbing": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "radish_cake_fried": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sweet_potato_cake": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tang_huoshao": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tang_youbing": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "taro_cake": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "zhagao": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "bacon_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_brisket_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_brisket_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_fatty_roll_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_fatty_roll_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_jerky": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_meatball": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_ribeye_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_shank_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_sirloin_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_tenderloin_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_tenderloin_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_tripe_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cantonese_sausage": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chicken_drumstick_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chicken_feet": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chicken_gizzard_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chicken_steak_pan": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chicken_thigh_skin_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chicken_thigh_skin_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chicken_wing_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "duck_blood": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "duck_leg_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "ham_slice": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "lamb_chop_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "lamb_lean_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "lamb_roll_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "luncheon_meat": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pork_belly_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pork_char_siu": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pork_feet_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pork_floss": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pork_ground_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pork_ribs_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pork_ribs_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pork_shoulder_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pork_shoulder_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "roast_chicken": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_chuck_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_ground_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_oxtail_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_ribeye_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_tripe_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chicken_drumstick_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chicken_fried_meat": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chicken_gizzard_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chicken_heart_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chicken_liver_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chicken_meatball": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "duck_breast_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "duck_meat_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "goose_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "lamb_chop_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "lamb_lean_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "lamb_roll_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "lamb_shoulder_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pork_blood": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pork_cured_chinese": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pork_ear_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pork_intestine_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pork_liver_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pork_liver_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pork_loin_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pork_loin_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pork_stomach_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "rabbit_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "salted_duck": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chicken_breast_skin_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chicken_breast_skin_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chicken_heart_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chicken_liver_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pork_kidney_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "abalone_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cod_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cod_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "crab_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "crab_stick": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "crayfish_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "dried_shrimp": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "eel_roasted": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "fish_ball": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "hairtail_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mackerel_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mantis_shrimp_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "oyster_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "oyster_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "scallop_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sea_bass_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "shrimp_ball": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "squid_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tuna_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "carp_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "carp_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "catfish_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "jellyfish": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "king_crab_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "lobster_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mackerel_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mussel_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "octopus_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pompano_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pompano_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "prawn_fried": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sardine_canned": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "scallop_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sole_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sole_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "squid_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "swimming_crab_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "whelk_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "yellow_croaker_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "yellow_croaker_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cuttlefish_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "braised_egg": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "century_egg": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cheese_cheddar": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cheese_mozzarella": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cheese_slice": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cheese_stick": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "egg_poached": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "egg_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "egg_scrambled": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "egg_steamed": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "egg_white": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "greek_yogurt": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "quail_egg": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "salted_duck_egg": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "yogurt_drink": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cheese_parmesan": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chocolate_milk": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "condensed_milk": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cream_cheese": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "duck_egg": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "egg_yolk": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "heavy_cream": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "milk_powder": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "salted_egg_yolk": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "strawberry_milk": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cheese_blue": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cheese_feta": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cottage_cheese": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "goose_egg": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "milk_skin": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "milk_tofu": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chickpea_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "doufunao": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "fried_tofu": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mung_bean_dry": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "qianye_tofu": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "red_bean_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tofu_dried_spiced": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tofu_firm": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tofu_skin": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "yuba_dry": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "black_bean_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "black_soy_milk": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "broad_bean_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "edamame_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "egg_tofu": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "fermented_tofu": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "kidney_bean_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "lentil_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "natto": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "red_bean_dry": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "soy_milk_powder": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "soybean_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "soybean_dry": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "stinky_tofu": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "suji": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tofu_dried_plain": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tofu_frozen": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "yuba_soaked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "okara": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pea_dry": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "asparagus_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "asparagus_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "baby_napa_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "baby_napa_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "bitter_gourd": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "bokchoy_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cabbage_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cabbage_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "carrot_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cauliflower_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cauliflower_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "celery": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "celtuce": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chinese_broccoli": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "choy_sum": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cilantro": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "daikon_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "daikon_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "eggplant_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "eggplant_steamed": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "garland_chrysanthemum": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "garlic": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "garlic_chives": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "garlic_scape": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "ginger": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "green_bean_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "green_chili": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "green_onion": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "green_peas": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "kale": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "kelp_hydrated": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "kimchi": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "konjac_block": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "laver_dried": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "lettuce_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "lotus_root": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "luffa": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mung_bean_sprouts": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "napa_cabbage_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "napa_cabbage_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "okra_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "oyster_mushroom": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pickled_mustard_tuber": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pumpkin_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "purple_cabbage": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "purple_onion": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "red_bell_pepper": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "roasted_nori": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "romaine_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "romaine_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "salad": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sauerkraut": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "scallion": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "shiitake_dried": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "shimeji_brown": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "shimeji_white": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "soybean_sprouts": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "spinach_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tremella_hydrated": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "wakame_hydrated": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "water_spinach": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "western_celery": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "winter_melon": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "wood_ear_dried": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "yardlong_bean": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "zucchini": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "amaranth_greens": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "arugula": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "baby_bokchoy": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "bamboo_shoot_spring": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "bamboo_shoot_winter": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beetroot": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "brussels_sprouts": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "celtuce_leaves": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chayote": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cherry_radish": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "endive": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "fuzzy_melon": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "garlic_sprouts": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "green_bean_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "green_radish": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "houttuynia": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "hyacinth_bean": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "lily_bulb": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "lions_mane": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mustard_greens": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "nameko_mushroom": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "okra_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pea_shoots": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "phoenix_oyster": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "preserved_mustard_dry": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "snow_pea_cooked": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "snow_pea_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "straw_mushroom": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tea_tree_mushroom": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tremella_dried": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "water_bamboo": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "yellow_bell_pepper": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "yellow_chives": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "arrowhead": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "burdock_root": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "kohlrabi": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "matsutake": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "morel_dried": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "avocado": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cranberry_dried": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "crisp_persimmon": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "date_dried": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "dried_durian": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "dried_mango": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "dried_persimmon": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "fig_fresh": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "freeze_dried_strawberry": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "fresh_prune": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "goji_berry": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "grapefruit": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "green_apple": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "guava": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "honeydew_melon": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "jackfruit": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "lemon": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "longan": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "longan_dried": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mangosteen": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "nectarine": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "papaya": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "passion_fruit": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "persimmon": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "plum": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pomegranate": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "ponkan": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "raisin": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "waxberry": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "wogan": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "yangjiaomi_melon": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "yellow_peach": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "apricot": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "banana_chips": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "blackberry": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "blueberry_dried": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "dried_apple": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "dried_apricot": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "fig_dried": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "flat_peach": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "hawthorn": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "kumquat": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "lime": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "loquat": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mulberry": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "rambutan": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "raspberry": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "salted_plum": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "smoked_plum": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "starfruit": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sugarcane": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sweetsop": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "wax_apple": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "black_sesame": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chestnut_roasted": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chia_seed": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "macadamia": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "peanut_boiled": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pecan": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pistachio": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pumpkin_seed": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "amber_walnut": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chestnut_boiled": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "coated_peanut": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "coconut_meat": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "flax_seed": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "hazelnut": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "lotus_seed_dry": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "peanut_raw": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pine_nut": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "roasted_chickpea": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "watermelon_seed": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "white_sesame": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "brazil_nut": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "coconut_shredded": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "ginkgo_nut": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "hemp_seed": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "ants_climbing_tree": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "bamboo_pork_stirfry": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beer_duck": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "bitter_melon_beef": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "bitter_melon_eggs": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "bitter_melon_pork": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "blanched_choy_sum": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "blueberry_yam": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "braised_baby_cabbage_broth": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "braised_bamboo_shoots": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "braised_chicken_wings": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "braised_hairtail": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "braised_lamb": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "braised_pork_elbow": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "braised_pork_trotter": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "braised_winter_melon": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cabbage_pork_stirfry": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "candied_sweet_potato": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "celery_beef": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "celery_dried_tofu": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chao_hecai": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chestnut_chicken": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chicken_mushroom_stew": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "coconut_chicken": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cold_celtuce_shreds": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cold_eggplant": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cold_enoki_mushroom": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cold_jellyfish": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cold_lotus_root": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cold_pork_ear": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cold_spiced_beef": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cold_spinach": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cold_three_shreds": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cold_tofu_skin": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "crab_roe_tofu": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cucumber_eggs": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cumin_beef": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "dongpo_pork": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "dry_fried_tea_tree_mushroom": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "dry_pot_bullfrog": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "dry_pot_chicken": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "dry_pot_potato_slices": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "egg_cradle_tofu": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "enoki_beef_roll": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "fenzhengrou": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "fried_pork_chunks": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "garlic_baby_cabbage": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "garlic_crayfish": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "garlic_enoki_mushroom": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "garlic_okra": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "garlic_ribs": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "garlic_spinach": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "garlic_vermicelli_baby_cabbage": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "garlic_vermicelli_scallops": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "garlic_white_pork": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "ginger_century_egg": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "ginger_duck": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "ginger_scallion_crab": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "grilled_chicken_chop": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "hand_grabbed_lamb": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "hetang_xiaochao": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "jingjiang_pork": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "konjac_duck": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "korean_bbq_pork": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "lion_head_meatball": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "loofah_eggs": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "meicai_kourou": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "minced_pork_beans": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mushroom_pork_stirfry": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "northeast_dalapi": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "onion_beef": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "osmanthus_sticky_rice_lotus": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "oyster_beef": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "oyster_king_oyster_mushroom": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pan_fried_hairtail": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pepper_diced_chicken": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pepper_tofu_sheets": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pork_balls_fried": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pork_belly_skewers": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "potato_chicken_braise": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "potato_pork": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "radish_beef_brisket": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "red_oil_tripe": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "roasted_garlic_eggplant": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "salt_baked_chicken": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "salt_pepper_shrimp": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sauerkraut_pork": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sausage_fried_veg": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "scallion_braised_tofu": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "scallion_cold_tofu": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "scallion_oil_chicken": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "scallion_scrambled_eggs": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "snowpea_cured_pork": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sour_spicy_lotus_root": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "soy_sauce_chicken": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "soy_sauce_diced_chicken": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "spiced_boiled_peanuts": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "squirrel_mandarin_fish": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "steamed_egg_pork": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "stir_fried_loofah": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "stir_fried_lotus_root": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "stir_fried_snow_peas": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "stir_fried_zucchini": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "stir_fry_gizzard": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "stir_fry_intestine": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "stir_fry_kidney": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "stir_fry_pork_liver": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "stuffed_tofu": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sweet_skin_duck": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sweet_sour_fish": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "teppan_egg_tofu": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "teppan_squid": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "three_cup_chicken": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "wood_ear_eggs": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "yam_wood_ear_stir_fry": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "yuxiang_tofu": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "bacon_cabbage": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "braised_beef_tendon": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cold_houttuynia": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "green_pepper_ham": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "guota_tofu": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_vermicelli_soup": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "borscht": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cabbage_tofu_soup": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "clam_winter_melon_soup": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "corn_cream_soup": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cream_mushroom_soup": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "crucian_tofu_soup": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "fermented_rice_balls": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "fish_head_tofu_soup": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "geda_soup": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "hulatang": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "lamb_soup": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "luffa_egg_soup": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "miso_soup": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mushroom_soup": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pear_rock_sugar_soup": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pumpkin_cream_soup": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "red_bean_barley_soup": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "shiitake_chicken_soup": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "silkie_chicken_soup": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "spinach_liver_soup": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tremella_lotus_soup": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "claypot_rice_sausage": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "crispy_chicken_wrap": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "crossing_bridge_noodle": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "curry_chicken_rice": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "double_cheeseburger": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "egg_fried_noodle": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "egg_fried_rice": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "french_fries": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "fried_chicken_nuggets": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "fried_chicken_wings": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "gyudon_beef_rice": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "hot_sour_glass_noodle": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "kungpao_rice_bowl": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "lanzhou_beef_noodle": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "luosifen": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "lurou_fan": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mala_xiangguo": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "malatang_clear": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "malatang_sesame": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "maocai": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pepper_pork_rice_bowl": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pizza_pepperoni": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "poke_salad_bowl": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "popcorn_chicken": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pork_trotter_rice": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "reganmian": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sandwich_ham_cheese": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "scallion_oil_noodle": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "spaghetti_bolognese": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sushi_salmon": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "teriyaki_chicken_rice": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tomato_egg_noodle": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tomato_egg_rice_bowl": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tonkotsu_ramen": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "unadon": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "yangzhou_fried_rice": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "youpo_noodle": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "yuxiang_pork_rice_bowl": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "zhajiangmian": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_fried_noodle": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_fried_rice": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_rice_noodle": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_udon": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beef_wrap": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "braised_bean_noodle": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "budae_jjigae": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chicken_katsu_rice": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "claypot_rice_chicken": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "curry_beef_rice": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "dandan_noodle": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "daoxiao_noodle_pork": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "fish_burger": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "fried_chicken_drumstick": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "fried_rice_vermicelli": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "guilin_rice_noodle": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "hot_dog": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "intestine_noodle": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "kimbap": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mapo_tofu_rice_bowl": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "oyakodon": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pasta_carbonara": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pizza_cheese": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pizza_seafood": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "potato_noodle_pot": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "roast_duck_rice": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sandwich_egg_avocado": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sandwich_tuna": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sausage_fried_rice": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "soy_sauce_fried_rice": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sushi_california": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sushi_eel": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "yangchun_noodle": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "zhujiao_rice_shaxian": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "taco_beef": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "egg_tart": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "ice_cream_bar": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "ice_cream_vanilla": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "konjac_snack": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "potato_chips": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "birthday_cake": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "butter_cookie": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "caramel_pudding": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cheesecake": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chiffon_cake": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cream_puff": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "dark_chocolate": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "digestive_biscuit": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "donut": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "egg_roll_cookie": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "egg_yolk_pastry": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "grass_jelly": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "gummy_candy": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "guoba": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "ice_cream_chocolate": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "ice_jelly": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "milk_chocolate": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mooncake_lotus_yolk": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "peach_cookie": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "pineapple_cake": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "popcorn_caramel": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sachima": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sandwich_cookie": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "shrimp_chips": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "soda_cracker": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "swiss_roll": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tiramisu": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "wafer_cookie": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "zongzi_date": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "zongzi_pork": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "corn_chips": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "guilinggao": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "hard_candy": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "macaron": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "milk_candy": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mooncake_five_nuts": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mousse_cake": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "muffin": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mung_bean_cake": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "nougat": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "qingtuan": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tangyuan_peanut": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "white_chocolate": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "wife_cake": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "americano": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "beer": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "coconut_latte": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "coconut_water": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cola": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "green_tea": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "iced_lemon_tea": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "latte": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "lemon_water": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "oolong_tea": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "orange_juice": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sparkling_water": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "almond_milk": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "apple_juice": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "baijiu_52": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "black_tea": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cappuccino": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "caramel_macchiato": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cheese_foam_tea": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "coconut_milk_drink": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "craft_beer_ipa": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "energy_drink": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "flat_white": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "fresh_fruit_tea": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "herbal_tea_sweet": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "hk_milk_tea": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "honey_lemon_water": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "instant_coffee_3in1": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "lemon_soda": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mango_pomelo_sago": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "matcha_latte": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mocha": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "oat_milk": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "passionfruit_tea": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "plum_wine": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "puer_tea": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sour_plum_drink": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sports_drink": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "taro_boba_milk_tea": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "watermelon_juice": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "espresso": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "huangjiu": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mojito": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sake": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sparkling_wine": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "tomato_juice": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "walnut_drink": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "whiskey": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "white_wine": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "light_soy_sauce": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "olive_oil": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "oyster_sauce": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "salt": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sesame_oil": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "vinegar": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "white_sugar": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "brown_sugar": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "butter": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "chili_oil": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cooking_wine": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "cornstarch": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "doubanjiang": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "honey": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "ketchup": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mayonnaise": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "peanut_butter": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "salad_dressing": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sesame_paste": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "black_pepper_sauce": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "coconut_oil": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "lard": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "rock_sugar": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "sweet_bean_sauce": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "whey": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "plant_protein": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "protein_shake_rtd": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "collagen_peptide": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "electrolyte_powder": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "energy_gel": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mass_gainer": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "meal_replacement_powder": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "bcaa_powder": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "mct_oil": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "protein_cookie": {
+      "generator": "Google Gemini Batch API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "iced_americano": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "huangmenji_dish": {
+      "generator": "Google Gemini API (models/gemini-nano-banana-2.1)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    }
+  }
+}

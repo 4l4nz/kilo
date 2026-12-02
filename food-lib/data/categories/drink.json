@@ -1,0 +1,3352 @@
+{
+  "category": "drink",
+  "items": [
+    {
+      "key": "americano",
+      "name": "美式咖啡",
+      "aliases": [
+        "热美式",
+        "美式",
+        "黑咖啡",
+        "现磨黑咖啡"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 350
+        },
+        {
+          "label": "1 大杯",
+          "grams": 480
+        }
+      ],
+      "popularity": 5,
+      "image": "americano.webp",
+      "note": "无糖无奶纯黑咖啡",
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with dark rich brewed black Americano coffee (美式咖啡, 350ml) topped with a whisper of golden-brown crema around the rim.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171890,
+        "notes": "USDA SR Legacy 现煮纯黑咖啡(无糖无奶)"
+      },
+      "en": {
+        "name": "Americano",
+        "aliases": [
+          "Hot americano",
+          "Black coffee",
+          "Caffe americano"
+        ],
+        "units": [
+          "1 cup",
+          "1 large cup"
+        ],
+        "note": "Unsweetened black coffee with no milk"
+      }
+    },
+    {
+      "key": "iced_americano",
+      "name": "冰美式",
+      "aliases": [
+        "冰美式咖啡",
+        "冰黑咖啡",
+        "冷萃美式"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 350
+        },
+        {
+          "label": "1 大杯",
+          "grams": 480
+        }
+      ],
+      "popularity": 5,
+      "image": "iced_americano.webp",
+      "note": "无糖无奶加冰黑咖啡",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2710428,
+        "notes": "USDA Survey (FNDDS) 无糖冰美式黑咖啡, 与美式咖啡共用图片"
+      },
+      "image_prompt": "One tall plain minimalist clear glass filled with chilled dark iced Americano black coffee (350ml) and crystal-clear ice cubes floating near the top with light condensation on the glass, no straw, no sleeve.",
+      "en": {
+        "name": "Iced americano",
+        "aliases": [
+          "Iced black coffee",
+          "Cold americano"
+        ],
+        "units": [
+          "1 cup",
+          "1 large cup"
+        ],
+        "note": "Unsweetened iced black coffee with no milk"
+      }
+    },
+    {
+      "key": "espresso",
+      "name": "意式浓缩",
+      "aliases": [
+        "意式浓缩咖啡",
+        "浓缩咖啡",
+        "单份浓缩",
+        "双份浓缩"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 份(单份)",
+          "grams": 30
+        },
+        {
+          "label": "1 份(双份)",
+          "grams": 60
+        }
+      ],
+      "popularity": 3,
+      "image": "espresso.webp",
+      "note": "高压萃取无糖意式浓缩液",
+      "image_prompt": "One small minimalist white ceramic demitasse espresso cup filled with a rich single shot (30ml) of dark espresso coffee (意式浓缩) topped with thick velvety hazelnut-brown crema.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171891,
+        "notes": "USDA SR Legacy 意式浓缩咖啡(Espresso)"
+      },
+      "en": {
+        "name": "Espresso",
+        "aliases": [
+          "Espresso shot",
+          "Single espresso",
+          "Double espresso"
+        ],
+        "units": [
+          "1 single shot",
+          "1 double shot"
+        ],
+        "note": "Unsweetened high-pressure brewed espresso"
+      }
+    },
+    {
+      "key": "latte",
+      "name": "拿铁(全脂)",
+      "aliases": [
+        "拿铁",
+        "拿铁咖啡",
+        "热拿铁",
+        "冰拿铁",
+        "全脂拿铁"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 350
+        },
+        {
+          "label": "1 大杯",
+          "grams": 480
+        }
+      ],
+      "popularity": 5,
+      "image": "latte.webp",
+      "note": "无额外糖浆，浓缩咖啡配全脂牛奶",
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with smooth creamy cafe latte (拿铁咖啡, 350ml) showing warm caramel-beige espresso blended with milk and a thin silky white milk foam layer on top.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2710386,
+        "notes": "USDA Survey (FNDDS) 无糖原味拿铁咖啡"
+      },
+      "en": {
+        "name": "Latte (whole milk)",
+        "aliases": [
+          "Caffe latte",
+          "Latte",
+          "Whole milk latte",
+          "Iced latte"
+        ],
+        "units": [
+          "1 cup",
+          "1 large cup"
+        ],
+        "note": "Espresso with whole milk; no added syrup"
+      }
+    },
+    {
+      "key": "latte_skim",
+      "name": "拿铁(脱脂)",
+      "aliases": [
+        "脱脂拿铁",
+        "零脂拿铁",
+        "脱脂奶拿铁"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 350
+        },
+        {
+          "label": "1 大杯",
+          "grams": 480
+        }
+      ],
+      "popularity": 4,
+      "image": "latte.webp",
+      "note": "无额外糖浆，浓缩咖啡配脱脂牛奶",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2710387,
+        "notes": "USDA Survey (FNDDS) 无糖脱脂拿铁, 与拿铁(全脂)共用图片"
+      },
+      "en": {
+        "name": "Latte (skim milk)",
+        "aliases": [
+          "Skim milk latte",
+          "Nonfat latte",
+          "Skinny latte"
+        ],
+        "units": [
+          "1 cup",
+          "1 large cup"
+        ],
+        "note": "Espresso with skim milk; no added syrup"
+      }
+    },
+    {
+      "key": "latte_oat",
+      "name": "拿铁(燕麦奶)",
+      "aliases": [
+        "燕麦拿铁",
+        "燕麦奶拿铁",
+        "燕麦咖啡"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 350
+        },
+        {
+          "label": "1 大杯",
+          "grams": 480
+        }
+      ],
+      "popularity": 4,
+      "image": "latte.webp",
+      "note": "无额外糖浆，双份浓缩配燕麦奶",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 171891,
+              "name": "意式浓缩",
+              "grams": 60
+            },
+            {
+              "fdc_id": 2705412,
+              "name": "燕麦奶",
+              "grams": 290
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 350
+        },
+        "notes": "按 350 ml 燕麦奶拿铁(双份浓缩 60 ml + 燕麦奶 290 ml)计算, 与拿铁(全脂)共用图片"
+      },
+      "en": {
+        "name": "Latte (oat milk)",
+        "aliases": [
+          "Oat milk latte",
+          "Oat latte"
+        ],
+        "units": [
+          "1 cup",
+          "1 large cup"
+        ],
+        "note": "Double espresso with oat milk; no added syrup"
+      }
+    },
+    {
+      "key": "cappuccino",
+      "name": "卡布奇诺",
+      "aliases": [
+        "卡布",
+        "热卡布奇诺",
+        "卡布奇诺咖啡"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 300
+        },
+        {
+          "label": "1 小杯",
+          "grams": 240
+        }
+      ],
+      "popularity": 4,
+      "image": "cappuccino.webp",
+      "note": "无糖，含较厚绵密奶泡",
+      "image_prompt": "One minimalist matte white ceramic coffee cup filled with hot cappuccino (卡布奇诺, 300ml) crowned with a thick domed velvety white microfoam cap ringed with rich golden espresso crema.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2710472,
+        "notes": "USDA Survey (FNDDS) 无糖卡布奇诺咖啡"
+      },
+      "en": {
+        "name": "Cappuccino",
+        "aliases": [
+          "Hot cappuccino",
+          "Unsweetened cappuccino"
+        ],
+        "units": [
+          "1 cup",
+          "1 small cup"
+        ],
+        "note": "No added sugar; topped with thick, velvety milk foam"
+      }
+    },
+    {
+      "key": "mocha",
+      "name": "摩卡咖啡",
+      "aliases": [
+        "摩卡",
+        "巧克力摩卡",
+        "热摩卡",
+        "冰摩卡"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 350
+        },
+        {
+          "label": "1 大杯",
+          "grams": 480
+        }
+      ],
+      "popularity": 4,
+      "image": "mocha.webp",
+      "note": "含巧克力酱与牛奶，不含顶部奶油",
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with rich cocoa-tinted Cafe Mocha (摩卡咖啡, 350ml) showing deep chocolate-brown coffee milk topped with light frothy foam and a subtle dusting of cocoa powder.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2710410,
+        "notes": "USDA Survey (FNDDS) 经典摩卡咖啡(无奶油顶)"
+      },
+      "en": {
+        "name": "Mocha",
+        "aliases": [
+          "Caffe mocha",
+          "Mocha coffee",
+          "Chocolate mocha"
+        ],
+        "units": [
+          "1 cup",
+          "1 large cup"
+        ],
+        "note": "Espresso with chocolate sauce and milk; no whipped cream"
+      }
+    },
+    {
+      "key": "flat_white",
+      "name": "澳白",
+      "aliases": [
+        "馥芮白",
+        "澳白咖啡",
+        "小白咖啡",
+        "精萃澳白"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 240
+        },
+        {
+          "label": "1 大杯",
+          "grams": 350
+        }
+      ],
+      "popularity": 4,
+      "image": "flat_white.webp",
+      "note": "双份浓缩配较少全脂牛奶与极薄微奶泡",
+      "image_prompt": "One minimalist smaller white ceramic coffee cup filled with a rich Australian flat white coffee (澳白, 240ml) showing deeper amber-brown espresso tone and glossy smooth flat microfoam with a simple white rosetta swirl.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 171891,
+              "name": "意式浓缩",
+              "grams": 60
+            },
+            {
+              "ref": "milk",
+              "grams": 180
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 240
+        },
+        "notes": "按 240 ml 标准澳白(双份浓缩 60 ml + 全脂奶 180 ml)计算"
+      },
+      "en": {
+        "name": "Flat white",
+        "aliases": [
+          "Flat white coffee",
+          "Australian flat white"
+        ],
+        "units": [
+          "1 cup",
+          "1 large cup"
+        ],
+        "note": "Double espresso with less whole milk and thin microfoam"
+      }
+    },
+    {
+      "key": "coconut_latte",
+      "name": "生椰拿铁",
+      "aliases": [
+        "厚椰乳拿铁",
+        "冰生椰拿铁",
+        "椰乳拿铁",
+        "椰奶拿铁"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 350
+        },
+        {
+          "label": "1 大杯",
+          "grams": 480
+        }
+      ],
+      "popularity": 5,
+      "image": "coconut_latte.webp",
+      "note": "意式浓缩配微甜厚椰乳（含添加糖约 14 g/杯）",
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with layered iced coconut latte (生椰拿铁, 350ml) showing crisp milky-white coconut milk at the bottom swirling softly into golden-brown espresso above, with a few clear ice cubes.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 171891,
+              "name": "意式浓缩",
+              "grams": 60
+            },
+            {
+              "fdc_id": 170172,
+              "name": "厚椰乳(生椰浆)",
+              "grams": 45
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水与冰",
+              "grams": 231
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 14
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 350
+        },
+        "notes": "按常见 350 ml 咖啡店生椰拿铁(浓缩 60 ml + 调配椰乳 290 ml)计算"
+      },
+      "en": {
+        "name": "Coconut latte",
+        "aliases": [
+          "Iced coconut latte",
+          "Coconut milk latte",
+          "Raw coconut latte"
+        ],
+        "units": [
+          "1 cup",
+          "1 large cup"
+        ],
+        "note": "Espresso with lightly sweet coconut milk (~14 g added sugar/cup)"
+      }
+    },
+    {
+      "key": "caramel_macchiato",
+      "name": "焦糖玛奇朵",
+      "aliases": [
+        "焦糖玛奇朵咖啡",
+        "玛奇朵",
+        "冰焦糖玛奇朵"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 350
+        },
+        {
+          "label": "1 大杯",
+          "grams": 480
+        }
+      ],
+      "popularity": 4,
+      "image": "caramel_macchiato.webp",
+      "note": "含香草/焦糖风味糖浆与焦糖淋酱",
+      "image_prompt": "One plain minimalist clear tall glass filled with layered caramel macchiato (焦糖玛奇朵, 350ml) showing milk, espresso layer, white foam, and a delicate crisscross drizzle of glossy amber caramel sauce on top.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 171891,
+              "name": "意式浓缩",
+              "grams": 60
+            },
+            {
+              "ref": "milk",
+              "grams": 250
+            },
+            {
+              "fdc_id": 168841,
+              "name": "焦糖淋酱",
+              "grams": 28
+            },
+            {
+              "fdc_id": 169655,
+              "name": "香草风味糖浆(糖分)",
+              "grams": 12
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 350
+        },
+        "notes": "按标准 350 ml 焦糖玛奇朵(浓缩+全脂奶+焦糖酱及糖浆)计算"
+      },
+      "en": {
+        "name": "Caramel macchiato",
+        "aliases": [
+          "Iced caramel macchiato",
+          "Macchiato"
+        ],
+        "units": [
+          "1 cup",
+          "1 large cup"
+        ],
+        "note": "With vanilla/caramel syrup and caramel drizzle"
+      }
+    },
+    {
+      "key": "instant_coffee_3in1",
+      "name": "速溶三合一咖啡",
+      "aliases": [
+        "三合一咖啡",
+        "速溶咖啡(三合一)",
+        "原味速溶咖啡",
+        "速溶奶咖"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 200
+        },
+        {
+          "label": "1 大杯",
+          "grams": 300
+        }
+      ],
+      "popularity": 4,
+      "image": "instant_coffee_3in1.webp",
+      "note": "冲泡后计毫升（1 条 15 g 干粉冲调约 200 ml）",
+      "image_prompt": "One minimalist plain white ceramic mug filled with freshly stirred sweet creamy beige 3-in-1 instant coffee (速溶三合一咖啡, 200ml) with a smooth glossy surface.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 174154,
+              "name": "三合一速溶咖啡粉",
+              "grams": 15
+            },
+            {
+              "fdc_id": 173647,
+              "name": "热水",
+              "grams": 185
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 200
+        },
+        "notes": "按 1 条 15 g 含植脂末与糖的速溶咖啡粉冲调至 200 ml 计算"
+      },
+      "en": {
+        "name": "Instant 3-in-1 coffee",
+        "aliases": [
+          "3-in-1 coffee",
+          "Instant milk coffee",
+          "Sweet instant coffee"
+        ],
+        "units": [
+          "1 cup",
+          "1 large cup"
+        ],
+        "note": "Brewed volume (1 sachet 15 g powder mixed to ~200 ml)"
+      }
+    },
+    {
+      "key": "green_tea",
+      "name": "绿茶(无糖)",
+      "aliases": [
+        "绿茶",
+        "无糖绿茶",
+        "龙井茶",
+        "碧螺春",
+        "煎茶"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 瓶",
+          "grams": 500
+        },
+        {
+          "label": "1 杯",
+          "grams": 300
+        }
+      ],
+      "popularity": 5,
+      "image": "green_tea.webp",
+      "note": "纯茶冲泡或无糖瓶装纯绿茶",
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with crystal-clear luminous pale yellow-green brewed unsweetened green tea (无糖绿茶, 300ml).",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171917,
+        "notes": "USDA SR Legacy 现泡无糖绿茶"
+      },
+      "en": {
+        "name": "Green tea (unsweetened)",
+        "aliases": [
+          "Green tea",
+          "Unsweetened green tea",
+          "Longjing tea",
+          "Sencha"
+        ],
+        "units": [
+          "1 bottle",
+          "1 cup"
+        ],
+        "note": "Freshly brewed or bottled unsweetened pure green tea"
+      }
+    },
+    {
+      "key": "black_tea",
+      "name": "红茶(无糖)",
+      "aliases": [
+        "红茶",
+        "无糖红茶",
+        "正山小种",
+        "滇红茶",
+        "祁门红茶"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 瓶",
+          "grams": 500
+        },
+        {
+          "label": "1 杯",
+          "grams": 300
+        }
+      ],
+      "popularity": 4,
+      "image": "black_tea.webp",
+      "note": "纯茶冲泡或无糖瓶装纯红茶",
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with crystal-clear rich reddish-amber brewed unsweetened Chinese black tea (无糖红茶, 300ml).",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173227,
+        "notes": "USDA SR Legacy 现泡无糖红茶"
+      },
+      "en": {
+        "name": "Black tea (unsweetened)",
+        "aliases": [
+          "Black tea",
+          "Unsweetened black tea",
+          "Chinese red tea"
+        ],
+        "units": [
+          "1 bottle",
+          "1 cup"
+        ],
+        "note": "Freshly brewed or bottled unsweetened pure black tea"
+      }
+    },
+    {
+      "key": "oolong_tea",
+      "name": "乌龙茶(无糖)",
+      "aliases": [
+        "乌龙茶",
+        "无糖乌龙茶",
+        "铁观音",
+        "大红袍",
+        "青茶"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 瓶",
+          "grams": 500
+        },
+        {
+          "label": "1 杯",
+          "grams": 300
+        }
+      ],
+      "popularity": 5,
+      "image": "oolong_tea.webp",
+      "note": "纯茶冲泡或无糖瓶装乌龙茶",
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with translucent warm golden-amber brewed unsweetened Chinese oolong tea (无糖乌龙茶, 300ml).",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174120,
+        "notes": "USDA SR Legacy 现泡无糖乌龙茶"
+      },
+      "en": {
+        "name": "Oolong tea (unsweetened)",
+        "aliases": [
+          "Oolong tea",
+          "Unsweetened oolong tea",
+          "Tieguanyin tea"
+        ],
+        "units": [
+          "1 bottle",
+          "1 cup"
+        ],
+        "note": "Freshly brewed or bottled unsweetened oolong tea"
+      }
+    },
+    {
+      "key": "puer_tea",
+      "name": "普洱茶(无糖)",
+      "aliases": [
+        "普洱茶",
+        "普洱",
+        "熟普",
+        "无糖普洱茶"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 300
+        },
+        {
+          "label": "1 瓶",
+          "grams": 500
+        }
+      ],
+      "popularity": 4,
+      "image": "puer_tea.webp",
+      "note": "无糖冲泡或瓶装纯普洱茶",
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with deep translucent dark mahogany-red brewed unsweetened Chinese Pu'er tea (无糖普洱茶, 300ml).",
+      "source": {
+        "quality": "measured",
+        "method": "label",
+        "per100": {
+          "kcal": 0,
+          "protein": 0.0,
+          "carbs": 0.0,
+          "fat": 0.0,
+          "fiber": 0.0,
+          "sugar": 0.0,
+          "sodium": 3
+        },
+        "notes": "无糖纯普洱茶营养标签通用值(零卡零糖, 参照纯茶饮品标准)"
+      },
+      "en": {
+        "name": "Pu-erh tea (unsweetened)",
+        "aliases": [
+          "Pu-erh tea",
+          "Puer tea",
+          "Ripe pu-erh tea"
+        ],
+        "units": [
+          "1 cup",
+          "1 bottle"
+        ],
+        "note": "Freshly brewed or bottled unsweetened pure pu-erh tea"
+      }
+    },
+    {
+      "key": "jasmine_tea",
+      "name": "茉莉花茶(无糖)",
+      "aliases": [
+        "茉莉花茶",
+        "无糖茉莉花茶",
+        "茉莉绿茶",
+        "花茶"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 瓶",
+          "grams": 500
+        },
+        {
+          "label": "1 杯",
+          "grams": 300
+        }
+      ],
+      "popularity": 4,
+      "image": "green_tea.webp",
+      "note": "无糖冲泡或瓶装纯茉莉花茶",
+      "source": {
+        "quality": "measured",
+        "method": "label",
+        "per100": {
+          "kcal": 0,
+          "protein": 0.0,
+          "carbs": 0.0,
+          "fat": 0.0,
+          "fiber": 0.0,
+          "sugar": 0.0,
+          "sodium": 3
+        },
+        "notes": "无糖茉莉花茶营养标签通用值(零卡零糖), 与绿茶(无糖)共用图片"
+      },
+      "en": {
+        "name": "Jasmine tea (unsweetened)",
+        "aliases": [
+          "Jasmine tea",
+          "Unsweetened jasmine tea",
+          "Jasmine green tea"
+        ],
+        "units": [
+          "1 bottle",
+          "1 cup"
+        ],
+        "note": "Freshly brewed or bottled unsweetened pure jasmine tea"
+      }
+    },
+    {
+      "key": "iced_lemon_tea",
+      "name": "柠檬茶(冰红茶)",
+      "aliases": [
+        "冰红茶",
+        "柠檬红茶",
+        "冻柠茶",
+        "港式冻柠茶",
+        "冰柠檬茶"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 瓶",
+          "grams": 500
+        },
+        {
+          "label": "1 盒",
+          "grams": 250
+        },
+        {
+          "label": "1 杯",
+          "grams": 500
+        }
+      ],
+      "popularity": 5,
+      "image": "iced_lemon_tea.webp",
+      "note": "标准含糖柠檬风味冰红茶",
+      "image_prompt": "One plain minimalist clear tall glass filled with chilled amber-brown iced lemon black tea (冰红茶/冻柠茶, 500ml) with two fresh bright yellow lemon slices and clear ice cubes floating inside.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171888,
+        "notes": "USDA SR Legacy 含糖即饮柠檬红茶"
+      },
+      "en": {
+        "name": "Iced lemon tea",
+        "aliases": [
+          "Lemon black tea",
+          "Sweet iced tea",
+          "Hong Kong iced lemon tea"
+        ],
+        "units": [
+          "1 bottle",
+          "1 carton",
+          "1 cup"
+        ],
+        "note": "Standard sweetened lemon-flavored iced black tea"
+      }
+    },
+    {
+      "key": "hk_milk_tea",
+      "name": "港式奶茶",
+      "aliases": [
+        "丝袜奶茶",
+        "鸳鸯奶茶",
+        "港式丝袜奶茶",
+        "冻奶茶"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 350
+        },
+        {
+          "label": "1 中杯",
+          "grams": 500
+        }
+      ],
+      "popularity": 4,
+      "image": "hk_milk_tea.webp",
+      "note": "浓锡兰红茶配淡奶与白砂糖（不含珍珠）",
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with silky rich deep orange-tan Hong Kong-style milk tea (港式奶茶, 350ml), smooth creamy tea texture with no pearls or toppings.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173227,
+              "name": "浓红茶底",
+              "grams": 235
+            },
+            {
+              "fdc_id": 171276,
+              "name": "全脂淡奶",
+              "grams": 95
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 20
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 350
+        },
+        "notes": "按 350 ml 经典港式茶餐厅丝袜奶茶(浓红茶+淡奶+糖 20 g)计算"
+      },
+      "en": {
+        "name": "Hong Kong milk tea",
+        "aliases": [
+          "Silk stocking milk tea",
+          "Cantonese milk tea",
+          "Iced milk tea"
+        ],
+        "units": [
+          "1 cup",
+          "1 medium cup"
+        ],
+        "note": "Strong Ceylon black tea with evaporated milk and sugar (no pearls)"
+      }
+    },
+    {
+      "key": "milk_tea_half_sugar",
+      "name": "珍珠奶茶(半糖)",
+      "aliases": [
+        "珍珠奶茶",
+        "半糖珍珠奶茶",
+        "波霸奶茶",
+        "奶茶"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "units": [
+        {
+          "label": "1 中杯",
+          "grams": 500
+        },
+        {
+          "label": "1 大杯",
+          "grams": 650
+        }
+      ],
+      "popularity": 5,
+      "image": "milk_tea_half_sugar.webp",
+      "note": "鲜奶红茶底加黑糖/木薯珍珠，半糖约含添加糖 22 g/中杯",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173227,
+              "name": "现泡红茶",
+              "grams": 245
+            },
+            {
+              "ref": "milk",
+              "grams": 150
+            },
+            {
+              "fdc_id": 169717,
+              "name": "木薯珍珠(干)",
+              "grams": 25
+            },
+            {
+              "fdc_id": 173647,
+              "name": "珍珠煮制吸水",
+              "grams": 58
+            },
+            {
+              "fdc_id": 169655,
+              "name": "蔗糖",
+              "grams": 22
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 500
+        },
+        "notes": "按 500 ml 鲜奶半糖珍珠奶茶配方计算(总重约 500 g ≈ 500 ml)"
+      },
+      "image_prompt": "One plain minimalist clear tall cylindrical glass filled with iced Taiwanese pearl milk tea (珍珠奶茶, 500ml): smooth warm caramel-beige black tea mixed with milk and a neat layer of glossy dark chewy tapioca boba pearls settled at the bottom, no straw, no lid.",
+      "en": {
+        "name": "Bubble milk tea (half sugar)",
+        "aliases": [
+          "Boba milk tea",
+          "Pearl milk tea",
+          "Bubble tea"
+        ],
+        "units": [
+          "1 medium cup",
+          "1 large cup"
+        ],
+        "note": "Milk black tea with brown sugar tapioca pearls; ~22 g added sugar/medium cup"
+      }
+    },
+    {
+      "key": "milk_tea_full_sugar",
+      "name": "珍珠奶茶(全糖)",
+      "aliases": [
+        "全糖珍珠奶茶",
+        "常规糖珍珠奶茶",
+        "标准糖奶茶",
+        "黑糖珍珠奶茶"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 中杯",
+          "grams": 500
+        },
+        {
+          "label": "1 大杯",
+          "grams": 650
+        }
+      ],
+      "popularity": 4,
+      "image": "milk_tea_half_sugar.webp",
+      "note": "鲜奶红茶底加木薯珍珠，全糖约含添加糖 44 g/中杯",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173227,
+              "name": "现泡红茶",
+              "grams": 223
+            },
+            {
+              "ref": "milk",
+              "grams": 150
+            },
+            {
+              "fdc_id": 169717,
+              "name": "木薯珍珠(干)",
+              "grams": 25
+            },
+            {
+              "fdc_id": 173647,
+              "name": "珍珠煮制吸水",
+              "grams": 58
+            },
+            {
+              "fdc_id": 169655,
+              "name": "蔗糖",
+              "grams": 44
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 500
+        },
+        "notes": "按 500 ml 鲜奶全糖珍珠奶茶配方计算, 与珍珠奶茶(半糖)共用图片"
+      },
+      "en": {
+        "name": "Bubble milk tea (full sugar)",
+        "aliases": [
+          "Full-sugar bubble tea",
+          "Regular bubble milk tea",
+          "Brown sugar boba tea"
+        ],
+        "units": [
+          "1 medium cup",
+          "1 large cup"
+        ],
+        "note": "Milk black tea with tapioca pearls; ~44 g added sugar/medium cup"
+      }
+    },
+    {
+      "key": "milk_tea_no_sugar",
+      "name": "珍珠奶茶(不另加糖)",
+      "aliases": [
+        "不另加糖珍珠奶茶",
+        "不另外加糖奶茶",
+        "不加糖珍珠奶茶",
+        "珍珠奶茶(不加糖)"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 中杯",
+          "grams": 500
+        },
+        {
+          "label": "1 大杯",
+          "grams": 650
+        }
+      ],
+      "popularity": 4,
+      "image": "milk_tea_half_sugar.webp",
+      "note": "不额外加糖浆，含鲜奶天然乳糖与木薯珍珠碳水",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173227,
+              "name": "现泡红茶",
+              "grams": 267
+            },
+            {
+              "ref": "milk",
+              "grams": 150
+            },
+            {
+              "fdc_id": 169717,
+              "name": "木薯珍珠(干)",
+              "grams": 25
+            },
+            {
+              "fdc_id": 173647,
+              "name": "珍珠煮制吸水",
+              "grams": 58
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 500
+        },
+        "notes": "按 500 ml 不额外加糖鲜奶珍珠奶茶配方计算, 与珍珠奶茶(半糖)共用图片"
+      },
+      "en": {
+        "name": "Bubble milk tea (no added sugar)",
+        "aliases": [
+          "No-added-sugar bubble tea",
+          "Boba milk tea (no added sugar)"
+        ],
+        "units": [
+          "1 medium cup",
+          "1 large cup"
+        ],
+        "note": "No added syrup; contains natural milk lactose and tapioca pearl carbs"
+      }
+    },
+    {
+      "key": "taro_boba_milk_tea",
+      "name": "芋泥波波奶茶(半糖)",
+      "aliases": [
+        "芋泥波波奶茶",
+        "芋泥波波",
+        "芋泥奶茶",
+        "香芋奶茶"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 中杯",
+          "grams": 500
+        },
+        {
+          "label": "1 大杯",
+          "grams": 650
+        }
+      ],
+      "popularity": 4,
+      "image": "taro_boba_milk_tea.webp",
+      "note": "含香芋泥、木薯波波与鲜奶红茶，半糖约含添加糖 24 g/中杯",
+      "image_prompt": "One tall plain minimalist clear glass filled with layered creamy taro paste milk tea (芋泥波波奶茶, 500ml) with chewy dark tapioca pearls at the bottom and pale lavender-beige swirled milk tea above, strictly NO straw.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173227,
+              "name": "现泡红茶",
+              "grams": 191
+            },
+            {
+              "ref": "milk",
+              "grams": 150
+            },
+            {
+              "fdc_id": 168486,
+              "name": "蒸熟芋泥",
+              "grams": 65
+            },
+            {
+              "fdc_id": 169717,
+              "name": "木薯波波(干)",
+              "grams": 20
+            },
+            {
+              "fdc_id": 173647,
+              "name": "波波煮制吸水",
+              "grams": 50
+            },
+            {
+              "fdc_id": 169655,
+              "name": "蔗糖",
+              "grams": 24
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 500
+        },
+        "notes": "按 500 ml 半糖芋泥波波奶茶(芋泥 65 g + 珍珠 + 鲜奶 + 蔗糖 24 g)计算"
+      },
+      "en": {
+        "name": "Taro boba milk tea (half sugar)",
+        "aliases": [
+          "Taro milk tea",
+          "Taro bubble tea",
+          "Mashed taro boba tea"
+        ],
+        "units": [
+          "1 medium cup",
+          "1 large cup"
+        ],
+        "note": "Taro paste, boba pearls, and milk tea; ~24 g added sugar/medium cup"
+      }
+    },
+    {
+      "key": "cheese_foam_tea",
+      "name": "芝士奶盖茶(半糖)",
+      "aliases": [
+        "芝士奶盖茶",
+        "奶盖茶",
+        "芝士茗茶",
+        "芝士乌龙茶"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 中杯",
+          "grams": 500
+        },
+        {
+          "label": "1 大杯",
+          "grams": 650
+        }
+      ],
+      "popularity": 4,
+      "image": "cheese_foam_tea.webp",
+      "note": "纯茶底配厚层咸香奶油芝士奶盖（半糖）",
+      "image_prompt": "One plain minimalist clear tall cylindrical glass filled with iced golden-amber oolong tea topped with a thick luscious creamy white salted cheese foam layer (芝士奶盖茶, 500ml) creating a crisp two-tone horizontal divide.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 174120,
+              "name": "现泡乌龙茶",
+              "grams": 370
+            },
+            {
+              "fdc_id": 173418,
+              "name": "奶油奶酪",
+              "grams": 25
+            },
+            {
+              "fdc_id": 170859,
+              "name": "动物淡奶油",
+              "grams": 45
+            },
+            {
+              "ref": "milk",
+              "grams": 35
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 25
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 500
+        },
+        "notes": "按 500 ml 半糖芝士奶盖茶(纯茶底 370 ml + 奶盖约 105 g + 糖 25 g)计算"
+      },
+      "en": {
+        "name": "Cheese foam tea (half sugar)",
+        "aliases": [
+          "Cheese tea",
+          "Cream cheese tea",
+          "Cheese foam oolong"
+        ],
+        "units": [
+          "1 medium cup",
+          "1 large cup"
+        ],
+        "note": "Brewed tea topped with thick savory cream cheese foam (half sugar)"
+      }
+    },
+    {
+      "key": "mango_pomelo_sago",
+      "name": "杨枝甘露",
+      "aliases": [
+        "杨枝甘露饮品",
+        "芒果西柚西米露",
+        "港式杨枝甘露"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 中杯",
+          "grams": 500
+        },
+        {
+          "label": "1 碗",
+          "grams": 300
+        }
+      ],
+      "popularity": 4,
+      "image": "mango_pomelo_sago.webp",
+      "note": "芒果泥配椰浆牛奶、西米与红柚果粒",
+      "image_prompt": "One plain minimalist clear tall glass filled with vibrant golden-yellow mango pomelo sago drink (杨枝甘露, 500ml) visibly packed with bright diced fresh mango, translucent tiny white sago pearls, creamy coconut milk swirl, and ruby-red grapefruit pulp segments.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169910,
+              "name": "芒果果肉",
+              "grams": 130
+            },
+            {
+              "fdc_id": 174673,
+              "name": "红心西柚果粒",
+              "grams": 40
+            },
+            {
+              "fdc_id": 170172,
+              "name": "椰浆",
+              "grams": 45
+            },
+            {
+              "ref": "milk",
+              "grams": 110
+            },
+            {
+              "fdc_id": 169717,
+              "name": "干西米",
+              "grams": 15
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水与煮西米吸水",
+              "grams": 145
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 15
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 500
+        },
+        "notes": "按 500 ml 饮品店标准杨枝甘露(芒果+红柚+椰浆+鲜奶+西米+微糖)计算"
+      },
+      "en": {
+        "name": "Mango pomelo sago",
+        "aliases": [
+          "Yangzhi ganlu",
+          "Hong Kong mango sago"
+        ],
+        "units": [
+          "1 medium cup",
+          "1 bowl"
+        ],
+        "note": "Mango puree with coconut milk, milk, sago pearls, and red pomelo"
+      }
+    },
+    {
+      "key": "passionfruit_tea",
+      "name": "满杯百香果(半糖)",
+      "aliases": [
+        "满杯百香果",
+        "百香果双响炮",
+        "百香果果茶",
+        "百香果绿茶"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 中杯",
+          "grams": 500
+        },
+        {
+          "label": "1 大杯",
+          "grams": 650
+        }
+      ],
+      "popularity": 4,
+      "image": "passionfruit_tea.webp",
+      "note": "绿茶底配鲜百香果肉、柠檬与少量果块（半糖）",
+      "image_prompt": "One plain minimalist clear tall cylindrical glass filled with bright golden-amber iced passionfruit green tea (满杯百香果, 500ml) teeming with glossy dark passionfruit seeds, golden pulp, a fresh lime slice, and clear ice cubes.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 171917,
+              "name": "现泡绿茶",
+              "grams": 370
+            },
+            {
+              "fdc_id": 169108,
+              "name": "百香果肉",
+              "grams": 50
+            },
+            {
+              "fdc_id": 169097,
+              "name": "鲜橙果肉",
+              "grams": 40
+            },
+            {
+              "fdc_id": 167747,
+              "name": "鲜柠檬汁",
+              "grams": 15
+            },
+            {
+              "fdc_id": 169655,
+              "name": "蔗糖",
+              "grams": 25
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 500
+        },
+        "notes": "按 500 ml 半糖满杯百香果绿茶配方计算"
+      },
+      "en": {
+        "name": "Passion fruit green tea (half sugar)",
+        "aliases": [
+          "Passion fruit tea",
+          "Iced passion fruit tea"
+        ],
+        "units": [
+          "1 medium cup",
+          "1 large cup"
+        ],
+        "note": "Green tea with fresh passion fruit pulp, lemon, and fruit bits (half sugar)"
+      }
+    },
+    {
+      "key": "fresh_fruit_tea",
+      "name": "鲜果茶(半糖)",
+      "aliases": [
+        "鲜果茶",
+        "水果茶",
+        "满杯水果茶",
+        "四季水果茶"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 大杯",
+          "grams": 650
+        },
+        {
+          "label": "1 中杯",
+          "grams": 500
+        }
+      ],
+      "popularity": 4,
+      "image": "fresh_fruit_tea.webp",
+      "note": "绿茶底配橙子、西瓜、草莓与柠檬鲜果（半糖）",
+      "image_prompt": "One plain minimalist clear tall glass filled with colorful chilled Chinese fresh fruit tea (鲜果茶, 650ml) made of golden green tea packed with vibrant fresh orange wedges, red watermelon cubes, sliced strawberries, and a thin lemon wheel.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 171917,
+              "name": "现泡绿茶",
+              "grams": 340
+            },
+            {
+              "fdc_id": 169097,
+              "name": "鲜橙肉",
+              "grams": 50
+            },
+            {
+              "fdc_id": 167765,
+              "name": "西瓜块",
+              "grams": 40
+            },
+            {
+              "fdc_id": 167762,
+              "name": "草莓片",
+              "grams": 30
+            },
+            {
+              "fdc_id": 167747,
+              "name": "柠檬汁",
+              "grams": 15
+            },
+            {
+              "fdc_id": 169655,
+              "name": "蔗糖",
+              "grams": 25
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 650
+        },
+        "notes": "按标准半糖鲜果茶(绿茶底+什锦鲜果+半糖蔗糖)计算"
+      },
+      "en": {
+        "name": "Fresh fruit tea (half sugar)",
+        "aliases": [
+          "Fruit tea",
+          "Mixed fruit green tea",
+          "Iced fruit tea"
+        ],
+        "units": [
+          "1 large cup",
+          "1 medium cup"
+        ],
+        "note": "Green tea with fresh orange, watermelon, strawberry, and lemon (half sugar)"
+      }
+    },
+    {
+      "key": "matcha_latte",
+      "name": "抹茶拿铁",
+      "aliases": [
+        "抹茶牛奶",
+        "抹绿拿铁",
+        "冰抹茶拿铁",
+        "宇治抹茶拿铁"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 350
+        },
+        {
+          "label": "1 大杯",
+          "grams": 480
+        }
+      ],
+      "popularity": 4,
+      "image": "matcha_latte.webp",
+      "note": "抹茶粉配全脂牛奶与少量糖（不含浓缩咖啡）",
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with smooth vibrant jade-green iced matcha latte (抹茶拿铁, 350ml) gently swirled with pure white milk and topped with a thin soft pale-green microfoam.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "milk",
+              "grams": 270
+            },
+            {
+              "fdc_id": 173647,
+              "name": "热水调匀",
+              "grams": 60
+            },
+            {
+              "fdc_id": 173230,
+              "name": "无糖绿茶/抹茶粉",
+              "grams": 6
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 14
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 350
+        },
+        "notes": "按 350 ml 微甜抹茶拿铁(抹茶粉 6 g + 全脂奶 270 ml + 糖 14 g)计算"
+      },
+      "en": {
+        "name": "Matcha latte",
+        "aliases": [
+          "Matcha milk",
+          "Iced matcha latte",
+          "Green tea latte"
+        ],
+        "units": [
+          "1 cup",
+          "1 large cup"
+        ],
+        "note": "Matcha powder with whole milk and a little sugar (no espresso)"
+      }
+    },
+    {
+      "key": "lemon_water",
+      "name": "柠檬水(无糖)",
+      "aliases": [
+        "柠檬水",
+        "无糖柠檬水",
+        "鲜柠水",
+        "冰鲜柠檬水"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 500
+        },
+        {
+          "label": "1 小杯",
+          "grams": 300
+        }
+      ],
+      "popularity": 5,
+      "image": "lemon_water.webp",
+      "note": "纯水加鲜切柠檬片或鲜柠檬汁，不加糖",
+      "image_prompt": "One plain minimalist clear tall cylindrical glass filled with crisp refreshing crystal-clear unsweetened lemon water (无糖柠檬水, 500ml) with two bright yellow fresh lemon wheels suspended inside.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "饮用水",
+              "grams": 460
+            },
+            {
+              "fdc_id": 167747,
+              "name": "鲜柠檬汁",
+              "grams": 40
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 500
+        },
+        "notes": "按 500 ml 无糖鲜柠檬水(约半个柠檬汁 40 g + 饮用水)计算"
+      },
+      "en": {
+        "name": "Lemon water (unsweetened)",
+        "aliases": [
+          "Lemon water",
+          "Fresh lemon water",
+          "Unsweetened lemon water"
+        ],
+        "units": [
+          "1 cup",
+          "1 small cup"
+        ],
+        "note": "Water with fresh lemon slices or juice; no added sugar"
+      }
+    },
+    {
+      "key": "honey_lemon_water",
+      "name": "蜂蜜柠檬水",
+      "aliases": [
+        "蜂蜜柚子柠檬水",
+        "甜柠檬水",
+        "蜂蜜鲜柠水"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 500
+        },
+        {
+          "label": "1 小杯",
+          "grams": 300
+        }
+      ],
+      "popularity": 4,
+      "image": "honey_lemon_water.webp",
+      "note": "含约 35 g 蜂蜜/大杯",
+      "image_prompt": "One plain minimalist clear tall cylindrical glass filled with luminous pale golden-yellow honey lemon water (蜂蜜柠檬水, 500ml) featuring two fresh sliced lemon wheels and subtle golden honey glow.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "饮用水",
+              "grams": 425
+            },
+            {
+              "fdc_id": 167747,
+              "name": "鲜柠檬汁",
+              "grams": 40
+            },
+            {
+              "fdc_id": 169640,
+              "name": "蜂蜜",
+              "grams": 35
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 500
+        },
+        "notes": "按 500 ml 蜂蜜柠檬水(蜂蜜 35 g + 鲜柠檬汁 40 g + 水)计算"
+      },
+      "en": {
+        "name": "Honey lemon water",
+        "aliases": [
+          "Honey lemonade",
+          "Sweet lemon water"
+        ],
+        "units": [
+          "1 cup",
+          "1 small cup"
+        ],
+        "note": "Contains ~35 g honey per large cup"
+      }
+    },
+    {
+      "key": "orange_juice",
+      "name": "橙汁",
+      "aliases": [
+        "鲜榨橙汁",
+        "纯橙汁",
+        "柳橙汁",
+        "甜橙汁"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 250
+        },
+        {
+          "label": "1 瓶",
+          "grams": 300
+        }
+      ],
+      "popularity": 5,
+      "image": "orange_juice.webp",
+      "note": "100% 纯鲜榨橙汁，无额外加糖",
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with vibrant bright tangerine-orange freshly squeezed 100% orange juice (鲜榨橙汁, 250ml) with fine natural citrus pulp.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169098,
+        "notes": "USDA SR Legacy 鲜榨纯橙汁"
+      },
+      "en": {
+        "name": "Orange juice",
+        "aliases": [
+          "Fresh orange juice",
+          "100% orange juice",
+          "OJ"
+        ],
+        "units": [
+          "1 glass",
+          "1 bottle"
+        ],
+        "note": "100% fresh-squeezed orange juice; no added sugar"
+      }
+    },
+    {
+      "key": "apple_juice",
+      "name": "苹果汁",
+      "aliases": [
+        "纯苹果汁",
+        "鲜榨苹果汁",
+        "清苹果汁"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 250
+        },
+        {
+          "label": "1 瓶",
+          "grams": 300
+        }
+      ],
+      "popularity": 4,
+      "image": "apple_juice.webp",
+      "note": "100% 无添加糖纯苹果汁",
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with crystal-clear luminous pale golden-amber pure apple juice (苹果汁, 250ml).",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173933,
+        "notes": "USDA SR Legacy 100% 无加糖苹果汁"
+      },
+      "en": {
+        "name": "Apple juice",
+        "aliases": [
+          "100% apple juice",
+          "Fresh apple juice",
+          "Pure apple juice"
+        ],
+        "units": [
+          "1 glass",
+          "1 bottle"
+        ],
+        "note": "100% pure apple juice with no added sugar"
+      }
+    },
+    {
+      "key": "watermelon_juice",
+      "name": "西瓜汁",
+      "aliases": [
+        "鲜榨西瓜汁",
+        "冰镇西瓜汁",
+        "纯西瓜汁"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 300
+        },
+        {
+          "label": "1 大杯",
+          "grams": 450
+        }
+      ],
+      "popularity": 4,
+      "image": "watermelon_juice.webp",
+      "note": "100% 纯鲜榨西瓜汁，无额外加糖",
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with bright ruby-pink freshly pressed watermelon juice (西瓜汁, 300ml) with delicate fresh frothy pink foam on top.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2709333,
+        "notes": "USDA Survey (FNDDS) 100% 纯西瓜汁"
+      },
+      "en": {
+        "name": "Watermelon juice",
+        "aliases": [
+          "Fresh watermelon juice",
+          "100% watermelon juice"
+        ],
+        "units": [
+          "1 glass",
+          "1 large glass"
+        ],
+        "note": "100% fresh-squeezed watermelon juice; no added sugar"
+      }
+    },
+    {
+      "key": "tomato_juice",
+      "name": "番茄汁",
+      "aliases": [
+        "西红柿汁",
+        "纯番茄汁",
+        "鲜榨番茄汁"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 250
+        },
+        {
+          "label": "1 罐",
+          "grams": 200
+        }
+      ],
+      "popularity": 3,
+      "image": "tomato_juice.webp",
+      "note": "无盐无糖 100% 纯番茄汁",
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with thick velvety bright crimson-red pure tomato juice (番茄汁, 250ml).",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170545,
+        "notes": "USDA SR Legacy 无盐 100% 番茄汁"
+      },
+      "en": {
+        "name": "Tomato juice",
+        "aliases": [
+          "100% tomato juice",
+          "Unsalted tomato juice"
+        ],
+        "units": [
+          "1 glass",
+          "1 can"
+        ],
+        "note": "100% pure tomato juice; no added salt or sugar"
+      }
+    },
+    {
+      "key": "coconut_water",
+      "name": "椰子水",
+      "aliases": [
+        "纯椰子水",
+        "青椰水",
+        "鲜椰水",
+        "原味椰子水"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 瓶",
+          "grams": 330
+        },
+        {
+          "label": "1 盒",
+          "grams": 250
+        },
+        {
+          "label": "1 大瓶",
+          "grams": 500
+        }
+      ],
+      "popularity": 5,
+      "image": "coconut_water.webp",
+      "note": "100% 无添加糖天然椰青水",
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with pure slightly opalescent crystal-clear natural coconut water (椰子水, 330ml).",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174831,
+        "notes": "USDA SR Legacy 无加糖纯椰子水"
+      },
+      "en": {
+        "name": "Coconut water",
+        "aliases": [
+          "Pure coconut water",
+          "Young coconut water",
+          "Fresh coconut water"
+        ],
+        "units": [
+          "1 bottle",
+          "1 carton",
+          "1 large bottle"
+        ],
+        "note": "100% natural young coconut water; no added sugar"
+      }
+    },
+    {
+      "key": "coconut_milk_drink",
+      "name": "椰汁",
+      "aliases": [
+        "椰奶",
+        "生榨椰汁",
+        "椰子汁",
+        "椰汁饮品"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 罐",
+          "grams": 245
+        },
+        {
+          "label": "1 瓶",
+          "grams": 330
+        },
+        {
+          "label": "1 盒",
+          "grams": 250
+        }
+      ],
+      "popularity": 4,
+      "image": "coconut_milk_drink.webp",
+      "note": "市售微甜即饮椰汁植物蛋白饮料",
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with smooth opaque snow-white creamy Chinese coconut milk drink (椰汁/椰奶, 250ml).",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 170172,
+              "name": "鲜榨椰肉原浆",
+              "grams": 75
+            },
+            {
+              "fdc_id": 173647,
+              "name": "饮用水",
+              "grams": 400
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 25
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 245
+        },
+        "notes": "按国内市售通用微甜生榨椰汁饮品(椰浆稀释+约 5% 糖)配方计算"
+      },
+      "en": {
+        "name": "Coconut milk drink",
+        "aliases": [
+          "Coconut milk beverage",
+          "Sweet coconut milk",
+          "Plant coconut drink"
+        ],
+        "units": [
+          "1 can",
+          "1 bottle",
+          "1 carton"
+        ],
+        "note": "Store-bought lightly sweet ready-to-drink coconut milk beverage"
+      }
+    },
+    {
+      "key": "almond_milk",
+      "name": "杏仁奶(无添加糖)",
+      "aliases": [
+        "杏仁奶",
+        "巴旦木奶",
+        "不加糖杏仁奶",
+        "无添加糖杏仁露"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 250
+        },
+        {
+          "label": "1 盒",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "almond_milk.webp",
+      "note": "无添加蔗糖植物杏仁奶",
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with smooth light creamy-beige unsweetened plant-based almond milk (无糖杏仁奶, 250ml).",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174832,
+        "notes": "USDA SR Legacy 无糖原味杏仁奶"
+      },
+      "en": {
+        "name": "Almond milk (no added sugar)",
+        "aliases": [
+          "Almond milk",
+          "Unsweetened almond milk",
+          "No-added-sugar almond milk"
+        ],
+        "units": [
+          "1 cup",
+          "1 carton"
+        ],
+        "note": "Plant-based almond milk with no added cane sugar"
+      }
+    },
+    {
+      "key": "oat_milk",
+      "name": "燕麦奶(原味)",
+      "aliases": [
+        "燕麦奶",
+        "原味燕麦奶",
+        "燕麦露",
+        "燕麦饮"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 盒",
+          "grams": 250
+        },
+        {
+          "label": "1 杯",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "oat_milk.webp",
+      "note": "原味酶解燕麦植物奶",
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with smooth velvety pale oat-beige plant-based oat milk (原味燕麦奶, 250ml).",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2705412,
+        "notes": "USDA Survey (FNDDS) 原味燕麦奶"
+      },
+      "en": {
+        "name": "Oat milk (original)",
+        "aliases": [
+          "Oat milk",
+          "Plain oat milk",
+          "Oat drink"
+        ],
+        "units": [
+          "1 carton",
+          "1 cup"
+        ],
+        "note": "Original enzymatically hydrolyzed plant-based oat milk"
+      }
+    },
+    {
+      "key": "walnut_drink",
+      "name": "核桃露",
+      "aliases": [
+        "核桃奶",
+        "核桃乳",
+        "核桃植物蛋白饮料",
+        "核桃饮"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 罐",
+          "grams": 240
+        },
+        {
+          "label": "1 盒",
+          "grams": 250
+        }
+      ],
+      "popularity": 3,
+      "image": "walnut_drink.webp",
+      "note": "常见含糖罐装核桃植物蛋白饮料",
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with creamy warm beige-ivory Chinese walnut milk beverage (核桃露, 240ml).",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 170187,
+              "name": "核桃仁",
+              "grams": 10
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 12
+            },
+            {
+              "fdc_id": 173647,
+              "name": "饮用水",
+              "grams": 228
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 240
+        },
+        "notes": "按常见 250 ml 罐装核桃植物蛋白露(核桃仁约 4% + 约 5% 糖)配方计算"
+      },
+      "en": {
+        "name": "Walnut milk drink",
+        "aliases": [
+          "Walnut drink",
+          "Sweet walnut milk",
+          "Walnut beverage"
+        ],
+        "units": [
+          "1 can",
+          "1 carton"
+        ],
+        "note": "Typical sweetened canned walnut plant-protein beverage"
+      }
+    },
+    {
+      "key": "sour_plum_drink",
+      "name": "酸梅汤",
+      "aliases": [
+        "冰镇酸梅汤",
+        "老北京酸梅汤",
+        "桂花酸梅汤",
+        "乌梅汤"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 300
+        },
+        {
+          "label": "1 瓶",
+          "grams": 500
+        }
+      ],
+      "popularity": 4,
+      "image": "sour_plum_drink.webp",
+      "note": "乌梅山楂加冰糖熬制，含糖量约 8 g/100 ml",
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with chilled deep translucent amber-brown Chinese sour plum drink (酸梅汤, 300ml) with a few crystal ice cubes and a delicate sprinkle of tiny golden dried osmanthus blossoms on top.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 168162,
+              "name": "乌梅/西梅干浸出物",
+              "grams": 15
+            },
+            {
+              "fdc_id": 169655,
+              "name": "冰糖/白砂糖",
+              "grams": 35
+            },
+            {
+              "fdc_id": 173647,
+              "name": "饮用水",
+              "grams": 450
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 300
+        },
+        "notes": "按 500 ml 传统熬制酸梅汤(果干浸出物+约 7% 冰糖)滤渣饮用液计算"
+      },
+      "en": {
+        "name": "Sour plum drink (suanmeitang)",
+        "aliases": [
+          "Suanmeitang",
+          "Chinese plum juice",
+          "Smoked plum drink"
+        ],
+        "units": [
+          "1 cup",
+          "1 bottle"
+        ],
+        "note": "Simmered smoked plum and hawthorn with rock sugar (~8 g sugar/100 ml)"
+      }
+    },
+    {
+      "key": "herbal_tea_sweet",
+      "name": "凉茶(微糖)",
+      "aliases": [
+        "凉茶",
+        "广式凉茶",
+        "罐装凉茶",
+        "植物凉茶"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 罐",
+          "grams": 310
+        },
+        {
+          "label": "1 瓶",
+          "grams": 500
+        }
+      ],
+      "popularity": 4,
+      "image": "herbal_tea_sweet.webp",
+      "note": "常见市售微甜草本凉茶饮料",
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with chilled dark reddish-brown translucent Chinese herbal tea drink (凉茶, 310ml) glistening cleanly with a couple of clear ice cubes.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173232,
+              "name": "草本茶汤",
+              "grams": 460
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 40
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 310
+        },
+        "notes": "按国内市售通用罐装植物凉茶(约 8% 含糖量)配方计算"
+      },
+      "en": {
+        "name": "Chinese herbal tea (lightly sweetened)",
+        "aliases": [
+          "Cantonese herbal tea",
+          "Cooling herbal tea",
+          "Liangcha"
+        ],
+        "units": [
+          "1 can",
+          "1 bottle"
+        ],
+        "note": "Typical store-bought lightly sweetened herbal tea drink"
+      }
+    },
+    {
+      "key": "cola",
+      "name": "可乐",
+      "aliases": [
+        "含糖可乐",
+        "经典可乐",
+        "冰可乐",
+        "碳酸可乐"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 罐",
+          "grams": 330
+        },
+        {
+          "label": "1 瓶",
+          "grams": 500
+        }
+      ],
+      "popularity": 5,
+      "image": "cola.webp",
+      "note": "经典含糖碳酸可乐",
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with fizzy dark caramel-brown sparkling cola soda (可乐, 330ml) with crisp tiny effervescent bubbles and clear ice cubes.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174852,
+        "notes": "USDA SR Legacy 经典含糖碳酸可乐"
+      },
+      "en": {
+        "name": "Cola",
+        "aliases": [
+          "Regular cola",
+          "Classic cola",
+          "Soda cola"
+        ],
+        "units": [
+          "1 can",
+          "1 bottle"
+        ],
+        "note": "Classic sweetened carbonated cola"
+      }
+    },
+    {
+      "key": "cola_zero",
+      "name": "无糖可乐",
+      "aliases": [
+        "零度可乐",
+        "零糖可乐",
+        "无糖碳酸可乐",
+        "零卡可乐"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 罐",
+          "grams": 330
+        },
+        {
+          "label": "1 瓶",
+          "grams": 500
+        }
+      ],
+      "popularity": 4,
+      "image": "cola.webp",
+      "note": "代糖零卡无糖可乐",
+      "source": {
+        "quality": "measured",
+        "method": "label",
+        "per100": {
+          "kcal": 0,
+          "protein": 0.0,
+          "carbs": 0.0,
+          "fat": 0.0,
+          "fiber": 0.0,
+          "sugar": 0.0,
+          "sodium": 10
+        },
+        "notes": "市售通用无糖可乐营养标签标准值(0 kcal, 钠约 10 mg/100 ml), 与可乐共用图片"
+      },
+      "en": {
+        "name": "Cola (zero sugar)",
+        "aliases": [
+          "Zero-sugar cola",
+          "Diet cola",
+          "Sugar-free cola"
+        ],
+        "units": [
+          "1 can",
+          "1 bottle"
+        ],
+        "note": "Zero-calorie, sugar-free cola with sweeteners"
+      }
+    },
+    {
+      "key": "lemon_soda",
+      "name": "柠檬汽水",
+      "aliases": [
+        "柠檬味汽水",
+        "青柠汽水",
+        "透明汽水",
+        "柠檬碳酸饮料"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 罐",
+          "grams": 330
+        },
+        {
+          "label": "1 瓶",
+          "grams": 500
+        }
+      ],
+      "popularity": 4,
+      "image": "lemon_soda.webp",
+      "note": "含糖柠檬青柠风味透明碳酸饮料",
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with crystal-clear sparkling lemon-lime soda (柠檬汽水, 330ml) bustling with lively tiny carbonation bubbles, clear ice cubes, and a thin fresh green lime slice.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173205,
+        "notes": "USDA SR Legacy 含糖柠檬味碳酸汽水"
+      },
+      "en": {
+        "name": "Lemon-lime soda",
+        "aliases": [
+          "Lemon soda",
+          "Clear citrus soda",
+          "Lime soda"
+        ],
+        "units": [
+          "1 can",
+          "1 bottle"
+        ],
+        "note": "Sweetened clear lemon-lime carbonated soda"
+      }
+    },
+    {
+      "key": "lemon_soda_zero",
+      "name": "无糖柠檬汽水",
+      "aliases": [
+        "零糖柠檬汽水",
+        "无糖青柠汽水",
+        "零卡柠檬汽水",
+        "无糖透明汽水"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 罐",
+          "grams": 330
+        },
+        {
+          "label": "1 瓶",
+          "grams": 500
+        }
+      ],
+      "popularity": 3,
+      "image": "lemon_soda.webp",
+      "note": "代糖零卡柠檬味碳酸饮料",
+      "source": {
+        "quality": "measured",
+        "method": "label",
+        "per100": {
+          "kcal": 0,
+          "protein": 0.0,
+          "carbs": 0.0,
+          "fat": 0.0,
+          "fiber": 0.0,
+          "sugar": 0.0,
+          "sodium": 10
+        },
+        "notes": "市售通用无糖柠檬味碳酸汽水营养标签标准值(0 kcal), 与柠檬汽水共用图片"
+      },
+      "en": {
+        "name": "Lemon-lime soda (zero sugar)",
+        "aliases": [
+          "Zero-sugar lemon soda",
+          "Diet lemon-lime soda",
+          "Sugar-free lemon soda"
+        ],
+        "units": [
+          "1 can",
+          "1 bottle"
+        ],
+        "note": "Zero-calorie lemon-flavored soda with sweeteners"
+      }
+    },
+    {
+      "key": "sparkling_water",
+      "name": "气泡水(无糖)",
+      "aliases": [
+        "气泡水",
+        "无糖气泡水",
+        "无糖苏打水",
+        "含气矿泉水",
+        "苏打气泡水"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 瓶",
+          "grams": 480
+        },
+        {
+          "label": "1 罐",
+          "grams": 330
+        }
+      ],
+      "popularity": 5,
+      "image": "sparkling_water.webp",
+      "note": "零糖零卡纯含气饮用水",
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with pure crystal-clear sparkling carbonated water (无糖气泡水, 330ml) shimmering with fine rising streams of tiny fizzy bubbles.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174842,
+        "notes": "USDA SR Legacy 无糖原味苏打气泡水"
+      },
+      "en": {
+        "name": "Sparkling water (unsweetened)",
+        "aliases": [
+          "Sparkling water",
+          "Soda water",
+          "Carbonated water",
+          "Club soda"
+        ],
+        "units": [
+          "1 bottle",
+          "1 can"
+        ],
+        "note": "Zero-sugar, zero-calorie plain carbonated water"
+      }
+    },
+    {
+      "key": "sports_drink",
+      "name": "运动饮料(电解质)",
+      "aliases": [
+        "运动饮料",
+        "电解质水",
+        "电解质饮料",
+        "等渗饮料"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 瓶",
+          "grams": 500
+        },
+        {
+          "label": "1 小瓶",
+          "grams": 350
+        }
+      ],
+      "popularity": 4,
+      "image": "sports_drink.webp",
+      "note": "含碳水与钠钾电解质的常规运动饮料",
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with refreshing slightly translucent pale citrus-white electrolyte sports drink (运动电解质饮料, 350ml) with subtle chilled condensation droplets on the glass.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2710771,
+        "notes": "USDA Survey (FNDDS) 通用含糖电解质运动饮料"
+      },
+      "en": {
+        "name": "Sports drink (electrolyte)",
+        "aliases": [
+          "Sports drink",
+          "Electrolyte drink",
+          "Isotonic drink"
+        ],
+        "units": [
+          "1 bottle",
+          "1 small bottle"
+        ],
+        "note": "Standard sports drink with carbs and sodium/potassium electrolytes"
+      }
+    },
+    {
+      "key": "energy_drink",
+      "name": "能量饮料(牛磺酸)",
+      "aliases": [
+        "能量饮料",
+        "功能饮料",
+        "提神饮料",
+        "牛磺酸饮料",
+        "维生素功能饮料"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": false,
+      "units": [
+        {
+          "label": "1 罐",
+          "grams": 250
+        },
+        {
+          "label": "1 瓶",
+          "grams": 500
+        }
+      ],
+      "popularity": 4,
+      "image": "energy_drink.webp",
+      "note": "含糖牛磺酸维生素功能性饮料",
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with luminous golden-yellow slightly sparkling vitamin taurine energy drink (能量饮料, 250ml).",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174108,
+        "notes": "USDA SR Legacy 通用含糖柑橘风味能量饮料"
+      },
+      "en": {
+        "name": "Energy drink (taurine)",
+        "aliases": [
+          "Energy drink",
+          "Taurine energy drink",
+          "Vitamin energy drink"
+        ],
+        "units": [
+          "1 can",
+          "1 bottle"
+        ],
+        "note": "Sweetened functional energy drink with taurine and vitamins"
+      }
+    },
+    {
+      "key": "beer",
+      "name": "啤酒",
+      "aliases": [
+        "拉格啤酒",
+        "淡啤",
+        "扎啤",
+        "瓶装啤酒",
+        "生啤"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": true,
+      "units": [
+        {
+          "label": "1 罐",
+          "grams": 500
+        },
+        {
+          "label": "1 听",
+          "grams": 330
+        }
+      ],
+      "popularity": 5,
+      "image": "beer.webp",
+      "note": "常规拉格啤酒，酒精度约 4.5%–5% vol",
+      "image_prompt": "One plain minimalist clear tall cylindrical beer glass filled with sparkling clear golden lager beer (啤酒, 500ml) topped with a neat crisp white foamy head.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168746,
+        "notes": "USDA SR Legacy 常规啤酒"
+      },
+      "en": {
+        "name": "Beer",
+        "aliases": [
+          "Lager beer",
+          "Draft beer",
+          "Regular beer"
+        ],
+        "units": [
+          "1 can",
+          "1 small can"
+        ],
+        "note": "Regular lager beer, ~4.5%-5% ABV"
+      }
+    },
+    {
+      "key": "craft_beer_ipa",
+      "name": "精酿啤酒(IPA)",
+      "aliases": [
+        "精酿啤酒",
+        "印度淡色艾尔",
+        "精酿艾尔",
+        "高度精酿"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": true,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 330
+        },
+        {
+          "label": "1 品脱",
+          "grams": 473
+        }
+      ],
+      "popularity": 4,
+      "image": "craft_beer_ipa.webp",
+      "note": "高酒精度酒花精酿啤酒，热量与酒精高于普通拉格",
+      "image_prompt": "One plain minimalist clear tulip beer glass filled with hazy deep golden-amber craft IPA beer (精酿啤酒, 330ml) topped with a thick creamy off-white foam crown.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171906,
+        "notes": "USDA SR Legacy 高酒精度精酿/烈性啤酒"
+      },
+      "en": {
+        "name": "Craft beer (IPA)",
+        "aliases": [
+          "IPA beer",
+          "India pale ale",
+          "Craft ale"
+        ],
+        "units": [
+          "1 glass",
+          "1 pint"
+        ],
+        "note": "High-ABV hoppy craft beer; higher in calories and alcohol than lager"
+      }
+    },
+    {
+      "key": "red_wine",
+      "name": "红葡萄酒",
+      "aliases": [
+        "红酒",
+        "干红",
+        "干红葡萄酒"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": true,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 150
+        },
+        {
+          "label": "1 瓶",
+          "grams": 750
+        }
+      ],
+      "popularity": 3,
+      "image": "red_wine.webp",
+      "note": "酒精度约 13% vol",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173190,
+        "notes": "USDA SR Legacy 佐餐红葡萄酒"
+      },
+      "image_prompt": "One standard pouring (150ml) of rich ruby-red dry red wine in a plain minimalist clear stemmed wine glass.",
+      "en": {
+        "name": "Red wine",
+        "aliases": [
+          "Dry red wine",
+          "Table red wine"
+        ],
+        "units": [
+          "1 glass",
+          "1 bottle"
+        ],
+        "note": "About 13% ABV"
+      }
+    },
+    {
+      "key": "white_wine",
+      "name": "白葡萄酒",
+      "aliases": [
+        "干白",
+        "白葡萄",
+        "干白葡萄酒",
+        "冰白葡萄酒"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": true,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 150
+        },
+        {
+          "label": "1 瓶",
+          "grams": 750
+        }
+      ],
+      "popularity": 3,
+      "image": "white_wine.webp",
+      "note": "干白佐餐酒，酒精度约 12.5% vol",
+      "image_prompt": "One standard pouring (150ml) of chilled pale straw-gold clear dry white wine (白葡萄酒) in a plain minimalist clear stemmed wine glass.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174837,
+        "notes": "USDA SR Legacy 佐餐白葡萄酒"
+      },
+      "en": {
+        "name": "White wine",
+        "aliases": [
+          "Dry white wine",
+          "Table white wine"
+        ],
+        "units": [
+          "1 glass",
+          "1 bottle"
+        ],
+        "note": "Dry table white wine, ~12.5% ABV"
+      }
+    },
+    {
+      "key": "sparkling_wine",
+      "name": "起泡酒(香槟)",
+      "aliases": [
+        "起泡酒",
+        "香槟",
+        "干型起泡酒",
+        "气泡酒"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": true,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 150
+        },
+        {
+          "label": "1 瓶",
+          "grams": 750
+        }
+      ],
+      "popularity": 3,
+      "image": "sparkling_wine.webp",
+      "note": "酒精度约 12% vol",
+      "image_prompt": "One pouring (150ml) of pale luminous golden sparkling champagne wine (起泡酒/香槟) with delicate fine rising bubbles in a plain minimalist clear stemmed champagne flute.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2710687,
+        "notes": "USDA Survey (FNDDS) 起泡葡萄酒/香槟"
+      },
+      "en": {
+        "name": "Sparkling wine (champagne)",
+        "aliases": [
+          "Champagne",
+          "Sparkling wine",
+          "Brut sparkling wine",
+          "Prosecco"
+        ],
+        "units": [
+          "1 glass",
+          "1 bottle"
+        ],
+        "note": "About 12% ABV"
+      }
+    },
+    {
+      "key": "baijiu_52",
+      "name": "白酒(52度)",
+      "aliases": [
+        "白酒",
+        "高度白酒",
+        "浓香白酒",
+        "酱香白酒"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": true,
+      "units": [
+        {
+          "label": "1 两",
+          "grams": 50
+        },
+        {
+          "label": "1 小杯",
+          "grams": 25
+        },
+        {
+          "label": "1 瓶",
+          "grams": 500
+        }
+      ],
+      "popularity": 4,
+      "image": "baijiu_52.webp",
+      "note": "52% vol 高度蒸馏白酒，每 100 ml 含纯乙醇 41.0 g",
+      "image_prompt": "One small minimalist crystal-clear Chinese baijiu shot glass filled with pure colorless clear 52-degree Chinese baijiu liquor (白酒, 50ml).",
+      "source": {
+        "quality": "measured",
+        "method": "label",
+        "per100": {
+          "kcal": 287,
+          "protein": 0.0,
+          "carbs": 0.0,
+          "fat": 0.0,
+          "fiber": 0.0,
+          "sugar": 0.0,
+          "sodium": 0,
+          "alcohol": 41.0
+        },
+        "notes": "按 52% vol 纯蒸馏白酒理化换算: 乙醇密度 0.789 g/ml -> 41.0 g 乙醇/100 ml, 7 kcal/g = 287 kcal"
+      },
+      "en": {
+        "name": "Baijiu (52% ABV)",
+        "aliases": [
+          "Chinese baijiu",
+          "Chinese white liquor",
+          "Baijiu"
+        ],
+        "units": [
+          "1 shot",
+          "1 small shot",
+          "1 bottle"
+        ],
+        "note": "52% ABV distilled Chinese liquor; 41.0 g pure alcohol per 100 ml"
+      }
+    },
+    {
+      "key": "baijiu_38",
+      "name": "白酒(38度)",
+      "aliases": [
+        "低度白酒",
+        "柔和白酒",
+        "三十八度白酒"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": true,
+      "units": [
+        {
+          "label": "1 两",
+          "grams": 50
+        },
+        {
+          "label": "1 小杯",
+          "grams": 25
+        },
+        {
+          "label": "1 瓶",
+          "grams": 500
+        }
+      ],
+      "popularity": 3,
+      "image": "baijiu_52.webp",
+      "note": "38% vol 低度蒸馏白酒，每 100 ml 含纯乙醇 30.0 g",
+      "source": {
+        "quality": "measured",
+        "method": "label",
+        "per100": {
+          "kcal": 210,
+          "protein": 0.0,
+          "carbs": 0.0,
+          "fat": 0.0,
+          "fiber": 0.0,
+          "sugar": 0.0,
+          "sodium": 0,
+          "alcohol": 30.0
+        },
+        "notes": "按 38% vol 蒸馏白酒理化换算: 30.0 g 乙醇/100 ml, 7 kcal/g = 210 kcal, 与白酒(52度)共用图片"
+      },
+      "en": {
+        "name": "Baijiu (38% ABV)",
+        "aliases": [
+          "Low-proof baijiu",
+          "38% baijiu",
+          "Mild baijiu"
+        ],
+        "units": [
+          "1 shot",
+          "1 small shot",
+          "1 bottle"
+        ],
+        "note": "38% ABV low-proof distilled liquor; 30.0 g pure alcohol per 100 ml"
+      }
+    },
+    {
+      "key": "huangjiu",
+      "name": "黄酒(花雕)",
+      "aliases": [
+        "黄酒",
+        "花雕酒",
+        "绍兴黄酒",
+        "女儿红"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": true,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 100
+        },
+        {
+          "label": "1 壶",
+          "grams": 250
+        }
+      ],
+      "popularity": 3,
+      "image": "huangjiu.webp",
+      "note": "半干型绍兴黄酒，酒精度约 14.5% vol",
+      "image_prompt": "One small minimalist clear glass cup filled with translucent warm amber-brown Chinese Shaoxing huangjiu rice wine (花雕黄酒, 100ml).",
+      "source": {
+        "quality": "measured",
+        "method": "label",
+        "per100": {
+          "kcal": 101,
+          "protein": 1.5,
+          "carbs": 3.8,
+          "fat": 0.0,
+          "fiber": 0.0,
+          "sugar": 1.8,
+          "sodium": 8,
+          "alcohol": 11.4
+        },
+        "notes": "按 14.5% vol 半干型绍兴花雕酒标准理化成分(乙醇 11.4 g, 残糖及低聚糖碳水 3.8 g, 氨基酸蛋白 1.5 g)计算"
+      },
+      "en": {
+        "name": "Huangjiu (Shaoxing yellow wine)",
+        "aliases": [
+          "Shaoxing wine",
+          "Huadiao wine",
+          "Chinese yellow wine",
+          "Huangjiu"
+        ],
+        "units": [
+          "1 cup",
+          "1 carafe"
+        ],
+        "note": "Semi-dry Shaoxing yellow rice wine, ~14.5% ABV"
+      }
+    },
+    {
+      "key": "sake",
+      "name": "清酒(日式)",
+      "aliases": [
+        "清酒",
+        "日本清酒",
+        "纯米大吟酿",
+        "日式米酒"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": true,
+      "units": [
+        {
+          "label": "1 小杯",
+          "grams": 50
+        },
+        {
+          "label": "1 壶",
+          "grams": 180
+        }
+      ],
+      "popularity": 3,
+      "image": "sake.webp",
+      "note": "日式酿造清酒，酒精度约 15%–16% vol",
+      "image_prompt": "One small minimalist clear Japanese glass sake cup (ochoko) filled with crystal-clear faintly straw-tinted Japanese rice sake (日式清酒, 50ml).",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167723,
+        "notes": "USDA SR Legacy 日式清酒(Sake)"
+      },
+      "en": {
+        "name": "Sake (Japanese rice wine)",
+        "aliases": [
+          "Japanese sake",
+          "Sake",
+          "Junmai daiginjo",
+          "Japanese rice wine"
+        ],
+        "units": [
+          "1 small cup",
+          "1 carafe"
+        ],
+        "note": "Brewed Japanese rice wine, ~15%-16% ABV"
+      }
+    },
+    {
+      "key": "plum_wine",
+      "name": "梅子酒",
+      "aliases": [
+        "青梅酒",
+        "日式梅酒",
+        "梅酒",
+        "青梅果酒"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": true,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 100
+        },
+        {
+          "label": "1 瓶",
+          "grams": 500
+        }
+      ],
+      "popularity": 4,
+      "image": "plum_wine.webp",
+      "note": "青梅冰糖浸泡甜型果酒，酒精度约 12% vol",
+      "image_prompt": "One minimalist clear short rocks glass filled with glossy translucent golden-amber plum wine liqueur (梅子酒, 100ml) over one large clear ice cube.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 174815,
+              "name": "基酒(40%蒸馏酒)",
+              "grams": 30
+            },
+            {
+              "fdc_id": 169949,
+              "name": "青梅果肉浸出",
+              "grams": 15
+            },
+            {
+              "fdc_id": 169655,
+              "name": "冰糖",
+              "grams": 16
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 39
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 100
+        },
+        "notes": "按酒精度约 12% vol(乙醇约 10 g/100 ml)、含糖约 17% 的经典甜型青梅酒配比计算"
+      },
+      "en": {
+        "name": "Plum wine (umeshu)",
+        "aliases": [
+          "Umeshu",
+          "Japanese plum wine",
+          "Green plum liqueur",
+          "Plum wine"
+        ],
+        "units": [
+          "1 glass",
+          "1 bottle"
+        ],
+        "note": "Sweet fruit wine steeped with green plums and rock sugar, ~12% ABV"
+      }
+    },
+    {
+      "key": "whiskey",
+      "name": "威士忌",
+      "aliases": [
+        "单一麦芽威士忌",
+        "苏格兰威士忌",
+        "波本威士忌",
+        "纯饮威士忌"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": true,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 45
+        },
+        {
+          "label": "1 杯",
+          "grams": 60
+        }
+      ],
+      "popularity": 3,
+      "image": "whiskey.webp",
+      "note": "43% vol 蒸馏烈酒，不含调酒软饮",
+      "image_prompt": "One minimalist heavy-bottomed clear rocks glass containing a neat pouring (45ml) of rich translucent golden-amber aged whiskey (威士忌).",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174819,
+        "notes": "USDA SR Legacy 威士忌(86 proof / 43% vol)"
+      },
+      "en": {
+        "name": "Whiskey",
+        "aliases": [
+          "Whisky",
+          "Single malt whisky",
+          "Scotch",
+          "Bourbon"
+        ],
+        "units": [
+          "1 shot",
+          "1 glass"
+        ],
+        "note": "43% ABV distilled spirit, neat without mixers"
+      }
+    },
+    {
+      "key": "mojito",
+      "name": "鸡尾酒(莫吉托)",
+      "aliases": [
+        "莫吉托",
+        "鸡尾酒",
+        "青柠莫吉托",
+        "朗姆莫吉托"
+      ],
+      "category": "drink",
+      "liquid": true,
+      "alcoholic": true,
+      "units": [
+        {
+          "label": "1 杯",
+          "grams": 250
+        },
+        {
+          "label": "1 大杯",
+          "grams": 350
+        }
+      ],
+      "popularity": 3,
+      "image": "mojito.webp",
+      "note": "朗姆酒配苏打水、青柠、薄荷与少量糖浆，酒精度约 9%–10% vol",
+      "image_prompt": "One plain minimalist clear tall highball glass filled with chilled sparkling Mojito cocktail (莫吉托鸡尾酒, 250ml) featuring muddled fresh bright green mint leaves, fresh green lime wedges, crushed clear ice, and crystal-clear fizzy rum soda.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2710644,
+        "notes": "USDA Survey (FNDDS) 莫吉托鸡尾酒(Mojito)"
+      },
+      "en": {
+        "name": "Mojito (cocktail)",
+        "aliases": [
+          "Mojito",
+          "Rum mojito",
+          "Lime mojito"
+        ],
+        "units": [
+          "1 glass",
+          "1 large glass"
+        ],
+        "note": "Rum with soda water, lime, mint, and a little syrup; ~9%-10% ABV"
+      }
+    }
+  ]
+}

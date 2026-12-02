@@ -1,0 +1,17 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+*.apk
+*.aab
+
+# Beta feedback screenshots hold personal data; they stay local.
+docs/beta-feedback/*/shots/
+
+# Release signing keys never go into the repo (docs/release-signing.md).
+*.jks
+*.keystore

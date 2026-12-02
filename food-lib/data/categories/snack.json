@@ -1,0 +1,3008 @@
+{
+  "category": "snack",
+  "items": [
+    {
+      "key": "dark_chocolate",
+      "name": "黑巧克力(70%)",
+      "aliases": [
+        "黑巧克力",
+        "黑巧",
+        "纯黑巧克力",
+        "高纯度黑巧"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 10
+        },
+        {
+          "label": "1 小排",
+          "grams": 30
+        }
+      ],
+      "popularity": 4,
+      "image": "dark_chocolate.webp",
+      "note": "可可含量 70%–85% 通用黑巧克力",
+      "image_prompt": "One neat rectangular piece (10g) and a broken square of glossy deep dark chocolate (黑巧克力) showing crisp snapped edges, centered on a minimalist small round matte white ceramic plate.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170273,
+        "notes": "USDA SR Legacy 70-85% 可可黑巧克力"
+      },
+      "en": {
+        "name": "Dark chocolate (70%)",
+        "aliases": [
+          "Dark chocolate",
+          "70% dark chocolate"
+        ],
+        "units": [
+          "1 square",
+          "1 small bar"
+        ],
+        "note": "Generic 70%-85% cocoa dark chocolate"
+      }
+    },
+    {
+      "key": "tangyuan_sesame",
+      "name": "黑芝麻汤圆",
+      "aliases": [
+        "芝麻汤圆",
+        "汤圆",
+        "黑芝麻元宵"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份(4 个)",
+          "grams": 100
+        },
+        {
+          "label": "1 个",
+          "grams": 25
+        }
+      ],
+      "popularity": 4,
+      "image": "tangyuan_sesame.webp",
+      "note": "煮熟沥汤计重，传统黑芝麻猪油馅",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169714,
+              "name": "糯米粉/白米粉",
+              "grams": 55
+            },
+            {
+              "fdc_id": 173647,
+              "name": "和面用水",
+              "grams": 45
+            },
+            {
+              "fdc_id": 170150,
+              "name": "黑芝麻",
+              "grams": 20
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 14
+            },
+            {
+              "fdc_id": 171401,
+              "name": "猪油",
+              "grams": 10
+            }
+          ],
+          "cooked_yield": 1.05,
+          "serving_grams": 100
+        },
+        "notes": "按经典黑芝麻汤圆皮馅配比及煮熟轻微吸水(1.05)计算"
+      },
+      "image_prompt": "One serving (100g, 4 plump round smooth snow-white glutinous rice balls) of boiled Chinese black sesame tangyuan (黑芝麻汤圆) in light clear water inside a small minimalist matte white ceramic bowl, with one ball gently cut open revealing glossy flowing dark black sesame paste filling.",
+      "en": {
+        "name": "Black sesame tangyuan",
+        "aliases": [
+          "Sesame glutinous rice balls",
+          "Black sesame rice balls",
+          "Tangyuan"
+        ],
+        "units": [
+          "1 serving (4 pcs)",
+          "1 ball"
+        ],
+        "note": "Boiled and drained; traditional black sesame and lard filling"
+      }
+    },
+    {
+      "key": "milk_chocolate",
+      "name": "牛奶巧克力",
+      "aliases": [
+        "巧克力",
+        "丝滑牛奶巧克力",
+        "排块牛奶巧克力"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 10
+        },
+        {
+          "label": "1 小排",
+          "grams": 40
+        }
+      ],
+      "popularity": 4,
+      "image": "milk_chocolate.webp",
+      "note": null,
+      "image_prompt": "Two neat glossy warm-brown squares (10g serving) of smooth milk chocolate (牛奶巧克力) stacked casually at an angle on a minimalist small round matte white ceramic plate.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167587,
+        "notes": "USDA SR Legacy 牛奶巧克力"
+      },
+      "en": {
+        "name": "Milk chocolate",
+        "aliases": [
+          "Chocolate bar",
+          "Chocolate"
+        ],
+        "units": [
+          "1 square",
+          "1 small bar"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "white_chocolate",
+      "name": "白巧克力",
+      "aliases": [
+        "白巧",
+        "奶油白巧克力",
+        "可可脂白巧"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 10
+        },
+        {
+          "label": "1 小排",
+          "grams": 40
+        }
+      ],
+      "popularity": 3,
+      "image": "white_chocolate.webp",
+      "note": null,
+      "image_prompt": "Two smooth creamy ivory-white rectangular squares (10g) of white chocolate (白巧克力) neatly arranged on a minimalist small round matte white ceramic plate.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167571,
+        "notes": "USDA SR Legacy 白巧克力"
+      },
+      "en": {
+        "name": "White chocolate",
+        "aliases": [
+          "Creamy white chocolate",
+          "White chocolate bar"
+        ],
+        "units": [
+          "1 square",
+          "1 small bar"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "gummy_candy",
+      "name": "软糖(水果)",
+      "aliases": [
+        "软糖",
+        "水果软糖",
+        "果汁软糖",
+        "凝胶软糖"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小包",
+          "grams": 30
+        },
+        {
+          "label": "1 颗",
+          "grams": 5
+        }
+      ],
+      "popularity": 4,
+      "image": "gummy_candy.webp",
+      "note": null,
+      "image_prompt": "One small portion (30g, about 6 pieces) of translucent glossy colorful fruit gummy candies (水果软糖) in red, orange, yellow, and green neatly clustered in a small minimalist matte white ceramic dish.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2710359,
+        "notes": "USDA Survey (FNDDS) 水果软糖"
+      },
+      "en": {
+        "name": "Gummy candy (fruit)",
+        "aliases": [
+          "Fruit gummies",
+          "Gummy bears",
+          "Fruit chews",
+          "Gummies"
+        ],
+        "units": [
+          "1 packet",
+          "1 piece"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "hard_candy",
+      "name": "硬糖",
+      "aliases": [
+        "水果硬糖",
+        "糖果",
+        "水果糖",
+        "棒棒糖(硬糖)"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 颗",
+          "grams": 5
+        },
+        {
+          "label": "5 颗",
+          "grams": 25
+        }
+      ],
+      "popularity": 3,
+      "image": "hard_candy.webp",
+      "note": null,
+      "image_prompt": "Three glossy translucent jewel-toned round unwrapped fruit hard candies (硬糖) in ruby red, amber orange, and lemon yellow resting neatly on a small minimalist round matte white ceramic dish.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167990,
+        "notes": "USDA SR Legacy 硬质水果糖"
+      },
+      "en": {
+        "name": "Hard candy",
+        "aliases": [
+          "Fruit hard candy",
+          "Boiled sweets",
+          "Lollipop"
+        ],
+        "units": [
+          "1 piece",
+          "5 pieces"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "milk_candy",
+      "name": "奶糖",
+      "aliases": [
+        "牛奶糖",
+        "太妃奶糖",
+        "软奶糖",
+        "原味奶糖"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 颗",
+          "grams": 6
+        },
+        {
+          "label": "5 颗",
+          "grams": 30
+        }
+      ],
+      "popularity": 3,
+      "image": "milk_candy.webp",
+      "note": null,
+      "image_prompt": "Five smooth unwrapped cylindrical creamy white Chinese chewy milk candies (奶糖, 30g) neatly arranged on a small minimalist round matte white ceramic dish.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167974,
+        "notes": "USDA SR Legacy 焦糖/太妃奶糖(营养结构与奶糖一致)"
+      },
+      "en": {
+        "name": "Milk candy",
+        "aliases": [
+          "Creamy milk candy",
+          "Milk toffee",
+          "Soft milk candy"
+        ],
+        "units": [
+          "1 piece",
+          "5 pieces"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "nougat",
+      "name": "牛轧糖",
+      "aliases": [
+        "花生牛轧糖",
+        "杏仁牛轧糖",
+        "奶香牛轧糖",
+        "雪花酥(牛轧)"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 颗",
+          "grams": 12
+        },
+        {
+          "label": "3 颗",
+          "grams": 36
+        }
+      ],
+      "popularity": 3,
+      "image": "nougat.webp",
+      "note": "含坚果果仁的奶香牛轧糖",
+      "image_prompt": "Three neat rectangular bars (36g) of milky-white Chinese nougat candy studded with golden roasted peanuts and almonds (牛轧糖) arranged cleanly on a small minimalist round matte white ceramic plate.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2710355,
+        "notes": "USDA Survey (FNDDS) 坚果牛轧糖"
+      },
+      "en": {
+        "name": "Nougat",
+        "aliases": [
+          "Nut nougat",
+          "Peanut nougat",
+          "Almond nougat",
+          "Snowflake crisp"
+        ],
+        "units": [
+          "1 piece",
+          "3 pieces"
+        ],
+        "note": "Creamy milk nougat with nuts"
+      }
+    },
+    {
+      "key": "cheesecake",
+      "name": "芝士蛋糕",
+      "aliases": [
+        "起司蛋糕",
+        "乳酪蛋糕",
+        "重芝士蛋糕",
+        "巴斯克蛋糕"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 100
+        },
+        {
+          "label": "1 小块",
+          "grams": 60
+        }
+      ],
+      "popularity": 4,
+      "image": "cheesecake.webp",
+      "note": null,
+      "image_prompt": "One neat triangular slice (100g) of classic creamy baked cheesecake (芝士蛋糕) with a lightly golden-brown top and thin crumbly biscuit crust, centered on a minimalist round matte white ceramic plate.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172711,
+        "notes": "USDA SR Legacy 市售经典芝士蛋糕"
+      },
+      "en": {
+        "name": "Cheesecake",
+        "aliases": [
+          "New York cheesecake",
+          "Basque cheesecake",
+          "Baked cheesecake"
+        ],
+        "units": [
+          "1 slice",
+          "1 small slice"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "tiramisu",
+      "name": "提拉米苏",
+      "aliases": [
+        "提拉米苏蛋糕",
+        "意式提拉米苏",
+        "咖啡提拉米苏"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 100
+        },
+        {
+          "label": "1 盒",
+          "grams": 150
+        }
+      ],
+      "popularity": 4,
+      "image": "tiramisu.webp",
+      "note": null,
+      "image_prompt": "One neat square layered portion (100g) of Italian tiramisu cake (提拉米苏) showing distinct layers of espresso-soaked sponge and velvety cream dusted generously with dark cocoa powder on top, centered on a minimalist round matte white ceramic plate.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2705702,
+        "notes": "USDA Survey (FNDDS) 提拉米苏"
+      },
+      "en": {
+        "name": "Tiramisu",
+        "aliases": [
+          "Italian tiramisu",
+          "Tiramisu cake"
+        ],
+        "units": [
+          "1 slice",
+          "1 box"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "chiffon_cake",
+      "name": "戚风蛋糕",
+      "aliases": [
+        "原味戚风蛋糕",
+        "海绵蛋糕",
+        "清蛋糕",
+        "鸡蛋糕"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 70
+        },
+        {
+          "label": "1 个(6 寸)",
+          "grams": 320
+        }
+      ],
+      "popularity": 4,
+      "image": "chiffon_cake.webp",
+      "note": "原味无奶油裱花，含植物油与全蛋烘焙",
+      "image_prompt": "One tall airy triangular wedge (70g) of freshly baked plain golden chiffon sponge cake (戚风蛋糕) with a delicate soft pale-yellow crumb and lightly browned crust, centered on a minimalist round matte white ceramic plate.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169723,
+              "name": "低筋面粉",
+              "grams": 55
+            },
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 150
+            },
+            {
+              "ref": "milk",
+              "grams": 45
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 32
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 45
+            }
+          ],
+          "cooked_yield": 0.88,
+          "serving_grams": 70
+        },
+        "notes": "按标准 6 寸原味戚风蛋糕配比(烘焙失水率约 12%)计算"
+      },
+      "en": {
+        "name": "Chiffon cake",
+        "aliases": [
+          "Plain chiffon cake",
+          "Chiffon sponge cake",
+          "Unfrosted sponge cake"
+        ],
+        "units": [
+          "1 slice",
+          "1 whole (6-inch)"
+        ],
+        "note": "Plain unfrosted cake baked with vegetable oil and whole eggs"
+      }
+    },
+    {
+      "key": "birthday_cake",
+      "name": "奶油生日蛋糕",
+      "aliases": [
+        "奶油蛋糕",
+        "生日蛋糕",
+        "鲜奶蛋糕",
+        "水果奶油蛋糕"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 100
+        },
+        {
+          "label": "1 大块",
+          "grams": 150
+        }
+      ],
+      "popularity": 4,
+      "image": "birthday_cake.webp",
+      "note": "戚风坯配动物淡奶油抹面与夹心",
+      "image_prompt": "One neat triangular slice (100g) of Chinese bakery fresh cream birthday cake (奶油生日蛋糕) with soft sponge layers, fluffy white whipped cream frosting, and a small fresh strawberry garnish on top, centered on a minimalist round matte white ceramic plate.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169723,
+              "name": "低筋面粉",
+              "grams": 30
+            },
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 80
+            },
+            {
+              "ref": "milk",
+              "grams": 25
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 16
+            },
+            {
+              "fdc_id": 170859,
+              "name": "动物淡奶油",
+              "grams": 110
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 36
+            },
+            {
+              "fdc_id": 167762,
+              "name": "新鲜草莓",
+              "grams": 25
+            }
+          ],
+          "cooked_yield": 0.94,
+          "serving_grams": 100
+        },
+        "notes": "按戚风蛋糕坯与打发淡奶油及少量水果夹心比例计算"
+      },
+      "en": {
+        "name": "Cream birthday cake",
+        "aliases": [
+          "Birthday cake",
+          "Whipped cream cake",
+          "Fresh cream cake"
+        ],
+        "units": [
+          "1 slice",
+          "1 large slice"
+        ],
+        "note": "Chiffon base frosted and filled with dairy whipping cream"
+      }
+    },
+    {
+      "key": "mousse_cake",
+      "name": "慕斯蛋糕",
+      "aliases": [
+        "巧克力慕斯",
+        "慕斯",
+        "黑巧慕斯蛋糕"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 90
+        },
+        {
+          "label": "1 个",
+          "grams": 120
+        }
+      ],
+      "popularity": 3,
+      "image": "mousse_cake.webp",
+      "note": "经典巧克力奶油慕斯",
+      "image_prompt": "One sleek individual round chocolate mousse cake (慕斯蛋糕, 90g) with a glossy dark cocoa mirror glaze and airy mousse interior visible in a clean slice, centered on a minimalist round matte white ceramic plate.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168777,
+        "notes": "USDA SR Legacy 巧克力慕斯甜点"
+      },
+      "en": {
+        "name": "Mousse cake",
+        "aliases": [
+          "Chocolate mousse",
+          "Chocolate mousse cake",
+          "Cream mousse"
+        ],
+        "units": [
+          "1 slice",
+          "1 cake"
+        ],
+        "note": "Classic chocolate cream mousse"
+      }
+    },
+    {
+      "key": "swiss_roll",
+      "name": "瑞士卷",
+      "aliases": [
+        "蛋糕卷",
+        "奶油瑞士卷",
+        "原味瑞士卷"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 70
+        },
+        {
+          "label": "1 卷",
+          "grams": 280
+        }
+      ],
+      "popularity": 4,
+      "image": "swiss_roll.webp",
+      "note": "原味松软蛋糕胚卷入打发淡奶油夹心",
+      "image_prompt": "One thick freshly cut spiral slice (70g) of golden sponge Swiss roll cake (瑞士卷) filled with generous smooth white whipped cream swirl in the center, centered on a minimalist round matte white ceramic plate.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169723,
+              "name": "低筋面粉",
+              "grams": 40
+            },
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 105
+            },
+            {
+              "ref": "milk",
+              "grams": 35
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 25
+            },
+            {
+              "fdc_id": 170859,
+              "name": "动物淡奶油",
+              "grams": 95
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 40
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 70
+        },
+        "notes": "按经典原味奶油瑞士卷配方(蛋糕胚烘焙+淡奶油夹心)计算"
+      },
+      "en": {
+        "name": "Swiss roll",
+        "aliases": [
+          "Cream cake roll",
+          "Jelly roll",
+          "Sponge cake roll"
+        ],
+        "units": [
+          "1 slice",
+          "1 whole roll"
+        ],
+        "note": "Soft plain sponge rolled with whipped cream filling"
+      }
+    },
+    {
+      "key": "cream_puff",
+      "name": "泡芙",
+      "aliases": [
+        "奶油泡芙",
+        "脆皮泡芙",
+        "酥皮泡芙",
+        "闪电泡芙"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 55
+        },
+        {
+          "label": "1 个(小)",
+          "grams": 25
+        }
+      ],
+      "popularity": 4,
+      "image": "cream_puff.webp",
+      "note": "酥皮外衣配卡仕达/奶油内馅",
+      "image_prompt": "One plump golden-baked crispy choux cream puff (泡芙, 55g) slightly split on one side revealing smooth pale-yellow vanilla custard cream filling inside, centered on a minimalist round matte white ceramic plate.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167534,
+        "notes": "USDA SR Legacy 奶油/卡仕达夹心泡芙"
+      },
+      "en": {
+        "name": "Cream puff",
+        "aliases": [
+          "Choux pastry",
+          "Profiterole",
+          "Custard puff",
+          "Eclair"
+        ],
+        "units": [
+          "1 puff",
+          "1 small puff"
+        ],
+        "note": "Crisp choux shell filled with custard or whipped cream"
+      }
+    },
+    {
+      "key": "egg_tart",
+      "name": "蛋挞",
+      "aliases": [
+        "葡式蛋挞",
+        "烤蛋挞",
+        "酥皮蛋挞",
+        "港式蛋挞"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 55
+        },
+        {
+          "label": "2 个",
+          "grams": 110
+        }
+      ],
+      "popularity": 5,
+      "image": "egg_tart.webp",
+      "note": "葡式千层酥皮配淡奶油蛋奶液烤制",
+      "image_prompt": "One freshly baked Portuguese-style egg tart (葡式蛋挞, 55g) with crisp golden flaky layered pastry crust and glossy rich yellow egg custard filling lightly caramelized with dark amber spots on top, centered on a minimalist round matte white ceramic plate.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 172790,
+              "name": "起酥塔皮",
+              "grams": 18
+            },
+            {
+              "fdc_id": 170859,
+              "name": "动物淡奶油",
+              "grams": 8
+            },
+            {
+              "ref": "milk",
+              "grams": 22
+            },
+            {
+              "fdc_id": 171287,
+              "name": "全蛋液",
+              "grams": 7
+            },
+            {
+              "fdc_id": 172184,
+              "name": "生鸡蛋黄",
+              "grams": 4
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 6
+            }
+          ],
+          "cooked_yield": 0.85,
+          "serving_grams": 55
+        },
+        "notes": "标准单个葡式酥皮蛋挞(塔皮 18g + 蛋奶液 47g, 烤后约 55g / 约 185 kcal)"
+      },
+      "en": {
+        "name": "Portuguese egg tart",
+        "aliases": [
+          "Egg tart",
+          "Pastel de nata",
+          "Chinese egg tart"
+        ],
+        "units": [
+          "1 tart",
+          "2 tarts"
+        ],
+        "note": "Flaky puff pastry baked with rich cream egg custard"
+      }
+    },
+    {
+      "key": "macaron",
+      "name": "马卡龙",
+      "aliases": [
+        "法式马卡龙",
+        "杏仁小圆饼",
+        "少女的酥胸"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 20
+        },
+        {
+          "label": "3 个",
+          "grams": 60
+        }
+      ],
+      "popularity": 3,
+      "image": "macaron.webp",
+      "note": "杏仁粉蛋白霜饼壳配黄油奶油夹心",
+      "image_prompt": "Two delicate pastel French macarons (马卡龙, soft rose-pink and pale pistachio green) with smooth domed shells, ruffled feet, and creamy buttercream filling, resting cleanly on a small minimalist round matte white ceramic plate.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 170568,
+              "name": "去皮杏仁粉",
+              "grams": 32
+            },
+            {
+              "fdc_id": 169655,
+              "name": "糖粉与砂糖",
+              "grams": 52
+            },
+            {
+              "fdc_id": 172183,
+              "name": "生鸡蛋白",
+              "grams": 28
+            },
+            {
+              "fdc_id": 173430,
+              "name": "无盐黄油",
+              "grams": 14
+            },
+            {
+              "fdc_id": 170859,
+              "name": "淡奶油",
+              "grams": 8
+            }
+          ],
+          "cooked_yield": 0.88,
+          "serving_grams": 20
+        },
+        "notes": "按经典法式马卡龙杏仁蛋白壳与奶油夹心比例计算"
+      },
+      "en": {
+        "name": "Macaron",
+        "aliases": [
+          "French macaron",
+          "Almond meringue cookie"
+        ],
+        "units": [
+          "1 macaron",
+          "3 macarons"
+        ],
+        "note": "Almond flour meringue shells with buttercream filling"
+      }
+    },
+    {
+      "key": "donut",
+      "name": "甜甜圈",
+      "aliases": [
+        "糖霜甜甜圈",
+        "多拿滋",
+        "油炸甜甜圈",
+        "原味甜甜圈"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 60
+        },
+        {
+          "label": "1 个(大)",
+          "grams": 85
+        }
+      ],
+      "popularity": 4,
+      "image": "donut.webp",
+      "note": "经典油炸酵母原味糖霜甜甜圈",
+      "image_prompt": "One classic ring-shaped golden-brown glazed yeast donut (甜甜圈, 60g) coated in a thin shiny translucent sugar glaze, centered on a minimalist round matte white ceramic plate.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172758,
+        "notes": "USDA SR Legacy 糖霜酵母甜甜圈"
+      },
+      "en": {
+        "name": "Donut",
+        "aliases": [
+          "Glazed donut",
+          "Doughnut",
+          "Fried donut",
+          "Yeast donut"
+        ],
+        "units": [
+          "1 donut",
+          "1 large donut"
+        ],
+        "note": "Classic fried glazed yeast donut"
+      }
+    },
+    {
+      "key": "muffin",
+      "name": "玛芬",
+      "aliases": [
+        "麦芬",
+        "马芬",
+        "玛芬蛋糕",
+        "麦芬蛋糕",
+        "杯子蛋糕"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 80
+        },
+        {
+          "label": "1 个(大)",
+          "grams": 120
+        }
+      ],
+      "popularity": 3,
+      "image": "muffin.webp",
+      "note": "原味美式烘焙重油玛芬蛋糕",
+      "image_prompt": "One golden-domed freshly baked plain American muffin cake (玛芬, 80g) with a gently cracked tender top and light crumb, unwrapped from its liner, centered on a minimalist round matte white ceramic plate.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2707841,
+        "notes": "USDA Survey (FNDDS) 原味玛芬蛋糕"
+      },
+      "en": {
+        "name": "Muffin",
+        "aliases": [
+          "Plain muffin",
+          "American muffin",
+          "Bakery muffin"
+        ],
+        "units": [
+          "1 muffin",
+          "1 large muffin"
+        ],
+        "note": "Plain rich American-style baked muffin"
+      }
+    },
+    {
+      "key": "tangyuan_peanut",
+      "name": "汤圆(花生)",
+      "aliases": [
+        "花生汤圆",
+        "花生馅汤圆",
+        "花生元宵"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份(4 个)",
+          "grams": 100
+        },
+        {
+          "label": "1 个",
+          "grams": 25
+        }
+      ],
+      "popularity": 3,
+      "image": "tangyuan_peanut.webp",
+      "note": "煮熟沥汤计重，传统花生碎猪油馅",
+      "image_prompt": "One serving (100g, 4 plump smooth snow-white boiled glutinous rice balls) of Chinese peanut tangyuan (花生汤圆) in clear water inside a small minimalist matte white ceramic bowl, with one ball cut open showing rich golden-brown crushed peanut paste filling.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169714,
+              "name": "糯米粉/白米粉",
+              "grams": 55
+            },
+            {
+              "fdc_id": 173647,
+              "name": "和面用水",
+              "grams": 45
+            },
+            {
+              "fdc_id": 173806,
+              "name": "烤花生仁",
+              "grams": 20
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 14
+            },
+            {
+              "fdc_id": 171401,
+              "name": "猪油",
+              "grams": 10
+            }
+          ],
+          "cooked_yield": 1.05,
+          "serving_grams": 100
+        },
+        "notes": "按传统花生汤圆皮馅配比及煮熟轻微吸水(1.05)计算"
+      },
+      "en": {
+        "name": "Tangyuan (peanut)",
+        "aliases": [
+          "Peanut tangyuan",
+          "Peanut glutinous rice balls",
+          "Peanut rice balls"
+        ],
+        "units": [
+          "1 serving (4 pcs)",
+          "1 ball"
+        ],
+        "note": "Boiled and drained; traditional crushed peanut and lard filling"
+      }
+    },
+    {
+      "key": "egg_yolk_pastry",
+      "name": "蛋黄酥",
+      "aliases": [
+        "红豆蛋黄酥",
+        "莲蓉蛋黄酥",
+        "海鸭蛋黄酥",
+        "雪媚娘蛋黄酥"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 55
+        },
+        {
+          "label": "2 个",
+          "grams": 110
+        }
+      ],
+      "popularity": 4,
+      "image": "egg_yolk_pastry.webp",
+      "note": "起酥外皮包豆沙与整颗咸蛋黄",
+      "image_prompt": "One round golden-brown flaky Chinese salted egg yolk pastry (蛋黄酥, 55g) topped with a few black sesame seeds, cleanly sliced in half showing thin spiral flaky crust, dark red bean paste, and a bright orange-gold whole salted egg yolk center, centered on a minimalist round matte white ceramic plate.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 16
+            },
+            {
+              "fdc_id": 171401,
+              "name": "猪油/起酥油",
+              "grams": 9
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 5
+            },
+            {
+              "fdc_id": 2710309,
+              "name": "甜红豆沙",
+              "grams": 20
+            },
+            {
+              "fdc_id": 173436,
+              "name": "咸蛋黄",
+              "grams": 12
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 2
+            }
+          ],
+          "cooked_yield": 0.86,
+          "serving_grams": 55
+        },
+        "notes": "按标准 55 g 蛋黄酥(油酥皮 + 豆沙 20 g + 咸蛋黄 12 g)烘焙失水计算"
+      },
+      "en": {
+        "name": "Salted egg yolk pastry (danhuangsu)",
+        "aliases": [
+          "Egg yolk puff",
+          "Chinese yolk pastry",
+          "Danhuangsu"
+        ],
+        "units": [
+          "1 pastry",
+          "2 pastries"
+        ],
+        "note": "Flaky pastry filled with red bean paste and a whole salted egg yolk"
+      }
+    },
+    {
+      "key": "mung_bean_cake",
+      "name": "绿豆糕",
+      "aliases": [
+        "冰绿豆糕",
+        "原味绿豆糕",
+        "苏式绿豆糕",
+        "脱皮绿豆糕"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 35
+        },
+        {
+          "label": "2 块",
+          "grams": 70
+        }
+      ],
+      "popularity": 3,
+      "image": "mung_bean_cake.webp",
+      "note": "去皮绿豆泥加植物油和糖炒制压模",
+      "image_prompt": "Two neat square molded pale-yellow Chinese mung bean cakes (绿豆糕, 70g total) with delicate traditional floral embossed patterns on top and smooth velvety fine texture, centered on a minimalist small round matte white ceramic plate.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 174257,
+              "name": "煮熟绿豆",
+              "grams": 100
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 26
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 16
+            },
+            {
+              "fdc_id": 168837,
+              "name": "麦芽糖浆",
+              "grams": 8
+            }
+          ],
+          "cooked_yield": 0.72,
+          "serving_grams": 35
+        },
+        "notes": "按传统绿豆泥加糖与植物油炒干收水(熟制率 0.72)计算"
+      },
+      "en": {
+        "name": "Mung bean cake",
+        "aliases": [
+          "Green bean cake",
+          "Chinese mung bean pastry",
+          "Ludougao"
+        ],
+        "units": [
+          "1 piece",
+          "2 pieces"
+        ],
+        "note": "Molded peeled mung bean paste cooked with oil and sugar"
+      }
+    },
+    {
+      "key": "wife_cake",
+      "name": "老婆饼",
+      "aliases": [
+        "冬蓉老婆饼",
+        "广式老婆饼",
+        "酥皮老婆饼"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 60
+        },
+        {
+          "label": "2 个",
+          "grams": 120
+        }
+      ],
+      "popularity": 3,
+      "image": "wife_cake.webp",
+      "note": "中式起酥皮包糯米冬瓜糖馅",
+      "image_prompt": "One flat round golden-brown flaky Cantonese wife cake (老婆饼, 60g) glazed and lightly sprinkled with white sesame seeds, neatly cut in half revealing translucent chewy sweet winter melon filling inside flaky layers, centered on a minimalist round matte white ceramic plate.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 22
+            },
+            {
+              "fdc_id": 171401,
+              "name": "猪油",
+              "grams": 12
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 10
+            },
+            {
+              "fdc_id": 170475,
+              "name": "熟冬瓜蓉",
+              "grams": 10
+            },
+            {
+              "fdc_id": 169714,
+              "name": "熟糯米粉",
+              "grams": 8
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 10
+            },
+            {
+              "fdc_id": 170150,
+              "name": "白芝麻",
+              "grams": 2
+            }
+          ],
+          "cooked_yield": 0.82,
+          "serving_grams": 60
+        },
+        "notes": "按经典广式老婆饼酥皮与冬瓜糯米糖馅配方计算"
+      },
+      "en": {
+        "name": "Wife cake (sweetheart cake)",
+        "aliases": [
+          "Laopobing",
+          "Winter melon pastry",
+          "Cantonese wife cake"
+        ],
+        "units": [
+          "1 pastry",
+          "2 pastries"
+        ],
+        "note": "Flaky Chinese pastry filled with sweet winter melon and glutinous rice"
+      }
+    },
+    {
+      "key": "pineapple_cake",
+      "name": "凤梨酥",
+      "aliases": [
+        "土凤梨酥",
+        "台式凤梨酥",
+        "菠萝酥"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 45
+        },
+        {
+          "label": "2 块",
+          "grams": 90
+        }
+      ],
+      "popularity": 4,
+      "image": "pineapple_cake.webp",
+      "note": "黄油奶香酥皮包熬制凤梨果酱馅",
+      "image_prompt": "One rectangular golden-baked Taiwanese pineapple shortbread cake (凤梨酥, 45g) neatly broken in half showing crisp buttery golden crust and glossy amber-gold fibrous pineapple jam filling inside, centered on a minimalist small round matte white ceramic plate.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169723,
+              "name": "低筋面粉",
+              "grams": 18
+            },
+            {
+              "fdc_id": 173430,
+              "name": "无盐黄油",
+              "grams": 11
+            },
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 4
+            },
+            {
+              "fdc_id": 170876,
+              "name": "全脂奶粉",
+              "grams": 3
+            },
+            {
+              "fdc_id": 167767,
+              "name": "菠萝果肉",
+              "grams": 18
+            },
+            {
+              "fdc_id": 168837,
+              "name": "麦芽糖浆",
+              "grams": 6
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 8
+            }
+          ],
+          "cooked_yield": 0.68,
+          "serving_grams": 45
+        },
+        "notes": "按台式凤梨酥黄油奶香外皮与熬干凤梨馅(综合收水率 0.68)计算"
+      },
+      "en": {
+        "name": "Taiwanese pineapple cake",
+        "aliases": [
+          "Pineapple shortbread",
+          "Pineapple tart",
+          "Fengli su"
+        ],
+        "units": [
+          "1 piece",
+          "2 pieces"
+        ],
+        "note": "Buttery shortcrust pastry filled with slow-cooked pineapple jam"
+      }
+    },
+    {
+      "key": "peach_cookie",
+      "name": "桃酥",
+      "aliases": [
+        "核桃酥",
+        "宫廷桃酥",
+        "中式桃酥",
+        "老式桃酥"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 35
+        },
+        {
+          "label": "2 块",
+          "grams": 70
+        }
+      ],
+      "popularity": 4,
+      "image": "peach_cookie.webp",
+      "note": "传统植物油/猪油烘焙中式酥饼，含少量核桃碎",
+      "image_prompt": "Two round rustic golden-brown cracked Chinese walnut shortbread cookies (桃酥, 70g total) dotted with black sesame seeds and chopped walnuts on top, neatly stacked slightly overlapping on a minimalist round matte white ceramic plate.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 55
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 26
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 22
+            },
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 10
+            },
+            {
+              "fdc_id": 170187,
+              "name": "核桃仁碎",
+              "grams": 6
+            },
+            {
+              "fdc_id": 170150,
+              "name": "芝麻",
+              "grams": 2
+            }
+          ],
+          "cooked_yield": 0.9,
+          "serving_grams": 35
+        },
+        "notes": "按传统中式核桃桃酥配方(烘焙失水率约 10%)计算"
+      },
+      "en": {
+        "name": "Chinese walnut cookie (taosu)",
+        "aliases": [
+          "Taosu",
+          "Chinese shortbread cookie",
+          "Walnut crisp cookie"
+        ],
+        "units": [
+          "1 cookie",
+          "2 cookies"
+        ],
+        "note": "Traditional Chinese oil/lard shortbread with chopped walnuts"
+      }
+    },
+    {
+      "key": "sachima",
+      "name": "沙琪玛",
+      "aliases": [
+        "萨其马",
+        "蛋酥沙琪玛",
+        "松软沙琪玛",
+        "老式沙琪玛"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 35
+        },
+        {
+          "label": "2 块",
+          "grams": 70
+        }
+      ],
+      "popularity": 4,
+      "image": "sachima.webp",
+      "note": "油炸蛋面条拌麦芽糖浆压块切制",
+      "image_prompt": "One neat plump square block (35g) of traditional golden Chinese sachima pastry (沙琪玛) made of glossy syrup-glazed fluffy fried dough strands dotted with black sesame seeds and a few raisins, centered on a minimalist small round matte white ceramic plate.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 42
+            },
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 22
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 22
+            },
+            {
+              "fdc_id": 168837,
+              "name": "麦芽糖浆",
+              "grams": 22
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 14
+            },
+            {
+              "fdc_id": 168165,
+              "name": "葡萄干",
+              "grams": 4
+            },
+            {
+              "fdc_id": 170150,
+              "name": "黑芝麻",
+              "grams": 2
+            }
+          ],
+          "cooked_yield": 0.85,
+          "serving_grams": 35
+        },
+        "notes": "按油炸鸡蛋面条吸油及麦芽糖浆裹糖成型配方计算"
+      },
+      "en": {
+        "name": "Sachima (Chinese caramel treat)",
+        "aliases": [
+          "Sachima",
+          "Shaqima",
+          "Soft flour pastry"
+        ],
+        "units": [
+          "1 piece",
+          "2 pieces"
+        ],
+        "note": "Deep-fried egg dough strips bound in maltose syrup"
+      }
+    },
+    {
+      "key": "mooncake_five_nuts",
+      "name": "月饼(五仁)",
+      "aliases": [
+        "五仁月饼",
+        "广式五仁月饼",
+        "传统五仁月饼"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 100
+        },
+        {
+          "label": "半个",
+          "grams": 50
+        }
+      ],
+      "popularity": 3,
+      "image": "mooncake_five_nuts.webp",
+      "note": "广式糖浆饼皮包杏仁、核桃、花生、瓜子仁与芝麻馅",
+      "image_prompt": "One traditional golden-amber stamped Cantonese five-nut mooncake (五仁月饼, 100g) with one quarter neatly sliced out showing dense mixed chopped nuts, seeds, and glistening candied fruit inside thin pastry crust, centered on a minimalist round matte white ceramic plate.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 18
+            },
+            {
+              "fdc_id": 168837,
+              "name": "转化糖浆",
+              "grams": 12
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 10
+            },
+            {
+              "fdc_id": 170567,
+              "name": "杏仁",
+              "grams": 10
+            },
+            {
+              "fdc_id": 170187,
+              "name": "核桃仁",
+              "grams": 10
+            },
+            {
+              "fdc_id": 173806,
+              "name": "烤花生仁",
+              "grams": 10
+            },
+            {
+              "fdc_id": 170557,
+              "name": "南瓜子仁",
+              "grams": 10
+            },
+            {
+              "fdc_id": 170150,
+              "name": "芝麻",
+              "grams": 8
+            },
+            {
+              "fdc_id": 168165,
+              "name": "葡萄干/果脯",
+              "grams": 8
+            },
+            {
+              "fdc_id": 169714,
+              "name": "熟糯米粉",
+              "grams": 8
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 8
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 100
+        },
+        "notes": "按广式五仁月饼皮馅 3:7 配比及五种坚果果仁配方计算"
+      },
+      "en": {
+        "name": "Mooncake (five nuts)",
+        "aliases": [
+          "Five-nut mooncake",
+          "Wuren mooncake",
+          "Mixed nut mooncake"
+        ],
+        "units": [
+          "1 mooncake",
+          "½ mooncake"
+        ],
+        "note": "Cantonese pastry with almond, walnut, peanut, melon seed, and sesame"
+      }
+    },
+    {
+      "key": "mooncake_lotus_yolk",
+      "name": "月饼(莲蓉蛋黄)",
+      "aliases": [
+        "蛋黄莲蓉月饼",
+        "莲蓉蛋黄月饼",
+        "双黄莲蓉月饼",
+        "月饼"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 100
+        },
+        {
+          "label": "半个",
+          "grams": 50
+        }
+      ],
+      "popularity": 4,
+      "image": "mooncake_lotus_yolk.webp",
+      "note": "广式油润糖浆饼皮包白莲蓉与咸蛋黄",
+      "image_prompt": "One glossy golden-brown embossed Cantonese lotus paste and salted egg yolk mooncake (莲蓉蛋黄月饼, 100g) cleanly sliced in half showing thin golden crust, smooth caramel-amber lotus seed paste, and a bright round orange-yellow salted egg yolk center, centered on a minimalist round matte white ceramic plate.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉",
+              "grams": 18
+            },
+            {
+              "fdc_id": 168837,
+              "name": "转化糖浆",
+              "grams": 12
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 20
+            },
+            {
+              "fdc_id": 170149,
+              "name": "干莲子",
+              "grams": 22
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 18
+            },
+            {
+              "fdc_id": 173436,
+              "name": "咸蛋黄",
+              "grams": 14
+            },
+            {
+              "fdc_id": 173647,
+              "name": "莲蓉含水",
+              "grams": 14
+            }
+          ],
+          "cooked_yield": 0.9,
+          "serving_grams": 100
+        },
+        "notes": "按经典广式单黄白莲蓉月饼配方(干莲子炒油糖成莲蓉+咸蛋黄)计算"
+      },
+      "en": {
+        "name": "Mooncake (lotus paste and egg yolk)",
+        "aliases": [
+          "Lotus seed paste mooncake",
+          "Salted egg yolk mooncake",
+          "Mooncake"
+        ],
+        "units": [
+          "1 mooncake",
+          "½ mooncake"
+        ],
+        "note": "Cantonese syrup crust with white lotus seed paste and salted egg yolk"
+      }
+    },
+    {
+      "key": "zongzi_pork",
+      "name": "粽子(鲜肉)",
+      "aliases": [
+        "肉粽",
+        "鲜肉粽",
+        "鲜肉粽子",
+        "蛋黄肉粽",
+        "嘉兴肉粽"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 140
+        },
+        {
+          "label": "1 个(大)",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "zongzi_pork.webp",
+      "note": "去粽叶可食部分，酱油糯米包五花肉馅",
+      "image_prompt": "One unwrapped triangular pyramid-shaped Chinese savory pork sticky rice dumpling (鲜肉粽, 140g) made of glossy amber soy-seasoned glutinous rice with a neat bite-cut revealing tender braised pork belly inside, centered on a minimalist round matte white ceramic plate.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169711,
+              "name": "熟糯米",
+              "grams": 110
+            },
+            {
+              "ref": "pork_belly_raw",
+              "grams": 32
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 6
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 2
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.5
+            }
+          ],
+          "cooked_yield": 0.94,
+          "serving_grams": 140
+        },
+        "notes": "按标准去叶可食肉粽(熟糯米与酱油腌五花肉约 3.5:1)计算"
+      },
+      "en": {
+        "name": "Zongzi (pork)",
+        "aliases": [
+          "Pork zongzi",
+          "Savory sticky rice dumpling",
+          "Jiaxing pork zongzi"
+        ],
+        "units": [
+          "1 piece",
+          "1 large piece"
+        ],
+        "note": "Unwrapped edible portion; soy-seasoned sticky rice with pork belly"
+      }
+    },
+    {
+      "key": "zongzi_date",
+      "name": "粽子(蜜枣)",
+      "aliases": [
+        "蜜枣粽",
+        "甜粽",
+        "红枣粽",
+        "白米甜粽",
+        "粽子"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 130
+        },
+        {
+          "label": "1 个(小)",
+          "grams": 90
+        }
+      ],
+      "popularity": 4,
+      "image": "zongzi_date.webp",
+      "note": "去粽叶可食部分，糯米包蜜枣/红枣",
+      "image_prompt": "One unwrapped gleaming snow-white pyramid-shaped Chinese sweet jujube sticky rice dumpling (蜜枣粽, 130g) showing glossy plump white glutinous rice grains studded with dark reddish-brown candied dates, centered on a minimalist round matte white ceramic plate.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169711,
+              "name": "熟糯米",
+              "grams": 108
+            },
+            {
+              "fdc_id": 171726,
+              "name": "干蜜枣/椰枣",
+              "grams": 20
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 4
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 130
+        },
+        "notes": "按标准去叶可食蜜枣甜粽(熟糯米配蜜枣约 5:1)计算"
+      },
+      "en": {
+        "name": "Zongzi (sweet date)",
+        "aliases": [
+          "Sweet zongzi",
+          "Red date zongzi",
+          "Sweet sticky rice dumpling",
+          "Zongzi"
+        ],
+        "units": [
+          "1 piece",
+          "1 small piece"
+        ],
+        "note": "Unwrapped edible portion; glutinous rice with candied or red dates"
+      }
+    },
+    {
+      "key": "qingtuan",
+      "name": "青团(豆沙)",
+      "aliases": [
+        "青团",
+        "艾草青团",
+        "豆沙青团",
+        "清明团子"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 60
+        },
+        {
+          "label": "2 个",
+          "grams": 120
+        }
+      ],
+      "popularity": 3,
+      "image": "qingtuan.webp",
+      "note": "艾草汁糯米外皮包甜红豆沙馅",
+      "image_prompt": "One plump glossy jade-green round Chinese mugwort sticky rice ball (青团, 60g) beside a halved one revealing smooth dark reddish-brown sweet red bean paste filling inside chewy emerald-green glutinous skin, centered on a minimalist round matte white ceramic plate.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169714,
+              "name": "糯米粉",
+              "grams": 22
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 16
+            },
+            {
+              "fdc_id": 168462,
+              "name": "艾草叶(菠菜等绿叶菜等效)",
+              "grams": 4
+            },
+            {
+              "fdc_id": 2710309,
+              "name": "甜红豆沙",
+              "grams": 20
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 2
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 60
+        },
+        "notes": "按江南传统豆沙青团(艾草糯米皮 40 g + 红豆沙馅 20 g, 表面刷薄油)计算"
+      },
+      "en": {
+        "name": "Qingtuan (red bean paste)",
+        "aliases": [
+          "Mugwort rice ball",
+          "Green rice ball",
+          "Qingtuan"
+        ],
+        "units": [
+          "1 piece",
+          "2 pieces"
+        ],
+        "note": "Mugwort glutinous rice wrapper filled with sweet red bean paste"
+      }
+    },
+    {
+      "key": "soda_cracker",
+      "name": "苏打饼干",
+      "aliases": [
+        "咸味苏打饼干",
+        "香葱苏打饼干",
+        "无蔗糖苏打饼干"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小包(4 片)",
+          "grams": 25
+        },
+        {
+          "label": "1 片",
+          "grams": 6
+        }
+      ],
+      "popularity": 4,
+      "image": "soda_cracker.webp",
+      "note": null,
+      "image_prompt": "Four crisp pale-golden square perforated soda crackers (苏打饼干, 25g) neatly fanned in a tidy stack on a minimalist small round matte white ceramic plate.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172746,
+        "notes": "USDA SR Legacy 经典咸味苏打饼干"
+      },
+      "en": {
+        "name": "Soda crackers",
+        "aliases": [
+          "Saltine crackers",
+          "Savory crackers",
+          "Salted crackers"
+        ],
+        "units": [
+          "1 packet (4 pcs)",
+          "1 cracker"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "digestive_biscuit",
+      "name": "消化饼干",
+      "aliases": [
+        "全麦消化饼干",
+        "粗粮饼干",
+        "全麦甜饼干"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 片",
+          "grams": 15
+        },
+        {
+          "label": "2 片",
+          "grams": 30
+        }
+      ],
+      "popularity": 4,
+      "image": "digestive_biscuit.webp",
+      "note": "含全麦粉与植物油的微甜饼干",
+      "image_prompt": "Two round warm golden-tan whole-wheat digestive biscuits (消化饼干, 30g) with rustic coarse grain texture and fine docked pinholes, slightly overlapping on a minimalist small round matte white ceramic plate.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174957,
+        "notes": "USDA SR Legacy 全麦甜味粗粮饼干(Graham crackers, 营养结构与消化饼干相近)"
+      },
+      "en": {
+        "name": "Digestive biscuit",
+        "aliases": [
+          "Whole wheat biscuit",
+          "Graham cracker",
+          "Digestive cookie"
+        ],
+        "units": [
+          "1 biscuit",
+          "2 biscuits"
+        ],
+        "note": "Lightly sweet biscuit made with whole wheat flour and vegetable oil"
+      }
+    },
+    {
+      "key": "butter_cookie",
+      "name": "曲奇饼干",
+      "aliases": [
+        "黄油曲奇",
+        "丹麦曲奇",
+        "曲奇",
+        "奶香曲奇"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 10
+        },
+        {
+          "label": "3 块",
+          "grams": 30
+        }
+      ],
+      "popularity": 4,
+      "image": "butter_cookie.webp",
+      "note": "经典高黄油酥松曲奇",
+      "image_prompt": "Three fluted golden-baked swirled rosette butter cookies (曲奇饼干, 30g) with crisp delicate ridges neatly arranged on a minimalist small round matte white ceramic plate.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174950,
+        "notes": "USDA SR Legacy 市售黄油曲奇饼干"
+      },
+      "en": {
+        "name": "Butter cookie",
+        "aliases": [
+          "Danish butter cookie",
+          "Shortbread cookie",
+          "Butter cookies"
+        ],
+        "units": [
+          "1 cookie",
+          "3 cookies"
+        ],
+        "note": "Classic rich, crumbly butter cookie"
+      }
+    },
+    {
+      "key": "sandwich_cookie",
+      "name": "夹心饼干",
+      "aliases": [
+        "巧克力夹心饼干",
+        "奶油夹心饼干",
+        "黑巧夹心饼"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 11
+        },
+        {
+          "label": "3 块",
+          "grams": 33
+        }
+      ],
+      "popularity": 4,
+      "image": "sandwich_cookie.webp",
+      "note": "可可饼干配奶油糖霜夹心",
+      "image_prompt": "Three round dark-cocoa sandwich cookies with crisp white vanilla creme filling (夹心饼干, 33g), one standing slightly leaning against two stacked flat, centered on a minimalist small round matte white ceramic plate.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172718,
+        "notes": "USDA SR Legacy 巧克力奶油夹心饼干"
+      },
+      "en": {
+        "name": "Chocolate sandwich cookie",
+        "aliases": [
+          "Sandwich cookie",
+          "Cream-filled cookie",
+          "Cocoa sandwich biscuit"
+        ],
+        "units": [
+          "1 cookie",
+          "3 cookies"
+        ],
+        "note": "Cocoa biscuits with sweet cream frosting filling"
+      }
+    },
+    {
+      "key": "wafer_cookie",
+      "name": "威化饼干",
+      "aliases": [
+        "威化",
+        "巧克力威化",
+        "奶酪威化",
+        "夹心威化"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 12
+        },
+        {
+          "label": "3 块",
+          "grams": 36
+        }
+      ],
+      "popularity": 4,
+      "image": "wafer_cookie.webp",
+      "note": null,
+      "image_prompt": "Three crisp rectangular layered wafer biscuits (威化饼干, 36g) clearly showing alternating thin grid-textured golden wafer sheets and smooth cream filling layers, neatly stacked on a minimalist small round matte white ceramic plate.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172736,
+        "notes": "USDA SR Legacy 夹心甜威化饼干"
+      },
+      "en": {
+        "name": "Wafer cookie",
+        "aliases": [
+          "Cream wafer",
+          "Chocolate wafer",
+          "Wafer biscuit"
+        ],
+        "units": [
+          "1 wafer",
+          "3 wafers"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "egg_roll_cookie",
+      "name": "蛋卷",
+      "aliases": [
+        "鸡蛋卷",
+        "酥脆蛋卷",
+        "港式蛋卷",
+        "手工蛋卷"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 根",
+          "grams": 15
+        },
+        {
+          "label": "3 根",
+          "grams": 45
+        }
+      ],
+      "popularity": 4,
+      "image": "egg_roll_cookie.webp",
+      "note": "鸡蛋黄油面糊薄烤卷制的酥脆蛋卷",
+      "image_prompt": "Three crisp golden-yellow flaky rolled Chinese biscuit egg rolls (蛋卷, 45g) flecked with tiny black sesame seeds, neatly stacked in a small pyramid on a minimalist round matte white ceramic plate.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169723,
+              "name": "低筋面粉",
+              "grams": 35
+            },
+            {
+              "fdc_id": 173430,
+              "name": "无盐黄油",
+              "grams": 26
+            },
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 45
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 25
+            },
+            {
+              "fdc_id": 170150,
+              "name": "黑芝麻",
+              "grams": 2
+            }
+          ],
+          "cooked_yield": 0.72,
+          "serving_grams": 15
+        },
+        "notes": "按港式酥脆鸡蛋卷标准黄油鸡蛋面糊薄烤(收水率 0.72)计算"
+      },
+      "en": {
+        "name": "Crispy egg roll cookie",
+        "aliases": [
+          "Chinese egg roll biscuit",
+          "Butter egg roll",
+          "Hong Kong egg roll"
+        ],
+        "units": [
+          "1 roll",
+          "3 rolls"
+        ],
+        "note": "Thin-baked crispy rolled wafer made with egg and butter"
+      }
+    },
+    {
+      "key": "potato_chips",
+      "name": "薯片(原味)",
+      "aliases": [
+        "薯片",
+        "原味薯片",
+        "油炸薯片",
+        "马铃薯片"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小包",
+          "grams": 45
+        },
+        {
+          "label": "1 袋",
+          "grams": 75
+        }
+      ],
+      "popularity": 5,
+      "image": "potato_chips.webp",
+      "note": "油炸原味加盐马铃薯片",
+      "image_prompt": "One small serving (45g) of crisp thin curly golden-yellow salted potato chips (原味薯片) loosely heaped in a small minimalist matte white ceramic bowl.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169677,
+        "notes": "USDA SR Legacy 油炸原味加盐薯片"
+      },
+      "en": {
+        "name": "Potato chips (original)",
+        "aliases": [
+          "Potato chips",
+          "Salted potato chips",
+          "Crisps"
+        ],
+        "units": [
+          "1 packet",
+          "1 bag"
+        ],
+        "note": "Fried salted original potato chips"
+      }
+    },
+    {
+      "key": "corn_chips",
+      "name": "玉米片(膨化)",
+      "aliases": [
+        "玉米片",
+        "膨化玉米片",
+        "墨西哥玉米片",
+        "玉米脆片"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小包",
+          "grams": 40
+        },
+        {
+          "label": "1 份",
+          "grams": 60
+        }
+      ],
+      "popularity": 3,
+      "image": "corn_chips.webp",
+      "note": "油炸膨化咸味玉米脆片",
+      "image_prompt": "One small serving (40g) of crisp golden triangular puffed salted corn tortilla chips (膨化玉米片) neatly piled in a small minimalist matte white ceramic bowl.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167537,
+        "notes": "USDA SR Legacy 原味膨化玉米脆片"
+      },
+      "en": {
+        "name": "Corn chips (puffed)",
+        "aliases": [
+          "Tortilla chips",
+          "Corn chips",
+          "Salty corn crisps"
+        ],
+        "units": [
+          "1 packet",
+          "1 serving"
+        ],
+        "note": "Fried puffed savory corn chips"
+      }
+    },
+    {
+      "key": "popcorn_caramel",
+      "name": "爆米花(焦糖)",
+      "aliases": [
+        "爆米花",
+        "焦糖爆米花",
+        "影院爆米花",
+        "奶油爆米花"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小桶",
+          "grams": 50
+        },
+        {
+          "label": "1 中桶",
+          "grams": 90
+        }
+      ],
+      "popularity": 4,
+      "image": "popcorn_caramel.webp",
+      "note": "影院常见焦糖糖衣裹油爆米花",
+      "image_prompt": "One serving (50g) of glossy amber-brown crunchy caramel-coated round mushroom popcorn (焦糖爆米花) piled neatly in a small minimalist matte white ceramic bowl.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167552,
+        "notes": "USDA SR Legacy 焦糖裹衣爆米花(无花生)"
+      },
+      "en": {
+        "name": "Popcorn (caramel)",
+        "aliases": [
+          "Caramel popcorn",
+          "Movie theater popcorn",
+          "Popcorn"
+        ],
+        "units": [
+          "1 small tub",
+          "1 medium tub"
+        ],
+        "note": "Theater-style oil-popped corn coated in caramel glaze"
+      }
+    },
+    {
+      "key": "shrimp_chips",
+      "name": "虾条(膨化)",
+      "aliases": [
+        "虾条",
+        "膨化虾条",
+        "鲜虾条",
+        "虾片"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小包",
+          "grams": 40
+        },
+        {
+          "label": "1 袋",
+          "grams": 80
+        }
+      ],
+      "popularity": 4,
+      "image": "shrimp_chips.webp",
+      "note": null,
+      "image_prompt": "One small serving (40g) of crisp ridged pale-golden puffed Asian shrimp snack sticks (膨化虾条) neatly heaped in a small minimalist matte white ceramic bowl.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173160,
+        "notes": "USDA SR Legacy 膨化虾片/虾条"
+      },
+      "en": {
+        "name": "Shrimp chips (puffed)",
+        "aliases": [
+          "Prawn crackers",
+          "Shrimp crackers",
+          "Shrimp sticks"
+        ],
+        "units": [
+          "1 packet",
+          "1 bag"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "guoba",
+      "name": "锅巴",
+      "aliases": [
+        "小米锅巴",
+        "大米锅巴",
+        "香脆锅巴",
+        "糯米锅巴"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小包",
+          "grams": 35
+        },
+        {
+          "label": "1 袋",
+          "grams": 70
+        }
+      ],
+      "popularity": 4,
+      "image": "guoba.webp",
+      "note": "油炸酥脆米锅巴零食",
+      "image_prompt": "One serving (35g, about 6–8 crisp golden-brown square pieces) of crunchy fried Chinese crispy rice crust snacks (锅巴) showing puffed rice grain texture, neatly heaped in a small minimalist matte white ceramic bowl.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 171651,
+              "name": "膨化大米坯",
+              "grams": 75
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 23.5
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.5
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 35
+        },
+        "notes": "按油炸脆米锅巴(膨化米坯吸油约 23.5% 与调味盐)计算"
+      },
+      "en": {
+        "name": "Crispy rice crackers (guoba)",
+        "aliases": [
+          "Guoba",
+          "Fried rice crust snack",
+          "Millet crispy rice"
+        ],
+        "units": [
+          "1 packet",
+          "1 bag"
+        ],
+        "note": "Deep-fried crispy puffed rice snack"
+      }
+    },
+    {
+      "key": "konjac_snack",
+      "name": "香辣魔芋素毛肚",
+      "aliases": [
+        "香辣魔芋",
+        "麻辣魔芋",
+        "素毛肚",
+        "魔芋零食"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小包",
+          "grams": 18
+        },
+        {
+          "label": "3 小包",
+          "grams": 54
+        }
+      ],
+      "popularity": 5,
+      "image": "konjac_snack.webp",
+      "note": "即食红油调味魔芋零食，钠与油脂偏高",
+      "image_prompt": "One serving (36g) of glossy spicy red-oil marinated Chinese konjac tripe strips (香辣魔芋爽) coated in chili oil and tiny chili flakes, neatly placed in a small minimalist matte white ceramic dish.",
+      "source": {
+        "quality": "measured",
+        "method": "label",
+        "per100": {
+          "kcal": 120,
+          "protein": 1.5,
+          "carbs": 7.5,
+          "fat": 9.2,
+          "fiber": 3.2,
+          "sugar": 2.0,
+          "sodium": 1150
+        },
+        "notes": "市售多款通用香辣魔芋爽营养成分表均值(每 100 g 约 120 kcal, 钠约 1150 mg)"
+      },
+      "en": {
+        "name": "Spicy konjac tripe snack",
+        "aliases": [
+          "Spicy konjac snack",
+          "Konjac imitation tripe",
+          "Mala konjac"
+        ],
+        "units": [
+          "1 packet",
+          "3 packets"
+        ],
+        "note": "Ready-to-eat chili-oil konjac snack; high in sodium and oil"
+      }
+    },
+    {
+      "key": "ice_cream_vanilla",
+      "name": "香草冰淇淋",
+      "aliases": [
+        "冰淇淋",
+        "原味冰淇淋",
+        "奶油冰淇淋",
+        "甜筒冰淇淋"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 球",
+          "grams": 65
+        },
+        {
+          "label": "1 杯",
+          "grams": 100
+        }
+      ],
+      "popularity": 5,
+      "image": "ice_cream_vanilla.webp",
+      "note": null,
+      "image_prompt": "One neat rounded scoop (65g) of creamy pale ivory-white vanilla ice cream (香草冰淇淋) speckled with tiny natural vanilla bean dots, served in a small minimalist matte white ceramic dessert bowl.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167575,
+        "notes": "USDA SR Legacy 香草冰淇淋"
+      },
+      "en": {
+        "name": "Vanilla ice cream",
+        "aliases": [
+          "Ice cream",
+          "Plain ice cream",
+          "Soft serve vanilla"
+        ],
+        "units": [
+          "1 scoop",
+          "1 cup"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "ice_cream_chocolate",
+      "name": "巧克力冰淇淋",
+      "aliases": [
+        "可可冰淇淋",
+        "黑巧冰淇淋",
+        "巧克力冰激凌"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 球",
+          "grams": 65
+        },
+        {
+          "label": "1 杯",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "ice_cream_chocolate.webp",
+      "note": null,
+      "image_prompt": "One neat rounded scoop (65g) of rich velvety dark-brown chocolate ice cream (巧克力冰淇淋) with crisp frozen scoop texture, served in a small minimalist matte white ceramic dessert bowl.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168809,
+        "notes": "USDA SR Legacy 巧克力冰淇淋"
+      },
+      "en": {
+        "name": "Chocolate ice cream",
+        "aliases": [
+          "Cocoa ice cream",
+          "Dark chocolate ice cream"
+        ],
+        "units": [
+          "1 scoop",
+          "1 cup"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "ice_cream_bar",
+      "name": "雪糕(奶油)",
+      "aliases": [
+        "雪糕",
+        "奶油雪糕",
+        "牛奶雪糕",
+        "奶砖雪糕"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 支",
+          "grams": 70
+        },
+        {
+          "label": "1 支(大)",
+          "grams": 90
+        }
+      ],
+      "popularity": 5,
+      "image": "ice_cream_bar.webp",
+      "note": "通用牛奶奶油雪糕（不含厚巧克力脆皮）",
+      "image_prompt": "One rectangular creamy white vanilla milk ice cream bar on a plain wooden popsicle stick (奶油雪糕, 70g) with subtle frosty surface sheen, resting diagonally on a minimalist round matte white ceramic plate.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2705670,
+        "notes": "USDA Survey (FNDDS) 香草奶油雪糕棒"
+      },
+      "en": {
+        "name": "Ice cream bar (cream)",
+        "aliases": [
+          "Milk ice cream bar",
+          "Cream popsicle",
+          "Ice cream stick"
+        ],
+        "units": [
+          "1 bar",
+          "1 large bar"
+        ],
+        "note": "Generic milk cream ice cream bar (no thick chocolate shell)"
+      }
+    },
+    {
+      "key": "caramel_pudding",
+      "name": "布丁(焦糖)",
+      "aliases": [
+        "布丁",
+        "焦糖布丁",
+        "鸡蛋布丁",
+        "牛奶布丁"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 100
+        },
+        {
+          "label": "1 小杯",
+          "grams": 75
+        }
+      ],
+      "popularity": 4,
+      "image": "caramel_pudding.webp",
+      "note": null,
+      "image_prompt": "One unmolded smooth glossy pale-gold Japanese-style egg custard caramel pudding (焦糖布丁, 100g) topped with glistening dark amber caramel sauce pooling gently around its base on a minimalist round matte white ceramic plate.",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167574,
+        "notes": "USDA SR Legacy 焦糖鸡蛋布丁(Flan)"
+      },
+      "en": {
+        "name": "Caramel pudding (flan)",
+        "aliases": [
+          "Creme caramel",
+          "Custard pudding",
+          "Flan",
+          "Pudding"
+        ],
+        "units": [
+          "1 cup",
+          "1 small cup"
+        ],
+        "note": null
+      }
+    },
+    {
+      "key": "guilinggao",
+      "name": "龟苓膏",
+      "aliases": [
+        "原味龟苓膏",
+        "蜂蜜龟苓膏",
+        "草本龟苓膏"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 200
+        },
+        {
+          "label": "1 杯",
+          "grams": 150
+        }
+      ],
+      "popularity": 3,
+      "image": "guilinggao.webp",
+      "note": "含少量蜂蜜/糖浆淋面，热量较低",
+      "image_prompt": "One bowl (200g) of glossy jet-black translucent Chinese herbal guilinggao jelly (龟苓膏) cleanly cubed with a light drizzle of golden honey on top, served in a minimalist matte white ceramic dessert bowl.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 183
+            },
+            {
+              "fdc_id": 170090,
+              "name": "琼脂/凝胶粉",
+              "grams": 2
+            },
+            {
+              "fdc_id": 169698,
+              "name": "淀粉",
+              "grams": 3
+            },
+            {
+              "fdc_id": 169640,
+              "name": "蜂蜜",
+              "grams": 12
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 200
+        },
+        "notes": "按 200 g 市售微甜蜂蜜龟苓膏(草本凝胶水体 + 约 12 g 蜂蜜)计算"
+      },
+      "en": {
+        "name": "Guilinggao (herbal jelly)",
+        "aliases": [
+          "Turtle jelly",
+          "Chinese herbal jelly",
+          "Guilinggao"
+        ],
+        "units": [
+          "1 bowl",
+          "1 cup"
+        ],
+        "note": "Low-calorie herbal jelly drizzled with a little honey or syrup"
+      }
+    },
+    {
+      "key": "grass_jelly",
+      "name": "烧仙草",
+      "aliases": [
+        "仙草冻",
+        "芋圆烧仙草",
+        "鲜奶烧仙草"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 250
+        },
+        {
+          "label": "1 大碗",
+          "grams": 350
+        }
+      ],
+      "popularity": 4,
+      "image": "grass_jelly.webp",
+      "note": "仙草冻配牛奶、蜜红豆、花生碎与小珍珠",
+      "image_prompt": "One dessert bowl (250g) of Chinese grass jelly dessert (烧仙草) featuring dark glossy grass jelly cubes submerged in creamy milk and topped with sweet red beans, roasted crushed peanuts, and glossy dark tapioca pearls, served in a minimalist matte white ceramic bowl.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "仙草水体",
+              "grams": 140
+            },
+            {
+              "fdc_id": 170090,
+              "name": "仙草凝胶粉",
+              "grams": 2
+            },
+            {
+              "ref": "milk",
+              "grams": 50
+            },
+            {
+              "fdc_id": 2710309,
+              "name": "蜜红豆",
+              "grams": 25
+            },
+            {
+              "fdc_id": 173806,
+              "name": "熟花生仁",
+              "grams": 8
+            },
+            {
+              "fdc_id": 169717,
+              "name": "木薯小珍珠(干)",
+              "grams": 10
+            },
+            {
+              "fdc_id": 168833,
+              "name": "红糖",
+              "grams": 15
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 250
+        },
+        "notes": "按甜品店标准 250 g 鲜奶烧仙草(仙草冻+牛奶+蜜红豆+花生+珍珠+红糖)计算"
+      },
+      "en": {
+        "name": "Grass jelly dessert (shao xiancao)",
+        "aliases": [
+          "Grass jelly",
+          "Shao xiancao",
+          "Herbal jelly dessert"
+        ],
+        "units": [
+          "1 bowl",
+          "1 large bowl"
+        ],
+        "note": "Grass jelly with milk, sweet red beans, crushed peanuts, and small pearls"
+      }
+    },
+    {
+      "key": "ice_jelly",
+      "name": "冰粉(红糖)",
+      "aliases": [
+        "冰粉",
+        "红糖冰粉",
+        "手搓冰粉",
+        "四川冰粉"
+      ],
+      "category": "snack",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 250
+        },
+        {
+          "label": "1 小碗",
+          "grams": 180
+        }
+      ],
+      "popularity": 4,
+      "image": "ice_jelly.webp",
+      "note": "含红糖浆、花生碎、葡萄干与芝麻小料",
+      "image_prompt": "One refreshing bowl (250g) of translucent crystal-clear Sichuan brown sugar ice jelly (红糖冰粉) glistening in dark amber brown sugar syrup and topped with crushed roasted peanuts, plump raisins, and white sesame seeds, served in a minimalist matte white ceramic bowl.",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "冰粉水体",
+              "grams": 205
+            },
+            {
+              "fdc_id": 170090,
+              "name": "冰粉凝胶",
+              "grams": 2
+            },
+            {
+              "fdc_id": 168833,
+              "name": "红糖",
+              "grams": 22
+            },
+            {
+              "fdc_id": 173806,
+              "name": "烤花生碎",
+              "grams": 8
+            },
+            {
+              "fdc_id": 168165,
+              "name": "葡萄干",
+              "grams": 10
+            },
+            {
+              "fdc_id": 170150,
+              "name": "白芝麻",
+              "grams": 3
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 250
+        },
+        "notes": "按 250 g 经典川味红糖冰粉(清凉冰粉体 + 红糖 22 g + 花生葡萄干芝麻小料)计算"
+      },
+      "en": {
+        "name": "Sichuan ice jelly (brown sugar)",
+        "aliases": [
+          "Bingfen",
+          "Brown sugar ice jelly",
+          "Ice jelly"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "With brown sugar syrup, crushed peanuts, raisins, and sesame"
+      }
+    }
+  ]
+}

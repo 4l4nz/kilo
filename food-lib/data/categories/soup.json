@@ -1,0 +1,2487 @@
+{
+  "category": "soup",
+  "items": [
+    {
+      "key": "tomato_egg_soup",
+      "name": "番茄蛋花汤",
+      "aliases": [
+        "西红柿鸡蛋汤",
+        "番茄鸡蛋汤",
+        "西红柿蛋汤"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 300
+        },
+        {
+          "label": "1 小碗",
+          "grams": 200
+        }
+      ],
+      "popularity": 5,
+      "image": "tomato_egg_soup.webp",
+      "note": "家常做法，淋少量香油，含汤汁",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 250
+            },
+            {
+              "ref": "tomato",
+              "grams": 80
+            },
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 50
+            },
+            {
+              "fdc_id": 169698,
+              "name": "玉米淀粉",
+              "grams": 3
+            },
+            {
+              "fdc_id": 171016,
+              "name": "香油",
+              "grams": 2
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 4
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.5
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 300
+        },
+        "notes": "家常蛋花汤配方(成品约 359 g)"
+      },
+      "image_prompt": "One bowl (300g) of Chinese home-style tomato egg drop soup (番茄蛋花汤): light clear reddish-gold broth filled with silky floating ribbons of yellow egg drop, soft bright red tomato chunks, and a few tiny green scallion rings, served in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Tomato egg drop soup",
+        "aliases": [
+          "Tomato and egg soup"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Home-style with broth and a drizzle of sesame oil"
+      }
+    },
+    {
+      "key": "seaweed_egg_soup",
+      "name": "紫菜蛋花汤",
+      "aliases": [
+        "紫菜鸡蛋汤",
+        "紫菜蛋汤",
+        "海苔蛋花汤"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 300
+        },
+        {
+          "label": "1 小碗",
+          "grams": 200
+        }
+      ],
+      "popularity": 5,
+      "image": "seaweed_egg_soup.webp",
+      "note": "家常做法，含汤汁，淋少量香油与虾皮",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 270
+            },
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 40
+            },
+            {
+              "fdc_id": 2709988,
+              "name": "干紫菜",
+              "grams": 4
+            },
+            {
+              "fdc_id": 2706366,
+              "name": "干虾皮",
+              "grams": 3
+            },
+            {
+              "fdc_id": 171016,
+              "name": "香油",
+              "grams": 2
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 4
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.5
+            }
+          ],
+          "cooked_yield": 0.94,
+          "serving_grams": 300
+        },
+        "notes": "按家常紫菜蛋花汤整碗含汤配比(成品约 305 g)计算"
+      },
+      "image_prompt": "One bowl (300g) of Chinese seaweed egg drop soup (紫菜蛋花汤): clear light savory broth brimming with silky floating golden egg ribbons, tender dark green-purple laver seaweed sheets, tiny dried shrimp, and chopped green scallions in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Seaweed egg drop soup",
+        "aliases": [
+          "Laver egg drop soup",
+          "Seaweed and egg soup"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Home-style with broth, a drizzle of sesame oil, and dried tiny shrimp"
+      }
+    },
+    {
+      "key": "luffa_egg_soup",
+      "name": "丝瓜蛋汤",
+      "aliases": [
+        "丝瓜蛋花汤",
+        "丝瓜鸡蛋汤"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 300
+        },
+        {
+          "label": "1 小碗",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "luffa_egg_soup.webp",
+      "note": "家常少油煎蛋煮丝瓜，含汤汁，用油约 4 g/碗",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 220
+            },
+            {
+              "fdc_id": 168414,
+              "name": "丝瓜",
+              "grams": 80
+            },
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 45
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 4
+            },
+            {
+              "fdc_id": 169231,
+              "name": "生姜",
+              "grams": 2
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.4
+            }
+          ],
+          "cooked_yield": 0.9,
+          "serving_grams": 300
+        },
+        "notes": "按家常丝瓜蛋汤整碗含汤配比(成品约 317 g)计算"
+      },
+      "image_prompt": "One bowl (300g) of home-style Chinese luffa and egg soup (丝瓜蛋汤): light milky-clear broth filled with tender jade-green sliced luffa gourd pieces and fluffy golden pan-fried egg curds in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Luffa and egg soup",
+        "aliases": [
+          "Loofah egg drop soup",
+          "Luffa egg soup"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Home-style lightly fried egg and luffa with broth; ~4 g oil per bowl"
+      }
+    },
+    {
+      "key": "spinach_liver_soup",
+      "name": "菠菜猪肝汤",
+      "aliases": [
+        "猪肝菠菜汤",
+        "枸杞猪肝菠菜汤"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 300
+        },
+        {
+          "label": "1 小碗",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "spinach_liver_soup.webp",
+      "note": "家常清汤含嫩猪肝片与菠菜，含汤汁，淋少量香油",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 230
+            },
+            {
+              "fdc_id": 167862,
+              "name": "猪肝(生)",
+              "grams": 50
+            },
+            {
+              "fdc_id": 168462,
+              "name": "菠菜",
+              "grams": 50
+            },
+            {
+              "fdc_id": 169698,
+              "name": "玉米淀粉(上浆)",
+              "grams": 3
+            },
+            {
+              "fdc_id": 171016,
+              "name": "香油",
+              "grams": 2
+            },
+            {
+              "fdc_id": 169231,
+              "name": "生姜",
+              "grams": 4
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.5
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 300
+        },
+        "notes": "按家常菠菜猪肝汤整碗含汤配比(成品约 313 g)计算"
+      },
+      "image_prompt": "One bowl (300g) of Chinese spinach and pork liver soup (菠菜猪肝汤): clear savory broth with tender dark brown sliced pork liver, bright emerald-green wilted spinach leaves, fine ginger strips, and a few red goji berries in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Spinach and pork liver soup",
+        "aliases": [
+          "Pork liver spinach soup"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Home-style clear broth with tender pork liver, spinach, and a drizzle of sesame oil"
+      }
+    },
+    {
+      "key": "winter_melon_rib_soup",
+      "name": "冬瓜排骨汤",
+      "aliases": [
+        "排骨冬瓜汤",
+        "冬瓜炖排骨汤"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 350
+        },
+        {
+          "label": "1 小碗",
+          "grams": 240
+        }
+      ],
+      "popularity": 5,
+      "image": "winter_melon_rib_soup.webp",
+      "note": "去骨计可食肉与冬瓜及汤汁，撇去部分浮油",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 250
+            },
+            {
+              "fdc_id": 167853,
+              "name": "猪排骨可食肉(生)",
+              "grams": 50
+            },
+            {
+              "fdc_id": 170069,
+              "name": "冬瓜",
+              "grams": 85
+            },
+            {
+              "fdc_id": 169231,
+              "name": "生姜",
+              "grams": 4
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 4
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.5
+            }
+          ],
+          "cooked_yield": 0.88,
+          "serving_grams": 350
+        },
+        "notes": "按家常冬瓜排骨汤去骨可食部分+汤汁配比(熟制率 0.88)计算"
+      },
+      "image_prompt": "One bowl (350g) of Chinese winter melon and pork rib soup (冬瓜排骨汤): clear pale golden pork broth containing translucent pale-green tender winter melon chunks, savory braised pork ribs, and chopped green scallions in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Winter melon and pork rib soup",
+        "aliases": [
+          "Pork rib winter melon soup",
+          "Winter melon rib soup"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Boneless edible meat, winter melon, and broth; partially skimmed"
+      }
+    },
+    {
+      "key": "corn_rib_soup",
+      "name": "玉米排骨汤",
+      "aliases": [
+        "排骨玉米汤",
+        "胡萝卜玉米排骨汤"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 350
+        },
+        {
+          "label": "1 小碗",
+          "grams": 240
+        }
+      ],
+      "popularity": 5,
+      "image": "corn_rib_soup.webp",
+      "note": "去骨去玉米芯计可食肉、玉米粒、胡萝卜与汤汁",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 245
+            },
+            {
+              "fdc_id": 167853,
+              "name": "猪排骨可食肉(生)",
+              "grams": 50
+            },
+            {
+              "fdc_id": 169998,
+              "name": "甜玉米粒",
+              "grams": 55
+            },
+            {
+              "fdc_id": 170393,
+              "name": "胡萝卜",
+              "grams": 35
+            },
+            {
+              "fdc_id": 169231,
+              "name": "生姜",
+              "grams": 4
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.5
+            }
+          ],
+          "cooked_yield": 0.88,
+          "serving_grams": 350
+        },
+        "notes": "按家常玉米胡萝卜排骨汤去骨去芯可食部分+汤汁配比(熟制率 0.88)计算"
+      },
+      "image_prompt": "One bowl (350g) of Chinese sweet corn and pork rib soup (玉米排骨汤): rich pale-amber clear broth filled with bright yellow sweet corn cob rounds, tender orange carrot chunks, pork rib pieces, and a sprinkle of green scallion in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Sweet corn and pork rib soup",
+        "aliases": [
+          "Corn pork rib soup",
+          "Corn and carrot rib soup"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Boneless edible meat, corn kernels off cob, carrots, and broth"
+      }
+    },
+    {
+      "key": "lotus_root_rib_soup",
+      "name": "莲藕排骨汤",
+      "aliases": [
+        "排骨莲藕汤",
+        "湖北藕汤",
+        "排骨藕汤"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 350
+        },
+        {
+          "label": "1 小碗",
+          "grams": 240
+        }
+      ],
+      "popularity": 5,
+      "image": "lotus_root_rib_soup.webp",
+      "note": "去骨计可食肉、粉藕块与浓汤汁",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 245
+            },
+            {
+              "fdc_id": 167853,
+              "name": "猪排骨可食肉(生)",
+              "grams": 52
+            },
+            {
+              "fdc_id": 169250,
+              "name": "莲藕",
+              "grams": 80
+            },
+            {
+              "fdc_id": 169231,
+              "name": "生姜",
+              "grams": 4
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 4
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.5
+            }
+          ],
+          "cooked_yield": 0.88,
+          "serving_grams": 350
+        },
+        "notes": "按家常莲藕排骨汤去骨可食部分+汤汁配比(熟制率 0.88)计算"
+      },
+      "image_prompt": "One bowl (350g) of Chinese lotus root and pork rib soup (莲藕排骨汤): warm rosy-beige slow-simmered broth holding tender honeycombed pinkish-beige lotus root chunks, savory pork ribs, and chopped green scallions in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Lotus root and pork rib soup",
+        "aliases": [
+          "Pork rib lotus root soup",
+          "Hubei lotus root soup"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Boneless edible meat, lotus root chunks, and rich broth"
+      }
+    },
+    {
+      "key": "old_hen_soup",
+      "name": "老母鸡汤",
+      "aliases": [
+        "鸡汤",
+        "清炖鸡汤",
+        "土鸡汤",
+        "老鸡汤"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 300
+        },
+        {
+          "label": "1 小碗",
+          "grams": 200
+        }
+      ],
+      "popularity": 5,
+      "image": "old_hen_soup.webp",
+      "note": "去骨计带皮鸡肉与鸡汤，表面含适量鸡油",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 260
+            },
+            {
+              "fdc_id": 172400,
+              "name": "老母鸡肉带皮(生)",
+              "grams": 75
+            },
+            {
+              "fdc_id": 168152,
+              "name": "红枣",
+              "grams": 6
+            },
+            {
+              "fdc_id": 173032,
+              "name": "枸杞",
+              "grams": 3
+            },
+            {
+              "fdc_id": 169231,
+              "name": "生姜",
+              "grams": 5
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.5
+            }
+          ],
+          "cooked_yield": 0.86,
+          "serving_grams": 300
+        },
+        "notes": "按家常老母鸡炖汤(去骨可食肉+带少许鸡油汤汁, 熟制率 0.86)计算"
+      },
+      "image_prompt": "One bowl (300g) of traditional Chinese old hen chicken soup (老母鸡汤): clear luminous golden-yellow broth dotted with delicate shimmering droplets of golden chicken oil, tender simmered chicken pieces, a plump red jujube, and a few red goji berries in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Old hen chicken soup",
+        "aliases": [
+          "Stewed chicken soup",
+          "Chinese chicken soup",
+          "Chicken soup"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Boneless skin-on chicken and broth with moderate surface chicken fat"
+      }
+    },
+    {
+      "key": "silkie_chicken_soup",
+      "name": "乌鸡汤",
+      "aliases": [
+        "红枣枸杞乌鸡汤",
+        "滋补乌鸡汤",
+        "竹丝鸡汤"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 300
+        },
+        {
+          "label": "1 小碗",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "silkie_chicken_soup.webp",
+      "note": "去骨计瘦乌鸡肉、红枣枸杞与清淡汤汁，油脂低于老母鸡汤",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 265
+            },
+            {
+              "fdc_id": 172402,
+              "name": "瘦老鸡/乌鸡肉(生)",
+              "grams": 72
+            },
+            {
+              "fdc_id": 168152,
+              "name": "红枣",
+              "grams": 8
+            },
+            {
+              "fdc_id": 173032,
+              "name": "枸杞",
+              "grams": 3
+            },
+            {
+              "fdc_id": 169231,
+              "name": "生姜",
+              "grams": 5
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.4
+            }
+          ],
+          "cooked_yield": 0.86,
+          "serving_grams": 300
+        },
+        "notes": "按家常滋补乌鸡汤(去骨偏瘦鸡肉+汤汁, 熟制率 0.86)计算"
+      },
+      "image_prompt": "One bowl (300g) of Chinese black-boned silkie chicken herbal soup (乌鸡汤): clear light brownish-gold broth containing tender dark-skinned silkie chicken meat pieces, crimson jujubes, and bright red goji berries in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Black-boned silkie chicken soup",
+        "aliases": [
+          "Silkie chicken soup",
+          "Black chicken herbal soup"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Boneless lean silkie chicken, jujubes, goji, light broth; leaner than hen soup"
+      }
+    },
+    {
+      "key": "shiitake_chicken_soup",
+      "name": "香菇炖鸡汤",
+      "aliases": [
+        "香菇鸡汤",
+        "小鸡炖蘑菇汤",
+        "香菇滑鸡汤"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 320
+        },
+        {
+          "label": "1 小碗",
+          "grams": 220
+        }
+      ],
+      "popularity": 4,
+      "image": "shiitake_chicken_soup.webp",
+      "note": "去骨计带皮鸡腿肉、香菇与汤汁",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 250
+            },
+            {
+              "fdc_id": 172385,
+              "name": "带皮鸡腿肉(生)",
+              "grams": 70
+            },
+            {
+              "fdc_id": 169242,
+              "name": "鲜香菇",
+              "grams": 45
+            },
+            {
+              "fdc_id": 173032,
+              "name": "枸杞",
+              "grams": 2
+            },
+            {
+              "fdc_id": 169231,
+              "name": "生姜",
+              "grams": 4
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 4
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.5
+            }
+          ],
+          "cooked_yield": 0.86,
+          "serving_grams": 320
+        },
+        "notes": "按家常香菇炖鸡汤去骨可食部分+汤汁配比(熟制率 0.86)计算"
+      },
+      "image_prompt": "One bowl (320g) of Chinese shiitake mushroom and chicken soup (香菇炖鸡汤): fragrant clear golden-amber broth with tender braised chicken thigh chunks, plump dark brown shiitake mushroom caps, red goji berries, and chopped scallions in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Shiitake mushroom chicken soup",
+        "aliases": [
+          "Stewed chicken and shiitake soup",
+          "Mushroom chicken soup"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Boneless skin-on chicken thigh, shiitake mushrooms, and broth"
+      }
+    },
+    {
+      "key": "mushroom_soup",
+      "name": "菌菇汤",
+      "aliases": [
+        "三鲜菌菇汤",
+        "杂菌汤",
+        "鲜菇汤"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 300
+        },
+        {
+          "label": "1 小碗",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "mushroom_soup.webp",
+      "note": "多种鲜菌菇加少量嫩豆腐与食用油炒香煮汤，含汤汁",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 225
+            },
+            {
+              "fdc_id": 169242,
+              "name": "鲜香菇",
+              "grams": 30
+            },
+            {
+              "fdc_id": 168580,
+              "name": "平菇/杏鲍菇",
+              "grams": 35
+            },
+            {
+              "fdc_id": 169382,
+              "name": "金针菇",
+              "grams": 25
+            },
+            {
+              "fdc_id": 172449,
+              "name": "嫩豆腐",
+              "grams": 30
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 3
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 4
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.4
+            }
+          ],
+          "cooked_yield": 0.88,
+          "serving_grams": 300
+        },
+        "notes": "按家常鲜美杂菌汤整碗含汤配比(炒菌用油 3 g, 熟制率 0.88)计算"
+      },
+      "image_prompt": "One bowl (300g) of Chinese mixed wild mushroom soup (菌菇汤): clear light golden-tan aromatic broth brimming with sliced shiitake caps, pale oyster mushrooms, delicate enoki clusters, soft white tofu cubes, and green scallion bits in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Mixed mushroom soup",
+        "aliases": [
+          "Wild mushroom soup",
+          "Chinese mushroom soup",
+          "Three-mushroom soup"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Assorted fresh mushrooms sauteed in a little oil with soft tofu and broth"
+      }
+    },
+    {
+      "key": "hot_sour_soup",
+      "name": "酸辣汤",
+      "aliases": [
+        "家常酸辣汤",
+        "川味酸辣汤"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 300
+        },
+        {
+          "label": "1 小碗",
+          "grams": 200
+        }
+      ],
+      "popularity": 5,
+      "image": "hot_sour_soup.webp",
+      "note": "含豆腐丝、木耳、笋丝、蛋花与淀粉勾芡，含汤汁",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 225
+            },
+            {
+              "fdc_id": 172449,
+              "name": "嫩豆腐",
+              "grams": 40
+            },
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 25
+            },
+            {
+              "fdc_id": 168581,
+              "name": "干木耳",
+              "grams": 3
+            },
+            {
+              "fdc_id": 169210,
+              "name": "竹笋",
+              "grams": 20
+            },
+            {
+              "fdc_id": 170393,
+              "name": "胡萝卜",
+              "grams": 12
+            },
+            {
+              "fdc_id": 169698,
+              "name": "玉米淀粉(勾芡)",
+              "grams": 9
+            },
+            {
+              "fdc_id": 173469,
+              "name": "香醋",
+              "grams": 12
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 8
+            },
+            {
+              "fdc_id": 171016,
+              "name": "香油",
+              "grams": 3
+            },
+            {
+              "fdc_id": 170931,
+              "name": "胡椒粉",
+              "grams": 1.5
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.2
+            }
+          ],
+          "cooked_yield": 0.9,
+          "serving_grams": 300
+        },
+        "notes": "按经典家常酸辣汤勾芡整碗配比(熟制率 0.90)计算"
+      },
+      "image_prompt": "One bowl (300g) of Chinese hot and sour soup (酸辣汤): rich glossy dark-amber thickened broth filled with delicate white tofu strips, wispy golden egg ribbons, dark shredded wood ear mushrooms, fine bamboo shoots, and chopped green cilantro in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Hot and sour soup",
+        "aliases": [
+          "Sichuan hot and sour soup"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Includes tofu strips, wood ear, bamboo shoots, egg drop, and thickened broth"
+      }
+    },
+    {
+      "key": "crucian_tofu_soup",
+      "name": "鲫鱼豆腐汤",
+      "aliases": [
+        "奶白鲫鱼汤",
+        "鲫鱼汤"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 350
+        },
+        {
+          "label": "1 小碗",
+          "grams": 240
+        }
+      ],
+      "popularity": 4,
+      "image": "crucian_tofu_soup.webp",
+      "note": "去刺计鲫鱼肉、嫩豆腐与煎鱼煮出的奶白汤汁，用油约 6 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 230
+            },
+            {
+              "fdc_id": 171952,
+              "name": "鲫鱼/鲤鱼肉(生)",
+              "grams": 75
+            },
+            {
+              "fdc_id": 172449,
+              "name": "嫩豆腐",
+              "grams": 70
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 6
+            },
+            {
+              "fdc_id": 169231,
+              "name": "生姜",
+              "grams": 5
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 5
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.5
+            }
+          ],
+          "cooked_yield": 0.88,
+          "serving_grams": 350
+        },
+        "notes": "按家常奶白鲫鱼豆腐汤去刺可食部分+汤汁配比(煎鱼用油 6 g, 熟制率 0.88)计算"
+      },
+      "image_prompt": "One bowl (350g) of Chinese milky crucian carp and tofu soup (鲫鱼豆腐汤): creamy rich opaque ivory-white fish broth containing tender pan-seared crucian carp, smooth white cubed silken tofu, and scattered fresh green scallions in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Crucian carp and tofu soup",
+        "aliases": [
+          "Milky fish tofu soup",
+          "Crucian carp soup"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Boneless carp, soft tofu, and milky pan-seared fish broth; ~6 g oil"
+      }
+    },
+    {
+      "key": "fish_head_tofu_soup",
+      "name": "鱼头豆腐汤",
+      "aliases": [
+        "砂锅鱼头豆腐汤",
+        "千岛湖鱼头汤",
+        "胖头鱼豆腐汤"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 350
+        },
+        {
+          "label": "1 小碗",
+          "grams": 240
+        }
+      ],
+      "popularity": 4,
+      "image": "fish_head_tofu_soup.webp",
+      "note": "去骨计鱼头可食肉、豆腐与奶白浓汤，煎鱼用油约 8 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 225
+            },
+            {
+              "fdc_id": 171952,
+              "name": "淡水鱼头可食肉(生)",
+              "grams": 80
+            },
+            {
+              "fdc_id": 172476,
+              "name": "豆腐",
+              "grams": 75
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 8
+            },
+            {
+              "fdc_id": 169231,
+              "name": "生姜",
+              "grams": 5
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 5
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.6
+            }
+          ],
+          "cooked_yield": 0.88,
+          "serving_grams": 350
+        },
+        "notes": "按砂锅鱼头豆腐汤去骨可食肉+豆腐+奶白浓汤配比(煎油 8 g, 熟制率 0.88)计算"
+      },
+      "image_prompt": "One bowl (350g) of Chinese fish head and tofu soup (鱼头豆腐汤): velvety creamy milky-white simmered broth featuring a savory seared carp fish head, plump white tofu cubes, ginger slices, and bright green scallions in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Fish head and tofu soup",
+        "aliases": [
+          "Claypot fish head tofu soup",
+          "Bighead carp head soup"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Boneless fish head meat, tofu, and rich milky broth; ~8 g pan-frying oil"
+      }
+    },
+    {
+      "key": "lamb_soup",
+      "name": "羊肉汤",
+      "aliases": [
+        "清炖羊肉汤",
+        "单县羊肉汤",
+        "羊汤"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 350
+        },
+        {
+          "label": "1 小碗",
+          "grams": 250
+        }
+      ],
+      "popularity": 4,
+      "image": "lamb_soup.webp",
+      "note": "含熟羊肉片、少量白萝卜与浓郁羊汤，撒香菜葱花",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 171538,
+              "name": "羊骨高汤底",
+              "grams": 270
+            },
+            {
+              "fdc_id": 175264,
+              "name": "羊肉(生)",
+              "grams": 75
+            },
+            {
+              "fdc_id": 168451,
+              "name": "白萝卜",
+              "grams": 35
+            },
+            {
+              "fdc_id": 169997,
+              "name": "香菜",
+              "grams": 5
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 5
+            },
+            {
+              "fdc_id": 169231,
+              "name": "生姜",
+              "grams": 4
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.6
+            }
+          ],
+          "cooked_yield": 0.88,
+          "serving_grams": 350
+        },
+        "notes": "按传统清炖/奶白羊肉汤整碗含肉含汤配比(熟制率 0.88)计算"
+      },
+      "image_prompt": "One bowl (350g) of Chinese traditional lamb soup (羊肉汤): creamy pale milky-white savory mutton broth filled with tender thinly sliced pale-brown braised lamb, soft translucent daikon radish chunks, and bright green chopped cilantro and scallions in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Lamb soup",
+        "aliases": [
+          "Mutton soup",
+          "Chinese lamb broth soup"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Sliced cooked lamb, a little daikon, rich broth, cilantro, and scallion"
+      }
+    },
+    {
+      "key": "beef_vermicelli_soup",
+      "name": "牛肉粉丝汤",
+      "aliases": [
+        "淮南牛肉汤",
+        "老北京牛肉粉丝汤"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 400
+        },
+        {
+          "label": "1 小碗",
+          "grams": 280
+        }
+      ],
+      "popularity": 4,
+      "image": "beef_vermicelli_soup.webp",
+      "note": "含卤牛肉片、泡发红薯/绿豆粉丝、千张丝与牛肉汤",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "牛肉清汤水",
+              "grams": 285
+            },
+            {
+              "fdc_id": 168607,
+              "name": "牛腱/牛腩肉(生)",
+              "grams": 55
+            },
+            {
+              "fdc_id": 174258,
+              "name": "干粉丝",
+              "grams": 30
+            },
+            {
+              "fdc_id": 172476,
+              "name": "豆皮/豆腐",
+              "grams": 20
+            },
+            {
+              "fdc_id": 169997,
+              "name": "香菜",
+              "grams": 5
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 5
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 3
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.8
+            }
+          ],
+          "cooked_yield": 0.96,
+          "serving_grams": 400
+        },
+        "notes": "按小吃店牛肉粉丝汤整碗配比(含干粉丝 30 g 及牛肉 55 g, 熟制率 0.96)计算"
+      },
+      "image_prompt": "One bowl (400g) of Chinese beef and glass noodle soup (牛肉粉丝汤): clear golden-brown savory beef broth brimming with translucent silky glass vermicelli noodles, tender sliced braised beef, delicate tofu skin strips, and fresh green cilantro in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Beef and glass noodle soup",
+        "aliases": [
+          "Huainan beef soup",
+          "Beef vermicelli soup"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Braised beef slices, glass noodles, shredded tofu skin, and beef broth"
+      }
+    },
+    {
+      "key": "geda_soup",
+      "name": "疙瘩汤",
+      "aliases": [
+        "番茄疙瘩汤",
+        "西红柿疙瘩汤",
+        "面疙瘩汤"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 350
+        },
+        {
+          "label": "1 小碗",
+          "grams": 240
+        }
+      ],
+      "popularity": 4,
+      "image": "geda_soup.webp",
+      "note": "番茄蛋花小面疙瘩汤，含汤汁，炒番茄用油约 5 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 220
+            },
+            {
+              "fdc_id": 169761,
+              "name": "中筋面粉(面疙瘩)",
+              "grams": 45
+            },
+            {
+              "ref": "tomato",
+              "grams": 70
+            },
+            {
+              "fdc_id": 171287,
+              "name": "生鸡蛋",
+              "grams": 35
+            },
+            {
+              "fdc_id": 168462,
+              "name": "青菜/菠菜",
+              "grams": 15
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 5
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 4
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.5
+            }
+          ],
+          "cooked_yield": 0.9,
+          "serving_grams": 350
+        },
+        "notes": "按北方家常番茄鸡蛋疙瘩汤整碗配比(用油 5 g, 熟制率 0.90)计算"
+      },
+      "image_prompt": "One bowl (350g) of northern Chinese tomato egg dough-drop soup (疙瘩汤): warm reddish-orange savory thickened tomato broth filled with tender irregular little white flour dumplings, wispy golden egg drop ribbons, and tiny emerald spinach leaves in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Geda tang (Chinese dough drop soup)",
+        "aliases": [
+          "Tomato dough drop soup",
+          "Flour drop soup",
+          "Geda soup"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Tomato egg drop soup with tiny flour dumplings and broth; ~5 g oil"
+      }
+    },
+    {
+      "key": "hulatang",
+      "name": "胡辣汤",
+      "aliases": [
+        "河南胡辣汤",
+        "逍遥镇胡辣汤",
+        "牛肉胡辣汤"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 350
+        },
+        {
+          "label": "1 小碗",
+          "grams": 240
+        }
+      ],
+      "popularity": 4,
+      "image": "hulatang.webp",
+      "note": "胡椒香辣浓稠淀粉汤底，含面筋、粉条、花生、木耳与少量牛肉",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 171538,
+              "name": "牛骨高汤底",
+              "grams": 260
+            },
+            {
+              "fdc_id": 169761,
+              "name": "面粉(勾芡)",
+              "grams": 25
+            },
+            {
+              "fdc_id": 168147,
+              "name": "面筋/小麦蛋白",
+              "grams": 12
+            },
+            {
+              "fdc_id": 170809,
+              "name": "牛肉丁(生)",
+              "grams": 22
+            },
+            {
+              "fdc_id": 174258,
+              "name": "干粉条",
+              "grams": 10
+            },
+            {
+              "fdc_id": 172434,
+              "name": "花生仁",
+              "grams": 8
+            },
+            {
+              "fdc_id": 168581,
+              "name": "干木耳",
+              "grams": 3
+            },
+            {
+              "fdc_id": 170931,
+              "name": "黑/白胡椒粉",
+              "grams": 2
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 8
+            },
+            {
+              "fdc_id": 171016,
+              "name": "香油",
+              "grams": 3
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.5
+            }
+          ],
+          "cooked_yield": 0.94,
+          "serving_grams": 350
+        },
+        "notes": "按河南传统牛肉胡辣汤整碗配比(含勾芡面粉+面筋+粉条+花生+牛肉, 熟制率 0.94)计算"
+      },
+      "image_prompt": "One bowl (350g) of Henan spicy peppery soup (胡辣汤): thick glossy dark caramel-brown pepper-flecked broth brimming with chewy wheat gluten bits, tender beef shreds, translucent vermicelli, plump peanuts, dark wood ear mushrooms, and a hint of fresh cilantro in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Hulatang (Henan peppery beef soup)",
+        "aliases": [
+          "Spicy pepper soup",
+          "Henan hulatang",
+          "Hulatang"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Thick peppery starch broth with wheat gluten, vermicelli, peanuts, wood ear, beef"
+      }
+    },
+    {
+      "key": "cabbage_tofu_soup",
+      "name": "白菜豆腐汤",
+      "aliases": [
+        "大白菜豆腐汤",
+        "清淡白菜豆腐汤"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 300
+        },
+        {
+          "label": "1 小碗",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "cabbage_tofu_soup.webp",
+      "note": "家常清淡少油炖煮，含汤汁，用油约 3 g/碗",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 200
+            },
+            {
+              "fdc_id": 169979,
+              "name": "大白菜",
+              "grams": 85
+            },
+            {
+              "fdc_id": 172476,
+              "name": "豆腐",
+              "grams": 65
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 3
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 4
+            },
+            {
+              "fdc_id": 169231,
+              "name": "生姜",
+              "grams": 2
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.4
+            }
+          ],
+          "cooked_yield": 0.88,
+          "serving_grams": 300
+        },
+        "notes": "按家常清炖白菜豆腐汤整碗配比(用油 3 g, 熟制率 0.88)计算"
+      },
+      "image_prompt": "One bowl (300g) of light home-style Chinese napa cabbage and tofu soup (白菜豆腐汤): clear pale ivory-gold vegetable broth filled with tender soft white-and-pale-green napa cabbage leaves, neat white tofu blocks, and a scatter of green scallions in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Napa cabbage and tofu soup",
+        "aliases": [
+          "Chinese cabbage tofu soup",
+          "Cabbage and tofu soup"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Light home-style stewed soup with broth; ~3 g oil per bowl"
+      }
+    },
+    {
+      "key": "clam_winter_melon_soup",
+      "name": "蛤蜊冬瓜汤",
+      "aliases": [
+        "冬瓜蛤蜊汤",
+        "花蛤冬瓜汤",
+        "花甲冬瓜汤"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 300
+        },
+        {
+          "label": "1 小碗",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "clam_winter_melon_soup.webp",
+      "note": "去壳计蛤蜊肉、冬瓜与清鲜汤汁，淋少量香油",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 220
+            },
+            {
+              "fdc_id": 2706338,
+              "name": "去壳蛤蜊肉(生)",
+              "grams": 45
+            },
+            {
+              "fdc_id": 170069,
+              "name": "冬瓜",
+              "grams": 80
+            },
+            {
+              "fdc_id": 171016,
+              "name": "香油",
+              "grams": 1.5
+            },
+            {
+              "fdc_id": 169231,
+              "name": "生姜",
+              "grams": 4
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 4
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.2
+            }
+          ],
+          "cooked_yield": 0.9,
+          "serving_grams": 300
+        },
+        "notes": "按家常蛤蜊冬瓜汤去壳可食肉+冬瓜+汤汁配比(熟制率 0.90)计算"
+      },
+      "image_prompt": "One bowl (300g) of Chinese clam and winter melon soup (蛤蜊冬瓜汤): crystal-clear savory light seafood broth filled with translucent tender winter melon slices, freshly opened plump Manila clams, fine ginger slivers, and chopped green scallions in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Clam and winter melon soup",
+        "aliases": [
+          "Winter melon clam soup"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Shelled clam meat, winter melon, and clear broth with a drizzle of sesame oil"
+      }
+    },
+    {
+      "key": "miso_soup",
+      "name": "味噌汤",
+      "aliases": [
+        "日式味噌汤",
+        "味增汤",
+        "豆腐味噌汤"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 250
+        },
+        {
+          "label": "1 小碗",
+          "grams": 180
+        }
+      ],
+      "popularity": 4,
+      "image": "miso_soup.webp",
+      "note": "日式味噌冲调清汤，含嫩豆腐丁、裙带菜与葱花",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "昆布柴鱼高汤水",
+              "grams": 205
+            },
+            {
+              "fdc_id": 172442,
+              "name": "味噌酱",
+              "grams": 18
+            },
+            {
+              "fdc_id": 172449,
+              "name": "嫩豆腐",
+              "grams": 32
+            },
+            {
+              "fdc_id": 170496,
+              "name": "裙带菜",
+              "grams": 10
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 4
+            }
+          ],
+          "cooked_yield": 0.95,
+          "serving_grams": 250
+        },
+        "notes": "按标准日式味噌豆腐裙带菜汤单碗配比(熟制率 0.95)计算"
+      },
+      "image_prompt": "One bowl (250g) of traditional Japanese miso soup (味噌汤): cloudy warm golden-ochre savory miso broth filled with tiny neat white silken tofu cubes, unfurled dark-green wakame seaweed ribbons, and finely sliced green scallion rings in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Miso soup",
+        "aliases": [
+          "Japanese miso soup",
+          "Tofu miso soup"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Japanese miso broth with diced soft tofu, wakame seaweed, and scallions"
+      }
+    },
+    {
+      "key": "borscht",
+      "name": "罗宋汤",
+      "aliases": [
+        "海派罗宋汤",
+        "番茄牛肉罗宋汤",
+        "红菜汤"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 300
+        },
+        {
+          "label": "1 小碗",
+          "grams": 220
+        }
+      ],
+      "popularity": 4,
+      "image": "borscht.webp",
+      "note": "海派番茄牛肉浓汤，含牛肉、土豆、胡萝卜、卷心菜与少量黄油",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 175
+            },
+            {
+              "fdc_id": 170809,
+              "name": "牛肉块(生)",
+              "grams": 42
+            },
+            {
+              "ref": "tomato",
+              "grams": 45
+            },
+            {
+              "fdc_id": 170459,
+              "name": "番茄膏/酱",
+              "grams": 18
+            },
+            {
+              "fdc_id": 170026,
+              "name": "土豆",
+              "grams": 35
+            },
+            {
+              "fdc_id": 169975,
+              "name": "卷心菜",
+              "grams": 35
+            },
+            {
+              "fdc_id": 170393,
+              "name": "胡萝卜",
+              "grams": 22
+            },
+            {
+              "fdc_id": 170000,
+              "name": "洋葱",
+              "grams": 18
+            },
+            {
+              "fdc_id": 173430,
+              "name": "黄油",
+              "grams": 5
+            },
+            {
+              "fdc_id": 169761,
+              "name": "炒面粉",
+              "grams": 5
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 4
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.4
+            }
+          ],
+          "cooked_yield": 0.84,
+          "serving_grams": 300
+        },
+        "notes": "按上海经典番茄牛肉罗宋汤配比(含黄油炒面 5 g + 5 g, 熟制率 0.84)计算"
+      },
+      "image_prompt": "One bowl (300g) of Shanghai-style Chinese borscht soup (罗宋汤): rich vibrant crimson-orange thick tomato-beef broth packed with diced tender beef, soft potato cubes, sweet orange carrots, shredded cabbage, and onions in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Borscht (Shanghai style)",
+        "aliases": [
+          "Shanghai borscht",
+          "Tomato beef borscht",
+          "Borscht"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Shanghai tomato beef soup with beef, potato, carrot, cabbage, and a little butter"
+      }
+    },
+    {
+      "key": "cream_mushroom_soup",
+      "name": "奶油蘑菇汤",
+      "aliases": [
+        "法式奶油蘑菇汤",
+        "奶油菌菇浓汤",
+        "蘑菇浓汤"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 250
+        },
+        {
+          "label": "1 小碗",
+          "grams": 180
+        }
+      ],
+      "popularity": 4,
+      "image": "cream_mushroom_soup.webp",
+      "note": "口蘑洋葱黄油炒香后加牛奶与淡奶油熬制浓汤",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 105
+            },
+            {
+              "ref": "milk",
+              "grams": 75
+            },
+            {
+              "fdc_id": 170859,
+              "name": "淡奶油",
+              "grams": 25
+            },
+            {
+              "fdc_id": 169251,
+              "name": "白口蘑",
+              "grams": 65
+            },
+            {
+              "fdc_id": 170000,
+              "name": "洋葱",
+              "grams": 20
+            },
+            {
+              "fdc_id": 173430,
+              "name": "无盐黄油",
+              "grams": 8
+            },
+            {
+              "fdc_id": 169761,
+              "name": "面粉",
+              "grams": 8
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.0
+            },
+            {
+              "fdc_id": 170931,
+              "name": "黑胡椒",
+              "grams": 0.5
+            }
+          ],
+          "cooked_yield": 0.85,
+          "serving_grams": 250
+        },
+        "notes": "按餐厅现熬奶油蘑菇浓汤配比(含黄油 8 g + 淡奶油 25 g, 熟制率 0.85)计算"
+      },
+      "image_prompt": "One bowl (250g) of velvety creamy white mushroom soup (奶油蘑菇汤): rich pale ivory-beige smooth cream soup studded with finely diced sauteed mushrooms, topped with a few pan-browned mushroom slices and tiny specks of cracked black pepper in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Cream of mushroom soup",
+        "aliases": [
+          "Creamy mushroom soup",
+          "French mushroom soup"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Button mushrooms and onion sauteed in butter, simmered with milk and cream"
+      }
+    },
+    {
+      "key": "pumpkin_cream_soup",
+      "name": "南瓜浓汤",
+      "aliases": [
+        "法式南瓜浓汤",
+        "奶油南瓜汤",
+        "南瓜羹"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 250
+        },
+        {
+          "label": "1 小碗",
+          "grams": 180
+        }
+      ],
+      "popularity": 4,
+      "image": "pumpkin_cream_soup.webp",
+      "note": "老南瓜与少量土豆洋葱打泥，加牛奶、淡奶油与少量黄油",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 168448,
+              "name": "南瓜",
+              "grams": 130
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 75
+            },
+            {
+              "ref": "milk",
+              "grams": 50
+            },
+            {
+              "fdc_id": 170859,
+              "name": "淡奶油",
+              "grams": 18
+            },
+            {
+              "fdc_id": 170026,
+              "name": "土豆",
+              "grams": 18
+            },
+            {
+              "fdc_id": 170000,
+              "name": "洋葱",
+              "grams": 12
+            },
+            {
+              "fdc_id": 173430,
+              "name": "无盐黄油",
+              "grams": 5
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.8
+            }
+          ],
+          "cooked_yield": 0.85,
+          "serving_grams": 250
+        },
+        "notes": "按餐厅现熬奶油南瓜浓汤配比(含淡奶油 18 g + 黄油 5 g, 熟制率 0.85)计算"
+      },
+      "image_prompt": "One bowl (250g) of silky smooth vibrant golden-orange creamy pumpkin soup (南瓜浓汤) finished with an elegant minimalist swirl of ivory heavy cream on the velvety surface in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Cream of pumpkin soup",
+        "aliases": [
+          "Creamy pumpkin soup",
+          "Pumpkin soup",
+          "Pumpkin puree soup"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Pureed pumpkin with a little potato, onion, milk, heavy cream, and butter"
+      }
+    },
+    {
+      "key": "corn_cream_soup",
+      "name": "玉米浓汤",
+      "aliases": [
+        "奶油玉米浓汤",
+        "法式玉米浓汤",
+        "甜玉米浓汤"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 250
+        },
+        {
+          "label": "1 小碗",
+          "grams": 180
+        }
+      ],
+      "popularity": 4,
+      "image": "corn_cream_soup.webp",
+      "note": "甜玉米粒打浆加牛奶、淡奶油与少量黄油面粉熬制",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169998,
+              "name": "甜玉米粒",
+              "grams": 95
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 90
+            },
+            {
+              "ref": "milk",
+              "grams": 65
+            },
+            {
+              "fdc_id": 170859,
+              "name": "淡奶油",
+              "grams": 18
+            },
+            {
+              "fdc_id": 173430,
+              "name": "无盐黄油",
+              "grams": 6
+            },
+            {
+              "fdc_id": 169761,
+              "name": "面粉",
+              "grams": 5
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 2
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.8
+            }
+          ],
+          "cooked_yield": 0.88,
+          "serving_grams": 250
+        },
+        "notes": "按西餐厅奶油甜玉米浓汤配比(熟制率 0.88)计算"
+      },
+      "image_prompt": "One bowl (250g) of velvety pale golden-yellow creamy sweet corn soup (玉米浓汤) with scattered whole tender bright yellow sweet corn kernels floating gently on top and a light pinch of cracked black pepper in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Cream of corn soup",
+        "aliases": [
+          "Creamy corn soup",
+          "Sweet corn chowder",
+          "Corn soup"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Blended sweet corn simmered with milk, heavy cream, and a little butter and flour"
+      }
+    },
+    {
+      "key": "tremella_lotus_soup",
+      "name": "银耳莲子羹",
+      "aliases": [
+        "冰糖银耳羹",
+        "红枣银耳莲子羹",
+        "银耳汤"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 300
+        },
+        {
+          "label": "1 小碗",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "tremella_lotus_soup.webp",
+      "note": "微甜清润甜羹，含泡发银耳、莲子、红枣与冰糖约 12 g/碗",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 275
+            },
+            {
+              "fdc_id": 168581,
+              "name": "干银耳/胶质菌",
+              "grams": 5
+            },
+            {
+              "fdc_id": 170149,
+              "name": "干莲子",
+              "grams": 10
+            },
+            {
+              "fdc_id": 168152,
+              "name": "红枣",
+              "grams": 8
+            },
+            {
+              "fdc_id": 173032,
+              "name": "枸杞",
+              "grams": 3
+            },
+            {
+              "fdc_id": 169655,
+              "name": "冰糖",
+              "grams": 12
+            }
+          ],
+          "cooked_yield": 0.95,
+          "serving_grams": 300
+        },
+        "notes": "按家常冰糖银耳莲子羹微甜配方(含冰糖 12 g, 干菌以 168581 近似, 熟制率 0.95)计算"
+      },
+      "image_prompt": "One bowl (300g) of Chinese sweet white snow fungus and lotus seed dessert soup (银耳莲子羹): glossy lightly thickened clear amber-tinted sweet syrup filled with translucent ruffled white tremella petals, creamy beige whole lotus seeds, red jujubes, and bright red goji berries in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Snow fungus and lotus seed soup",
+        "aliases": [
+          "Tremella lotus seed soup",
+          "White fungus sweet soup",
+          "Tremella soup"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Lightly sweet soup with soaked snow fungus, lotus seeds, dates, ~12 g rock sugar"
+      }
+    },
+    {
+      "key": "mung_bean_soup",
+      "name": "绿豆汤(微糖)",
+      "aliases": [
+        "绿豆汤",
+        "冰糖绿豆汤",
+        "消暑绿豆汤"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 300
+        },
+        {
+          "label": "1 杯",
+          "grams": 250
+        }
+      ],
+      "popularity": 5,
+      "image": "mung_bean_soup.webp",
+      "note": "含煮开花绿豆与汤汁，微甜（约含冰糖 10 g/碗）",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 250
+            },
+            {
+              "fdc_id": 174256,
+              "name": "干绿豆",
+              "grams": 30
+            },
+            {
+              "fdc_id": 169655,
+              "name": "冰糖",
+              "grams": 10
+            }
+          ],
+          "cooked_yield": 1.02,
+          "serving_grams": 300
+        },
+        "notes": "按家常微糖消暑绿豆汤整碗含豆含汤配比(干绿豆 30 g + 冰糖 10 g, 成品约 296 g)计算"
+      },
+      "image_prompt": "One bowl (300g) of chilled lightly sweetened Chinese mung bean soup (绿豆汤): translucent pale olive-amber sweet broth filled with plump simmered split green mung beans resting softly in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Mung bean soup (lightly sweetened)",
+        "aliases": [
+          "Sweet mung bean soup",
+          "Mung bean dessert soup",
+          "Mung bean soup"
+        ],
+        "units": [
+          "1 bowl",
+          "1 cup"
+        ],
+        "note": "Cooked mung beans with broth; lightly sweet (~10 g rock sugar per bowl)"
+      }
+    },
+    {
+      "key": "red_bean_barley_soup",
+      "name": "红豆薏米汤",
+      "aliases": [
+        "红豆薏米水",
+        "红豆薏仁汤",
+        "赤小豆薏米汤"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 300
+        },
+        {
+          "label": "1 小碗",
+          "grams": 220
+        }
+      ],
+      "popularity": 4,
+      "image": "red_bean_barley_soup.webp",
+      "note": "含煮熟红豆、薏米与汤汁，少糖（约含冰糖 6 g/碗）",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 245
+            },
+            {
+              "fdc_id": 173728,
+              "name": "熟红豆",
+              "grams": 45
+            },
+            {
+              "fdc_id": 170285,
+              "name": "熟薏米/大麦仁",
+              "grams": 35
+            },
+            {
+              "fdc_id": 169655,
+              "name": "冰糖",
+              "grams": 6
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 300
+        },
+        "notes": "按家常少糖红豆薏米汤整碗含豆米与汤汁配比(熟制率 0.92)计算"
+      },
+      "image_prompt": "One bowl (300g) of Chinese adzuki red bean and barley soup (红豆薏米汤): warm ruby-tinted clear broth holding plump cooked dark red adzuki beans and tender pearly white barley grains in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Red bean and barley soup",
+        "aliases": [
+          "Adzuki bean and Job's tears soup",
+          "Red bean coix seed soup"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Cooked red beans, Job's tears, and broth; lightly sweet (~6 g rock sugar/bowl)"
+      }
+    },
+    {
+      "key": "fermented_rice_balls",
+      "name": "酒酿圆子",
+      "aliases": [
+        "酒酿小圆子",
+        "醪糟汤圆",
+        "桂花酒酿圆子",
+        "醪糟小圆子"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 300
+        },
+        {
+          "label": "1 小碗",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "fermented_rice_balls.webp",
+      "note": "含甜酒酿、无馅糯米小圆子、少量蛋花与冰糖，酒精经煮沸已基本挥发",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 190
+            },
+            {
+              "fdc_id": 169711,
+              "name": "酒酿熟糯米",
+              "grams": 65
+            },
+            {
+              "fdc_id": 169714,
+              "name": "小圆子糯米粉",
+              "grams": 25
+            },
+            {
+              "fdc_id": 171287,
+              "name": "蛋花",
+              "grams": 15
+            },
+            {
+              "fdc_id": 169655,
+              "name": "冰糖",
+              "grams": 12
+            },
+            {
+              "fdc_id": 169698,
+              "name": "藕粉/淀粉",
+              "grams": 4
+            }
+          ],
+          "cooked_yield": 0.96,
+          "serving_grams": 300
+        },
+        "notes": "按江南甜品酒酿小圆子整碗配比(含无馅小圆子+酒酿糯米+微蛋花+冰糖, 熟制率 0.96)计算"
+      },
+      "image_prompt": "One bowl (300g) of sweet Chinese fermented rice wine soup with mini glutinous rice balls (酒酿圆子): softly thickened translucent sweet broth brimming with tiny glossy snow-white mochi pearls, tender fermented rice grains, wispy egg flower ribbons, and a delicate sprinkle of golden osmanthus blossoms in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Sweet fermented rice with glutinous rice balls",
+        "aliases": [
+          "Jiuniang yuanzi",
+          "Fermented rice soup",
+          "Laozao tangyuan"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Sweet rice wine, plain glutinous balls, egg drop, rock sugar; alcohol boiled off"
+      }
+    },
+    {
+      "key": "pear_rock_sugar_soup",
+      "name": "冰糖雪梨汤",
+      "aliases": [
+        "冰糖炖雪梨",
+        "冰糖雪梨",
+        "雪梨银耳汤"
+      ],
+      "category": "soup",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 300
+        },
+        {
+          "label": "1 小碗",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "pear_rock_sugar_soup.webp",
+      "note": "含炖软雪梨块与甜汤汁，含冰糖约 12 g/碗",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 195
+            },
+            {
+              "fdc_id": 168177,
+              "name": "雪梨",
+              "grams": 110
+            },
+            {
+              "fdc_id": 169655,
+              "name": "冰糖",
+              "grams": 12
+            },
+            {
+              "fdc_id": 173032,
+              "name": "枸杞",
+              "grams": 3
+            }
+          ],
+          "cooked_yield": 0.94,
+          "serving_grams": 300
+        },
+        "notes": "按家常冰糖炖雪梨整碗含果肉与汤汁配比(熟制率 0.94)计算"
+      },
+      "image_prompt": "One bowl (300g) of Chinese rock-sugar stewed Asian pear soup (冰糖雪梨汤): crystal-clear pale honey-gold sweet broth holding tender translucent ivory pear chunks and a few bright red goji berries in a minimalist matte white ceramic soup bowl.",
+      "en": {
+        "name": "Stewed pear with rock sugar",
+        "aliases": [
+          "Rock sugar pear soup",
+          "Chinese pear dessert soup"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Stewed tender pear chunks and sweet broth; ~12 g rock sugar per bowl"
+      }
+    }
+  ]
+}

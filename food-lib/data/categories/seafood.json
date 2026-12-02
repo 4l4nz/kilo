@@ -1,0 +1,2145 @@
+{
+  "category": "seafood",
+  "items": [
+    {
+      "key": "salmon",
+      "name": "三文鱼(熟)",
+      "aliases": [
+        "三文鱼",
+        "煎三文鱼",
+        "烤三文鱼",
+        "熟三文鱼"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 100
+        },
+        {
+          "label": "1 份",
+          "grams": 150
+        }
+      ],
+      "popularity": 5,
+      "image": "salmon.webp",
+      "image_prompt": "One pan-seared golden-crusted cooked Atlantic salmon fillet (100g) showing flaky coral-orange flesh centered on a minimalist round matte white ceramic plate.",
+      "note": "无额外大量烹调用油熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 175168,
+        "notes": "USDA SR Legacy 养殖大西洋熟三文鱼"
+      },
+      "en": {
+        "name": "Salmon (cooked)",
+        "aliases": [
+          "Cooked salmon",
+          "Pan-seared salmon",
+          "Salmon"
+        ],
+        "units": [
+          "1 fillet",
+          "1 serving"
+        ],
+        "note": "Cooked weight without heavy added oil"
+      }
+    },
+    {
+      "key": "salmon_raw",
+      "name": "三文鱼(生)",
+      "aliases": [
+        "三文鱼刺身",
+        "生三文鱼",
+        "挪威三文鱼(生)"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 片",
+          "grams": 20
+        }
+      ],
+      "popularity": 4,
+      "image": "salmon_raw.webp",
+      "image_prompt": "One fresh raw boneless Atlantic salmon fillet portion (100g, vibrant orange flesh with clean white marbling stripes, cut into neat thick sashimi-ready rectangular block and a few clean slices) centered on a minimalist round matte white ceramic plate.",
+      "note": "养殖大西洋三文鱼去骨生鱼肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 175167,
+        "notes": "USDA SR Legacy 养殖大西洋生三文鱼(国内市售主流)"
+      },
+      "en": {
+        "name": "Salmon (raw)",
+        "aliases": [
+          "Salmon sashimi",
+          "Raw salmon",
+          "Atlantic salmon (raw)"
+        ],
+        "units": [
+          "1 serving",
+          "1 slice"
+        ],
+        "note": "Boneless raw farmed Atlantic salmon flesh"
+      }
+    },
+    {
+      "key": "fish_white",
+      "name": "清蒸鱼",
+      "aliases": [
+        "清蒸白鱼",
+        "清蒸鲈鱼",
+        "蒸鱼"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "1 条(可食)",
+          "grams": 250
+        }
+      ],
+      "popularity": 5,
+      "image": "fish_white.webp",
+      "image_prompt": "One serving (150g) of delicate Chinese steamed white sea bass fillet topped with fine julienned ginger and green scallion shreds in light clear soy broth on a minimalist round matte white ceramic plate.",
+      "note": "去骨刺可食鱼肉，少量蒸鱼豉油",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173694,
+        "notes": "USDA SR Legacy 熟鲈鱼肉(清蒸白肉鱼典型值)"
+      },
+      "en": {
+        "name": "Steamed white fish",
+        "aliases": [
+          "Steamed sea bass",
+          "Steamed fish",
+          "Cantonese steamed fish"
+        ],
+        "units": [
+          "1 serving",
+          "1 whole (edible)"
+        ],
+        "note": "Boneless edible flesh with a splash of steamed fish soy sauce"
+      }
+    },
+    {
+      "key": "cod_raw",
+      "name": "鳕鱼(生)",
+      "aliases": [
+        "生鳕鱼",
+        "真鳕鱼(生)"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 120
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "cod_raw.webp",
+      "image_prompt": "One fresh raw translucent white boneless Atlantic cod fillet (120g) centered on a minimalist round matte white ceramic plate.",
+      "note": "去骨生鱼肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171955,
+        "notes": "USDA SR Legacy 生大西洋鳕鱼"
+      },
+      "en": {
+        "name": "Cod (raw)",
+        "aliases": [
+          "Raw cod",
+          "Atlantic cod (raw)",
+          "Cod fillet (raw)"
+        ],
+        "units": [
+          "1 fillet",
+          "1 serving"
+        ],
+        "note": "Boneless raw fish flesh"
+      }
+    },
+    {
+      "key": "cod_cooked",
+      "name": "鳕鱼(熟)",
+      "aliases": [
+        "鳕鱼",
+        "清蒸鳕鱼",
+        "煎鳕鱼"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 100
+        },
+        {
+          "label": "1 份",
+          "grams": 120
+        }
+      ],
+      "popularity": 4,
+      "image": "cod_cooked.webp",
+      "image_prompt": "One tender flaky cooked snow-white Atlantic cod fillet (100g) centered on a minimalist round matte white ceramic plate.",
+      "note": "去骨熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171956,
+        "notes": "USDA SR Legacy 熟大西洋鳕鱼"
+      },
+      "en": {
+        "name": "Cod (cooked)",
+        "aliases": [
+          "Cod",
+          "Steamed cod",
+          "Pan-seared cod",
+          "Cod fillet"
+        ],
+        "units": [
+          "1 fillet",
+          "1 serving"
+        ],
+        "note": "Boneless cooked weight"
+      }
+    },
+    {
+      "key": "basa_raw",
+      "name": "巴沙鱼(生)",
+      "aliases": [
+        "生巴沙鱼",
+        "巴沙鱼柳(生)"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 150
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 5,
+      "image": "basa_raw.webp",
+      "image_prompt": "One fresh raw pale white boneless basa fish fillet (150g) centered on a minimalist round matte white ceramic plate.",
+      "note": "去刺冻巴沙鱼柳生重（含常规保水工艺）",
+      "source": {
+        "quality": "estimated",
+        "method": "estimate",
+        "per100": {
+          "kcal": 82,
+          "protein": 14.5,
+          "carbs": 0.0,
+          "fat": 2.6,
+          "fiber": 0.0,
+          "sugar": 0.0,
+          "sodium": 280
+        },
+        "notes": "USDA 无越南巴沙鱼柳(Pangasius)官方条目; 依据公开水产成分研究(Food Sci Nutr 2015, 冻巴沙鱼柳蛋白 12.5–14.5 g/100 g)与常见市售冻鱼柳营养区间估算"
+      },
+      "en": {
+        "name": "Basa fish (raw)",
+        "aliases": [
+          "Pangasius (raw)",
+          "Swai fillet (raw)",
+          "Raw basa fillet"
+        ],
+        "units": [
+          "1 fillet",
+          "1 serving"
+        ],
+        "note": "Boneless frozen basa fillet raw weight (standard water-glazed)"
+      }
+    },
+    {
+      "key": "basa_cooked",
+      "name": "巴沙鱼(熟)",
+      "aliases": [
+        "巴沙鱼",
+        "水煮巴沙鱼",
+        "煎巴沙鱼"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 120
+        },
+        {
+          "label": "1 块",
+          "grams": 100
+        }
+      ],
+      "popularity": 5,
+      "image": "basa_cooked.webp",
+      "image_prompt": "One cooked tender flaky white boneless basa fish fillet (120g) neatly centered on a minimalist round matte white ceramic plate.",
+      "note": "去刺巴沙鱼柳熟重",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "basa_raw",
+              "grams": 130
+            }
+          ],
+          "cooked_yield": 0.77,
+          "serving_grams": 100
+        },
+        "notes": "由生巴沙鱼柳按水煮/清蒸出品率 0.77 计算"
+      },
+      "en": {
+        "name": "Basa fish (cooked)",
+        "aliases": [
+          "Pangasius (cooked)",
+          "Swai fillet (cooked)",
+          "Basa fillet"
+        ],
+        "units": [
+          "1 serving",
+          "1 fillet"
+        ],
+        "note": "Boneless cooked basa fillet"
+      }
+    },
+    {
+      "key": "sea_bass_raw",
+      "name": "鲈鱼(生)",
+      "aliases": [
+        "生鲈鱼",
+        "海鲈鱼(生)"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        }
+      ],
+      "popularity": 4,
+      "image": "sea_bass_raw.webp",
+      "image_prompt": "One fresh raw skin-on white sea bass fillet (150g) centered on a minimalist round matte white ceramic plate.",
+      "note": "去骨生鱼肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 175142,
+        "notes": "USDA SR Legacy 生海鲈鱼"
+      },
+      "en": {
+        "name": "Sea bass (raw)",
+        "aliases": [
+          "Raw sea bass",
+          "Bass fillet (raw)"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Boneless raw fish flesh"
+      }
+    },
+    {
+      "key": "carp_raw",
+      "name": "草鱼(生)",
+      "aliases": [
+        "生草鱼",
+        "鲫鱼(生)"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        }
+      ],
+      "popularity": 3,
+      "image": "carp_raw.webp",
+      "image_prompt": "Fresh raw pale-pink freshwater grass carp fillet chunks (150g) centered on a minimalist round matte white ceramic plate.",
+      "note": "去骨生鱼肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171952,
+        "notes": "USDA SR Legacy 生鲤/草鱼肉"
+      },
+      "en": {
+        "name": "Grass carp (raw)",
+        "aliases": [
+          "Raw carp",
+          "Carp (raw)",
+          "Crucian carp (raw)"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Boneless raw fish flesh"
+      }
+    },
+    {
+      "key": "carp_cooked",
+      "name": "草鱼(熟)",
+      "aliases": [
+        "草鱼",
+        "鲫鱼(熟)",
+        "鲤鱼(熟)"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        }
+      ],
+      "popularity": 3,
+      "image": "carp_cooked.webp",
+      "image_prompt": "Cooked tender poached freshwater fish fillet pieces (150g) centered on a minimalist round matte white ceramic plate.",
+      "note": "去骨刺熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174185,
+        "notes": "USDA SR Legacy 熟鲤/草鱼肉"
+      },
+      "en": {
+        "name": "Grass carp (cooked)",
+        "aliases": [
+          "Carp (cooked)",
+          "Crucian carp (cooked)",
+          "Grass carp"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Boneless cooked weight"
+      }
+    },
+    {
+      "key": "yellow_croaker_raw",
+      "name": "黄花鱼(生)",
+      "aliases": [
+        "小黄鱼(生)",
+        "大黄鱼(生)"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 条(可食)",
+          "grams": 120
+        }
+      ],
+      "popularity": 3,
+      "image": "yellow_croaker_raw.webp",
+      "image_prompt": "One fresh raw cleaned silver-gold yellow croaker fish fillet (120g) on a minimalist round matte white ceramic plate.",
+      "note": "去骨可食生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174192,
+        "notes": "USDA SR Legacy 生黄花鱼肉"
+      },
+      "en": {
+        "name": "Yellow croaker (raw)",
+        "aliases": [
+          "Raw yellow croaker",
+          "Small yellow croaker (raw)"
+        ],
+        "units": [
+          "1 whole (edible)"
+        ],
+        "note": "Boneless edible raw weight"
+      }
+    },
+    {
+      "key": "yellow_croaker_cooked",
+      "name": "黄花鱼(熟)",
+      "aliases": [
+        "黄花鱼",
+        "小黄鱼(熟)",
+        "香煎黄花鱼"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 条(可食)",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "yellow_croaker_cooked.webp",
+      "image_prompt": "One crisp golden pan-fried whole yellow croaker fish (100g edible) neatly centered on a minimalist round matte white ceramic plate.",
+      "note": "去骨可食肉，少油香煎",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 174192,
+              "name": "生黄花鱼肉",
+              "grams": 120
+            },
+            {
+              "fdc_id": 171411,
+              "name": "植物油",
+              "grams": 5
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.6
+            }
+          ],
+          "cooked_yield": 0.8,
+          "serving_grams": 100
+        },
+        "notes": "少油香煎黄花鱼(用油 5 g, 熟制率 0.80)"
+      },
+      "en": {
+        "name": "Yellow croaker (cooked)",
+        "aliases": [
+          "Yellow croaker",
+          "Pan-fried yellow croaker",
+          "Small yellow croaker"
+        ],
+        "units": [
+          "1 whole (edible)"
+        ],
+        "note": "Boneless edible flesh, lightly pan-seared"
+      }
+    },
+    {
+      "key": "pompano_raw",
+      "name": "鲳鱼(生)",
+      "aliases": [
+        "金鲳鱼(生)",
+        "白鲳鱼(生)"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        }
+      ],
+      "popularity": 3,
+      "image": "pompano_raw.webp",
+      "image_prompt": "Fresh raw silvery-white pompano fish fillet (150g) centered on a minimalist round matte white ceramic plate.",
+      "note": "去骨生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173682,
+        "notes": "USDA SR Legacy 生鲳鱼肉"
+      },
+      "en": {
+        "name": "Pompano (raw)",
+        "aliases": [
+          "Pomfret (raw)",
+          "Golden pompano (raw)",
+          "Silver pomfret (raw)"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Boneless raw weight"
+      }
+    },
+    {
+      "key": "pompano_cooked",
+      "name": "鲳鱼(熟)",
+      "aliases": [
+        "鲳鱼",
+        "清蒸鲳鱼",
+        "金鲳鱼(熟)"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 120
+        }
+      ],
+      "popularity": 3,
+      "image": "pompano_cooked.webp",
+      "image_prompt": "One cooked tender steamed white pompano fish portion (120g edible) on a minimalist round matte white ceramic plate.",
+      "note": "去骨熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173683,
+        "notes": "USDA SR Legacy 熟鲳鱼肉"
+      },
+      "en": {
+        "name": "Pompano (cooked)",
+        "aliases": [
+          "Pomfret (cooked)",
+          "Steamed pompano",
+          "Pomfret"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Boneless cooked weight"
+      }
+    },
+    {
+      "key": "sole_raw",
+      "name": "龙利鱼(生)",
+      "aliases": [
+        "生龙利鱼",
+        "比目鱼(生)"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 120
+        }
+      ],
+      "popularity": 3,
+      "image": "sole_raw.webp",
+      "image_prompt": "One fresh raw thin white boneless sole fish fillet (120g) centered on a minimalist round matte white ceramic plate.",
+      "note": "去刺鱼柳生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174196,
+        "notes": "USDA SR Legacy 生比目/龙利鱼肉"
+      },
+      "en": {
+        "name": "Sole fish (raw)",
+        "aliases": [
+          "Flounder (raw)",
+          "Sole fillet (raw)",
+          "Raw sole"
+        ],
+        "units": [
+          "1 fillet"
+        ],
+        "note": "Boneless raw fillet weight"
+      }
+    },
+    {
+      "key": "sole_cooked",
+      "name": "龙利鱼(熟)",
+      "aliases": [
+        "龙利鱼",
+        "比目鱼(熟)",
+        "煎龙利鱼"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "sole_cooked.webp",
+      "image_prompt": "One delicate cooked flaky white sole fillet (100g) centered on a minimalist round matte white ceramic plate.",
+      "note": "去刺熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174197,
+        "notes": "USDA SR Legacy 熟比目/龙利鱼肉"
+      },
+      "en": {
+        "name": "Sole fish (cooked)",
+        "aliases": [
+          "Sole fillet",
+          "Flounder (cooked)",
+          "Pan-seared sole"
+        ],
+        "units": [
+          "1 fillet"
+        ],
+        "note": "Boneless cooked weight"
+      }
+    },
+    {
+      "key": "tuna_canned_water",
+      "name": "金枪鱼罐头(水浸)",
+      "aliases": [
+        "水浸金枪鱼",
+        "金枪鱼罐头",
+        "吞拿鱼罐头"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 罐(沥干)",
+          "grams": 110
+        },
+        {
+          "label": "1 份",
+          "grams": 80
+        }
+      ],
+      "popularity": 5,
+      "image": "tuna_canned_water.webp",
+      "image_prompt": "A neat pile (110g) of flaky pale pink water-packed canned tuna chunks drained cleanly in a small minimalist matte white ceramic bowl.",
+      "note": "沥干水分固形物",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171986,
+        "notes": "USDA SR Legacy 水浸淡味金枪鱼罐头沥干固形物"
+      },
+      "en": {
+        "name": "Tuna (canned, in water)",
+        "aliases": [
+          "Canned tuna",
+          "Canned tuna in water",
+          "Tuna in brine"
+        ],
+        "units": [
+          "1 can (drained)",
+          "1 serving"
+        ],
+        "note": "Drained solids only"
+      }
+    },
+    {
+      "key": "tuna_raw",
+      "name": "金枪鱼(生)",
+      "aliases": [
+        "金枪鱼刺身",
+        "蓝鳍金枪鱼(生)"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "5 片",
+          "grams": 75
+        }
+      ],
+      "popularity": 4,
+      "image": "tuna_raw.webp",
+      "image_prompt": "Five neat thick ruby-red raw sashimi slices of fresh bluefin tuna (100g) fanned cleanly on a minimalist round matte white ceramic plate.",
+      "note": "生鱼肉刺身",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173706,
+        "notes": "USDA SR Legacy 生鲜金枪鱼"
+      },
+      "en": {
+        "name": "Tuna (raw)",
+        "aliases": [
+          "Tuna sashimi",
+          "Raw tuna",
+          "Bluefin tuna (raw)"
+        ],
+        "units": [
+          "1 serving",
+          "5 slices"
+        ],
+        "note": "Raw sashimi-grade fish flesh"
+      }
+    },
+    {
+      "key": "mackerel_raw",
+      "name": "鲭鱼(生)",
+      "aliases": [
+        "青花鱼(生)",
+        "鲐鱼(生)"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 120
+        }
+      ],
+      "popularity": 3,
+      "image": "mackerel_raw.webp",
+      "image_prompt": "One fresh raw silver-skinned Atlantic mackerel fillet (120g) centered on a minimalist round matte white ceramic plate.",
+      "note": "去骨生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 175119,
+        "notes": "USDA SR Legacy 生大西洋鲭鱼"
+      },
+      "en": {
+        "name": "Mackerel (raw)",
+        "aliases": [
+          "Raw mackerel",
+          "Atlantic mackerel (raw)",
+          "Saba (raw)"
+        ],
+        "units": [
+          "1 fillet"
+        ],
+        "note": "Boneless raw weight"
+      }
+    },
+    {
+      "key": "mackerel_cooked",
+      "name": "烤鲭鱼",
+      "aliases": [
+        "烤青花鱼",
+        "盐烤鲭鱼",
+        "鲭鱼(熟)"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "mackerel_cooked.webp",
+      "image_prompt": "One crispy-skinned salt-grilled Japanese mackerel fillet (烤青花鱼, 100g) with golden char marks centered on a minimalist round matte white ceramic plate.",
+      "note": "去骨熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 175120,
+        "notes": "USDA SR Legacy 烤熟大西洋鲭鱼"
+      },
+      "en": {
+        "name": "Grilled mackerel",
+        "aliases": [
+          "Salt-grilled mackerel",
+          "Mackerel (cooked)",
+          "Saba shioyaki"
+        ],
+        "units": [
+          "1 fillet"
+        ],
+        "note": "Boneless cooked weight"
+      }
+    },
+    {
+      "key": "eel_roasted",
+      "name": "烤鳗鱼",
+      "aliases": [
+        "蒲烧鳗鱼",
+        "鳗鱼(熟)"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "半条",
+          "grams": 120
+        }
+      ],
+      "popularity": 4,
+      "image": "eel_roasted.webp",
+      "image_prompt": "Glossy amber-brown glazed roasted Japanese unagi eel fillet slices (烤鳗鱼, 100g) topped with a tiny pinch of white sesame seeds on a minimalist round matte white ceramic plate.",
+      "note": "去骨烤熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174194,
+        "notes": "USDA SR Legacy 烤熟鳗鱼"
+      },
+      "en": {
+        "name": "Roasted eel (unagi)",
+        "aliases": [
+          "Unagi",
+          "Kabayaki eel",
+          "Grilled eel",
+          "Eel (cooked)"
+        ],
+        "units": [
+          "1 serving",
+          "½ fillet"
+        ],
+        "note": "Boneless roasted weight"
+      }
+    },
+    {
+      "key": "hairtail_cooked",
+      "name": "带鱼(熟)",
+      "aliases": [
+        "带鱼",
+        "清蒸带鱼",
+        "带鱼段"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "3 段",
+          "grams": 90
+        }
+      ],
+      "popularity": 4,
+      "image": "hairtail_cooked.webp",
+      "image_prompt": "Three tender steamed silver-skinned hairtail fish segments (带鱼, 90g edible) neatly arranged on a minimalist round matte white ceramic plate.",
+      "note": "去骨可食肉，清蒸熟重",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173673,
+              "name": "去骨带鱼肉(生, 马鲛近缘白肉鱼)",
+              "grams": 125
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.6
+            }
+          ],
+          "cooked_yield": 0.8,
+          "serving_grams": 100
+        },
+        "notes": "与红烧/香煎带鱼统一采用低脂马鲛近缘鱼 173673 按清蒸出品率 0.80 计算"
+      },
+      "en": {
+        "name": "Hairtail fish (cooked)",
+        "aliases": [
+          "Beltfish (cooked)",
+          "Steamed hairtail",
+          "Cutlassfish (cooked)"
+        ],
+        "units": [
+          "1 serving",
+          "3 pieces"
+        ],
+        "note": "Boneless edible flesh, steamed weight"
+      }
+    },
+    {
+      "key": "catfish_raw",
+      "name": "黑鱼(生)",
+      "aliases": [
+        "鲶鱼(生)",
+        "生鱼片(生)"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        }
+      ],
+      "popularity": 3,
+      "image": "catfish_raw.webp",
+      "image_prompt": "Fresh raw translucent pale-white boneless sliced freshwater fish fillets (黑鱼片, 150g) arranged on a minimalist round matte white ceramic plate.",
+      "note": "去骨生鱼肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174186,
+        "notes": "USDA SR Legacy 生淡水白肉鱼(鲶/黑鱼相近)"
+      },
+      "en": {
+        "name": "Snakehead fish (raw)",
+        "aliases": [
+          "Catfish (raw)",
+          "Black fish (raw)",
+          "Freshwater white fish (raw)"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Boneless raw fish flesh"
+      }
+    },
+    {
+      "key": "sardine_canned",
+      "name": "沙丁鱼(油浸)",
+      "aliases": [
+        "沙丁鱼罐头"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 85
+        }
+      ],
+      "popularity": 3,
+      "image": "sardine_canned.webp",
+      "image_prompt": "Four glossy silver-brown drained canned sardines neatly laid parallel on a minimalist round matte white ceramic plate.",
+      "note": "沥油后可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 175139,
+        "notes": "USDA SR Legacy 油浸沥干沙丁鱼罐头"
+      },
+      "en": {
+        "name": "Sardines (canned, in oil)",
+        "aliases": [
+          "Canned sardines",
+          "Sardines in oil",
+          "Sardines"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Drained edible portion"
+      }
+    },
+    {
+      "key": "crab_stick",
+      "name": "蟹柳",
+      "aliases": [
+        "模拟蟹肉",
+        "蟹味棒",
+        "蟹肉棒"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 60
+        },
+        {
+          "label": "3 根",
+          "grams": 50
+        }
+      ],
+      "popularity": 4,
+      "image": "crab_stick.webp",
+      "image_prompt": "Four neatly stacked red-and-white surimi imitation crab sticks (蟹柳, 60g) on a minimalist round matte white ceramic plate.",
+      "note": "即食或火锅用模拟蟹柳",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174203,
+        "notes": "USDA SR Legacy 鱼糜制模拟蟹肉棒"
+      },
+      "en": {
+        "name": "Imitation crab sticks",
+        "aliases": [
+          "Crab stick",
+          "Surimi",
+          "Kanikama",
+          "Seafood sticks"
+        ],
+        "units": [
+          "1 serving",
+          "3 sticks"
+        ],
+        "note": "Ready-to-eat or hot pot surimi imitation crab"
+      }
+    },
+    {
+      "key": "fish_ball",
+      "name": "鱼丸",
+      "aliases": [
+        "潮汕鱼丸",
+        "包心鱼丸",
+        "鱼蛋"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "5 个",
+          "grams": 80
+        }
+      ],
+      "popularity": 4,
+      "image": "fish_ball.webp",
+      "image_prompt": "Five plump bouncy snow-white boiled Chinese fish balls (鱼丸, 80g) neatly arranged in a small minimalist matte white ceramic bowl.",
+      "note": "水煮熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173702,
+        "notes": "USDA SR Legacy 鱼糜制品/纯鱼丸"
+      },
+      "en": {
+        "name": "Fish balls",
+        "aliases": [
+          "Chaoshan fish balls",
+          "Boiled fish balls",
+          "Fish ball"
+        ],
+        "units": [
+          "1 serving",
+          "5 balls"
+        ],
+        "note": "Boiled cooked weight"
+      }
+    },
+    {
+      "key": "shrimp",
+      "name": "虾仁(熟)",
+      "aliases": [
+        "虾仁",
+        "基围虾(熟)",
+        "水煮虾",
+        "白灼虾仁",
+        "虾"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "10 只",
+          "grams": 80
+        }
+      ],
+      "popularity": 5,
+      "image": "shrimp.webp",
+      "image_prompt": "Ten plump curled coral-pink cooked peeled shrimp (虾仁, 100g) neatly arranged on a minimalist round matte white ceramic plate.",
+      "note": "去壳去虾线可食肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 175180,
+        "notes": "USDA SR Legacy 水煮熟虾仁"
+      },
+      "en": {
+        "name": "Shrimp (cooked)",
+        "aliases": [
+          "Cooked shrimp",
+          "Boiled shrimp",
+          "Prawns (cooked)",
+          "Shrimp"
+        ],
+        "units": [
+          "1 serving",
+          "10 pieces"
+        ],
+        "note": "Peeled and deveined edible meat"
+      }
+    },
+    {
+      "key": "shrimp_raw",
+      "name": "虾仁(生)",
+      "aliases": [
+        "生虾仁",
+        "大虾(生)",
+        "基围虾(生)"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "10 只",
+          "grams": 100
+        }
+      ],
+      "popularity": 5,
+      "image": "shrimp_raw.webp",
+      "image_prompt": "Ten fresh raw translucent gray-blue peeled shrimp (生虾仁, 100g) neatly arranged on a minimalist round matte white ceramic plate.",
+      "note": "去壳去虾线生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 175179,
+        "notes": "USDA SR Legacy 新鲜生虾仁"
+      },
+      "en": {
+        "name": "Shrimp (raw)",
+        "aliases": [
+          "Raw shrimp",
+          "Prawns (raw)",
+          "Peeled raw shrimp"
+        ],
+        "units": [
+          "1 serving",
+          "10 pieces"
+        ],
+        "note": "Peeled and deveined raw weight"
+      }
+    },
+    {
+      "key": "crayfish_cooked",
+      "name": "小龙虾(熟)",
+      "aliases": [
+        "小龙虾",
+        "清水小龙虾",
+        "小龙虾仁"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份(净肉)",
+          "grams": 100
+        },
+        {
+          "label": "10 只(净肉)",
+          "grams": 80
+        }
+      ],
+      "popularity": 4,
+      "image": "crayfish_cooked.webp",
+      "image_prompt": "Ten bright red boiled Chinese crayfish (小龙虾) neatly arranged in a clean minimalist matte white ceramic shallow bowl-plate.",
+      "note": "仅计去壳可食虾尾肉重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 175170,
+        "notes": "USDA SR Legacy 养殖煮熟小龙虾净肉"
+      },
+      "en": {
+        "name": "Crayfish (cooked)",
+        "aliases": [
+          "Crawfish (cooked)",
+          "Crayfish tail meat",
+          "Boiled crayfish"
+        ],
+        "units": [
+          "1 serving (meat)",
+          "10 tails (meat)"
+        ],
+        "note": "Shelled edible tail meat only"
+      }
+    },
+    {
+      "key": "lobster_cooked",
+      "name": "龙虾(熟)",
+      "aliases": [
+        "波士顿龙虾(熟)",
+        "大龙虾"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份(净肉)",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "lobster_cooked.webp",
+      "image_prompt": "One generous serving (100g) of plump white-and-red cooked lobster tail meat neatly sliced on a minimalist round matte white ceramic plate.",
+      "note": "去壳可食肉重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174209,
+        "notes": "USDA SR Legacy 水煮龙虾净肉"
+      },
+      "en": {
+        "name": "Lobster (cooked)",
+        "aliases": [
+          "Lobster meat",
+          "Boiled lobster",
+          "Boston lobster (cooked)"
+        ],
+        "units": [
+          "1 serving (meat)"
+        ],
+        "note": "Shelled edible meat only"
+      }
+    },
+    {
+      "key": "dried_shrimp",
+      "name": "虾皮",
+      "aliases": [
+        "海米",
+        "虾米(干)",
+        "淡干虾皮"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 撮",
+          "grams": 10
+        },
+        {
+          "label": "1 勺",
+          "grams": 15
+        }
+      ],
+      "popularity": 4,
+      "image": "dried_shrimp.webp",
+      "image_prompt": "A small neat mound (15g) of pale-orange translucent dried baby shrimp (虾皮) in a tiny minimalist matte white ceramic dish.",
+      "note": "干制品",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2706366,
+        "notes": "USDA Survey 干虾仁/淡干虾皮"
+      },
+      "en": {
+        "name": "Dried baby shrimp (xiapi)",
+        "aliases": [
+          "Dried shrimp",
+          "Xiapi",
+          "Haimi",
+          "Dried tiny shrimp"
+        ],
+        "units": [
+          "1 pinch",
+          "1 tablespoon"
+        ],
+        "note": "Dried product"
+      }
+    },
+    {
+      "key": "crab_cooked",
+      "name": "大闸蟹(熟)",
+      "aliases": [
+        "螃蟹(熟)",
+        "河蟹(熟)",
+        "清蒸大闸蟹"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 只(可食)",
+          "grams": 65
+        },
+        {
+          "label": "1 份(净肉)",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "crab_cooked.webp",
+      "image_prompt": "One steamed bright orange-red Chinese hairy crab (大闸蟹) neatly opened to show sweet white meat and golden roe on a minimalist round matte white ceramic plate.",
+      "note": "仅计去壳可食蟹肉重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174205,
+        "notes": "USDA SR Legacy 清蒸螃蟹可食肉"
+      },
+      "en": {
+        "name": "Hairy crab (cooked)",
+        "aliases": [
+          "Chinese mitten crab",
+          "Steamed hairy crab",
+          "River crab"
+        ],
+        "units": [
+          "1 crab (edible)",
+          "1 serving (meat)"
+        ],
+        "note": "Shelled edible crab meat only"
+      }
+    },
+    {
+      "key": "swimming_crab_cooked",
+      "name": "梭子蟹(熟)",
+      "aliases": [
+        "清蒸梭子蟹",
+        "海蟹(熟)"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 只(可食)",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "swimming_crab_cooked.webp",
+      "image_prompt": "One halved steamed orange-red swimming sea crab showing plump white crab meat on a minimalist round matte white ceramic plate.",
+      "note": "仅计去壳可食蟹肉重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172007,
+        "notes": "USDA SR Legacy 清蒸海蟹可食肉"
+      },
+      "en": {
+        "name": "Swimming crab (cooked)",
+        "aliases": [
+          "Blue crab (cooked)",
+          "Steamed swimming crab",
+          "Sea crab (cooked)"
+        ],
+        "units": [
+          "1 crab (edible)"
+        ],
+        "note": "Shelled edible crab meat only"
+      }
+    },
+    {
+      "key": "king_crab_cooked",
+      "name": "帝王蟹腿(熟)",
+      "aliases": [
+        "雪蟹腿(熟)",
+        "蟹腿肉"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份(净肉)",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "king_crab_cooked.webp",
+      "image_prompt": "Two red-and-white steamed king crab leg sections with tender white meat exposed neatly on a minimalist round matte white ceramic plate.",
+      "note": "仅计去壳可食肉重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174202,
+        "notes": "USDA SR Legacy 清蒸帝王蟹腿可食肉"
+      },
+      "en": {
+        "name": "King crab legs (cooked)",
+        "aliases": [
+          "King crab meat",
+          "Snow crab legs (cooked)",
+          "Crab leg meat"
+        ],
+        "units": [
+          "1 serving (meat)"
+        ],
+        "note": "Shelled edible meat only"
+      }
+    },
+    {
+      "key": "mantis_shrimp_cooked",
+      "name": "皮皮虾(熟)",
+      "aliases": [
+        "虾爬子(熟)",
+        "濑尿虾(熟)",
+        "清蒸皮皮虾"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份(净肉)",
+          "grams": 100
+        },
+        {
+          "label": "5 只(净肉)",
+          "grams": 75
+        }
+      ],
+      "popularity": 4,
+      "image": "mantis_shrimp_cooked.webp",
+      "image_prompt": "Five steamed pale-violet mantis shrimp (皮皮虾) neatly arranged on a minimalist round matte white ceramic plate.",
+      "note": "仅计去壳可食肉重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 175180,
+        "notes": "USDA SR Legacy 熟甲壳类虾肉(与皮皮虾净肉营养一致)"
+      },
+      "en": {
+        "name": "Mantis shrimp (cooked)",
+        "aliases": [
+          "Steamed mantis shrimp",
+          "Mantis shrimp",
+          "Pipixia"
+        ],
+        "units": [
+          "1 serving (meat)",
+          "5 pieces (meat)"
+        ],
+        "note": "Shelled edible meat only"
+      }
+    },
+    {
+      "key": "prawn_fried",
+      "name": "天妇罗炸虾",
+      "aliases": [
+        "炸虾",
+        "凤尾虾"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "2 只",
+          "grams": 60
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "prawn_fried.webp",
+      "image_prompt": "Three crisp golden light-battered tempura fried prawns with red tails neatly arranged on a minimalist round matte white ceramic plate.",
+      "note": "裹粉油炸熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171970,
+        "notes": "USDA SR Legacy 裹粉油炸大虾"
+      },
+      "en": {
+        "name": "Shrimp tempura",
+        "aliases": [
+          "Tempura prawns",
+          "Fried shrimp",
+          "Deep-fried prawns"
+        ],
+        "units": [
+          "2 pieces",
+          "1 serving"
+        ],
+        "note": "Battered and deep-fried cooked weight"
+      }
+    },
+    {
+      "key": "shrimp_ball",
+      "name": "虾滑(熟)",
+      "aliases": [
+        "火锅虾滑",
+        "手打虾滑"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "5 颗",
+          "grams": 75
+        }
+      ],
+      "popularity": 4,
+      "image": "shrimp_ball.webp",
+      "image_prompt": "Five plump bouncy pink-white cooked shrimp paste balls (虾滑, 75g) neatly placed in a small minimalist matte white ceramic bowl.",
+      "note": "清汤煮熟净重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171971,
+        "notes": "USDA SR Legacy 熟虾肉制品(与清汤煮熟虾滑接近)"
+      },
+      "en": {
+        "name": "Shrimp paste balls (cooked)",
+        "aliases": [
+          "Hot pot shrimp paste",
+          "Shrimp balls",
+          "Xiahua"
+        ],
+        "units": [
+          "1 serving",
+          "5 balls"
+        ],
+        "note": "Boiled in clear broth; net cooked weight"
+      }
+    },
+    {
+      "key": "clam",
+      "name": "蛤蜊(熟)",
+      "aliases": [
+        "蛤蜊",
+        "花蛤",
+        "花甲",
+        "水煮蛤蜊"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 盘(去壳)",
+          "grams": 150
+        }
+      ],
+      "popularity": 3,
+      "image": "clam.webp",
+      "image_prompt": "One serving (100g) of freshly boiled plump cooked Manila clams (蛤蜊) with opened shells showing tender cooked clam meats neatly arranged in a small minimalist matte white ceramic bowl.",
+      "note": "仅计去壳可食肉重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171975,
+        "notes": "USDA SR Legacy 水煮/清蒸蛤蜊可食肉"
+      },
+      "en": {
+        "name": "Clams (cooked)",
+        "aliases": [
+          "Clams",
+          "Boiled clams",
+          "Manila clams (cooked)"
+        ],
+        "units": [
+          "1 serving",
+          "1 plate (shelled)"
+        ],
+        "note": "Shelled edible meat only"
+      }
+    },
+    {
+      "key": "oyster_raw",
+      "name": "生蚝(生)",
+      "aliases": [
+        "牡蛎(生)",
+        "海蛎子(生)"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份(净肉)",
+          "grams": 100
+        },
+        {
+          "label": "3 只(净肉)",
+          "grams": 75
+        }
+      ],
+      "popularity": 4,
+      "image": "oyster_raw.webp",
+      "image_prompt": "Three fresh raw glistening shucked oysters resting cleanly on half shells arranged on a minimalist round matte white ceramic plate.",
+      "note": "仅计去壳可食肉重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171978,
+        "notes": "USDA SR Legacy 新鲜生牡蛎肉"
+      },
+      "en": {
+        "name": "Oysters (raw)",
+        "aliases": [
+          "Raw oysters",
+          "Fresh oysters",
+          "Shucked oysters"
+        ],
+        "units": [
+          "1 serving (meat)",
+          "3 oysters (meat)"
+        ],
+        "note": "Shelled edible meat only"
+      }
+    },
+    {
+      "key": "oyster_cooked",
+      "name": "生蚝(熟)",
+      "aliases": [
+        "生蚝",
+        "蒸生蚝",
+        "清蒸生蚝"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份(净肉)",
+          "grams": 100
+        },
+        {
+          "label": "3 只(净肉)",
+          "grams": 75
+        }
+      ],
+      "popularity": 4,
+      "image": "oyster_cooked.webp",
+      "image_prompt": "Three plump steamed oysters resting on clean half shells on a minimalist round matte white ceramic plate.",
+      "note": "仅计去壳可食肉，不含蒜蓉油",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 175171,
+        "notes": "USDA SR Legacy 熟牡蛎肉"
+      },
+      "en": {
+        "name": "Oysters (cooked)",
+        "aliases": [
+          "Steamed oysters",
+          "Cooked oysters",
+          "Oysters"
+        ],
+        "units": [
+          "1 serving (meat)",
+          "3 oysters (meat)"
+        ],
+        "note": "Shelled edible meat only; excludes garlic oil"
+      }
+    },
+    {
+      "key": "scallop_raw",
+      "name": "扇贝(生)",
+      "aliases": [
+        "带子(生)",
+        "鲜贝(生)"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份(净肉)",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "scallop_raw.webp",
+      "image_prompt": "Five fresh raw creamy-white cylindrical scallop medallions (带子, 100g) neatly arranged on a minimalist round matte white ceramic plate.",
+      "note": "仅计去壳可食肉生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174220,
+        "notes": "USDA SR Legacy 生扇贝肉"
+      },
+      "en": {
+        "name": "Scallops (raw)",
+        "aliases": [
+          "Raw scallops",
+          "Fresh scallops"
+        ],
+        "units": [
+          "1 serving (meat)"
+        ],
+        "note": "Shelled edible meat raw weight only"
+      }
+    },
+    {
+      "key": "scallop_cooked",
+      "name": "扇贝(熟)",
+      "aliases": [
+        "扇贝",
+        "清蒸扇贝",
+        "带子(熟)"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份(净肉)",
+          "grams": 100
+        },
+        {
+          "label": "4 只(净肉)",
+          "grams": 80
+        }
+      ],
+      "popularity": 4,
+      "image": "scallop_cooked.webp",
+      "image_prompt": "Four tender lightly seared white sea scallop medallions (80g) neatly arranged on a minimalist round matte white ceramic plate.",
+      "note": "仅计去壳可食肉熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167742,
+        "notes": "USDA SR Legacy 清蒸熟扇贝肉"
+      },
+      "en": {
+        "name": "Scallops (cooked)",
+        "aliases": [
+          "Steamed scallops",
+          "Cooked scallops",
+          "Scallops"
+        ],
+        "units": [
+          "1 serving (meat)",
+          "4 scallops (meat)"
+        ],
+        "note": "Shelled edible meat cooked weight only"
+      }
+    },
+    {
+      "key": "mussel_cooked",
+      "name": "青口贝(熟)",
+      "aliases": [
+        "贻贝(熟)",
+        "海虹(熟)",
+        "青口贝"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份(净肉)",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "mussel_cooked.webp",
+      "image_prompt": "Steamed dark-shelled opened blue mussels showing plump orange-cream meats neatly piled in a minimalist matte white ceramic bowl.",
+      "note": "仅计去壳可食肉重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174217,
+        "notes": "USDA SR Legacy 水煮青口贝/贻贝净肉"
+      },
+      "en": {
+        "name": "Mussels (cooked)",
+        "aliases": [
+          "Blue mussels",
+          "Green-lipped mussels",
+          "Mussels"
+        ],
+        "units": [
+          "1 serving (meat)"
+        ],
+        "note": "Shelled edible meat only"
+      }
+    },
+    {
+      "key": "abalone_cooked",
+      "name": "鲍鱼(熟)",
+      "aliases": [
+        "鲜鲍鱼(熟)",
+        "清蒸鲍鱼",
+        "鲍鱼"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 只(净肉)",
+          "grams": 35
+        },
+        {
+          "label": "3 只(净肉)",
+          "grams": 105
+        }
+      ],
+      "popularity": 4,
+      "image": "abalone_cooked.webp",
+      "image_prompt": "Three tender criss-cross scored steamed golden-cream abalones neatly arranged on a minimalist round matte white ceramic plate.",
+      "note": "仅计去壳可食肉重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2706337,
+        "notes": "USDA Survey 熟鲍鱼肉"
+      },
+      "en": {
+        "name": "Abalone (cooked)",
+        "aliases": [
+          "Steamed abalone",
+          "Abalone",
+          "Fresh abalone (cooked)"
+        ],
+        "units": [
+          "1 abalone (meat)",
+          "3 abalone (meat)"
+        ],
+        "note": "Shelled edible meat only"
+      }
+    },
+    {
+      "key": "whelk_cooked",
+      "name": "海螺肉(熟)",
+      "aliases": [
+        "田螺肉(熟)",
+        "花螺(熟)",
+        "螺肉"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份(净肉)",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "whelk_cooked.webp",
+      "image_prompt": "Tender sliced boiled sea whelk meats (海螺肉, 100g) neatly arranged on a minimalist round matte white ceramic plate.",
+      "note": "仅计去壳可食肉重",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 171983,
+              "name": "生海螺肉",
+              "grams": 128
+            }
+          ],
+          "cooked_yield": 0.78,
+          "serving_grams": 100
+        },
+        "notes": "由 USDA SR Legacy 生海螺 171983 按水煮出品率 0.78 计算(避开 171984 理论 2.0x 浓缩异常)"
+      },
+      "en": {
+        "name": "Sea whelk (cooked)",
+        "aliases": [
+          "Sea snail meat (cooked)",
+          "Conch meat (cooked)",
+          "Whelk"
+        ],
+        "units": [
+          "1 serving (meat)"
+        ],
+        "note": "Shelled edible meat only"
+      }
+    },
+    {
+      "key": "squid_raw",
+      "name": "鱿鱼(生)",
+      "aliases": [
+        "生鱿鱼",
+        "鱿鱼须(生)"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "squid_raw.webp",
+      "image_prompt": "Fresh raw translucent white cleaned squid rings and tentacles (100g) neatly arranged on a minimalist round matte white ceramic plate.",
+      "note": "生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174223,
+        "notes": "USDA SR Legacy 生鱿鱼"
+      },
+      "en": {
+        "name": "Squid (raw)",
+        "aliases": [
+          "Raw squid",
+          "Calamari (raw)"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Raw weight"
+      }
+    },
+    {
+      "key": "squid_cooked",
+      "name": "鱿鱼(熟)",
+      "aliases": [
+        "鱿鱼",
+        "铁板鱿鱼(少油)",
+        "水煮鱿鱼"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "squid_cooked.webp",
+      "image_prompt": "Tender curled opaque white blanched squid rings and scored flower-cut pieces (100g) on a minimalist round matte white ceramic plate.",
+      "note": "水煮/白灼熟重",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "squid_raw",
+              "grams": 139
+            }
+          ],
+          "cooked_yield": 0.72,
+          "serving_grams": 100
+        },
+        "notes": "由 USDA 生鱿鱼 174223 按水煮出品率 0.72 计算(避开原墨鱼跨物种映射)"
+      },
+      "en": {
+        "name": "Squid (cooked)",
+        "aliases": [
+          "Squid",
+          "Boiled squid",
+          "Calamari (cooked)"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Boiled or poached cooked weight"
+      }
+    },
+    {
+      "key": "octopus_cooked",
+      "name": "章鱼(熟)",
+      "aliases": [
+        "八爪鱼(熟)",
+        "章鱼足",
+        "八爪鱼"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "octopus_cooked.webp",
+      "image_prompt": "Clean sliced reddish-white boiled octopus tentacle pieces (章鱼, 100g) neatly arranged on a minimalist round matte white ceramic plate.",
+      "note": "熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174249,
+        "notes": "USDA SR Legacy 煮熟章鱼"
+      },
+      "en": {
+        "name": "Octopus (cooked)",
+        "aliases": [
+          "Octopus",
+          "Boiled octopus",
+          "Octopus tentacles"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Cooked weight"
+      }
+    },
+    {
+      "key": "cuttlefish_raw",
+      "name": "墨鱼(生)",
+      "aliases": [
+        "乌贼(生)",
+        "花枝(生)"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 2,
+      "image": "cuttlefish_raw.webp",
+      "image_prompt": "Fresh raw thick pearly-white cleaned cuttlefish strips (墨鱼, 100g) on a minimalist round matte white ceramic plate.",
+      "note": "生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174215,
+        "notes": "USDA SR Legacy 生墨鱼"
+      },
+      "en": {
+        "name": "Cuttlefish (raw)",
+        "aliases": [
+          "Raw cuttlefish",
+          "Fresh cuttlefish"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Raw weight"
+      }
+    },
+    {
+      "key": "jellyfish",
+      "name": "海蜇皮",
+      "aliases": [
+        "海蜇丝",
+        "海蜇头"
+      ],
+      "category": "seafood",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "jellyfish.webp",
+      "image_prompt": "A neat translucent amber-white pile (100g) of crisp shredded jellyfish strips (海蜇丝) in a small minimalist matte white ceramic bowl.",
+      "note": "即食/清水泡发脱盐海蜇皮",
+      "source": {
+        "quality": "estimated",
+        "method": "estimate",
+        "per100": {
+          "kcal": 36,
+          "protein": 5.5,
+          "carbs": 0.0,
+          "fat": 1.4,
+          "fiber": 0.0,
+          "sugar": 0.0,
+          "sodium": 650
+        },
+        "notes": "宏量参考 USDA 168129 盐渍海蜇实测, 钠按清水充分漂洗脱盐后的即食海蜇皮常见区间估算(未漂洗原值 9,690 mg)"
+      },
+      "en": {
+        "name": "Jellyfish skin (desalted)",
+        "aliases": [
+          "Jellyfish",
+          "Sea jellyfish",
+          "Desalted jellyfish"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Ready-to-eat or water-soaked desalted jellyfish"
+      }
+    }
+  ]
+}

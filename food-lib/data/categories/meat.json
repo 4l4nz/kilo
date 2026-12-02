@@ -1,0 +1,3929 @@
+{
+  "category": "meat",
+  "items": [
+    {
+      "key": "chicken_breast",
+      "name": "鸡胸肉(熟)",
+      "aliases": [
+        "鸡胸肉",
+        "水煮鸡胸肉",
+        "熟鸡胸肉",
+        "鸡胸",
+        "鸡胸脯肉"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 100
+        },
+        {
+          "label": "1 份",
+          "grams": 150
+        }
+      ],
+      "popularity": 5,
+      "image": "chicken_breast.webp",
+      "image_prompt": "One cooked skinless boneless poached and lightly seared white chicken breast fillet (100g), cleanly sliced into neat thick medallions showing juicy tender white cooked meat inside, centered on a minimalist round matte white ceramic plate.",
+      "note": "去皮去骨纯肉，无额外烹调用油",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171477,
+        "notes": "USDA SR Legacy 去皮烤熟鸡胸肉"
+      },
+      "en": {
+        "name": "Chicken breast (cooked)",
+        "aliases": [
+          "Cooked chicken breast",
+          "Boiled chicken breast",
+          "Chicken breast"
+        ],
+        "units": [
+          "1 piece",
+          "1 serving"
+        ],
+        "note": "Skinless, boneless meat; no added cooking oil"
+      }
+    },
+    {
+      "key": "chicken_breast_raw",
+      "name": "鸡胸肉(生)",
+      "aliases": [
+        "生鸡胸肉",
+        "鸡小胸(生)",
+        "鸡脯肉(生)"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 150
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 5,
+      "image": "chicken_breast_raw.webp",
+      "image_prompt": "One fresh raw skinless boneless chicken breast fillet (150g, pale pink glistening raw poultry meat, cleanly trimmed) resting neatly in the center of a minimalist round matte white ceramic plate.",
+      "note": "去皮去骨生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171077,
+        "notes": "USDA SR Legacy 去皮去骨生鸡胸肉"
+      },
+      "en": {
+        "name": "Chicken breast (raw)",
+        "aliases": [
+          "Raw chicken breast",
+          "Chicken tenderloin (raw)"
+        ],
+        "units": [
+          "1 piece",
+          "1 serving"
+        ],
+        "note": "Skinless, boneless raw weight"
+      }
+    },
+    {
+      "key": "chicken_leg",
+      "name": "鸡腿肉(去皮,熟)",
+      "aliases": [
+        "鸡腿肉",
+        "去皮鸡腿肉",
+        "熟鸡腿肉",
+        "鸡腿(去皮)"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 90
+        },
+        {
+          "label": "1 份",
+          "grams": 120
+        }
+      ],
+      "popularity": 5,
+      "image": "chicken_leg.webp",
+      "image_prompt": "One cooked skinless boneless roasted chicken thigh fillet (90g), cleanly sliced into tender golden-edged dark meat strips on a minimalist round matte white ceramic plate.",
+      "note": "去皮去骨可食肉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172388,
+        "notes": "USDA SR Legacy 去皮烤熟鸡腿肉"
+      },
+      "en": {
+        "name": "Chicken thigh (skinless, cooked)",
+        "aliases": [
+          "Skinless chicken thigh",
+          "Cooked chicken thigh",
+          "Chicken thigh"
+        ],
+        "units": [
+          "1 thigh",
+          "1 serving"
+        ],
+        "note": "Skinless, boneless edible meat"
+      }
+    },
+    {
+      "key": "chicken_leg_raw",
+      "name": "鸡腿肉(去皮,生)",
+      "aliases": [
+        "生鸡腿肉",
+        "去皮鸡腿肉(生)",
+        "鸡琵琶腿肉(生)"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 120
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 5,
+      "image": "chicken_leg_raw.webp",
+      "image_prompt": "One fresh raw skinless boneless chicken thigh meat portion (120g, rosy dark poultry meat cleanly trimmed) centered on a minimalist round matte white ceramic plate.",
+      "note": "去皮去骨生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173627,
+        "notes": "USDA SR Legacy 去皮生鸡腿肉"
+      },
+      "en": {
+        "name": "Chicken thigh (skinless, raw)",
+        "aliases": [
+          "Raw skinless chicken thigh",
+          "Raw chicken thigh"
+        ],
+        "units": [
+          "1 thigh",
+          "1 serving"
+        ],
+        "note": "Skinless, boneless raw weight"
+      }
+    },
+    {
+      "key": "chicken_thigh_skin_cooked",
+      "name": "鸡腿肉(带皮,熟)",
+      "aliases": [
+        "带皮鸡腿肉",
+        "烤鸡腿",
+        "熟鸡腿",
+        "鸡腿"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 110
+        },
+        {
+          "label": "1 份",
+          "grams": 150
+        }
+      ],
+      "popularity": 4,
+      "image": "chicken_thigh_skin_cooked.webp",
+      "image_prompt": "One golden-brown roasted bone-in skin-on chicken thigh (110g edible meat and crispy skin) neatly centered on a minimalist round matte white ceramic plate.",
+      "note": "带皮去骨可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173625,
+        "notes": "USDA SR Legacy 带皮烤熟鸡腿肉"
+      },
+      "en": {
+        "name": "Chicken thigh (skin-on, cooked)",
+        "aliases": [
+          "Skin-on chicken thigh",
+          "Roast chicken thigh",
+          "Chicken leg (cooked)"
+        ],
+        "units": [
+          "1 thigh",
+          "1 serving"
+        ],
+        "note": "Skin-on, boneless edible portion"
+      }
+    },
+    {
+      "key": "chicken_thigh_skin_raw",
+      "name": "鸡腿肉(带皮,生)",
+      "aliases": [
+        "带皮鸡腿(生)",
+        "生鸡腿"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 150
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "chicken_thigh_skin_raw.webp",
+      "image_prompt": "One fresh raw skin-on boneless chicken thigh cut (150g) showing pale skin and raw pink meat on a minimalist round matte white ceramic plate.",
+      "note": "带皮去骨生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172385,
+        "notes": "USDA SR Legacy 带皮生鸡腿肉"
+      },
+      "en": {
+        "name": "Chicken thigh (skin-on, raw)",
+        "aliases": [
+          "Raw skin-on chicken thigh",
+          "Chicken leg (raw)"
+        ],
+        "units": [
+          "1 thigh",
+          "1 serving"
+        ],
+        "note": "Skin-on, boneless raw weight"
+      }
+    },
+    {
+      "key": "chicken_drumstick_cooked",
+      "name": "鸡小腿(熟)",
+      "aliases": [
+        "鸡小腿",
+        "琵琶腿",
+        "琵琶腿(熟)",
+        "烤鸡小腿"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 70
+        },
+        {
+          "label": "2 个",
+          "grams": 140
+        }
+      ],
+      "popularity": 4,
+      "image": "chicken_drumstick_cooked.webp",
+      "image_prompt": "Two golden roasted chicken drumsticks (140g edible) neatly arranged on a minimalist round matte white ceramic plate.",
+      "note": "去骨可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173612,
+        "notes": "USDA SR Legacy 带皮烤熟鸡小腿/翅根"
+      },
+      "en": {
+        "name": "Chicken drumstick (cooked)",
+        "aliases": [
+          "Roast chicken drumstick",
+          "Chicken drumstick",
+          "Drumstick"
+        ],
+        "units": [
+          "1 drumstick",
+          "2 drumsticks"
+        ],
+        "note": "Boneless edible meat"
+      }
+    },
+    {
+      "key": "chicken_drumstick_raw",
+      "name": "鸡小腿(生)",
+      "aliases": [
+        "琵琶腿(生)",
+        "生鸡小腿",
+        "生琵琶腿"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 90
+        },
+        {
+          "label": "2 个",
+          "grams": 180
+        }
+      ],
+      "popularity": 3,
+      "image": "chicken_drumstick_raw.webp",
+      "image_prompt": "Two fresh raw skin-on chicken drumsticks neatly placed side by side on a minimalist round matte white ceramic plate.",
+      "note": "去骨可食生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172373,
+        "notes": "USDA SR Legacy 带皮生鸡小腿"
+      },
+      "en": {
+        "name": "Chicken drumstick (raw)",
+        "aliases": [
+          "Raw chicken drumstick",
+          "Raw drumstick"
+        ],
+        "units": [
+          "1 drumstick",
+          "2 drumsticks"
+        ],
+        "note": "Boneless edible raw weight"
+      }
+    },
+    {
+      "key": "chicken_wing_cooked",
+      "name": "鸡翅中(烤)",
+      "aliases": [
+        "烤鸡翅",
+        "鸡翅中",
+        "熟鸡翅"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 35
+        },
+        {
+          "label": "3 个",
+          "grams": 105
+        }
+      ],
+      "popularity": 5,
+      "image": "chicken_wing_cooked.webp",
+      "image_prompt": "Three glossy golden-brown roasted chicken mid-wings neatly arranged on a minimalist round matte white ceramic plate.",
+      "note": "去骨可食部分，带皮",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173630,
+        "notes": "USDA SR Legacy 带皮烤熟鸡翅"
+      },
+      "en": {
+        "name": "Chicken wing (roasted)",
+        "aliases": [
+          "Roast chicken wing",
+          "Chicken mid-wing (cooked)",
+          "Chicken wings"
+        ],
+        "units": [
+          "1 wing",
+          "3 wings"
+        ],
+        "note": "Boneless skin-on edible portion"
+      }
+    },
+    {
+      "key": "chicken_wing_raw",
+      "name": "鸡翅中(生)",
+      "aliases": [
+        "生鸡翅",
+        "生鸡翅中"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 45
+        },
+        {
+          "label": "3 个",
+          "grams": 135
+        }
+      ],
+      "popularity": 4,
+      "image": "chicken_wing_raw.webp",
+      "image_prompt": "Three fresh raw pale chicken mid-wings neatly lined up on a minimalist round matte white ceramic plate.",
+      "note": "去骨可食生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172390,
+        "notes": "USDA SR Legacy 带皮生鸡翅"
+      },
+      "en": {
+        "name": "Chicken wing (raw)",
+        "aliases": [
+          "Raw chicken wing",
+          "Chicken mid-wing (raw)"
+        ],
+        "units": [
+          "1 wing",
+          "3 wings"
+        ],
+        "note": "Boneless edible raw weight"
+      }
+    },
+    {
+      "key": "chicken_feet",
+      "name": "鸡爪(熟)",
+      "aliases": [
+        "凤爪",
+        "卤鸡爪",
+        "鸡爪"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 25
+        },
+        {
+          "label": "4 个",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "chicken_feet.webp",
+      "image_prompt": "Four glossy braised Chinese chicken feet (凤爪) neatly arranged in a small minimalist round matte white ceramic bowl-plate.",
+      "note": "去骨可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171119,
+        "notes": "USDA SR Legacy 煮熟鸡爪"
+      },
+      "en": {
+        "name": "Chicken feet (cooked)",
+        "aliases": [
+          "Chicken feet",
+          "Braised chicken feet",
+          "Phoenix claws"
+        ],
+        "units": [
+          "1 piece",
+          "4 pieces"
+        ],
+        "note": "Boneless edible portion"
+      }
+    },
+    {
+      "key": "chicken_gizzard_raw",
+      "name": "鸡胗(生)",
+      "aliases": [
+        "生鸡胗",
+        "鸡肫(生)"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "3 个",
+          "grams": 75
+        }
+      ],
+      "popularity": 3,
+      "image": "chicken_gizzard_raw.webp",
+      "image_prompt": "Fresh raw cleaned dark-red chicken gizzards (100g) neatly arranged on a minimalist round matte white ceramic plate.",
+      "note": "生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171456,
+        "notes": "USDA SR Legacy 生鸡胗"
+      },
+      "en": {
+        "name": "Chicken gizzard (raw)",
+        "aliases": [
+          "Raw chicken gizzard",
+          "Chicken gizzards (raw)"
+        ],
+        "units": [
+          "1 serving",
+          "3 gizzards"
+        ],
+        "note": "Raw weight"
+      }
+    },
+    {
+      "key": "chicken_gizzard_cooked",
+      "name": "鸡胗(熟)",
+      "aliases": [
+        "鸡胗",
+        "卤鸡胗",
+        "熟鸡胗"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 小盘",
+          "grams": 80
+        }
+      ],
+      "popularity": 4,
+      "image": "chicken_gizzard_cooked.webp",
+      "image_prompt": "Sliced cooked dark-brown tender braised chicken gizzards (100g) neatly arranged on a minimalist round matte white ceramic plate.",
+      "note": "水煮或卤制熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171457,
+        "notes": "USDA SR Legacy 煮熟鸡胗"
+      },
+      "en": {
+        "name": "Chicken gizzard (cooked)",
+        "aliases": [
+          "Chicken gizzard",
+          "Braised chicken gizzard",
+          "Boiled chicken gizzard"
+        ],
+        "units": [
+          "1 serving",
+          "1 small plate"
+        ],
+        "note": "Boiled or braised cooked weight"
+      }
+    },
+    {
+      "key": "chicken_heart_raw",
+      "name": "鸡心(生)",
+      "aliases": [
+        "生鸡心"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 2,
+      "image": "chicken_heart_raw.webp",
+      "image_prompt": "Fresh raw trimmed dark-red chicken hearts (100g) neatly grouped on a minimalist round matte white ceramic plate.",
+      "note": "生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171458,
+        "notes": "USDA SR Legacy 生鸡心"
+      },
+      "en": {
+        "name": "Chicken heart (raw)",
+        "aliases": [
+          "Raw chicken heart",
+          "Chicken hearts (raw)"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Raw weight"
+      }
+    },
+    {
+      "key": "chicken_heart_cooked",
+      "name": "鸡心(熟)",
+      "aliases": [
+        "鸡心",
+        "卤鸡心",
+        "烤鸡心"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "5 个",
+          "grams": 50
+        }
+      ],
+      "popularity": 3,
+      "image": "chicken_heart_cooked.webp",
+      "image_prompt": "Cooked braised glossy brown chicken hearts (100g) neatly placed on a minimalist round matte white ceramic plate.",
+      "note": "熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171059,
+        "notes": "USDA SR Legacy 煮熟鸡心"
+      },
+      "en": {
+        "name": "Chicken heart (cooked)",
+        "aliases": [
+          "Chicken heart",
+          "Braised chicken heart",
+          "Grilled chicken heart"
+        ],
+        "units": [
+          "1 serving",
+          "5 hearts"
+        ],
+        "note": "Cooked weight"
+      }
+    },
+    {
+      "key": "chicken_liver_raw",
+      "name": "鸡肝(生)",
+      "aliases": [
+        "生鸡肝"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 2,
+      "image": "chicken_liver_raw.webp",
+      "image_prompt": "Fresh raw glossy maroon chicken livers (100g) neatly placed on a minimalist round matte white ceramic plate.",
+      "note": "生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171060,
+        "notes": "USDA SR Legacy 生鸡肝"
+      },
+      "en": {
+        "name": "Chicken liver (raw)",
+        "aliases": [
+          "Raw chicken liver"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Raw weight"
+      }
+    },
+    {
+      "key": "chicken_liver_cooked",
+      "name": "鸡肝(熟)",
+      "aliases": [
+        "鸡肝",
+        "卤鸡肝",
+        "熟鸡肝"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "2 块",
+          "grams": 60
+        }
+      ],
+      "popularity": 3,
+      "image": "chicken_liver_cooked.webp",
+      "image_prompt": "Cooked tender braised brown chicken livers (100g) neatly arranged on a minimalist round matte white ceramic plate.",
+      "note": "熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171061,
+        "notes": "USDA SR Legacy 煮熟鸡肝"
+      },
+      "en": {
+        "name": "Chicken liver (cooked)",
+        "aliases": [
+          "Chicken liver",
+          "Braised chicken liver"
+        ],
+        "units": [
+          "1 serving",
+          "2 pieces"
+        ],
+        "note": "Cooked weight"
+      }
+    },
+    {
+      "key": "chicken_breast_deli",
+      "name": "即食鸡胸肉",
+      "aliases": [
+        "熏鸡胸肉",
+        "轻食鸡胸肉",
+        "开袋鸡胸肉"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 袋",
+          "grams": 100
+        },
+        {
+          "label": "1 块",
+          "grams": 100
+        }
+      ],
+      "popularity": 5,
+      "image": "chicken_breast_deli.webp",
+      "image_prompt": "One ready-to-eat seasoned smoked chicken breast fillet (100g) cleanly sliced into moist pale medallions on a minimalist round matte white ceramic plate.",
+      "note": "市售即食低脂调味鸡胸肉均值",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173874,
+        "notes": "USDA SR Legacy 调味熟制即食鸡胸肉切片"
+      },
+      "en": {
+        "name": "Ready-to-eat chicken breast",
+        "aliases": [
+          "Deli chicken breast",
+          "Seasoned chicken breast",
+          "Smoked chicken breast"
+        ],
+        "units": [
+          "1 pack",
+          "1 piece"
+        ],
+        "note": "Average of store-bought low-fat seasoned ready-to-eat chicken breast"
+      }
+    },
+    {
+      "key": "roast_chicken",
+      "name": "烤鸡",
+      "aliases": [
+        "手撕烤鸡",
+        "烤整鸡",
+        "奥尔良烤鸡"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "半只",
+          "grams": 300
+        }
+      ],
+      "popularity": 4,
+      "image": "roast_chicken.webp",
+      "image_prompt": "A serving (150g) of golden-brown herb-roasted chicken pieces with crispy skin on a minimalist round matte white ceramic plate.",
+      "note": "去骨带皮可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173635,
+        "notes": "USDA SR Legacy 带皮烤鸡肉"
+      },
+      "en": {
+        "name": "Roast chicken",
+        "aliases": [
+          "Rotisserie chicken",
+          "Roasted whole chicken",
+          "Shredded roast chicken"
+        ],
+        "units": [
+          "1 serving",
+          "½ chicken"
+        ],
+        "note": "Boneless skin-on edible portion"
+      }
+    },
+    {
+      "key": "chicken_breast_skin_cooked",
+      "name": "鸡胸肉(带皮,熟)",
+      "aliases": [
+        "带皮鸡胸肉"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 120
+        }
+      ],
+      "popularity": 2,
+      "image": "chicken_breast_skin_cooked.webp",
+      "image_prompt": "One cooked roasted skin-on chicken breast fillet (120g) with golden seared skin sliced on a minimalist round matte white ceramic plate.",
+      "note": "带皮去骨熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171075,
+        "notes": "USDA SR Legacy 带皮烤熟鸡胸肉"
+      },
+      "en": {
+        "name": "Chicken breast (skin-on, cooked)",
+        "aliases": [
+          "Skin-on chicken breast",
+          "Roast skin-on chicken breast"
+        ],
+        "units": [
+          "1 piece"
+        ],
+        "note": "Skin-on, boneless cooked weight"
+      }
+    },
+    {
+      "key": "chicken_breast_skin_raw",
+      "name": "鸡胸肉(带皮,生)",
+      "aliases": [
+        "带皮鸡胸肉(生)"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 160
+        }
+      ],
+      "popularity": 2,
+      "image": "chicken_breast_skin_raw.webp",
+      "image_prompt": "One fresh raw skin-on boneless chicken breast fillet (160g) centered on a minimalist round matte white ceramic plate.",
+      "note": "带皮去骨生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171474,
+        "notes": "USDA SR Legacy 带皮生鸡胸肉"
+      },
+      "en": {
+        "name": "Chicken breast (skin-on, raw)",
+        "aliases": [
+          "Raw skin-on chicken breast"
+        ],
+        "units": [
+          "1 piece"
+        ],
+        "note": "Skin-on, boneless raw weight"
+      }
+    },
+    {
+      "key": "chicken_fried_meat",
+      "name": "炸鸡肉(去骨)",
+      "aliases": [
+        "油炸鸡块",
+        "无骨炸鸡"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "chicken_fried_meat.webp",
+      "image_prompt": "One serving (100g) of crispy golden-brown fried boneless chicken bites on a minimalist round matte white ceramic plate.",
+      "note": "去骨油炸熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171053,
+        "notes": "USDA SR Legacy 油炸去骨鸡肉"
+      },
+      "en": {
+        "name": "Fried chicken (boneless)",
+        "aliases": [
+          "Boneless fried chicken",
+          "Deep-fried chicken meat"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Boneless deep-fried cooked weight"
+      }
+    },
+    {
+      "key": "chicken_meatball",
+      "name": "鸡肉丸",
+      "aliases": [
+        "水煮鸡肉丸",
+        "低脂鸡肉丸"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "5 个",
+          "grams": 75
+        }
+      ],
+      "popularity": 3,
+      "image": "chicken_meatball.webp",
+      "image_prompt": "Six smooth pale boiled chicken meatballs (100g) neatly piled in a small minimalist matte white ceramic bowl.",
+      "note": "低脂鸡胸肉丸，水煮熟重",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 171077,
+              "name": "生鸡胸肉",
+              "grams": 85
+            },
+            {
+              "fdc_id": 169698,
+              "name": "玉米淀粉",
+              "grams": 8
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 15
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.2
+            }
+          ],
+          "cooked_yield": 0.95,
+          "serving_grams": 100
+        },
+        "notes": "按低脂鸡胸肉丸配比水煮计算"
+      },
+      "en": {
+        "name": "Chicken meatballs",
+        "aliases": [
+          "Boiled chicken meatballs",
+          "Low-fat chicken meatballs",
+          "Chicken meatball"
+        ],
+        "units": [
+          "1 serving",
+          "5 meatballs"
+        ],
+        "note": "Low-fat chicken breast meatballs, boiled weight"
+      }
+    },
+    {
+      "key": "chicken_steak_pan",
+      "name": "煎鸡排",
+      "aliases": [
+        "香煎鸡胸排",
+        "香煎鸡腿排"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 130
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "chicken_steak_pan.webp",
+      "image_prompt": "One golden pan-seared boneless chicken breast steak (130g) lightly browned with grill sear marks and sliced on a minimalist round matte white ceramic plate.",
+      "note": "少油香煎，每份用油约 6 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 171077,
+              "name": "生鸡胸肉",
+              "grams": 150
+            },
+            {
+              "fdc_id": 171411,
+              "name": "植物油",
+              "grams": 6
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 6
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.6
+            }
+          ],
+          "cooked_yield": 0.8,
+          "serving_grams": 130
+        },
+        "notes": "少油平底锅香煎鸡胸排配方(用油 6 g)"
+      },
+      "en": {
+        "name": "Pan-seared chicken cutlet",
+        "aliases": [
+          "Pan-fried chicken steak",
+          "Pan-seared chicken breast",
+          "Chicken cutlet"
+        ],
+        "units": [
+          "1 cutlet",
+          "1 serving"
+        ],
+        "note": "Pan-seared lightly; ~6 g cooking oil per serving"
+      }
+    },
+    {
+      "key": "pork_tenderloin",
+      "name": "猪里脊(熟)",
+      "aliases": [
+        "猪里脊",
+        "熟猪里脊",
+        "猪柳(熟)"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 块",
+          "grams": 120
+        }
+      ],
+      "popularity": 5,
+      "image": "pork_tenderloin.webp",
+      "image_prompt": "One serving (100g) of tender cooked roasted lean pork tenderloin neatly sliced into pale juicy medallions on a minimalist round matte white ceramic plate.",
+      "note": "纯瘦熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168250,
+        "notes": "USDA SR Legacy 烤熟猪里脊纯瘦肉"
+      },
+      "en": {
+        "name": "Pork tenderloin (cooked)",
+        "aliases": [
+          "Pork tenderloin",
+          "Pork fillet (cooked)",
+          "Cooked pork tenderloin"
+        ],
+        "units": [
+          "1 serving",
+          "1 piece"
+        ],
+        "note": "Lean cooked weight"
+      }
+    },
+    {
+      "key": "pork_tenderloin_raw",
+      "name": "猪里脊(生)",
+      "aliases": [
+        "生猪里脊",
+        "猪柳(生)"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 条",
+          "grams": 150
+        }
+      ],
+      "popularity": 5,
+      "image": "pork_tenderloin_raw.webp",
+      "image_prompt": "One fresh raw lean pork tenderloin strip (100g, pale pink trimmed lean pork) centered on a minimalist round matte white ceramic plate.",
+      "note": "纯瘦生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168249,
+        "notes": "USDA SR Legacy 生猪里脊纯瘦肉"
+      },
+      "en": {
+        "name": "Pork tenderloin (raw)",
+        "aliases": [
+          "Raw pork tenderloin",
+          "Pork fillet (raw)"
+        ],
+        "units": [
+          "1 serving",
+          "1 strip"
+        ],
+        "note": "Lean raw weight"
+      }
+    },
+    {
+      "key": "pork_belly_raw",
+      "name": "五花肉(生)",
+      "aliases": [
+        "生五花肉",
+        "五花肉",
+        "猪五花"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 条",
+          "grams": 250
+        }
+      ],
+      "popularity": 4,
+      "image": "pork_belly_raw.webp",
+      "image_prompt": "One neat fresh raw rectangular cut of layered pork belly (五花肉, 100g) clearly showing distinct alternating layers of pale pink lean meat and creamy white fat, centered on a minimalist round matte white ceramic plate.",
+      "note": "生重，肥瘦相间",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2727576,
+        "notes": "USDA Foundation 2026 带皮新鲜生五花肉(较旧版 SR 167812 更贴合国内肥瘦比例)"
+      },
+      "en": {
+        "name": "Pork belly (raw)",
+        "aliases": [
+          "Raw pork belly",
+          "Fresh pork belly",
+          "Pork belly"
+        ],
+        "units": [
+          "1 serving",
+          "1 strip"
+        ],
+        "note": "Raw weight; layered fat and lean"
+      }
+    },
+    {
+      "key": "pork_belly_cooked",
+      "name": "五花肉(熟)",
+      "aliases": [
+        "熟五花肉",
+        "白切五花肉",
+        "水煮五花肉"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "5 片",
+          "grams": 80
+        }
+      ],
+      "popularity": 4,
+      "image": "pork_belly_cooked.webp",
+      "image_prompt": "Neat thick slices of boiled white-and-pink layered cooked pork belly (白切五花肉, 100g) arranged neatly on a minimalist round matte white ceramic plate.",
+      "note": "白煮去汤熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2705901,
+        "notes": "USDA FNDDS 实测熟猪五花肉(已体现熟制出油)"
+      },
+      "en": {
+        "name": "Pork belly (cooked)",
+        "aliases": [
+          "Boiled pork belly",
+          "Cooked pork belly",
+          "Sliced boiled pork belly"
+        ],
+        "units": [
+          "1 serving",
+          "5 slices"
+        ],
+        "note": "Boiled and drained cooked weight"
+      }
+    },
+    {
+      "key": "pork_lean_raw",
+      "name": "猪瘦肉(生)",
+      "aliases": [
+        "生猪瘦肉",
+        "猪后腿瘦肉(生)",
+        "精瘦猪肉(生)"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 5,
+      "image": "pork_lean_raw.webp",
+      "image_prompt": "One clean chunk of fresh raw lean red-pink pork leg meat (100g) centered on a minimalist round matte white ceramic plate.",
+      "note": "纯瘦生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167816,
+        "notes": "USDA SR Legacy 猪后腿纯瘦肉(生)"
+      },
+      "en": {
+        "name": "Lean pork (raw)",
+        "aliases": [
+          "Raw lean pork",
+          "Pork leg lean (raw)"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Lean raw weight"
+      }
+    },
+    {
+      "key": "pork_lean_cooked",
+      "name": "猪瘦肉(熟)",
+      "aliases": [
+        "猪瘦肉",
+        "熟猪瘦肉",
+        "瘦猪肉"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 5,
+      "image": "pork_lean_cooked.webp",
+      "image_prompt": "Neat slices of cooked tender lean roast pork (100g) centered on a minimalist round matte white ceramic plate.",
+      "note": "纯瘦熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167817,
+        "notes": "USDA SR Legacy 猪后腿纯瘦肉(熟)"
+      },
+      "en": {
+        "name": "Lean pork (cooked)",
+        "aliases": [
+          "Lean pork",
+          "Cooked lean pork",
+          "Pork leg lean (cooked)"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Lean cooked weight"
+      }
+    },
+    {
+      "key": "pork_loin_raw",
+      "name": "猪大排(生)",
+      "aliases": [
+        "猪通脊(生)",
+        "猪外脊(生)"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 120
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "pork_loin_raw.webp",
+      "image_prompt": "One fresh raw trimmed boneless pork loin chop (120g) centered on a minimalist round matte white ceramic plate.",
+      "note": "去骨生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168230,
+        "notes": "USDA SR Legacy 生猪通脊/外脊瘦肉"
+      },
+      "en": {
+        "name": "Pork loin chop (raw)",
+        "aliases": [
+          "Pork loin (raw)",
+          "Boneless pork chop (raw)"
+        ],
+        "units": [
+          "1 chop",
+          "1 serving"
+        ],
+        "note": "Boneless raw weight"
+      }
+    },
+    {
+      "key": "pork_loin_cooked",
+      "name": "猪大排(熟)",
+      "aliases": [
+        "猪通脊(熟)",
+        "猪外脊(熟)",
+        "煎猪排(无裹粉)",
+        "猪大排"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "pork_loin_cooked.webp",
+      "image_prompt": "One cooked tender seared boneless pork loin chop (100g) sliced neatly on a minimalist round matte white ceramic plate.",
+      "note": "去骨熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168233,
+        "notes": "USDA SR Legacy 熟猪通脊瘦肉"
+      },
+      "en": {
+        "name": "Pork loin chop (cooked)",
+        "aliases": [
+          "Pork loin (cooked)",
+          "Pork chop (cooked)",
+          "Boneless pork chop"
+        ],
+        "units": [
+          "1 chop"
+        ],
+        "note": "Boneless cooked weight"
+      }
+    },
+    {
+      "key": "pork_shoulder_raw",
+      "name": "猪梅花肉(生)",
+      "aliases": [
+        "梅花肉(生)",
+        "猪前腿肉(生)",
+        "梅头肉(生)"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "pork_shoulder_raw.webp",
+      "image_prompt": "One fresh raw marbled pork shoulder collar cut (梅花肉, 100g) centered on a minimalist round matte white ceramic plate.",
+      "note": "生重，肥瘦约八二",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167849,
+        "notes": "USDA SR Legacy 生猪肩/梅花肉(含适量雪花脂肪)"
+      },
+      "en": {
+        "name": "Pork shoulder (raw)",
+        "aliases": [
+          "Pork butt (raw)",
+          "Pork collar (raw)",
+          "Raw pork shoulder"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Raw weight; ~80% lean, 20% fat"
+      }
+    },
+    {
+      "key": "pork_shoulder_cooked",
+      "name": "猪梅花肉(熟)",
+      "aliases": [
+        "梅花肉",
+        "熟梅花肉",
+        "猪前腿肉(熟)",
+        "猪梅花肉"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "pork_shoulder_cooked.webp",
+      "image_prompt": "Sliced cooked juicy roasted pork shoulder (梅花肉, 100g) neatly plated on a minimalist round matte white ceramic plate.",
+      "note": "熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167850,
+        "notes": "USDA SR Legacy 熟猪肩/梅花肉"
+      },
+      "en": {
+        "name": "Pork shoulder (cooked)",
+        "aliases": [
+          "Pork shoulder",
+          "Pork collar (cooked)",
+          "Pork butt (cooked)"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Cooked weight"
+      }
+    },
+    {
+      "key": "pork_ribs_raw",
+      "name": "猪排骨(生)",
+      "aliases": [
+        "生排骨",
+        "猪肋排(生)",
+        "排骨(生)"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "3 块",
+          "grams": 120
+        }
+      ],
+      "popularity": 4,
+      "image": "pork_ribs_raw.webp",
+      "image_prompt": "Three fresh raw meaty pork rib segments (120g edible meat) neatly lined up on a minimalist round matte white ceramic plate.",
+      "note": "仅计去骨可食肉生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167853,
+        "notes": "USDA SR Legacy 生猪肋排可食肉"
+      },
+      "en": {
+        "name": "Pork ribs (raw)",
+        "aliases": [
+          "Raw pork ribs",
+          "Pork spare ribs (raw)"
+        ],
+        "units": [
+          "1 serving",
+          "3 pieces"
+        ],
+        "note": "Boneless edible meat raw weight only"
+      }
+    },
+    {
+      "key": "pork_ribs_cooked",
+      "name": "猪排骨(熟)",
+      "aliases": [
+        "排骨",
+        "熟排骨",
+        "炖排骨",
+        "猪排骨"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "3 块",
+          "grams": 90
+        }
+      ],
+      "popularity": 4,
+      "image": "pork_ribs_cooked.webp",
+      "image_prompt": "Three cooked tender braised pork sparerib pieces (90g edible) neatly arranged on a minimalist round matte white ceramic plate.",
+      "note": "仅计去骨可食肉熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167854,
+        "notes": "USDA SR Legacy 炖熟猪排骨可食肉"
+      },
+      "en": {
+        "name": "Pork ribs (cooked)",
+        "aliases": [
+          "Pork ribs",
+          "Stewed pork ribs",
+          "Cooked pork ribs"
+        ],
+        "units": [
+          "1 serving",
+          "3 pieces"
+        ],
+        "note": "Boneless edible meat cooked weight only"
+      }
+    },
+    {
+      "key": "pork_ground_raw",
+      "name": "猪肉馅(生)",
+      "aliases": [
+        "猪肉糜(生)",
+        "生猪肉馅",
+        "肉馅"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "pork_ground_raw.webp",
+      "image_prompt": "A neat round mound (100g) of fresh raw ground pork mince (84% lean) centered in a small minimalist matte white ceramic bowl.",
+      "note": "生重，约八分瘦两分肥",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168372,
+        "notes": "USDA SR Legacy 84%瘦新鲜生猪肉馅"
+      },
+      "en": {
+        "name": "Ground pork (raw)",
+        "aliases": [
+          "Minced pork (raw)",
+          "Raw ground pork",
+          "Pork mince"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Raw weight; ~80% lean, 20% fat"
+      }
+    },
+    {
+      "key": "pork_feet_cooked",
+      "name": "猪蹄(熟)",
+      "aliases": [
+        "猪脚",
+        "卤猪蹄",
+        "炖猪蹄"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "半个",
+          "grams": 120
+        }
+      ],
+      "popularity": 4,
+      "image": "pork_feet_cooked.webp",
+      "image_prompt": "Two glistening braised tender pork trotter pieces (猪蹄, 100g edible) neatly plated on a minimalist round matte white ceramic plate.",
+      "note": "去骨可食皮肉熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168290,
+        "notes": "USDA SR Legacy 炖熟猪蹄可食部分"
+      },
+      "en": {
+        "name": "Pork trotters (cooked)",
+        "aliases": [
+          "Pork feet (cooked)",
+          "Stewed pig trotters",
+          "Pork trotters"
+        ],
+        "units": [
+          "1 serving",
+          "½ trotter"
+        ],
+        "note": "Boneless edible skin and meat cooked weight"
+      }
+    },
+    {
+      "key": "pork_liver_raw",
+      "name": "猪肝(生)",
+      "aliases": [
+        "生猪肝"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "pork_liver_raw.webp",
+      "image_prompt": "Fresh raw smooth dark-red sliced pork liver (100g) neatly arranged on a minimalist round matte white ceramic plate.",
+      "note": "生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167862,
+        "notes": "USDA SR Legacy 新鲜生猪肝"
+      },
+      "en": {
+        "name": "Pork liver (raw)",
+        "aliases": [
+          "Raw pork liver",
+          "Pig liver (raw)"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Raw weight"
+      }
+    },
+    {
+      "key": "pork_liver_cooked",
+      "name": "猪肝(熟)",
+      "aliases": [
+        "猪肝",
+        "卤猪肝",
+        "熟猪肝"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "pork_liver_cooked.webp",
+      "image_prompt": "Thin slices of cooked braised tender brown pork liver (100g) neatly fanned on a minimalist round matte white ceramic plate.",
+      "note": "熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167863,
+        "notes": "USDA SR Legacy 熟猪肝"
+      },
+      "en": {
+        "name": "Pork liver (cooked)",
+        "aliases": [
+          "Pork liver",
+          "Pig liver (cooked)",
+          "Braised pork liver"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Cooked weight"
+      }
+    },
+    {
+      "key": "pork_kidney_raw",
+      "name": "猪腰(生)",
+      "aliases": [
+        "生猪腰",
+        "猪肾(生)"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 2,
+      "image": "pork_kidney_raw.webp",
+      "image_prompt": "Fresh raw cleaned dark-red pork kidney scored cleanly (100g) on a minimalist round matte white ceramic plate.",
+      "note": "生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168270,
+        "notes": "USDA SR Legacy 生猪肾"
+      },
+      "en": {
+        "name": "Pork kidney (raw)",
+        "aliases": [
+          "Raw pork kidney",
+          "Pig kidney (raw)"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Raw weight"
+      }
+    },
+    {
+      "key": "pork_stomach_cooked",
+      "name": "猪肚(熟)",
+      "aliases": [
+        "猪肚",
+        "熟猪肚",
+        "卤猪肚"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "pork_stomach_cooked.webp",
+      "image_prompt": "Clean pale strips of tender boiled pork tripe/stomach (猪肚, 100g) neatly arranged on a minimalist round matte white ceramic plate.",
+      "note": "熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168323,
+        "notes": "USDA SR Legacy 煮熟猪肚"
+      },
+      "en": {
+        "name": "Pork stomach (cooked)",
+        "aliases": [
+          "Pork tripe",
+          "Pig stomach (cooked)",
+          "Braised pork stomach"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Cooked weight"
+      }
+    },
+    {
+      "key": "pork_intestine_cooked",
+      "name": "猪大肠(熟)",
+      "aliases": [
+        "肥肠(熟)",
+        "卤大肠",
+        "熟肥肠"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "pork_intestine_cooked.webp",
+      "image_prompt": "Tender glossy braised sliced pork intestine rings (卤肥肠, 100g) neatly arranged on a minimalist round matte white ceramic plate.",
+      "note": "熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167856,
+        "notes": "USDA SR Legacy 煮熟猪大肠"
+      },
+      "en": {
+        "name": "Pork large intestine (cooked)",
+        "aliases": [
+          "Pork intestine",
+          "Braised pork intestine",
+          "Chitterlings (cooked)"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Cooked weight"
+      }
+    },
+    {
+      "key": "pork_ear_cooked",
+      "name": "猪耳朵(熟)",
+      "aliases": [
+        "卤猪耳",
+        "熟猪耳",
+        "猪耳"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "pork_ear_cooked.webp",
+      "image_prompt": "Thinly sliced amber braised pork ear strips (卤猪耳, 100g) showing crisp cartilage layers neatly piled on a minimalist round matte white ceramic plate.",
+      "note": "熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167858,
+        "notes": "USDA SR Legacy 煮熟猪耳"
+      },
+      "en": {
+        "name": "Pig ear (cooked)",
+        "aliases": [
+          "Braised pig ear",
+          "Pork ear (cooked)",
+          "Pig ear"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Cooked weight"
+      }
+    },
+    {
+      "key": "pork_char_siu",
+      "name": "叉烧肉",
+      "aliases": [
+        "广式叉烧",
+        "蜜汁叉烧"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "5 片",
+          "grams": 75
+        }
+      ],
+      "popularity": 4,
+      "image": "pork_char_siu.webp",
+      "image_prompt": "Glossy mahogany-red glazed Cantonese roast BBQ pork slices (叉烧肉, 100g) with slightly caramelized edges neatly fanned on a minimalist round matte white ceramic plate.",
+      "note": "广式蜜汁烤制熟重",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 167849,
+              "name": "猪梅花肉",
+              "grams": 120
+            },
+            {
+              "fdc_id": 172886,
+              "name": "海鲜酱/叉烧酱",
+              "grams": 15
+            },
+            {
+              "fdc_id": 169655,
+              "name": "麦芽糖/白糖",
+              "grams": 8
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 8
+            }
+          ],
+          "cooked_yield": 0.76,
+          "serving_grams": 100
+        },
+        "notes": "广式蜜汁叉烧烤制配方(梅花肉烤熟缩水约 24%)"
+      },
+      "en": {
+        "name": "Char siu",
+        "aliases": [
+          "Cantonese BBQ pork",
+          "Chinese barbecue pork",
+          "Honey-glazed roast pork"
+        ],
+        "units": [
+          "1 serving",
+          "5 slices"
+        ],
+        "note": "Cantonese honey-glazed roasted cooked weight"
+      }
+    },
+    {
+      "key": "pork_cured_chinese",
+      "name": "腊肉",
+      "aliases": [
+        "四川腊肉",
+        "湖南腊肉",
+        "烟熏腊肉"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 50
+        },
+        {
+          "label": "5 片",
+          "grams": 40
+        }
+      ],
+      "popularity": 3,
+      "image": "pork_cured_chinese.webp",
+      "image_prompt": "Translucent thin slices of amber-brown smoked Chinese cured pork belly (腊肉, 50g) neatly fanned on a minimalist round matte white ceramic plate.",
+      "note": "风干烟熏五花腊肉",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "pork_belly_raw",
+              "grams": 130
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 3
+            }
+          ],
+          "cooked_yield": 0.76,
+          "serving_grams": 50
+        },
+        "notes": "带皮五花肉腌制风干脱水约 24% 估算"
+      },
+      "en": {
+        "name": "Chinese cured pork belly (larou)",
+        "aliases": [
+          "Larou",
+          "Chinese bacon",
+          "Smoked cured pork",
+          "Sichuan cured pork"
+        ],
+        "units": [
+          "1 serving",
+          "5 slices"
+        ],
+        "note": "Air-dried and smoked cured pork belly"
+      }
+    },
+    {
+      "key": "pork_blood",
+      "name": "猪血(熟)",
+      "aliases": [
+        "猪血",
+        "血豆腐",
+        "猪红"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "5 块",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "pork_blood.webp",
+      "image_prompt": "Neat smooth rectangular cubes of dark maroon boiled pork blood curd (猪血, 100g) resting cleanly in a small minimalist matte white ceramic bowl.",
+      "note": "凝固熟猪血块",
+      "source": {
+        "quality": "measured",
+        "method": "label",
+        "per100": {
+          "kcal": 55,
+          "protein": 12.2,
+          "carbs": 0.3,
+          "fat": 0.3,
+          "fiber": 0.0,
+          "sugar": 0.0,
+          "sodium": 180
+        },
+        "notes": "常见市售凝固熟猪血营养标签均值(高蛋白极低脂)"
+      },
+      "en": {
+        "name": "Pork blood curd (cooked)",
+        "aliases": [
+          "Pig blood curd",
+          "Pork blood tofu",
+          "Blood tofu"
+        ],
+        "units": [
+          "1 serving",
+          "5 cubes"
+        ],
+        "note": "Coagulated cooked pork blood cubes"
+      }
+    },
+    {
+      "key": "beef_lean",
+      "name": "瘦牛肉(熟)",
+      "aliases": [
+        "牛肉",
+        "熟牛肉",
+        "瘦牛肉",
+        "牛霖(熟)"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 块",
+          "grams": 120
+        }
+      ],
+      "popularity": 5,
+      "image": "beef_lean.webp",
+      "image_prompt": "Neat thick slices of cooked tender lean dark-brown braised beef (100g) centered on a minimalist round matte white ceramic plate.",
+      "note": "纯瘦熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170236,
+        "notes": "USDA SR Legacy 炖熟牛后腿纯瘦肉"
+      },
+      "en": {
+        "name": "Lean beef (cooked)",
+        "aliases": [
+          "Lean beef",
+          "Cooked lean beef",
+          "Beef round (cooked)"
+        ],
+        "units": [
+          "1 serving",
+          "1 piece"
+        ],
+        "note": "Lean cooked weight"
+      }
+    },
+    {
+      "key": "beef_lean_raw",
+      "name": "瘦牛肉(生)",
+      "aliases": [
+        "生牛肉",
+        "生瘦牛肉",
+        "牛后腿肉(生)"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 块",
+          "grams": 150
+        }
+      ],
+      "popularity": 5,
+      "image": "beef_lean_raw.webp",
+      "image_prompt": "One fresh raw trimmed lean crimson beef round steak cut (100g) centered on a minimalist round matte white ceramic plate.",
+      "note": "纯瘦生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171816,
+        "notes": "USDA SR Legacy 生牛后腿纯瘦肉"
+      },
+      "en": {
+        "name": "Lean beef (raw)",
+        "aliases": [
+          "Raw lean beef",
+          "Beef round (raw)"
+        ],
+        "units": [
+          "1 serving",
+          "1 piece"
+        ],
+        "note": "Lean raw weight"
+      }
+    },
+    {
+      "key": "beef_tenderloin_raw",
+      "name": "牛里脊(生)",
+      "aliases": [
+        "菲力牛排(生)",
+        "生牛里脊",
+        "牛柳(生)"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 150
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "beef_tenderloin_raw.webp",
+      "image_prompt": "One thick round medallion of fresh raw crimson beef tenderloin filet mignon (150g) centered on a minimalist round matte white ceramic plate.",
+      "note": "纯瘦生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171803,
+        "notes": "USDA SR Legacy 生牛里脊/菲力纯瘦"
+      },
+      "en": {
+        "name": "Beef tenderloin (raw)",
+        "aliases": [
+          "Filet mignon (raw)",
+          "Beef fillet (raw)",
+          "Raw beef tenderloin"
+        ],
+        "units": [
+          "1 steak",
+          "1 serving"
+        ],
+        "note": "Lean raw weight"
+      }
+    },
+    {
+      "key": "beef_tenderloin_cooked",
+      "name": "牛里脊(熟)",
+      "aliases": [
+        "牛里脊",
+        "菲力牛排(煎)",
+        "熟牛里脊"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 120
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "beef_tenderloin_cooked.webp",
+      "image_prompt": "One seared medium-well beef tenderloin steak (120g) cleanly sliced showing rosy-brown juicy center on a minimalist round matte white ceramic plate.",
+      "note": "煎烤熟重，不含额外酱汁",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171811,
+        "notes": "USDA SR Legacy 烤煎熟牛里脊/菲力"
+      },
+      "en": {
+        "name": "Beef tenderloin (cooked)",
+        "aliases": [
+          "Filet mignon",
+          "Beef fillet (cooked)",
+          "Beef tenderloin"
+        ],
+        "units": [
+          "1 steak",
+          "1 serving"
+        ],
+        "note": "Pan-seared or grilled cooked weight; excludes sauce"
+      }
+    },
+    {
+      "key": "beef_shank_raw",
+      "name": "牛腱子(生)",
+      "aliases": [
+        "生牛腱",
+        "金钱腱(生)"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "beef_shank_raw.webp",
+      "image_prompt": "One fresh raw lean beef shank cut (牛腱子, 100g) showing fine sinew marbling on a minimalist round matte white ceramic plate.",
+      "note": "生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169441,
+        "notes": "USDA SR Legacy 生牛腱子瘦肉"
+      },
+      "en": {
+        "name": "Beef shank (raw)",
+        "aliases": [
+          "Raw beef shank",
+          "Beef shin (raw)"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Raw weight"
+      }
+    },
+    {
+      "key": "beef_shank_cooked",
+      "name": "酱牛肉",
+      "aliases": [
+        "卤牛腱",
+        "牛腱子(卤)",
+        "五香牛肉"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "5 片",
+          "grams": 70
+        }
+      ],
+      "popularity": 5,
+      "image": "beef_shank_cooked.webp",
+      "image_prompt": "Thin slices of glossy dark-brown Chinese spiced braised beef shank (酱牛肉, 100g) showing delicate translucent tendon veins, fanned neatly on a minimalist round matte white ceramic plate.",
+      "note": "卤制熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169442,
+        "notes": "USDA SR Legacy 炖煮熟牛腱子(高蛋白低脂)"
+      },
+      "en": {
+        "name": "Five-spice braised beef shank",
+        "aliases": [
+          "Braised beef shank",
+          "Spiced beef shank",
+          "Jiang niurou"
+        ],
+        "units": [
+          "1 serving",
+          "5 slices"
+        ],
+        "note": "Cooked weight after braising"
+      }
+    },
+    {
+      "key": "beef_brisket_raw",
+      "name": "牛腩(生)",
+      "aliases": [
+        "生牛腩",
+        "炖牛肉(生)"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "beef_brisket_raw.webp",
+      "image_prompt": "Fresh raw red beef brisket chunks (牛腩, 100g) with thin streaks of white connective fat centered on a minimalist round matte white ceramic plate.",
+      "note": "生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168607,
+        "notes": "USDA SR Legacy 生牛腩肉"
+      },
+      "en": {
+        "name": "Beef brisket (raw)",
+        "aliases": [
+          "Raw beef brisket",
+          "Stewing beef (raw)"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Raw weight"
+      }
+    },
+    {
+      "key": "beef_brisket_cooked",
+      "name": "牛腩(熟)",
+      "aliases": [
+        "熟牛腩",
+        "清炖牛腩",
+        "牛腩"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "beef_brisket_cooked.webp",
+      "image_prompt": "Tender chunks of slow-braised dark brown beef brisket (100g) centered on a minimalist round matte white ceramic plate.",
+      "note": "清炖熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173073,
+        "notes": "USDA SR Legacy 炖熟牛腩"
+      },
+      "en": {
+        "name": "Beef brisket (cooked)",
+        "aliases": [
+          "Beef brisket",
+          "Stewed beef brisket",
+          "Cooked beef brisket"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Simmered cooked weight"
+      }
+    },
+    {
+      "key": "beef_sirloin_raw",
+      "name": "西冷牛排(生)",
+      "aliases": [
+        "沙朗牛排(生)",
+        "牛外脊(生)"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 180
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "beef_sirloin_raw.webp",
+      "image_prompt": "One fresh raw sirloin beef steak (180g) with crisp white fat cap edge centered on a minimalist round matte white ceramic plate.",
+      "note": "生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168726,
+        "notes": "USDA SR Legacy 生西冷牛排(含适量边脂)"
+      },
+      "en": {
+        "name": "Sirloin steak (raw)",
+        "aliases": [
+          "Strip steak (raw)",
+          "Raw sirloin steak",
+          "Beef sirloin (raw)"
+        ],
+        "units": [
+          "1 steak",
+          "1 serving"
+        ],
+        "note": "Raw weight"
+      }
+    },
+    {
+      "key": "beef_sirloin_cooked",
+      "name": "西冷牛排(煎)",
+      "aliases": [
+        "西冷牛排",
+        "牛排(煎)",
+        "沙朗牛排",
+        "牛排"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 150
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 5,
+      "image": "beef_sirloin_cooked.webp",
+      "image_prompt": "One seared golden-brown sirloin beef steak (150g) cleanly sliced into thick strips on a minimalist round matte white ceramic plate.",
+      "note": "煎烤熟重，不含酱汁",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169458,
+        "notes": "USDA SR Legacy 烤煎熟西冷牛排"
+      },
+      "en": {
+        "name": "Sirloin steak (pan-seared)",
+        "aliases": [
+          "Sirloin steak",
+          "Beef steak",
+          "Pan-seared steak",
+          "Strip steak"
+        ],
+        "units": [
+          "1 steak",
+          "1 serving"
+        ],
+        "note": "Pan-seared or grilled cooked weight; excludes sauce"
+      }
+    },
+    {
+      "key": "beef_ribeye_raw",
+      "name": "眼肉牛排(生)",
+      "aliases": [
+        "肉眼牛排(生)",
+        "肋眼牛排(生)"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 180
+        }
+      ],
+      "popularity": 3,
+      "image": "beef_ribeye_raw.webp",
+      "image_prompt": "One fresh raw marbled ribeye beef steak (180g) centered on a minimalist round matte white ceramic plate.",
+      "note": "生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173057,
+        "notes": "USDA SR Legacy 生眼肉牛排"
+      },
+      "en": {
+        "name": "Ribeye steak (raw)",
+        "aliases": [
+          "Raw ribeye steak",
+          "Beef ribeye (raw)"
+        ],
+        "units": [
+          "1 steak"
+        ],
+        "note": "Raw weight"
+      }
+    },
+    {
+      "key": "beef_ribeye_cooked",
+      "name": "眼肉牛排(煎)",
+      "aliases": [
+        "眼肉牛排",
+        "肉眼牛排",
+        "肋眼牛排"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 150
+        }
+      ],
+      "popularity": 4,
+      "image": "beef_ribeye_cooked.webp",
+      "image_prompt": "One seared marbled ribeye beef steak (150g) sliced neatly on a minimalist round matte white ceramic plate.",
+      "note": "煎烤熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169556,
+        "notes": "USDA SR Legacy 烤煎熟眼肉牛排"
+      },
+      "en": {
+        "name": "Ribeye steak (pan-seared)",
+        "aliases": [
+          "Ribeye steak",
+          "Cooked ribeye",
+          "Beef ribeye"
+        ],
+        "units": [
+          "1 steak"
+        ],
+        "note": "Pan-seared or grilled cooked weight"
+      }
+    },
+    {
+      "key": "beef_fatty_roll_raw",
+      "name": "肥牛卷(生)",
+      "aliases": [
+        "生肥牛卷",
+        "火锅肥牛(生)"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "5 片",
+          "grams": 75
+        }
+      ],
+      "popularity": 4,
+      "image": "beef_fatty_roll_raw.webp",
+      "image_prompt": "Five neat rolled ribbons of paper-thin raw marbled hotpot beef slices (肥牛卷, 100g) arranged neatly on a minimalist round matte white ceramic plate.",
+      "note": "生重，火锅用肥牛卷",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168721,
+        "notes": "USDA SR Legacy 肥瘦相间牛腹/短腰肉(生)"
+      },
+      "en": {
+        "name": "Sliced fatty beef rolls (raw)",
+        "aliases": [
+          "Hot pot beef slices (raw)",
+          "Fatty beef (raw)",
+          "Shabu beef (raw)"
+        ],
+        "units": [
+          "1 serving",
+          "5 slices"
+        ],
+        "note": "Raw weight; thinly sliced hot pot beef rolls"
+      }
+    },
+    {
+      "key": "beef_fatty_roll_cooked",
+      "name": "肥牛卷(涮)",
+      "aliases": [
+        "肥牛卷",
+        "涮肥牛",
+        "火锅肥牛"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "beef_fatty_roll_cooked.webp",
+      "image_prompt": "Tender curled thin slices of hotpot-poached fatty beef (涮肥牛, 100g) neatly piled in a small minimalist matte white ceramic bowl.",
+      "note": "清汤涮熟，不含蘸料",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 168721,
+              "name": "生肥牛卷",
+              "grams": 120
+            },
+            {
+              "fdc_id": 173647,
+              "name": "清汤涮煮水分",
+              "grams": 10
+            }
+          ],
+          "cooked_yield": 0.82,
+          "serving_grams": 100
+        },
+        "notes": "生肥牛卷清汤涮熟(熟制率 0.82)"
+      },
+      "en": {
+        "name": "Sliced fatty beef rolls (poached)",
+        "aliases": [
+          "Hot pot beef slices",
+          "Shabu beef",
+          "Fatty beef rolls"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Poached in clear broth; excludes dipping sauce"
+      }
+    },
+    {
+      "key": "beef_ground_raw",
+      "name": "牛肉馅(生)",
+      "aliases": [
+        "生牛肉馅",
+        "牛肉糜(生)"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "beef_ground_raw.webp",
+      "image_prompt": "A neat round mound (100g) of fresh raw crimson 85%-lean ground beef mince in a small minimalist matte white ceramic bowl.",
+      "note": "生重，约 85% 瘦",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171796,
+        "notes": "USDA SR Legacy 85%瘦新鲜生牛肉馅"
+      },
+      "en": {
+        "name": "Ground beef (raw)",
+        "aliases": [
+          "Minced beef (raw)",
+          "85% lean ground beef",
+          "Beef mince"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Raw weight; ~85% lean"
+      }
+    },
+    {
+      "key": "beef_chuck_cooked",
+      "name": "牛肩肉(熟)",
+      "aliases": [
+        "熟牛肩肉",
+        "炖牛肩"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "beef_chuck_cooked.webp",
+      "image_prompt": "Tender cooked braised dark-brown beef chuck cubes (100g) centered on a minimalist round matte white ceramic plate.",
+      "note": "熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171205,
+        "notes": "USDA SR Legacy 炖熟牛肩肉"
+      },
+      "en": {
+        "name": "Beef chuck (cooked)",
+        "aliases": [
+          "Beef chuck",
+          "Stewed beef chuck",
+          "Beef shoulder (cooked)"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Cooked weight"
+      }
+    },
+    {
+      "key": "beef_tripe_raw",
+      "name": "牛百叶(生)",
+      "aliases": [
+        "毛肚(生)",
+        "生牛百叶"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "beef_tripe_raw.webp",
+      "image_prompt": "Fresh raw pale-gray honeycomb-textured sliced beef tripe (牛百叶, 100g) neatly arranged on a minimalist round matte white ceramic plate.",
+      "note": "生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170599,
+        "notes": "USDA SR Legacy 生牛百叶/毛肚"
+      },
+      "en": {
+        "name": "Beef tripe (raw)",
+        "aliases": [
+          "Raw beef tripe",
+          "Omasum tripe (raw)"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Raw weight"
+      }
+    },
+    {
+      "key": "beef_tripe_cooked",
+      "name": "牛百叶(涮)",
+      "aliases": [
+        "牛百叶",
+        "毛肚",
+        "涮毛肚",
+        "黑毛肚"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "beef_tripe_cooked.webp",
+      "image_prompt": "Tender blanched crisp sliced beef tripe/omasum (涮牛百叶, 100g) neatly piled in a small minimalist matte white ceramic bowl.",
+      "note": "清汤涮熟，不含蘸料",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174769,
+        "notes": "USDA SR Legacy 煮熟牛百叶"
+      },
+      "en": {
+        "name": "Beef tripe (poached)",
+        "aliases": [
+          "Beef tripe",
+          "Hot pot tripe",
+          "Maodu"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Poached in clear broth; excludes dipping sauce"
+      }
+    },
+    {
+      "key": "beef_oxtail_cooked",
+      "name": "牛尾(熟)",
+      "aliases": [
+        "炖牛尾",
+        "红烧牛尾(纯肉)"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "beef_oxtail_cooked.webp",
+      "image_prompt": "Two rich braised oxtail segments showing tender meat around bone (100g edible) on a minimalist round matte white ceramic plate.",
+      "note": "去骨可食肉熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2705843,
+        "notes": "USDA Survey 炖熟牛尾可食肉"
+      },
+      "en": {
+        "name": "Oxtail (cooked)",
+        "aliases": [
+          "Beef oxtail",
+          "Stewed oxtail",
+          "Cooked oxtail"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Boneless edible meat cooked weight"
+      }
+    },
+    {
+      "key": "beef_jerky",
+      "name": "牛肉干",
+      "aliases": [
+        "风干牛肉干",
+        "手撕牛肉干",
+        "五香牛肉干"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 小袋",
+          "grams": 30
+        },
+        {
+          "label": "1 份",
+          "grams": 50
+        }
+      ],
+      "popularity": 4,
+      "image": "beef_jerky.webp",
+      "image_prompt": "A small serving (30g) of dark mahogany dried Chinese spiced beef jerky strips neatly arranged on a small minimalist round matte white ceramic plate.",
+      "note": "风干高蛋白牛肉干",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167536,
+        "notes": "USDA SR Legacy 牛肉干"
+      },
+      "en": {
+        "name": "Beef jerky",
+        "aliases": [
+          "Air-dried beef jerky",
+          "Spiced beef jerky",
+          "Dried beef"
+        ],
+        "units": [
+          "1 packet",
+          "1 serving"
+        ],
+        "note": "Air-dried high-protein beef jerky"
+      }
+    },
+    {
+      "key": "lamb_lean_raw",
+      "name": "羊肉(瘦,生)",
+      "aliases": [
+        "生瘦羊肉",
+        "羊腿肉(生)"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "lamb_lean_raw.webp",
+      "image_prompt": "Fresh raw trimmed lean dark-red lamb leg meat cubes (100g) centered on a minimalist round matte white ceramic plate.",
+      "note": "纯瘦生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172486,
+        "notes": "USDA SR Legacy 生羊腿纯瘦肉"
+      },
+      "en": {
+        "name": "Lean lamb (raw)",
+        "aliases": [
+          "Raw lean lamb",
+          "Lamb leg (raw)"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Lean raw weight"
+      }
+    },
+    {
+      "key": "lamb_lean_cooked",
+      "name": "羊肉(瘦,熟)",
+      "aliases": [
+        "瘦羊肉",
+        "熟羊肉",
+        "羊腿肉(熟)",
+        "羊肉"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "lamb_lean_cooked.webp",
+      "image_prompt": "Sliced cooked tender lean roasted lamb leg meat (100g) centered on a minimalist round matte white ceramic plate.",
+      "note": "纯瘦熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172487,
+        "notes": "USDA SR Legacy 熟羊腿纯瘦肉"
+      },
+      "en": {
+        "name": "Lean lamb (cooked)",
+        "aliases": [
+          "Lean lamb",
+          "Cooked lamb",
+          "Lamb leg (cooked)",
+          "Mutton (cooked)"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Lean cooked weight"
+      }
+    },
+    {
+      "key": "lamb_chop_raw",
+      "name": "羊排(生)",
+      "aliases": [
+        "生羊排",
+        "羊肋排(生)"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "2 根",
+          "grams": 120
+        }
+      ],
+      "popularity": 3,
+      "image": "lamb_chop_raw.webp",
+      "image_prompt": "Two fresh raw bone-in lamb rib chops (120g edible) neatly placed on a minimalist round matte white ceramic plate.",
+      "note": "去骨可食生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174377,
+        "notes": "USDA SR Legacy 生羊肋排"
+      },
+      "en": {
+        "name": "Lamb chops (raw)",
+        "aliases": [
+          "Raw lamb chops",
+          "Lamb ribs (raw)"
+        ],
+        "units": [
+          "1 serving",
+          "2 chops"
+        ],
+        "note": "Boneless edible raw weight"
+      }
+    },
+    {
+      "key": "lamb_chop_cooked",
+      "name": "羊排(烤)",
+      "aliases": [
+        "烤羊排",
+        "羊排",
+        "熟羊排"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "2 根",
+          "grams": 90
+        }
+      ],
+      "popularity": 4,
+      "image": "lamb_chop_cooked.webp",
+      "image_prompt": "Two golden-brown herb-roasted bone-in lamb rib chops (90g edible) resting neatly on a minimalist round matte white ceramic plate.",
+      "note": "去骨可食熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172552,
+        "notes": "USDA SR Legacy 烤熟羊肋排"
+      },
+      "en": {
+        "name": "Lamb chops (roasted)",
+        "aliases": [
+          "Roast lamb chops",
+          "Lamb chops",
+          "Grilled lamb chops"
+        ],
+        "units": [
+          "1 serving",
+          "2 chops"
+        ],
+        "note": "Boneless edible cooked weight"
+      }
+    },
+    {
+      "key": "lamb_roll_raw",
+      "name": "肥羊卷(生)",
+      "aliases": [
+        "羊肉卷(生)",
+        "火锅羊肉卷(生)"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "lamb_roll_raw.webp",
+      "image_prompt": "Five neat rolled ribbons of paper-thin raw marbled hotpot lamb slices (肥羊卷, 100g) arranged neatly on a minimalist round matte white ceramic plate.",
+      "note": "生重，火锅用羊肉卷",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172500,
+        "notes": "USDA SR Legacy 肥瘦相间生羊肩肉"
+      },
+      "en": {
+        "name": "Sliced lamb rolls (raw)",
+        "aliases": [
+          "Hot pot lamb slices (raw)",
+          "Fatty lamb rolls (raw)"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Raw weight; thinly sliced hot pot lamb rolls"
+      }
+    },
+    {
+      "key": "lamb_roll_cooked",
+      "name": "肥羊卷(涮)",
+      "aliases": [
+        "羊肉卷",
+        "涮羊肉",
+        "肥羊卷"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "lamb_roll_cooked.webp",
+      "image_prompt": "Tender curled thin slices of hotpot-poached lamb (涮羊肉, 100g) neatly piled in a small minimalist matte white ceramic bowl.",
+      "note": "清汤涮熟，不含蘸料",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 172500,
+              "name": "生肥羊卷",
+              "grams": 120
+            },
+            {
+              "fdc_id": 173647,
+              "name": "清汤涮煮水分",
+              "grams": 10
+            }
+          ],
+          "cooked_yield": 0.82,
+          "serving_grams": 100
+        },
+        "notes": "生肥羊卷清汤涮熟(熟制率 0.82)"
+      },
+      "en": {
+        "name": "Sliced lamb rolls (poached)",
+        "aliases": [
+          "Hot pot lamb slices",
+          "Shabu lamb",
+          "Lamb rolls"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Poached in clear broth; excludes dipping sauce"
+      }
+    },
+    {
+      "key": "lamb_shoulder_cooked",
+      "name": "羊蝎子(熟)",
+      "aliases": [
+        "羊蝎子",
+        "炖羊脊骨"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "lamb_shoulder_cooked.webp",
+      "image_prompt": "Two richly braised dark-brown lamb spine/rib pieces (羊蝎子, 100g edible meat) on a minimalist round matte white ceramic plate.",
+      "note": "去骨可食肉熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174381,
+        "notes": "USDA SR Legacy 炖熟带脂羊肉可食部分"
+      },
+      "en": {
+        "name": "Braised lamb spine (yangxiezi)",
+        "aliases": [
+          "Yangxiezi",
+          "Stewed lamb spine",
+          "Lamb backbone (cooked)"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Boneless edible meat cooked weight"
+      }
+    },
+    {
+      "key": "duck_breast_raw",
+      "name": "鸭胸肉(生)",
+      "aliases": [
+        "生鸭胸肉",
+        "生鸭肉"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 150
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "duck_breast_raw.webp",
+      "image_prompt": "One fresh raw lean deep-red boneless duck breast fillet (150g) centered on a minimalist round matte white ceramic plate.",
+      "note": "去皮生重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174469,
+        "notes": "USDA SR Legacy 去皮生鸭胸肉"
+      },
+      "en": {
+        "name": "Duck breast (raw)",
+        "aliases": [
+          "Raw duck breast",
+          "Skinless duck breast (raw)"
+        ],
+        "units": [
+          "1 piece",
+          "1 serving"
+        ],
+        "note": "Skinless raw weight"
+      }
+    },
+    {
+      "key": "duck_meat_cooked",
+      "name": "鸭肉(去皮,熟)",
+      "aliases": [
+        "熟鸭肉",
+        "鸭胸肉(熟)",
+        "瘦鸭肉"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "duck_meat_cooked.webp",
+      "image_prompt": "Neat thick slices of cooked tender skinless roasted duck breast (100g) on a minimalist round matte white ceramic plate.",
+      "note": "去皮熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172411,
+        "notes": "USDA SR Legacy 去皮熟鸭肉"
+      },
+      "en": {
+        "name": "Duck meat (skinless, cooked)",
+        "aliases": [
+          "Skinless duck meat",
+          "Cooked duck breast",
+          "Lean duck meat"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Skinless cooked weight"
+      }
+    },
+    {
+      "key": "roast_duck",
+      "name": "烤鸭",
+      "aliases": [
+        "北京烤鸭",
+        "脆皮烤鸭",
+        "广式烧鸭"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 盘",
+          "grams": 150
+        }
+      ],
+      "popularity": 5,
+      "image": "roast_duck.webp",
+      "image_prompt": "Glossy amber-mahogany crispy-skinned roast Peking duck slices (100g) neatly fanned on a minimalist round matte white ceramic plate.",
+      "note": "带皮去骨可食部分，不含荷叶饼与酱",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172409,
+        "notes": "USDA SR Legacy 带皮烤鸭肉"
+      },
+      "en": {
+        "name": "Roast duck",
+        "aliases": [
+          "Peking duck",
+          "Crispy roast duck",
+          "Cantonese roast duck"
+        ],
+        "units": [
+          "1 serving",
+          "1 plate"
+        ],
+        "note": "Skin-on boneless edible portion; excludes pancakes and sauce"
+      }
+    },
+    {
+      "key": "duck_leg_cooked",
+      "name": "鸭腿(熟)",
+      "aliases": [
+        "卤鸭腿",
+        "酱鸭腿",
+        "烤鸭腿"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 120
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "duck_leg_cooked.webp",
+      "image_prompt": "One glossy brown braised whole duck leg (120g edible) neatly placed on a minimalist round matte white ceramic plate.",
+      "note": "去骨可食部分",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 171112,
+        "notes": "USDA SR Legacy 带皮熟鸭腿"
+      },
+      "en": {
+        "name": "Duck leg (cooked)",
+        "aliases": [
+          "Braised duck leg",
+          "Roast duck leg",
+          "Duck leg"
+        ],
+        "units": [
+          "1 leg",
+          "1 serving"
+        ],
+        "note": "Boneless edible portion"
+      }
+    },
+    {
+      "key": "salted_duck",
+      "name": "盐水鸭",
+      "aliases": [
+        "南京盐水鸭",
+        "白切鸭"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "salted_duck.webp",
+      "image_prompt": "Neat pale-skinned sliced Nanjing salted poached duck pieces (盐水鸭, 100g) arranged on a minimalist round matte white ceramic plate.",
+      "note": "去骨带皮可食部分，盐水腌制钠含量较高",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 171510,
+              "name": "带皮熟鸭肉(去骨)",
+              "grams": 100
+            },
+            {
+              "fdc_id": 173468,
+              "name": "盐水腌制入味食盐",
+              "grams": 2.2
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 100
+        },
+        "notes": "带皮熟鸭肉按盐水鸭传统低盐腌制(约 2.2% 食盐留存)计算"
+      },
+      "en": {
+        "name": "Nanjing salted duck",
+        "aliases": [
+          "Salted duck",
+          "Brined duck",
+          "Yanshuiya"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Boneless skin-on edible portion; brined and high in sodium"
+      }
+    },
+    {
+      "key": "duck_blood",
+      "name": "鸭血(熟)",
+      "aliases": [
+        "鸭血",
+        "火锅鸭血",
+        "鲜鸭血(熟)"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "5 块",
+          "grams": 100
+        }
+      ],
+      "popularity": 4,
+      "image": "duck_blood.webp",
+      "image_prompt": "Smooth glossy dark reddish-brown rectangular blocks of boiled duck blood curd (鸭血, 100g) resting neatly in a small minimalist matte white ceramic bowl.",
+      "note": "熟鸭血块",
+      "source": {
+        "quality": "measured",
+        "method": "label",
+        "per100": {
+          "kcal": 52,
+          "protein": 11.5,
+          "carbs": 0.4,
+          "fat": 0.4,
+          "fiber": 0.0,
+          "sugar": 0.0,
+          "sodium": 160
+        },
+        "notes": "常见市售熟鸭血营养标签均值(高蛋白极低脂)"
+      },
+      "en": {
+        "name": "Duck blood curd (cooked)",
+        "aliases": [
+          "Duck blood",
+          "Duck blood tofu",
+          "Hot pot duck blood"
+        ],
+        "units": [
+          "1 serving",
+          "5 cubes"
+        ],
+        "note": "Cooked duck blood cubes"
+      }
+    },
+    {
+      "key": "goose_cooked",
+      "name": "鹅肉(熟)",
+      "aliases": [
+        "烧鹅(去皮)",
+        "卤鹅肉",
+        "鹅肉"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "goose_cooked.webp",
+      "image_prompt": "Neat slices of tender roasted lean goose meat (100g) centered on a minimalist round matte white ceramic plate.",
+      "note": "去皮去骨熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172414,
+        "notes": "USDA SR Legacy 去皮熟鹅肉"
+      },
+      "en": {
+        "name": "Goose meat (cooked)",
+        "aliases": [
+          "Goose meat",
+          "Braised goose",
+          "Skinless roast goose"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Skinless, boneless cooked weight"
+      }
+    },
+    {
+      "key": "rabbit_cooked",
+      "name": "兔肉(熟)",
+      "aliases": [
+        "兔肉",
+        "手撕兔",
+        "冷吃兔(少油)"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "rabbit_cooked.webp",
+      "image_prompt": "Tender pieces of cooked lean stewed rabbit meat (100g) neatly arranged on a minimalist round matte white ceramic plate.",
+      "note": "去骨熟重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174346,
+        "notes": "USDA SR Legacy 炖熟兔肉"
+      },
+      "en": {
+        "name": "Rabbit meat (cooked)",
+        "aliases": [
+          "Rabbit meat",
+          "Stewed rabbit",
+          "Cooked rabbit"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Boneless cooked weight"
+      }
+    },
+    {
+      "key": "ham_sausage",
+      "name": "火腿肠",
+      "aliases": [
+        "玉米肠",
+        "肉肠",
+        "淀粉火腿肠"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 根",
+          "grams": 45
+        },
+        {
+          "label": "1 根(大)",
+          "grams": 80
+        }
+      ],
+      "popularity": 5,
+      "image": "ham_sausage.webp",
+      "image_prompt": "One peeled smooth pink Chinese ham sausage (火腿肠, 45g) neatly cut into diagonal slices on a minimalist round matte white ceramic plate.",
+      "note": "国内主流淀粉/肉肠均值",
+      "source": {
+        "quality": "measured",
+        "method": "label",
+        "per100": {
+          "kcal": 212,
+          "protein": 11.2,
+          "carbs": 12.5,
+          "fat": 13.0,
+          "fiber": 0.2,
+          "sugar": 2.5,
+          "sodium": 920
+        },
+        "notes": "国内主流预包装淀粉火腿肠营养成分表均值(双汇/金锣经典款区间)"
+      },
+      "en": {
+        "name": "Chinese ham sausage",
+        "aliases": [
+          "Ham sausage",
+          "Starch pork sausage",
+          "Corn ham sausage"
+        ],
+        "units": [
+          "1 link",
+          "1 large link"
+        ],
+        "note": "Average of mainstream Chinese meat and starch sausages"
+      }
+    },
+    {
+      "key": "bacon_cooked",
+      "name": "培根(煎)",
+      "aliases": [
+        "培根",
+        "煎培根",
+        "熟培根"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "2 片",
+          "grams": 30
+        },
+        {
+          "label": "1 片",
+          "grams": 15
+        }
+      ],
+      "popularity": 4,
+      "image": "bacon_cooked.webp",
+      "image_prompt": "Three crispy browned pan-fried streaky bacon strips neatly laid side by side on a minimalist round matte white ceramic plate.",
+      "note": "煎熟沥油重",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 168322,
+        "notes": "USDA SR Legacy 煎熟切片培根"
+      },
+      "en": {
+        "name": "Bacon (pan-fried)",
+        "aliases": [
+          "Bacon",
+          "Cooked bacon",
+          "Fried bacon",
+          "Streaky bacon"
+        ],
+        "units": [
+          "2 slices",
+          "1 slice"
+        ],
+        "note": "Pan-fried and drained weight"
+      }
+    },
+    {
+      "key": "luncheon_meat",
+      "name": "午餐肉",
+      "aliases": [
+        "火腿午餐肉",
+        "煎午餐肉"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "2 片",
+          "grams": 60
+        },
+        {
+          "label": "1 片",
+          "grams": 30
+        }
+      ],
+      "popularity": 4,
+      "image": "luncheon_meat.webp",
+      "image_prompt": "Two neat rectangular pink slices of lightly seared luncheon meat (午餐肉, 60g) resting cleanly on a minimalist round matte white ceramic plate.",
+      "note": "市售猪肉午餐肉均值",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 172951,
+        "notes": "USDA SR Legacy 猪肉火腿午餐肉"
+      },
+      "en": {
+        "name": "Luncheon meat",
+        "aliases": [
+          "Pork luncheon meat",
+          "Canned pork loaf",
+          "Ham luncheon meat"
+        ],
+        "units": [
+          "2 slices",
+          "1 slice"
+        ],
+        "note": "Average of store-bought pork luncheon meat"
+      }
+    },
+    {
+      "key": "grilled_sausage",
+      "name": "烤肠",
+      "aliases": [
+        "台湾烤肠",
+        "火山石烤肠",
+        "脆皮烤肠"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 根",
+          "grams": 55
+        },
+        {
+          "label": "2 根",
+          "grams": 110
+        }
+      ],
+      "popularity": 5,
+      "image": "grilled_sausage.webp",
+      "image_prompt": "One glossy browned scored Taiwanese-style grilled pork sausage (烤肠, 55g) centered on a minimalist round matte white ceramic plate.",
+      "note": "市售猪肉烤肠均值",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173856,
+        "notes": "USDA SR Legacy 猪肉香肠均值"
+      },
+      "en": {
+        "name": "Grilled pork sausage",
+        "aliases": [
+          "Taiwanese sausage",
+          "Grilled sausage",
+          "Crispy pork sausage"
+        ],
+        "units": [
+          "1 link",
+          "2 links"
+        ],
+        "note": "Average of store-bought grilled pork sausages"
+      }
+    },
+    {
+      "key": "cantonese_sausage",
+      "name": "腊肠(广式)",
+      "aliases": [
+        "广式腊肠",
+        "香肠(腊味)",
+        "腊肠"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 根",
+          "grams": 45
+        },
+        {
+          "label": "5 片",
+          "grams": 30
+        }
+      ],
+      "popularity": 4,
+      "image": "cantonese_sausage.webp",
+      "image_prompt": "Diagonal glossy reddish-brown slices of sweet Cantonese cured pork sausage (广式腊肠, 45g) showing white fat speckles, fanned on a minimalist round matte white ceramic plate.",
+      "note": "风干广式甜腊肠，含蔗糖腌制",
+      "source": {
+        "quality": "measured",
+        "method": "label",
+        "per100": {
+          "kcal": 430,
+          "protein": 19.5,
+          "carbs": 11.5,
+          "fat": 34.0,
+          "fiber": 0.0,
+          "sugar": 9.5,
+          "sodium": 1550
+        },
+        "notes": "市售广式风干甜腊肠典型营养标签区间均值(含蔗糖腌制, 区别于无糖意式萨拉米)"
+      },
+      "en": {
+        "name": "Cantonese cured sausage (lap cheong)",
+        "aliases": [
+          "Lap cheong",
+          "Chinese sweet sausage",
+          "Cantonese sausage"
+        ],
+        "units": [
+          "1 link",
+          "5 slices"
+        ],
+        "note": "Air-dried sweet Cantonese pork sausage cured with sugar"
+      }
+    },
+    {
+      "key": "ham_slice",
+      "name": "切片火腿",
+      "aliases": [
+        "三明治火腿片",
+        "低脂火腿片",
+        "西式火腿"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "2 片",
+          "grams": 40
+        },
+        {
+          "label": "1 片",
+          "grams": 20
+        }
+      ],
+      "popularity": 4,
+      "image": "ham_slice.webp",
+      "image_prompt": "Three neatly folded thin pink slices of lean deli ham (40g) arranged on a minimalist round matte white ceramic plate.",
+      "note": "西式低脂切片火腿",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167874,
+        "notes": "USDA SR Legacy 特瘦去骨切片火腿"
+      },
+      "en": {
+        "name": "Sliced ham",
+        "aliases": [
+          "Deli ham",
+          "Lean ham slices",
+          "Sandwich ham"
+        ],
+        "units": [
+          "2 slices",
+          "1 slice"
+        ],
+        "note": "Western-style low-fat sliced ham"
+      }
+    },
+    {
+      "key": "pork_floss",
+      "name": "肉松",
+      "aliases": [
+        "猪肉松",
+        "海苔肉松"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 20
+        },
+        {
+          "label": "1 勺",
+          "grams": 10
+        }
+      ],
+      "popularity": 4,
+      "image": "pork_floss.webp",
+      "image_prompt": "A fluffy golden-brown mound (20g) of airy shredded Chinese dried pork floss (肉松) neatly heaped in a small minimalist matte white ceramic dish.",
+      "note": "传统炒制猪肉松",
+      "source": {
+        "quality": "measured",
+        "method": "label",
+        "per100": {
+          "kcal": 415,
+          "protein": 28.0,
+          "carbs": 36.0,
+          "fat": 17.5,
+          "fiber": 0.5,
+          "sugar": 20.0,
+          "sodium": 1250
+        },
+        "notes": "常见市售传统猪肉松营养标签均值"
+      },
+      "en": {
+        "name": "Pork floss",
+        "aliases": [
+          "Meat floss",
+          "Rousong",
+          "Shredded dried pork"
+        ],
+        "units": [
+          "1 serving",
+          "1 tablespoon"
+        ],
+        "note": "Traditional stir-fried shredded pork floss"
+      }
+    },
+    {
+      "key": "beef_meatball",
+      "name": "牛肉丸",
+      "aliases": [
+        "潮汕牛肉丸",
+        "撒尿牛丸",
+        "手打牛肉丸"
+      ],
+      "category": "meat",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "4 个",
+          "grams": 80
+        }
+      ],
+      "popularity": 4,
+      "image": "beef_meatball.webp",
+      "image_prompt": "Four bouncy dark-brown cooked Chaoshan beef meatballs (牛肉丸, 80g), one halved to show springy dense meat texture, in a small minimalist matte white ceramic bowl.",
+      "note": "水煮熟重",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 171796,
+              "name": "牛肉馅",
+              "grams": 82
+            },
+            {
+              "fdc_id": 169698,
+              "name": "淀粉",
+              "grams": 8
+            },
+            {
+              "fdc_id": 173647,
+              "name": "冰水",
+              "grams": 14
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.5
+            }
+          ],
+          "cooked_yield": 0.95,
+          "serving_grams": 100
+        },
+        "notes": "按潮汕牛肉丸配比水煮计算"
+      },
+      "en": {
+        "name": "Beef meatballs",
+        "aliases": [
+          "Chaoshan beef meatballs",
+          "Beef balls",
+          "Beef meatball"
+        ],
+        "units": [
+          "1 serving",
+          "4 meatballs"
+        ],
+        "note": "Boiled cooked weight"
+      }
+    }
+  ]
+}

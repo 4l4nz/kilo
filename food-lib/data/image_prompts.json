@@ -1,0 +1,50 @@
+{
+  "generator": "Google AI Studio (models/gemini-nano-banana-2.1)",
+  "terms_url": "https://ai.google.dev/gemini-api/terms",
+  "generator_overrides": {
+    "rice": {
+      "generator": "Antigravity image-generator (Google Gemini image generation)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "oats": {
+      "generator": "Antigravity image-generator (Google Gemini image generation)",
+      "terms_url": "https://ai.google.dev/gemini-api/terms"
+    }
+  },
+  "style_suffix": "Square 1:1 aspect ratio studio food photography, centered single subject occupying about 70% of the frame with generous clean margin around the edges, 45-degree three-quarter high-angle camera view showing gentle perspective depth (not flat-lay overhead), soft diffused natural daylight from upper left with gentle soft contact shadow directly underneath, completely plain seamless solid light warm off-white background (#F5F4F0), crisp realistic appetizing food textures, clean modern nutrition app catalog style. Strictly NO text, NO letters, NO numbers, NO watermarks, NO logos, NO brand packaging, NO hands, NO chopsticks or utensils, NO table props, NO extra side dishes, NO cluttered background.",
+  "prompt_overrides": {
+    "oats": "One portion (40g) of dry uncooked rolled oat flakes neatly heaped in a small minimalist matte white ceramic bowl. Studio food photography, centered single subject occupying about 75% of the square 1:1 frame, 45-degree three-quarter high-angle camera view showing gentle perspective depth (not flat-lay overhead), soft diffused natural daylight from upper left with gentle soft contact shadow directly underneath, completely plain seamless solid light warm off-white background (#F5F4F0), crisp realistic appetizing food textures, clean modern nutrition app catalog style. Strictly NO text, NO letters, NO numbers, NO watermarks, NO logos, NO brand packaging, NO hands, NO chopsticks or utensils, NO table props, NO extra side dishes, NO cluttered background.",
+    "rice": "A single small minimalist matte white ceramic bowl filled with one standard home portion (150g) of fluffy freshly steamed Chinese white rice. Studio food photography, centered single subject occupying about 75% of the square 1:1 frame, 45-degree high-angle view, soft diffused natural daylight from upper left with gentle soft contact shadow directly underneath, completely plain seamless solid light warm off-white background (#F5F4F0), crisp realistic appetizing food textures, clean modern nutrition app catalog style. Strictly NO text, NO letters, NO numbers, NO watermarks, NO logos, NO brand packaging, NO hands, NO chopsticks or utensils, NO table props, NO extra side dishes, NO cluttered background."
+  },
+  "subjects": {
+    "oats": "One portion (40g) of dry uncooked rolled oat flakes neatly heaped in a small minimalist matte white ceramic bowl.",
+    "rice": "A single small minimalist matte white ceramic bowl filled with one standard home portion (150g) of fluffy freshly steamed Chinese white rice.",
+    "rice_raw": "One small portion (75g) of raw uncooked polished white short-grain rice grains neatly gathered in a small minimalist matte white ceramic bowl.",
+    "baozi_pork": "One freshly steamed plump Chinese white wheat pork bun (肉包, 80g) with classic pleated spiral folds on top, broken slightly open on one side showing savory minced pork filling, centered on a minimalist round matte white ceramic plate.",
+    "jianbing": "One folded Chinese street-style savory crepe (煎饼果子, 220g) with golden-brown egg-coated thin grain pancake folded neatly in half, showing a peek of crisp golden fried cracker, fresh green lettuce, chopped scallions, and dark savory sweet bean sauce inside, centered on a minimalist round matte white ceramic plate.",
+    "chicken_breast": "One cooked skinless boneless poached and lightly seared white chicken breast fillet (100g), cleanly sliced into neat thick medallions showing juicy tender white cooked meat inside, centered on a minimalist round matte white ceramic plate.",
+    "chicken_breast_raw": "One fresh raw skinless boneless chicken breast fillet (150g, pale pink glistening raw poultry meat, cleanly trimmed) resting neatly in the center of a minimalist round matte white ceramic plate.",
+    "pork_belly_raw": "One neat fresh raw rectangular cut of layered pork belly (五花肉, 100g) clearly showing distinct alternating layers of pale pink lean meat and creamy white fat, centered on a minimalist round matte white ceramic plate.",
+    "salmon_raw": "One fresh raw boneless Atlantic salmon fillet portion (100g, vibrant orange flesh with clean white marbling stripes, cut into neat thick sashimi-ready rectangular block and a few clean slices) centered on a minimalist round matte white ceramic plate.",
+    "clam": "One serving (100g) of freshly boiled plump cooked Manila clams (蛤蜊) with opened shells showing tender cooked clam meats neatly arranged in a small minimalist matte white ceramic bowl.",
+    "egg": "One peeled hard-boiled chicken egg (50g) neatly sliced in half lengthwise showing firm smooth white albumen and bright golden-yellow cooked yolk, centered on a minimalist small round matte white ceramic plate.",
+    "milk": "One plain minimalist clear cylindrical glass filled with fresh pure white cow's milk (250ml).",
+    "edamame": "One serving (100g) of bright green freshly boiled shelled edamame soybeans neatly piled in a small minimalist matte white ceramic bowl.",
+    "tofu_silken": "One clean smooth rectangular block (150g) of delicate silky white soft silken tofu (嫩豆腐), gently glistening with moisture, centered on a minimalist round matte white ceramic plate.",
+    "tomato": "One fresh ripe glossy red medium round tomato (150g) with a tiny fresh green calyx on top, resting directly on the seamless background.",
+    "bokchoy_raw": "One neat fresh bunch (150g, about 3 small heads) of crisp raw Chinese baby bok choy (小油菜 / 上海青) with glossy dark green leaves and pale crisp stems, centered neatly on the seamless background.",
+    "dragon_fruit": "Half of a fresh pink-skinned dragon fruit (pitaya, 160g portion) neatly sliced open lengthwise showing bright speckled white flesh with tiny black seeds, plus a few neat bite-sized cubes beside it on a minimalist round matte white ceramic plate.",
+    "mango": "One fresh ripe golden-yellow mango (180g) neatly scored and diced into a classic hedgehog-cut cheek showing bright juicy golden-orange flesh cubes, resting on a minimalist round matte white ceramic plate.",
+    "cashew": "One small handful (25g, about 15 pieces) of plump golden-beige dry-roasted whole cashew nuts neatly clustered in a small minimalist matte white ceramic dish.",
+    "kungpao_chicken": "One home-style serving (200g) of Chinese Kung Pao Chicken (宫保鸡丁): glossy amber-brown stir-fried diced chicken breast with roasted peanuts, diced green cucumber, sliced scallion whites, and a few dried red chili segments, served neatly on a minimalist round matte white ceramic shallow bowl-plate.",
+    "tomato_egg": "One home-style serving (200g) of Chinese stir-fried tomato and scrambled eggs (番茄炒蛋): fluffy golden-yellow scrambled egg curds tossed with bright juicy red tomato wedges in light reddish-orange glossy sauce, topped with a few tiny green scallion rings, centered in a minimalist round matte white ceramic shallow bowl-plate.",
+    "garlic_bokchoy": "One home-style serving (150g) of Chinese garlic stir-fried baby bok choy (蒜蓉油菜): vibrant glossy emerald-green wilted baby bok choy stalks and leaves lightly coated in oil and scattered with finely minced golden-white garlic bits, served neatly on a minimalist round matte white ceramic plate.",
+    "tomato_egg_soup": "One bowl (300g) of Chinese home-style tomato egg drop soup (番茄蛋花汤): light clear reddish-gold broth filled with silky floating ribbons of yellow egg drop, soft bright red tomato chunks, and a few tiny green scallion rings, served in a minimalist matte white ceramic soup bowl.",
+    "huangmenji": "One standard serving (500g) of Chinese braised chicken with mushrooms and rice (黄焖鸡米饭): tender glossy dark amber soy-braised chicken thigh pieces with sliced shiitake mushrooms and green bell pepper chunks in rich savory gravy served alongside steamed white rice in a single clean minimalist matte white ceramic round bowl.",
+    "tangyuan_sesame": "One serving (100g, 4 plump round smooth snow-white glutinous rice balls) of boiled Chinese black sesame tangyuan (黑芝麻汤圆) in light clear water inside a small minimalist matte white ceramic bowl, with one ball gently cut open revealing glossy flowing dark black sesame paste filling.",
+    "milk_tea_half_sugar": "One plain minimalist clear tall cylindrical glass filled with iced Taiwanese pearl milk tea (珍珠奶茶, 500ml): smooth warm caramel-beige black tea mixed with milk and a neat layer of glossy dark chewy tapioca boba pearls settled at the bottom, no straw, no lid.",
+    "red_wine": "One standard pouring (150ml) of rich ruby-red dry red wine in a plain minimalist clear stemmed wine glass.",
+    "vegetable_oil": "One small minimalist crystal-clear round glass condiment dipping bowl containing pale golden-yellow translucent refined vegetable cooking oil (about 1-2 tablespoons), clean luminous studio look.",
+    "protein_bar": "One unwrapped dark cocoa-coated fitness protein bar (60g), cleanly cut diagonally in half showing dense chewy nutty protein-rich interior layers, resting neatly on a minimalist round matte white ceramic plate."
+  }
+}

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Kilo A3 (Calibrated Dial): forged K framed by calorie & burn ring -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.95"
+        android:scaleY="0.95">
+        <path
+            android:pathData="M24.2,54 A29.8,29.8 0 1,0 83.8,54 A29.8,29.8 0 1,0 24.2,54"
+            android:strokeColor="#FF282D36"
+            android:strokeWidth="3.2" />
+        <path
+            android:pathData="M26.5,42.6 A29.8,29.8 0 0,1 61.9,25.3"
+            android:strokeColor="#FFC6F432"
+            android:strokeLineCap="round"
+            android:strokeWidth="3.2" />
+        <path
+            android:pathData="M79.3,69.6 A29.8,29.8 0 0,1 69.6,79.3"
+            android:strokeColor="#FFFF5C39"
+            android:strokeLineCap="round"
+            android:strokeWidth="3.2" />
+        <group
+            android:pivotX="54"
+            android:pivotY="54"
+            android:scaleX="0.70"
+            android:scaleY="0.70">
+            <path
+                android:fillColor="#FFF3F4EF"
+                android:pathData="M35.8,27 H40.5 C41.9,27 43,28.1 43,29.5 V78.5 C43,79.9 41.9,81 40.5,81 H31.5 C30.1,81 29,79.9 29,78.5 V34.4 C29,33.7 29.3,33.1 29.8,32.6 L34.0,28.0 C34.5,27.4 35.1,27 35.8,27 Z" />
+            <path
+                android:fillColor="#FFC6F432"
+                android:pathData="M63.0,27 H76.8 C78.3,27 79.1,28.7 78.2,29.9 L59.8,52.8 L79.6,78.1 C80.5,79.3 79.7,81 78.2,81 H64.2 C62.9,81 61.7,80.3 61.0,79.2 L47.2,57.6 C45.9,55.6 45.9,50.0 47.2,48.0 L59.8,28.8 C60.5,27.7 61.7,27 63.0,27 Z" />
+            <path
+                android:fillAlpha="0.22"
+                android:fillColor="#FF14161A"
+                android:pathData="M59.8,52.8 L79.6,78.1 C80.5,79.3 79.7,81 78.2,81 H64.2 C62.9,81 61.7,80.3 61.0,79.2 L48.5,59.6 Z" />
+        </group>
+    </group>
+</vector>

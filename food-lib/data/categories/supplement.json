@@ -1,0 +1,731 @@
+{
+  "category": "supplement",
+  "items": [
+    {
+      "key": "whey",
+      "name": "乳清蛋白粉",
+      "aliases": [
+        "蛋白粉",
+        "浓缩乳清蛋白",
+        "乳清蛋白",
+        "健身蛋白粉"
+      ],
+      "category": "supplement",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 勺",
+          "grams": 30
+        },
+        {
+          "label": "1 份",
+          "grams": 35
+        }
+      ],
+      "popularity": 5,
+      "image": "whey.webp",
+      "note": "未冲泡干粉重，通用浓缩乳清蛋白均值",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173180,
+        "notes": "USDA SR Legacy 乳清蛋白粉(Beverages, Protein powder whey based)"
+      },
+      "image_prompt": "One scoop portion (30g) of silky fine pale cream-white whey protein powder neatly mounded into a smooth cone inside a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Whey protein powder",
+        "aliases": [
+          "Whey protein",
+          "Whey concentrate",
+          "Protein powder"
+        ],
+        "units": [
+          "1 scoop",
+          "1 serving"
+        ],
+        "note": "Dry powder weight; generic whey protein concentrate average"
+      }
+    },
+    {
+      "key": "whey_isolate",
+      "name": "分离乳清蛋白",
+      "aliases": [
+        "分离乳清蛋白粉",
+        "分离乳清",
+        "零乳糖蛋白粉"
+      ],
+      "category": "supplement",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 勺",
+          "grams": 30
+        },
+        {
+          "label": "1 份",
+          "grams": 35
+        }
+      ],
+      "popularity": 4,
+      "image": "whey.webp",
+      "note": "未冲泡干粉重，高纯度低乳糖",
+      "source": {
+        "quality": "measured",
+        "method": "label",
+        "per100": {
+          "kcal": 372,
+          "protein": 88.0,
+          "carbs": 2.0,
+          "fat": 1.2,
+          "fiber": 0.0,
+          "sugar": 1.0,
+          "sodium": 200
+        },
+        "notes": "按主流原味分离乳清蛋白粉营养标签均值(蛋白含量约 88%, 低脂低碳水), 与乳清蛋白粉共用图片"
+      },
+      "en": {
+        "name": "Whey protein isolate",
+        "aliases": [
+          "Whey isolate",
+          "Whey isolate powder",
+          "Low-lactose whey protein"
+        ],
+        "units": [
+          "1 scoop",
+          "1 serving"
+        ],
+        "note": "Dry powder weight; high purity and low lactose"
+      }
+    },
+    {
+      "key": "casein_protein",
+      "name": "酪蛋白粉",
+      "aliases": [
+        "缓释蛋白粉",
+        "胶束酪蛋白",
+        "睡前蛋白粉"
+      ],
+      "category": "supplement",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 勺",
+          "grams": 33
+        },
+        {
+          "label": "1 份",
+          "grams": 30
+        }
+      ],
+      "popularity": 3,
+      "image": "whey.webp",
+      "note": "未冲泡干粉重，缓释吸收型乳蛋白",
+      "source": {
+        "quality": "measured",
+        "method": "label",
+        "per100": {
+          "kcal": 365,
+          "protein": 78.0,
+          "carbs": 8.0,
+          "fat": 2.2,
+          "fiber": 1.0,
+          "sugar": 2.5,
+          "sodium": 380
+        },
+        "notes": "按主流胶束酪蛋白粉营养标签均值(每 33 g 约含 25.7 g 蛋白), 与乳清蛋白粉共用图片"
+      },
+      "en": {
+        "name": "Casein protein powder",
+        "aliases": [
+          "Micellar casein",
+          "Casein protein",
+          "Slow-release protein powder"
+        ],
+        "units": [
+          "1 scoop",
+          "1 serving"
+        ],
+        "note": "Dry powder weight; slow-digesting milk protein"
+      }
+    },
+    {
+      "key": "plant_protein",
+      "name": "植物蛋白粉",
+      "aliases": [
+        "大豆蛋白粉",
+        "豌豆蛋白粉",
+        "素食蛋白粉",
+        "大豆分离蛋白"
+      ],
+      "category": "supplement",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 勺",
+          "grams": 30
+        },
+        {
+          "label": "1 份",
+          "grams": 25
+        }
+      ],
+      "popularity": 4,
+      "image": "plant_protein.webp",
+      "note": "大豆型植物蛋白干粉，按未冲泡干粉计",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 174276,
+        "notes": "USDA SR Legacy 大豆分离蛋白粉(Soy protein isolate)"
+      },
+      "image_prompt": "One scoop portion (30g) of fine matte pale warm-beige plant soy protein powder neatly heaped in a small minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Plant protein powder",
+        "aliases": [
+          "Soy protein powder",
+          "Soy protein isolate",
+          "Vegan protein powder"
+        ],
+        "units": [
+          "1 scoop",
+          "1 serving"
+        ],
+        "note": "Soy-based plant protein; dry powder weight"
+      }
+    },
+    {
+      "key": "mass_gainer",
+      "name": "增肌粉",
+      "aliases": [
+        "重肌粉",
+        "增重粉",
+        "健肌粉"
+      ],
+      "category": "supplement",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 勺",
+          "grams": 50
+        },
+        {
+          "label": "1 份",
+          "grams": 100
+        }
+      ],
+      "popularity": 3,
+      "image": "mass_gainer.webp",
+      "note": "未冲泡干粉重，高碳水复配乳清增肌粉均值",
+      "source": {
+        "quality": "measured",
+        "method": "label",
+        "per100": {
+          "kcal": 386,
+          "protein": 20.0,
+          "carbs": 70.0,
+          "fat": 2.8,
+          "fiber": 2.0,
+          "sugar": 10.0,
+          "sodium": 260
+        },
+        "notes": "按主流运动增肌粉营养标签均值(麦芽糊精与乳清蛋白复配, 碳蛋比约 3.5:1)"
+      },
+      "image_prompt": "One generous portion (50g) of light cocoa-tan fitness mass gainer powder neatly piled in a small minimalist matte white ceramic bowl.",
+      "en": {
+        "name": "Mass gainer powder",
+        "aliases": [
+          "Mass gainer",
+          "Weight gainer powder",
+          "Weight gainer"
+        ],
+        "units": [
+          "1 scoop",
+          "1 serving"
+        ],
+        "note": "Dry powder weight; generic high-carb whey mass gainer average"
+      }
+    },
+    {
+      "key": "protein_bar",
+      "name": "蛋白棒",
+      "aliases": [
+        "乳清蛋白棒",
+        "健身蛋白棒",
+        "高蛋白棒"
+      ],
+      "category": "supplement",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 根",
+          "grams": 60
+        },
+        {
+          "label": "1 根(小)",
+          "grams": 40
+        }
+      ],
+      "popularity": 4,
+      "image": "protein_bar.webp",
+      "note": "通用高蛋白能量棒均值",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173158,
+        "notes": "USDA SR Legacy 高蛋白营养棒典型实测值(每 100 g 含约 30 g 蛋白质)"
+      },
+      "image_prompt": "One unwrapped dark cocoa-coated fitness protein bar (60g), cleanly cut diagonally in half showing dense chewy nutty protein-rich interior layers, resting neatly on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Protein bar",
+        "aliases": [
+          "High-protein bar",
+          "Whey protein bar"
+        ],
+        "units": [
+          "1 bar",
+          "1 small bar"
+        ],
+        "note": "Generic high-protein energy bar average"
+      }
+    },
+    {
+      "key": "protein_bar_low_carb",
+      "name": "低碳蛋白棒",
+      "aliases": [
+        "低碳水蛋白棒",
+        "代糖蛋白棒"
+      ],
+      "category": "supplement",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 根",
+          "grams": 60
+        },
+        {
+          "label": "1 根(小)",
+          "grams": 45
+        }
+      ],
+      "popularity": 3,
+      "image": "protein_bar.webp",
+      "note": "高纤维低碳水蛋白棒，碳水含膳食纤维",
+      "source": {
+        "quality": "measured",
+        "method": "label",
+        "per100": {
+          "kcal": 330,
+          "protein": 34.0,
+          "carbs": 26.0,
+          "fat": 10.0,
+          "fiber": 14.0,
+          "sugar": 2.5,
+          "sodium": 320
+        },
+        "notes": "按市售主流低碳水高纤维健身蛋白棒营养标签均值(高膳食纤维与代糖配方), 与蛋白棒共用图片"
+      },
+      "en": {
+        "name": "Low-carb protein bar",
+        "aliases": [
+          "Keto protein bar",
+          "Low-sugar protein bar",
+          "High-fiber protein bar"
+        ],
+        "units": [
+          "1 bar",
+          "1 small bar"
+        ],
+        "note": "High-fiber, low-carb protein bar; total carbs include dietary fiber"
+      }
+    },
+    {
+      "key": "protein_cookie",
+      "name": "蛋白曲奇",
+      "aliases": [
+        "高蛋白曲奇",
+        "蛋白饼干",
+        "健身曲奇"
+      ],
+      "category": "supplement",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 75
+        },
+        {
+          "label": "半块",
+          "grams": 38
+        }
+      ],
+      "popularity": 2,
+      "image": "protein_cookie.webp",
+      "note": "通用烘焙高蛋白软曲奇均值",
+      "source": {
+        "quality": "measured",
+        "method": "label",
+        "per100": {
+          "kcal": 402,
+          "protein": 25.0,
+          "carbs": 46.0,
+          "fat": 13.0,
+          "fiber": 6.0,
+          "sugar": 14.0,
+          "sodium": 380
+        },
+        "notes": "按市售主流健身高蛋白软曲奇营养标签均值(每 75 g 约含 19 g 蛋白质)"
+      },
+      "image_prompt": "One thick soft-baked golden-brown fitness protein cookie (75g) studded with dark chocolate chunks and slightly cracked on top, resting centered on a minimalist round matte white ceramic plate.",
+      "en": {
+        "name": "Protein cookie",
+        "aliases": [
+          "High-protein cookie",
+          "Soft-baked protein cookie"
+        ],
+        "units": [
+          "1 cookie",
+          "½ cookie"
+        ],
+        "note": "Generic soft-baked high-protein cookie average"
+      }
+    },
+    {
+      "key": "protein_shake_rtd",
+      "name": "即饮蛋白奶昔",
+      "aliases": [
+        "蛋白奶昔",
+        "即饮蛋白饮",
+        "高蛋白奶昔",
+        "液体蛋白"
+      ],
+      "category": "supplement",
+      "liquid": true,
+      "units": [
+        {
+          "label": "1 瓶",
+          "grams": 330
+        },
+        {
+          "label": "1 瓶(小)",
+          "grams": 250
+        }
+      ],
+      "popularity": 4,
+      "image": "protein_shake_rtd.webp",
+      "note": "开盖即饮低糖高蛋白乳饮均值",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2710726,
+        "notes": "USDA Survey (FNDDS) 即饮高蛋白奶昔(ready-to-drink)"
+      },
+      "image_prompt": "One plain minimalist clear cylindrical glass filled with smooth creamy pale cocoa-beige ready-to-drink protein shake (330ml).",
+      "en": {
+        "name": "Ready-to-drink protein shake",
+        "aliases": [
+          "Protein shake",
+          "RTD protein shake",
+          "Bottled protein shake"
+        ],
+        "units": [
+          "1 bottle",
+          "1 small bottle"
+        ],
+        "note": "Generic ready-to-drink low-sugar, high-protein dairy shake average"
+      }
+    },
+    {
+      "key": "energy_gel",
+      "name": "能量胶",
+      "aliases": [
+        "运动能量胶",
+        "马拉松能量胶",
+        "跑步能量胶"
+      ],
+      "category": "supplement",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 条",
+          "grams": 40
+        },
+        {
+          "label": "1 条(大)",
+          "grams": 60
+        }
+      ],
+      "popularity": 3,
+      "image": "energy_gel.webp",
+      "note": "耐力运动快碳水补给胶均值",
+      "source": {
+        "quality": "measured",
+        "method": "label",
+        "per100": {
+          "kcal": 260,
+          "protein": 0.0,
+          "carbs": 65.0,
+          "fat": 0.0,
+          "fiber": 0.0,
+          "sugar": 25.0,
+          "sodium": 180
+        },
+        "notes": "按主流耐力运动能量胶营养标签均值(麦芽糊精与果糖复配, 每 40 g 约含 26 g 碳水与 104 kcal)"
+      },
+      "image_prompt": "One small minimalist matte white ceramic condiment dish holding a glossy translucent pale amber-orange swirl of thick sports energy gel (40g).",
+      "en": {
+        "name": "Energy gel",
+        "aliases": [
+          "Sports energy gel",
+          "Running energy gel",
+          "Carbohydrate gel"
+        ],
+        "units": [
+          "1 packet",
+          "1 large packet"
+        ],
+        "note": "Generic fast-carb endurance sports gel average"
+      }
+    },
+    {
+      "key": "electrolyte_powder",
+      "name": "电解质冲剂",
+      "aliases": [
+        "运动电解质冲剂",
+        "电解质粉",
+        "补液盐粉"
+      ],
+      "category": "supplement",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 条",
+          "grams": 10
+        },
+        {
+          "label": "1 条(小)",
+          "grams": 5
+        }
+      ],
+      "popularity": 3,
+      "image": "electrolyte_powder.webp",
+      "note": "未冲泡干粉重，1 条约冲兑 500 ml 饮用水",
+      "source": {
+        "quality": "measured",
+        "method": "label",
+        "per100": {
+          "kcal": 280,
+          "protein": 0.0,
+          "carbs": 70.0,
+          "fat": 0.0,
+          "fiber": 0.0,
+          "sugar": 55.0,
+          "sodium": 4200
+        },
+        "notes": "按主流含碳水运动电解质固体饮料营养标签均值(每 10 g 约含 7 g 碳水与 420 mg 钠)"
+      },
+      "image_prompt": "One small serving (10g) of fine sparkling pale citrus-white crystalline sports electrolyte powder neatly heaped in a tiny minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Electrolyte drink powder",
+        "aliases": [
+          "Electrolyte powder",
+          "Hydration powder",
+          "Oral rehydration salts"
+        ],
+        "units": [
+          "1 packet",
+          "1 small packet"
+        ],
+        "note": "Dry powder weight; mix 1 packet with ~500 ml water"
+      }
+    },
+    {
+      "key": "meal_replacement_powder",
+      "name": "代餐奶昔粉",
+      "aliases": [
+        "代餐粉",
+        "营养代餐粉",
+        "蛋白代餐奶昔粉"
+      ],
+      "category": "supplement",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 瓶(干粉)",
+          "grams": 60
+        },
+        {
+          "label": "1 勺",
+          "grams": 30
+        }
+      ],
+      "popularity": 3,
+      "image": "meal_replacement_powder.webp",
+      "note": "未冲泡干粉重，加水摇匀饮用",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173174,
+        "notes": "USDA SR Legacy 高蛋白高纤维代餐奶昔干粉"
+      },
+      "image_prompt": "One serving (60g) of fine soft creamy vanilla-oat colored meal replacement shake powder with tiny visible oat grain specks neatly mounded in a small minimalist matte white ceramic bowl.",
+      "en": {
+        "name": "Meal replacement shake powder",
+        "aliases": [
+          "Meal replacement powder",
+          "Protein meal shake powder"
+        ],
+        "units": [
+          "1 bottle (dry)",
+          "1 scoop"
+        ],
+        "note": "Dry powder weight; shake with water before drinking"
+      }
+    },
+    {
+      "key": "collagen_peptide",
+      "name": "胶原蛋白肽粉",
+      "aliases": [
+        "胶原蛋白粉",
+        "水解胶原蛋白",
+        "鱼胶原蛋白肽"
+      ],
+      "category": "supplement",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 勺",
+          "grams": 10
+        },
+        {
+          "label": "1 条",
+          "grams": 5
+        }
+      ],
+      "popularity": 3,
+      "image": "collagen_peptide.webp",
+      "note": "无糖纯胶原蛋白肽干粉",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 169599,
+        "notes": "USDA SR Legacy 无糖纯胶原干粉(Gelatins, dry powder, unsweetened)"
+      },
+      "image_prompt": "One scoop portion (10g) of ultra-fine snowy-white airy hydrolyzed collagen peptide powder neatly heaped in a tiny minimalist matte white ceramic dish.",
+      "en": {
+        "name": "Collagen peptides powder",
+        "aliases": [
+          "Collagen powder",
+          "Hydrolyzed collagen",
+          "Collagen peptides"
+        ],
+        "units": [
+          "1 scoop",
+          "1 packet"
+        ],
+        "note": "Unsweetened pure collagen peptide dry powder"
+      }
+    },
+    {
+      "key": "bcaa_powder",
+      "name": "支链氨基酸粉",
+      "aliases": [
+        "BCAA",
+        "BCAA粉",
+        "支链氨基酸"
+      ],
+      "category": "supplement",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 勺",
+          "grams": 7
+        },
+        {
+          "label": "1 份",
+          "grams": 10
+        }
+      ],
+      "popularity": 2,
+      "image": "bcaa_powder.webp",
+      "note": "未冲泡干粉，含约 85% 游离支链氨基酸（非完整蛋白质）",
+      "source": {
+        "quality": "calculated",
+        "method": "label",
+        "per100": {
+          "kcal": 340,
+          "protein": 0.0,
+          "carbs": 0.0,
+          "fat": 0.0,
+          "fiber": 0.0,
+          "sugar": 0.0,
+          "sodium": 0
+        },
+        "notes": "通用无味支链氨基酸粉标签: 含约 85% 游离氨基酸(按约 4 kcal/g 供能 340 kcal), 不计入完整蛋白质克数"
+      },
+      "image_prompt": "One scoop portion (7g) of fine crystalline pure white BCAA amino acid powder neatly mounded in a tiny minimalist matte white ceramic dish.",
+      "en": {
+        "name": "BCAA powder",
+        "aliases": [
+          "Branched-chain amino acids",
+          "BCAA"
+        ],
+        "units": [
+          "1 scoop",
+          "1 serving"
+        ],
+        "note": "Dry powder; ~85% free-form branched-chain amino acids (not intact protein)"
+      }
+    },
+    {
+      "key": "mct_oil",
+      "name": "中链甘油三酯油",
+      "aliases": [
+        "MCT油",
+        "中链甘油三酯",
+        "生酮油"
+      ],
+      "category": "supplement",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 汤匙",
+          "grams": 14
+        },
+        {
+          "label": "1 茶匙",
+          "grams": 5
+        }
+      ],
+      "popularity": 2,
+      "image": "mct_oil.webp",
+      "note": "纯中链脂肪酸液体油，常用于防弹咖啡",
+      "source": {
+        "quality": "measured",
+        "method": "label",
+        "per100": {
+          "kcal": 830,
+          "protein": 0.0,
+          "carbs": 0.0,
+          "fat": 100.0,
+          "fiber": 0.0,
+          "sugar": 0.0,
+          "sodium": 0
+        },
+        "notes": "按纯 C8/C10 中链甘油三酯油标准营养标签(约 8.3 kcal/g, 100% 脂肪)"
+      },
+      "image_prompt": "One small minimalist crystal-clear glass condiment dipping bowl containing water-clear colorless luminous liquid MCT oil (14g), clean studio refraction.",
+      "en": {
+        "name": "MCT oil",
+        "aliases": [
+          "Medium-chain triglyceride oil",
+          "Keto MCT oil"
+        ],
+        "units": [
+          "1 tablespoon",
+          "1 teaspoon"
+        ],
+        "note": "Pure liquid medium-chain triglyceride oil; often used in bulletproof coffee"
+      }
+    }
+  ]
+}

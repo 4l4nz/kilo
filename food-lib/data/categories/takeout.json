@@ -1,0 +1,5673 @@
+{
+  "category": "takeout",
+  "items": [
+    {
+      "key": "huangmenji",
+      "name": "黄焖鸡米饭",
+      "aliases": [
+        "黄焖鸡饭",
+        "黄焖鸡盖饭"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 500
+        },
+        {
+          "label": "1 小份",
+          "grams": 380
+        }
+      ],
+      "popularity": 5,
+      "image": "huangmenji.webp",
+      "image_prompt": "One standard serving (500g) of Chinese braised chicken with mushrooms and rice (黄焖鸡米饭): tender glossy dark amber soy-braised chicken thigh pieces with sliced shiitake mushrooms and green bell pepper chunks in rich savory gravy served alongside steamed white rice in a single clean minimalist matte white ceramic round bowl.",
+      "note": "含去骨带皮鸡腿肉、香菇、青椒、汤汁及约 1 碗米饭，用油约 10 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice",
+              "grams": 180
+            },
+            {
+              "fdc_id": 172385,
+              "name": "带皮鸡腿肉(生, 去骨)",
+              "grams": 140
+            },
+            {
+              "fdc_id": 169242,
+              "name": "香菇",
+              "grams": 40
+            },
+            {
+              "fdc_id": 170427,
+              "name": "青椒",
+              "grams": 30
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 10
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 12
+            },
+            {
+              "fdc_id": 174529,
+              "name": "蚝油",
+              "grams": 10
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 4
+            },
+            {
+              "fdc_id": 169231,
+              "name": "生姜",
+              "grams": 5
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 120
+            }
+          ],
+          "cooked_yield": 0.88,
+          "serving_grams": 500
+        },
+        "notes": "快餐标准单人份黄焖鸡配米饭(黄焖鸡炖煮收汁约 304 g + 米饭 180 g)"
+      },
+      "en": {
+        "name": "Huangmenji rice bowl (braised chicken)",
+        "aliases": [
+          "Braised chicken over rice",
+          "Huangmenji with rice"
+        ],
+        "units": [
+          "1 serving",
+          "1 small serving"
+        ],
+        "note": "Boneless skin-on thigh, shiitake, green chili, sauce, ~1 bowl rice; ~10 g oil"
+      }
+    },
+    {
+      "key": "egg_fried_rice",
+      "name": "蛋炒饭",
+      "aliases": [
+        "黄金蛋炒饭",
+        "鸡蛋炒饭"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 300
+        },
+        {
+          "label": "1 碗",
+          "grams": 220
+        }
+      ],
+      "popularity": 5,
+      "image": "egg_fried_rice.webp",
+      "image_prompt": "One serving (300g) of fluffy golden-yellow Chinese egg fried rice (蛋炒饭) studded with scrambled egg bits and chopped green scallions in a minimalist matte white ceramic bowl.",
+      "note": "家常/快餐做法，约用油 14 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice",
+              "grams": 210
+            },
+            {
+              "fdc_id": 171287,
+              "name": "鸡蛋",
+              "grams": 70
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 14
+            },
+            {
+              "fdc_id": 170005,
+              "name": "香葱",
+              "grams": 10
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.2
+            }
+          ],
+          "cooked_yield": 0.94,
+          "serving_grams": 300
+        },
+        "notes": "经典蛋炒饭配方"
+      },
+      "en": {
+        "name": "Egg fried rice",
+        "aliases": [
+          "Golden egg fried rice",
+          "Chinese egg fried rice"
+        ],
+        "units": [
+          "1 serving",
+          "1 bowl"
+        ],
+        "note": "Home or restaurant style; ~14 g cooking oil"
+      }
+    },
+    {
+      "key": "beef_noodle",
+      "name": "牛肉面",
+      "aliases": [
+        "红烧牛肉面",
+        "台湾牛肉面"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 580
+        },
+        {
+          "label": "1 小碗",
+          "grams": 420
+        }
+      ],
+      "popularity": 5,
+      "image": "beef_noodle.webp",
+      "image_prompt": "One generous bowl (580g) of Chinese braised beef noodle soup (牛肉面) with wheat noodles, tender dark beef slices, green bok choy, and chopped scallions in rich amber broth in a minimalist matte white ceramic bowl.",
+      "note": "含面条、牛肉、青菜与红烧汤整碗（不喝汤热量与钠显著降低）",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169732,
+              "name": "熟面条",
+              "grams": 220
+            },
+            {
+              "fdc_id": 169442,
+              "name": "卤牛肉",
+              "grams": 60
+            },
+            {
+              "ref": "bokchoy_raw",
+              "grams": 40
+            },
+            {
+              "fdc_id": 171538,
+              "name": "红烧牛肉汤底",
+              "grams": 250
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 8
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 10
+            },
+            {
+              "fdc_id": 170005,
+              "name": "葱花香菜",
+              "grams": 8
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 2.0
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 580
+        },
+        "notes": "常见红烧牛肉面整碗配方(580 g)"
+      },
+      "en": {
+        "name": "Braised beef noodle soup",
+        "aliases": [
+          "Beef noodle soup",
+          "Taiwanese beef noodle soup"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Full bowl with noodles, beef, greens, braised broth (less kcal/sodium if undrunk)"
+      }
+    },
+    {
+      "key": "lanzhou_beef_noodle",
+      "name": "兰州拉面",
+      "aliases": [
+        "牛肉拉面",
+        "清汤牛肉面",
+        "兰州牛肉面"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 580
+        },
+        {
+          "label": "1 小碗",
+          "grams": 430
+        }
+      ],
+      "popularity": 5,
+      "image": "lanzhou_beef_noodle.webp",
+      "image_prompt": "One bowl (580g) of Lanzhou hand-pulled beef noodle soup (兰州拉面) in clear golden broth with translucent white radish slices, thin beef slices, green garlic sprouts, and a swirl of red chili oil in a minimalist matte white ceramic bowl.",
+      "note": "含拉面、白萝卜、牛肉片与清汤整碗（不喝汤钠含量显著降低）",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169732,
+              "name": "熟拉面",
+              "grams": 230
+            },
+            {
+              "fdc_id": 169442,
+              "name": "切片牛肉",
+              "grams": 45
+            },
+            {
+              "fdc_id": 168451,
+              "name": "白萝卜片",
+              "grams": 40
+            },
+            {
+              "fdc_id": 171538,
+              "name": "牛肉清汤底",
+              "grams": 260
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 8
+            },
+            {
+              "fdc_id": 170005,
+              "name": "蒜苗香菜",
+              "grams": 8
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 2.2
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 580
+        },
+        "notes": "兰州牛肉拉面整碗配方"
+      },
+      "en": {
+        "name": "Lanzhou beef noodle soup",
+        "aliases": [
+          "Lanzhou hand-pulled beef noodles",
+          "Clear broth beef noodles",
+          "Lanzhou lamian"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Full bowl with pulled noodles, daikon, beef, clear broth (less sodium if undrunk)"
+      }
+    },
+    {
+      "key": "zhajiangmian",
+      "name": "炸酱面",
+      "aliases": [
+        "老北京炸酱面",
+        "肉末炸酱面"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 360
+        },
+        {
+          "label": "1 小碗",
+          "grams": 260
+        }
+      ],
+      "popularity": 5,
+      "image": "zhajiangmian.webp",
+      "image_prompt": "One bowl (360g) of Beijing Zha Jiang Mian noodles topped with glossy dark minced pork bean sauce, crisp green cucumber julienne, and shredded carrots in a minimalist matte white ceramic bowl.",
+      "note": "含肉丁炸酱与菜码，用油约 12 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169732,
+              "name": "熟手擀面",
+              "grams": 220
+            },
+            {
+              "fdc_id": 168372,
+              "name": "五花/猪肉丁",
+              "grams": 55
+            },
+            {
+              "ref": "sweet_bean_sauce",
+              "grams": 20
+            },
+            {
+              "ref": "doubanjiang",
+              "grams": 12
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.0
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 12
+            },
+            {
+              "fdc_id": 168409,
+              "name": "黄瓜胡萝卜丝",
+              "grams": 60
+            },
+            {
+              "fdc_id": 173647,
+              "name": "炒酱水",
+              "grams": 20
+            }
+          ],
+          "cooked_yield": 0.94,
+          "serving_grams": 360
+        },
+        "notes": "老北京炸酱面配方"
+      },
+      "en": {
+        "name": "Zhajiangmian (fried bean sauce noodles)",
+        "aliases": [
+          "Beijing zhajiangmian",
+          "Noodles with pork bean paste",
+          "Zhajiangmian"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Includes diced pork bean sauce and vegetable toppings; ~12 g oil"
+      }
+    },
+    {
+      "key": "scallion_oil_noodle",
+      "name": "葱油拌面",
+      "aliases": [
+        "上海葱油拌面"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 260
+        }
+      ],
+      "popularity": 5,
+      "image": "scallion_oil_noodle.webp",
+      "image_prompt": "One bowl (260g) of glossy amber-brown Shanghai scallion oil tossed noodles (葱油拌面) topped with crispy dark caramelized scallion shreds in a minimalist matte white ceramic bowl.",
+      "note": "葱油约 16 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169732,
+              "name": "熟细面",
+              "grams": 220
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 16
+            },
+            {
+              "fdc_id": 174277,
+              "name": "生抽老抽",
+              "grams": 14
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 5
+            },
+            {
+              "fdc_id": 170005,
+              "name": "炸焦葱段",
+              "grams": 20
+            }
+          ],
+          "cooked_yield": 0.96,
+          "serving_grams": 260
+        },
+        "notes": "上海葱油拌面配方"
+      },
+      "en": {
+        "name": "Scallion oil noodles",
+        "aliases": [
+          "Shanghai scallion oil noodles",
+          "Congyou banmian"
+        ],
+        "units": [
+          "1 bowl"
+        ],
+        "note": "Includes ~16 g scallion oil"
+      }
+    },
+    {
+      "key": "reganmian",
+      "name": "热干面",
+      "aliases": [
+        "武汉热干面"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 300
+        }
+      ],
+      "popularity": 5,
+      "image": "reganmian.webp",
+      "image_prompt": "One bowl (300g) of Wuhan hot dry noodles (热干面) generously coated in rich tan sesame paste topped with diced pickled beans and green scallions in a minimalist matte white ceramic bowl.",
+      "note": "芝麻酱热量较高（约 25 g）",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169732,
+              "name": "碱水面(熟)",
+              "grams": 220
+            },
+            {
+              "fdc_id": 168604,
+              "name": "芝麻酱",
+              "grams": 25
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 10
+            },
+            {
+              "fdc_id": 174277,
+              "name": "生抽",
+              "grams": 10
+            },
+            {
+              "fdc_id": 170005,
+              "name": "葱花",
+              "grams": 6
+            },
+            {
+              "ref": "pickled_mustard_tuber",
+              "grams": 12
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.2
+            },
+            {
+              "fdc_id": 173647,
+              "name": "澥酱水",
+              "grams": 20
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 300
+        },
+        "notes": "武汉热干面配方"
+      },
+      "en": {
+        "name": "Wuhan hot dry noodles (reganmian)",
+        "aliases": [
+          "Reganmian",
+          "Hot dry noodles",
+          "Sesame paste dry noodles"
+        ],
+        "units": [
+          "1 bowl"
+        ],
+        "note": "High in calories from ~25 g sesame paste"
+      }
+    },
+    {
+      "key": "dandan_noodle",
+      "name": "担担面",
+      "aliases": [
+        "四川担担面"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 320
+        }
+      ],
+      "popularity": 4,
+      "image": "dandan_noodle.webp",
+      "image_prompt": "One bowl (320g) of Sichuan Dan Dan noodles (担担面) in savory red chili sesame broth topped with browned minced pork, crushed peanuts, and green scallions in a minimalist matte white ceramic bowl.",
+      "note": "含肉臊、红油与少量芝麻酱",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169732,
+              "name": "熟细面",
+              "grams": 180
+            },
+            {
+              "fdc_id": 168372,
+              "name": "肉臊子",
+              "grams": 40
+            },
+            {
+              "fdc_id": 168604,
+              "name": "芝麻酱",
+              "grams": 12
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 14
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 10
+            },
+            {
+              "fdc_id": 174261,
+              "name": "花生碎",
+              "grams": 8
+            },
+            {
+              "fdc_id": 173647,
+              "name": "汤汁",
+              "grams": 60
+            },
+            {
+              "fdc_id": 170005,
+              "name": "葱花芽菜",
+              "grams": 10
+            }
+          ],
+          "cooked_yield": 0.96,
+          "serving_grams": 320
+        },
+        "notes": "川味担担面配方"
+      },
+      "en": {
+        "name": "Dan dan noodles",
+        "aliases": [
+          "Sichuan dan dan noodles",
+          "Dandanmian"
+        ],
+        "units": [
+          "1 bowl"
+        ],
+        "note": "Includes minced pork topping, chili oil, and a little sesame paste"
+      }
+    },
+    {
+      "key": "chongqing_xiaomian",
+      "name": "重庆小面",
+      "aliases": [
+        "麻辣小面"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 500
+        }
+      ],
+      "popularity": 5,
+      "image": "chongqing_xiaomian.webp",
+      "image_prompt": "One bowl (500g) of Chongqing spicy noodles (重庆小面) in crimson chili oil broth with green bok choy, crispy soybeans, and scallions in a minimalist matte white ceramic bowl.",
+      "note": "含红油汤底与青菜整碗（红油约 16 g，不喝汤热量与钠显著降低）",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169732,
+              "name": "熟碱水面",
+              "grams": 220
+            },
+            {
+              "ref": "bokchoy_raw",
+              "grams": 40
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 16
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 12
+            },
+            {
+              "fdc_id": 174261,
+              "name": "炸黄豆/花生",
+              "grams": 10
+            },
+            {
+              "fdc_id": 174536,
+              "name": "高汤底",
+              "grams": 200
+            },
+            {
+              "fdc_id": 169230,
+              "name": "蒜水姜水",
+              "grams": 8
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 2.0
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 500
+        },
+        "notes": "重庆麻辣小面配方"
+      },
+      "en": {
+        "name": "Chongqing spicy noodles (xiaomian)",
+        "aliases": [
+          "Chongqing xiaomian",
+          "Chongqing noodles",
+          "Mala noodles"
+        ],
+        "units": [
+          "1 bowl"
+        ],
+        "note": "Full bowl with greens and ~16 g chili oil broth (less kcal/sodium if undrunk)"
+      }
+    },
+    {
+      "key": "yangchun_noodle",
+      "name": "阳春面",
+      "aliases": [
+        "清汤光面",
+        "葱油清汤面"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 480
+        }
+      ],
+      "popularity": 4,
+      "image": "yangchun_noodle.webp",
+      "image_prompt": "One bowl (480g) of neatly folded fine white wheat noodles in clear light-amber broth sprinkled with fresh green scallion rings (阳春面) in a minimalist matte white ceramic bowl.",
+      "note": "清汤面，少量猪油/葱油约 6 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169732,
+              "name": "熟细面",
+              "grams": 210
+            },
+            {
+              "fdc_id": 173647,
+              "name": "清汤",
+              "grams": 250
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 6
+            },
+            {
+              "fdc_id": 174277,
+              "name": "生抽",
+              "grams": 10
+            },
+            {
+              "fdc_id": 170005,
+              "name": "葱花",
+              "grams": 8
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.5
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 480
+        },
+        "notes": "江南清汤阳春面配方"
+      },
+      "en": {
+        "name": "Yangchun noodles (plain broth noodles)",
+        "aliases": [
+          "Yangchun mian",
+          "Plain noodle soup",
+          "Scallion broth noodles"
+        ],
+        "units": [
+          "1 bowl"
+        ],
+        "note": "Clear broth noodles with ~6 g lard or scallion oil"
+      }
+    },
+    {
+      "key": "tomato_egg_noodle",
+      "name": "西红柿鸡蛋面",
+      "aliases": [
+        "番茄鸡蛋面",
+        "茄蛋面"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 520
+        }
+      ],
+      "popularity": 5,
+      "image": "tomato_egg_noodle.webp",
+      "image_prompt": "One bowl (520g) of Chinese noodle soup topped with bright red cooked tomato wedges, golden scrambled eggs, and scallions (西红柿鸡蛋面) in a minimalist matte white ceramic bowl.",
+      "note": "家常番茄炒蛋浇头配汤面，用油约 8 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169732,
+              "name": "熟面条",
+              "grams": 200
+            },
+            {
+              "ref": "tomato",
+              "grams": 120
+            },
+            {
+              "fdc_id": 171287,
+              "name": "鸡蛋",
+              "grams": 50
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 8
+            },
+            {
+              "fdc_id": 173647,
+              "name": "汤底",
+              "grams": 160
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.5
+            },
+            {
+              "fdc_id": 170005,
+              "name": "葱花",
+              "grams": 5
+            }
+          ],
+          "cooked_yield": 0.96,
+          "serving_grams": 520
+        },
+        "notes": "家常西红柿鸡蛋面配方"
+      },
+      "en": {
+        "name": "Tomato and egg noodle soup",
+        "aliases": [
+          "Tomato egg noodles",
+          "Chinese tomato egg noodles"
+        ],
+        "units": [
+          "1 bowl"
+        ],
+        "note": "Home-style noodle soup with stir-fried tomato and egg topping; ~8 g oil"
+      }
+    },
+    {
+      "key": "daoxiao_noodle_pork",
+      "name": "卤肉刀削面",
+      "aliases": [
+        "肉臊刀削面"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 520
+        }
+      ],
+      "popularity": 4,
+      "image": "daoxiao_noodle_pork.webp",
+      "image_prompt": "One bowl (520g) of thick ribbon-like Shanxi knife-shaved noodles topped with glossy dark braised pork ragu and green bok choy (卤肉刀削面) in a minimalist matte white ceramic bowl.",
+      "note": "含卤肉臊与汤底",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169732,
+              "name": "熟刀削面",
+              "grams": 240
+            },
+            {
+              "fdc_id": 167849,
+              "name": "卤猪肉丁",
+              "grams": 60
+            },
+            {
+              "ref": "bokchoy_raw",
+              "grams": 35
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 10
+            },
+            {
+              "fdc_id": 174277,
+              "name": "卤汁酱油",
+              "grams": 12
+            },
+            {
+              "fdc_id": 173647,
+              "name": "面汤",
+              "grams": 180
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.8
+            }
+          ],
+          "cooked_yield": 0.96,
+          "serving_grams": 520
+        },
+        "notes": "山西卤肉刀削面配方"
+      },
+      "en": {
+        "name": "Braised pork knife-cut noodles",
+        "aliases": [
+          "Shanxi braised pork noodles",
+          "Pork daoxiao noodles"
+        ],
+        "units": [
+          "1 bowl"
+        ],
+        "note": "Includes braised pork topping and broth"
+      }
+    },
+    {
+      "key": "youpo_noodle",
+      "name": "油泼面",
+      "aliases": [
+        "陕西油泼扯面",
+        "油泼裤带面",
+        "油泼扯面"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 340
+        }
+      ],
+      "popularity": 5,
+      "image": "youpo_noodle.webp",
+      "image_prompt": "One bowl (340g) of wide hand-pulled Shaanxi belt noodles topped with bright crimson sizzling chili flakes, minced garlic, scallions, and blanched bok choy (油泼面) in a minimalist matte white ceramic bowl.",
+      "note": "热油泼辣子约 18 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169732,
+              "name": "熟宽扯面",
+              "grams": 240
+            },
+            {
+              "ref": "bokchoy_raw",
+              "grams": 50
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 18
+            },
+            {
+              "fdc_id": 174277,
+              "name": "生抽",
+              "grams": 10
+            },
+            {
+              "fdc_id": 173469,
+              "name": "香醋",
+              "grams": 10
+            },
+            {
+              "fdc_id": 169230,
+              "name": "蒜末",
+              "grams": 8
+            },
+            {
+              "fdc_id": 170932,
+              "name": "秦椒辣椒面",
+              "grams": 5
+            },
+            {
+              "fdc_id": 170005,
+              "name": "葱花",
+              "grams": 8
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 340
+        },
+        "notes": "陕西油泼面配方"
+      },
+      "en": {
+        "name": "Youpo noodles (hot oil-seared chili noodles)",
+        "aliases": [
+          "Biangbiang chili oil noodles",
+          "Shaanxi chili oil noodles",
+          "Youpomian"
+        ],
+        "units": [
+          "1 bowl"
+        ],
+        "note": "Includes ~18 g sizzling chili oil"
+      }
+    },
+    {
+      "key": "braised_bean_noodle",
+      "name": "豆角焖面",
+      "aliases": [
+        "猪肉豆角焖面",
+        "河南焖面"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 360
+        }
+      ],
+      "popularity": 4,
+      "image": "braised_bean_noodle.webp",
+      "image_prompt": "One bowl (360g) of savory amber-brown braised wheat noodles tangled with tender green beans and pork strips (豆角焖面) in a minimalist matte white ceramic bowl.",
+      "note": "家常焖面，用油约 12 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169732,
+              "name": "焖熟面条",
+              "grams": 200
+            },
+            {
+              "fdc_id": 169961,
+              "name": "长豆角/四季豆",
+              "grams": 100
+            },
+            {
+              "fdc_id": 167849,
+              "name": "五花/前腿肉",
+              "grams": 65
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 12
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 12
+            },
+            {
+              "fdc_id": 169230,
+              "name": "蒜末",
+              "grams": 6
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.2
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 360
+        },
+        "notes": "家常豆角焖面配方"
+      },
+      "en": {
+        "name": "Braised green bean and pork noodles",
+        "aliases": [
+          "Henan braised noodles",
+          "Green bean menmian",
+          "Braised noodles"
+        ],
+        "units": [
+          "1 bowl"
+        ],
+        "note": "Home-style braised noodles; ~12 g oil"
+      }
+    },
+    {
+      "key": "egg_fried_noodle",
+      "name": "蛋炒面",
+      "aliases": [
+        "炒面",
+        "家常炒面"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 340
+        }
+      ],
+      "popularity": 5,
+      "image": "egg_fried_noodle.webp",
+      "image_prompt": "One serving (340g) of glossy brown Chinese wok-fried wheat noodles tossed with golden scrambled egg bits and green vegetables (蛋炒面) on a minimalist matte white ceramic plate.",
+      "note": "快餐爆炒，用油约 16 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169732,
+              "name": "熟面条",
+              "grams": 220
+            },
+            {
+              "fdc_id": 171287,
+              "name": "鸡蛋",
+              "grams": 50
+            },
+            {
+              "fdc_id": 169979,
+              "name": "青菜/豆芽",
+              "grams": 60
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 16
+            },
+            {
+              "fdc_id": 174277,
+              "name": "生抽老抽",
+              "grams": 12
+            },
+            {
+              "fdc_id": 170005,
+              "name": "葱段",
+              "grams": 8
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.0
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 340
+        },
+        "notes": "家常蛋炒面配方"
+      },
+      "en": {
+        "name": "Egg stir-fried noodles",
+        "aliases": [
+          "Egg chow mein",
+          "Stir-fried noodles",
+          "Fried noodles"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Takeout stir-fry style; ~16 g oil"
+      }
+    },
+    {
+      "key": "beef_fried_noodle",
+      "name": "牛肉炒面",
+      "aliases": [
+        "黑椒牛肉炒面"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 340
+        }
+      ],
+      "popularity": 4,
+      "image": "beef_fried_noodle.webp",
+      "image_prompt": "One serving (340g) of savory glossy wok-fried noodles with tender beef strips, purple onion, and green bok choy (牛肉炒面) on a minimalist matte white ceramic plate.",
+      "note": "快餐爆炒，用油约 16 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169732,
+              "name": "熟面条",
+              "grams": 210
+            },
+            {
+              "fdc_id": 171816,
+              "name": "牛肉片",
+              "grams": 65
+            },
+            {
+              "fdc_id": 170000,
+              "name": "洋葱青菜",
+              "grams": 60
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 16
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 12
+            },
+            {
+              "fdc_id": 174529,
+              "name": "蚝油",
+              "grams": 8
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.0
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 340
+        },
+        "notes": "牛肉炒面配方"
+      },
+      "en": {
+        "name": "Beef stir-fried noodles",
+        "aliases": [
+          "Beef chow mein",
+          "Black pepper beef fried noodles"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Takeout stir-fry style; ~16 g oil"
+      }
+    },
+    {
+      "key": "beef_ho_fun",
+      "name": "干炒牛河",
+      "aliases": [
+        "炒河粉",
+        "牛肉炒河粉"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 360
+        }
+      ],
+      "popularity": 5,
+      "image": "beef_ho_fun.webp",
+      "image_prompt": "One serving (360g) of glossy dark caramel Cantonese wok-charred flat rice noodles stir-fried with tender beef slices, bean sprouts, and scallion segments (干炒牛河) on a minimalist matte white ceramic plate.",
+      "note": "粤式大火猛炒，河粉吸油约 20 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 168914,
+              "name": "湿河粉",
+              "grams": 220
+            },
+            {
+              "fdc_id": 171816,
+              "name": "嫩牛肉片",
+              "grams": 70
+            },
+            {
+              "fdc_id": 170000,
+              "name": "豆芽/洋葱/韭黄",
+              "grams": 60
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 20
+            },
+            {
+              "fdc_id": 174277,
+              "name": "生抽老抽",
+              "grams": 14
+            },
+            {
+              "fdc_id": 169698,
+              "name": "腌肉淀粉",
+              "grams": 4
+            },
+            {
+              "fdc_id": 170005,
+              "name": "葱段",
+              "grams": 8
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 360
+        },
+        "notes": "粤式干炒牛河配方"
+      },
+      "en": {
+        "name": "Beef chow fun (stir-fried rice noodles)",
+        "aliases": [
+          "Beef ho fun",
+          "Dry-fried beef rice noodles",
+          "Cantonese beef chow fun"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Cantonese high-heat stir-fry; wide rice noodles absorb ~20 g oil"
+      }
+    },
+    {
+      "key": "fried_rice_vermicelli",
+      "name": "炒米粉",
+      "aliases": [
+        "三丝炒米粉",
+        "鸡蛋炒米粉"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 330
+        }
+      ],
+      "popularity": 4,
+      "image": "fried_rice_vermicelli.webp",
+      "image_prompt": "One serving (330g) of light golden wok-fried fine rice vermicelli noodles with scrambled egg, shredded carrot, and green vegetables (炒米粉) on a minimalist matte white ceramic plate.",
+      "note": "快餐炒米粉，用油约 16 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 168914,
+              "name": "泡发米粉",
+              "grams": 210
+            },
+            {
+              "fdc_id": 171287,
+              "name": "鸡蛋",
+              "grams": 50
+            },
+            {
+              "fdc_id": 169979,
+              "name": "包菜豆芽",
+              "grams": 60
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 16
+            },
+            {
+              "fdc_id": 174277,
+              "name": "生抽",
+              "grams": 10
+            },
+            {
+              "fdc_id": 170393,
+              "name": "胡萝卜丝",
+              "grams": 20
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.0
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 330
+        },
+        "notes": "家常鸡蛋炒米粉配方"
+      },
+      "en": {
+        "name": "Stir-fried rice vermicelli",
+        "aliases": [
+          "Fried rice noodles",
+          "Egg fried rice vermicelli"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Takeout stir-fried rice vermicelli; ~16 g oil"
+      }
+    },
+    {
+      "key": "luosifen",
+      "name": "螺蛳粉",
+      "aliases": [
+        "柳州螺蛳粉"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 600
+        },
+        {
+          "label": "1 小碗",
+          "grams": 450
+        }
+      ],
+      "popularity": 5,
+      "image": "luosifen.webp",
+      "image_prompt": "One hearty bowl (600g) of Liuzhou Luosifen rice noodle soup in red chili broth topped with crispy fried tofu skin, roasted peanuts, pickled bamboo shoots, and green bok choy in a minimalist matte white ceramic bowl.",
+      "note": "含米粉、炸腐竹、花生、酸笋与红油汤整碗（不喝汤热量与钠显著降低）",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 168914,
+              "name": "煮熟米粉",
+              "grams": 220
+            },
+            {
+              "ref": "yuba_dry",
+              "grams": 14
+            },
+            {
+              "fdc_id": 174261,
+              "name": "油炸花生",
+              "grams": 15
+            },
+            {
+              "ref": "pickled_mustard_tuber",
+              "grams": 25
+            },
+            {
+              "fdc_id": 169210,
+              "name": "笋丝",
+              "grams": 20
+            },
+            {
+              "ref": "bokchoy_raw",
+              "grams": 35
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 24
+            },
+            {
+              "fdc_id": 171538,
+              "name": "螺蛳骨汤底",
+              "grams": 250
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 2.5
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 600
+        },
+        "notes": "柳州螺蛳粉整碗配方"
+      },
+      "en": {
+        "name": "Luosifen (Liuzhou river snail rice noodles)",
+        "aliases": [
+          "River snail rice noodles",
+          "Liuzhou rice noodles",
+          "Luosifen"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Full bowl with rice noodles, fried yuba, peanuts, bamboo, broth (less if undrunk)"
+      }
+    },
+    {
+      "key": "guilin_rice_noodle",
+      "name": "桂林米粉",
+      "aliases": [
+        "卤菜桂林米粉"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 400
+        }
+      ],
+      "popularity": 4,
+      "image": "guilin_rice_noodle.webp",
+      "image_prompt": "One bowl (400g) of Guilin glossy savory braised rice noodles topped with sliced spiced beef, crunchy peanuts, pickled bamboo shoots, and scallions in a minimalist matte white ceramic bowl.",
+      "note": "干拌卤菜粉，含卤肉与花生",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 168914,
+              "name": "熟米粉",
+              "grams": 240
+            },
+            {
+              "fdc_id": 169442,
+              "name": "锅烧/卤牛肉",
+              "grams": 55
+            },
+            {
+              "fdc_id": 174261,
+              "name": "酥脆黄豆/花生",
+              "grams": 15
+            },
+            {
+              "ref": "pickled_mustard_tuber",
+              "grams": 20
+            },
+            {
+              "fdc_id": 169210,
+              "name": "笋丝",
+              "grams": 15
+            },
+            {
+              "fdc_id": 173468,
+              "name": "卤汁盐",
+              "grams": 1.0
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 10
+            },
+            {
+              "fdc_id": 174277,
+              "name": "卤水汁",
+              "grams": 18
+            },
+            {
+              "fdc_id": 173647,
+              "name": "少量汤汁",
+              "grams": 40
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 400
+        },
+        "notes": "传统干拌桂林米粉配方"
+      },
+      "en": {
+        "name": "Guilin rice noodles",
+        "aliases": [
+          "Guilin mifen",
+          "Guilin dry-mixed rice noodles"
+        ],
+        "units": [
+          "1 bowl"
+        ],
+        "note": "Dry-tossed rice noodles with braised meat and peanuts"
+      }
+    },
+    {
+      "key": "crossing_bridge_noodle",
+      "name": "过桥米线",
+      "aliases": [
+        "云南米线",
+        "鸡汤米线"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 600
+        }
+      ],
+      "popularity": 5,
+      "image": "crossing_bridge_noodle.webp",
+      "image_prompt": "One generous bowl (600g) of Yunnan Crossing-the-Bridge rice noodle soup in rich golden chicken broth with white rice noodles, tender meat slices, tofu skin, and green vegetables in a minimalist matte white ceramic bowl.",
+      "note": "含鸡汤底、米线、肉片与豆皮配菜整碗（不喝汤热量与钠显著降低）",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 168914,
+              "name": "熟米线",
+              "grams": 220
+            },
+            {
+              "fdc_id": 171077,
+              "name": "鸡肉/里脊片",
+              "grams": 55
+            },
+            {
+              "fdc_id": 171287,
+              "name": "鹌鹑蛋/鸡蛋",
+              "grams": 25
+            },
+            {
+              "ref": "bokchoy_raw",
+              "grams": 45
+            },
+            {
+              "ref": "tofu_skin",
+              "grams": 25
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 10
+            },
+            {
+              "fdc_id": 174536,
+              "name": "鸡汤底",
+              "grams": 240
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 2.0
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 600
+        },
+        "notes": "云南过桥米线整碗配方"
+      },
+      "en": {
+        "name": "Yunnan crossing-the-bridge rice noodles",
+        "aliases": [
+          "Crossing-the-bridge noodles",
+          "Yunnan mixian",
+          "Chicken broth rice noodles"
+        ],
+        "units": [
+          "1 bowl"
+        ],
+        "note": "Full bowl with chicken broth, rice noodles, meat, tofu skin (less if undrunk)"
+      }
+    },
+    {
+      "key": "hot_sour_glass_noodle",
+      "name": "酸辣粉",
+      "aliases": [
+        "重庆酸辣粉",
+        "红薯酸辣粉"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 500
+        }
+      ],
+      "popularity": 5,
+      "image": "hot_sour_glass_noodle.webp",
+      "image_prompt": "One bowl (500g) of translucent chewy Chongqing hot and sour sweet potato glass noodles in bright red chili vinegar broth topped with roasted peanuts, minced pork, and cilantro (酸辣粉) in a minimalist matte white ceramic bowl.",
+      "note": "含红薯粉、炸花生与酸辣红油汤",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 174258,
+              "name": "红薯粉(干)",
+              "grams": 75
+            },
+            {
+              "fdc_id": 173647,
+              "name": "泡发煮制及酸辣汤",
+              "grams": 360
+            },
+            {
+              "fdc_id": 174261,
+              "name": "炸花生米",
+              "grams": 15
+            },
+            {
+              "fdc_id": 168372,
+              "name": "肉末",
+              "grams": 25
+            },
+            {
+              "ref": "bokchoy_raw",
+              "grams": 30
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 16
+            },
+            {
+              "fdc_id": 173469,
+              "name": "陈醋",
+              "grams": 15
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 10
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 2.5
+            }
+          ],
+          "cooked_yield": 0.95,
+          "serving_grams": 500
+        },
+        "notes": "重庆酸辣粉配方"
+      },
+      "en": {
+        "name": "Hot and sour sweet potato noodles",
+        "aliases": [
+          "Suanlafen",
+          "Chongqing hot and sour noodles",
+          "Hot and sour glass noodles"
+        ],
+        "units": [
+          "1 bowl"
+        ],
+        "note": "Sweet potato vermicelli with fried peanuts in spicy sour chili oil broth"
+      }
+    },
+    {
+      "key": "beef_rice_noodle",
+      "name": "牛肉粉",
+      "aliases": [
+        "湖南牛肉粉",
+        "红烧牛肉米粉"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 560
+        }
+      ],
+      "popularity": 4,
+      "image": "beef_rice_noodle.webp",
+      "image_prompt": "One bowl (560g) of white rice noodles in spiced reddish-brown beef broth topped with braised beef slices and chopped scallions (牛肉粉) in a minimalist matte white ceramic bowl.",
+      "note": "含米粉、卤牛肉与牛骨汤整碗（不喝汤热量与钠显著降低）",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 168914,
+              "name": "熟米粉",
+              "grams": 220
+            },
+            {
+              "fdc_id": 169442,
+              "name": "卤牛肉",
+              "grams": 55
+            },
+            {
+              "ref": "bokchoy_raw",
+              "grams": 35
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 10
+            },
+            {
+              "fdc_id": 174277,
+              "name": "牛肉卤汁",
+              "grams": 12
+            },
+            {
+              "fdc_id": 171538,
+              "name": "牛骨汤底",
+              "grams": 240
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 2.0
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 560
+        },
+        "notes": "湖南红烧牛肉粉配方"
+      },
+      "en": {
+        "name": "Hunan braised beef rice noodles",
+        "aliases": [
+          "Beef rice noodle soup",
+          "Hunan beef noodles"
+        ],
+        "units": [
+          "1 bowl"
+        ],
+        "note": "Full bowl with rice noodles, braised beef, bone broth (less kcal/sodium undrunk)"
+      }
+    },
+    {
+      "key": "potato_noodle_pot",
+      "name": "砂锅土豆粉",
+      "aliases": [
+        "麻辣土豆粉",
+        "番茄土豆粉"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 520
+        }
+      ],
+      "popularity": 4,
+      "image": "potato_noodle_pot.webp",
+      "image_prompt": "One bowl (520g) of thick translucent chewy potato starch noodles simmered in savory amber broth with tofu skin strips and green bok choy (砂锅土豆粉) in a minimalist matte white ceramic bowl.",
+      "note": "含土豆粉、豆皮丸子青菜与高汤整碗（不喝汤热量与钠显著降低）",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 174258,
+              "name": "干土豆粉",
+              "grams": 75
+            },
+            {
+              "fdc_id": 174536,
+              "name": "砂锅高汤底",
+              "grams": 220
+            },
+            {
+              "fdc_id": 173647,
+              "name": "粉条吸水",
+              "grams": 140
+            },
+            {
+              "ref": "tofu_skin",
+              "grams": 25
+            },
+            {
+              "ref": "fish_ball",
+              "grams": 20
+            },
+            {
+              "ref": "bokchoy_raw",
+              "grams": 45
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 12
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱料",
+              "grams": 12
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 2.2
+            }
+          ],
+          "cooked_yield": 0.96,
+          "serving_grams": 520
+        },
+        "notes": "砂锅土豆粉配方"
+      },
+      "en": {
+        "name": "Claypot potato noodles",
+        "aliases": [
+          "Potato noodle soup",
+          "Shaguo potato noodles"
+        ],
+        "units": [
+          "1 bowl"
+        ],
+        "note": "Full bowl with potato noodles, tofu skin, meatballs, greens, broth (less undrunk)"
+      }
+    },
+    {
+      "key": "intestine_noodle",
+      "name": "肥肠粉",
+      "aliases": [
+        "成都肥肠粉"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 500
+        }
+      ],
+      "popularity": 4,
+      "image": "intestine_noodle.webp",
+      "image_prompt": "One bowl (500g) of Sichuan spicy translucent sweet potato noodles in red chili broth topped with tender braised pork intestine rings and bean sprouts (肥肠粉) in a minimalist matte white ceramic bowl.",
+      "note": "含卤肥肠、红薯粉与红油汤整碗（不喝汤热量与钠显著降低）",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 174258,
+              "name": "红薯粉(干)",
+              "grams": 70
+            },
+            {
+              "fdc_id": 171538,
+              "name": "红油骨汤底",
+              "grams": 200
+            },
+            {
+              "fdc_id": 173647,
+              "name": "泡粉吸水",
+              "grams": 140
+            },
+            {
+              "ref": "pork_intestine_cooked",
+              "grams": 65
+            },
+            {
+              "ref": "bokchoy_raw",
+              "grams": 30
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 14
+            },
+            {
+              "fdc_id": 173469,
+              "name": "醋",
+              "grams": 10
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 10
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 2.2
+            }
+          ],
+          "cooked_yield": 0.95,
+          "serving_grams": 500
+        },
+        "notes": "成都肥肠粉配方"
+      },
+      "en": {
+        "name": "Pork intestine sweet potato noodles",
+        "aliases": [
+          "Chengdu feichangfen",
+          "Feichangfen",
+          "Braised intestine noodle soup"
+        ],
+        "units": [
+          "1 bowl"
+        ],
+        "note": "Full bowl with braised pork intestine, sweet potato noodles, broth (less undrunk)"
+      }
+    },
+    {
+      "key": "yangzhou_fried_rice",
+      "name": "扬州炒饭",
+      "aliases": [
+        "什锦炒饭",
+        "火腿蛋炒饭"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 330
+        }
+      ],
+      "popularity": 5,
+      "image": "yangzhou_fried_rice.webp",
+      "image_prompt": "One serving (330g) of colorful Yangzhou fried rice (扬州炒饭) tossed with golden egg bits, pink diced ham, plump shrimp, green peas, and carrot cubes in a minimalist matte white ceramic bowl.",
+      "note": "含鸡蛋、火腿丁与虾仁，用油约 16 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice",
+              "grams": 200
+            },
+            {
+              "fdc_id": 171287,
+              "name": "鸡蛋",
+              "grams": 50
+            },
+            {
+              "fdc_id": 167874,
+              "name": "火腿丁",
+              "grams": 35
+            },
+            {
+              "fdc_id": 175179,
+              "name": "虾仁",
+              "grams": 25
+            },
+            {
+              "fdc_id": 170393,
+              "name": "胡萝卜青豆玉米",
+              "grams": 30
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 16
+            },
+            {
+              "fdc_id": 174277,
+              "name": "生抽",
+              "grams": 6
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.2
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 330
+        },
+        "notes": "扬州炒饭配方"
+      },
+      "en": {
+        "name": "Yangzhou fried rice",
+        "aliases": [
+          "House special fried rice",
+          "Ham and shrimp fried rice"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Includes egg, diced ham, and shrimp; ~16 g oil"
+      }
+    },
+    {
+      "key": "sausage_fried_rice",
+      "name": "腊肠炒饭",
+      "aliases": [
+        "腊味炒饭"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 320
+        }
+      ],
+      "popularity": 4,
+      "image": "sausage_fried_rice.webp",
+      "image_prompt": "One serving (320g) of fragrant wok-fried rice with diced reddish-brown Cantonese sausage, golden egg, and green scallions (腊肠炒饭) in a minimalist matte white ceramic bowl.",
+      "note": "含广式腊肠与鸡蛋，用油约 12 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice",
+              "grams": 200
+            },
+            {
+              "ref": "cantonese_sausage",
+              "grams": 45
+            },
+            {
+              "fdc_id": 171287,
+              "name": "鸡蛋",
+              "grams": 50
+            },
+            {
+              "ref": "bokchoy_raw",
+              "grams": 30
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 12
+            },
+            {
+              "fdc_id": 174277,
+              "name": "生抽",
+              "grams": 8
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 320
+        },
+        "notes": "广式腊肠炒饭配方"
+      },
+      "en": {
+        "name": "Chinese sausage fried rice",
+        "aliases": [
+          "Lap cheong fried rice",
+          "Cured sausage fried rice"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Includes Cantonese cured sausage and egg; ~12 g oil"
+      }
+    },
+    {
+      "key": "beef_fried_rice",
+      "name": "牛肉炒饭",
+      "aliases": [
+        "黑椒牛肉炒饭"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 330
+        }
+      ],
+      "popularity": 4,
+      "image": "beef_fried_rice.webp",
+      "image_prompt": "One serving (330g) of savory dark soy-seasoned fried rice with tender seared beef cubes, egg, and green scallions (牛肉炒饭) in a minimalist matte white ceramic bowl.",
+      "note": "含牛肉丁与鸡蛋，用油约 14 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice",
+              "grams": 200
+            },
+            {
+              "fdc_id": 171816,
+              "name": "牛肉丁",
+              "grams": 60
+            },
+            {
+              "fdc_id": 171287,
+              "name": "鸡蛋",
+              "grams": 50
+            },
+            {
+              "fdc_id": 170000,
+              "name": "洋葱青豆",
+              "grams": 35
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 14
+            },
+            {
+              "fdc_id": 174277,
+              "name": "生抽",
+              "grams": 10
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 330
+        },
+        "notes": "牛肉炒饭配方"
+      },
+      "en": {
+        "name": "Beef fried rice",
+        "aliases": [
+          "Black pepper beef fried rice"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Includes diced beef and egg; ~14 g oil"
+      }
+    },
+    {
+      "key": "soy_sauce_fried_rice",
+      "name": "酱油炒饭",
+      "aliases": [
+        "老抽炒饭",
+        "猪油酱油炒饭"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 290
+        }
+      ],
+      "popularity": 4,
+      "image": "soy_sauce_fried_rice.webp",
+      "image_prompt": "One serving (290g) of glossy amber-brown Chinese soy sauce fried rice studded with egg bits and bright green scallion rings (酱油炒饭) in a minimalist matte white ceramic bowl.",
+      "note": "快餐做法，用油约 16 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice",
+              "grams": 220
+            },
+            {
+              "fdc_id": 171287,
+              "name": "鸡蛋",
+              "grams": 50
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 16
+            },
+            {
+              "fdc_id": 174277,
+              "name": "生抽老抽",
+              "grams": 14
+            },
+            {
+              "fdc_id": 170005,
+              "name": "葱花",
+              "grams": 10
+            }
+          ],
+          "cooked_yield": 0.94,
+          "serving_grams": 290
+        },
+        "notes": "酱油炒饭配方"
+      },
+      "en": {
+        "name": "Soy sauce fried rice",
+        "aliases": [
+          "Dark soy sauce fried rice",
+          "Lard soy sauce fried rice"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Takeout style; ~16 g oil"
+      }
+    },
+    {
+      "key": "lurou_fan",
+      "name": "卤肉饭",
+      "aliases": [
+        "台湾卤肉饭"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 360
+        },
+        {
+          "label": "1 小碗",
+          "grams": 260
+        }
+      ],
+      "popularity": 5,
+      "image": "lurou_fan.webp",
+      "image_prompt": "One bowl (360g) of Taiwanese braised pork rice (卤肉饭): steamed white rice topped with glossy dark minced pork belly stew, half a brown braised egg, and bright green blanched bok choy in a minimalist matte white ceramic bowl.",
+      "note": "含米饭、卤五花肉臊、半颗卤蛋与青菜",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice",
+              "grams": 200
+            },
+            {
+              "ref": "pork_belly_raw",
+              "grams": 75
+            },
+            {
+              "ref": "egg",
+              "grams": 25
+            },
+            {
+              "ref": "bokchoy_raw",
+              "grams": 30
+            },
+            {
+              "fdc_id": 174277,
+              "name": "卤汁酱油",
+              "grams": 14
+            },
+            {
+              "fdc_id": 169655,
+              "name": "冰糖",
+              "grams": 5
+            },
+            {
+              "fdc_id": 173647,
+              "name": "卤汁",
+              "grams": 45
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 360
+        },
+        "notes": "台式卤肉饭整碗配方"
+      },
+      "en": {
+        "name": "Taiwanese braised pork rice (lurou fan)",
+        "aliases": [
+          "Lurou fan",
+          "Braised pork rice bowl",
+          "Minced pork over rice"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Rice with braised pork belly mince, half a braised egg, and greens"
+      }
+    },
+    {
+      "key": "pork_trotter_rice",
+      "name": "隆江猪脚饭",
+      "aliases": [
+        "猪脚饭",
+        "卤猪蹄饭"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 400
+        }
+      ],
+      "popularity": 5,
+      "image": "pork_trotter_rice.webp",
+      "image_prompt": "One serving (400g) of Chaoshan braised pork trotter rice (隆江猪脚饭): glistening sliced mahogany pork knuckle with preserved mustard greens and green bok choy beside white rice in a minimalist matte white ceramic bowl.",
+      "note": "含米饭、去骨卤猪脚、酸菜与青菜",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice",
+              "grams": 210
+            },
+            {
+              "fdc_id": 168290,
+              "name": "熟卤猪脚(去骨)",
+              "grams": 115
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 8
+            },
+            {
+              "ref": "bokchoy_raw",
+              "grams": 40
+            },
+            {
+              "fdc_id": 169279,
+              "name": "酸菜",
+              "grams": 25
+            },
+            {
+              "fdc_id": 174277,
+              "name": "卤汁酱油",
+              "grams": 15
+            },
+            {
+              "fdc_id": 173647,
+              "name": "卤汁水",
+              "grams": 25
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 400
+        },
+        "notes": "潮汕隆江猪脚饭标准单人份(熟炖猪脚 + 卤汁油 + 米饭酸菜青菜)"
+      },
+      "en": {
+        "name": "Longjiang braised pork trotter rice",
+        "aliases": [
+          "Braised pork knuckle rice",
+          "Pork trotter rice bowl"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Rice with boneless braised pork trotter, pickled mustard greens, and greens"
+      }
+    },
+    {
+      "key": "char_siu_rice",
+      "name": "叉烧饭",
+      "aliases": [
+        "广式叉烧饭",
+        "黯然销魂饭"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 350
+        }
+      ],
+      "popularity": 5,
+      "image": "char_siu_rice.webp",
+      "image_prompt": "One serving (350g) of Cantonese BBQ char siu pork slices glistening with red-amber glaze alongside steamed white rice and green bok choy (叉烧饭) in a minimalist matte white ceramic bowl.",
+      "note": "含米饭、广式蜜汁叉烧与青菜",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice",
+              "grams": 210
+            },
+            {
+              "fdc_id": 167849,
+              "name": "蜜汁叉烧肉",
+              "grams": 100
+            },
+            {
+              "ref": "bokchoy_raw",
+              "grams": 40
+            },
+            {
+              "fdc_id": 172886,
+              "name": "叉烧蜜汁",
+              "grams": 15
+            },
+            {
+              "fdc_id": 169655,
+              "name": "糖浆",
+              "grams": 6
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 8
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 350
+        },
+        "notes": "广式叉烧饭配方"
+      },
+      "en": {
+        "name": "Char siu rice bowl (BBQ pork rice)",
+        "aliases": [
+          "Cantonese char siu rice",
+          "BBQ pork over rice",
+          "Char siu rice"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Rice with Cantonese honey-glazed BBQ pork and greens"
+      }
+    },
+    {
+      "key": "roast_duck_rice",
+      "name": "烧鸭饭",
+      "aliases": [
+        "广式烧鸭饭",
+        "脆皮烤鸭饭"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 360
+        }
+      ],
+      "popularity": 4,
+      "image": "roast_duck_rice.webp",
+      "image_prompt": "One serving (360g) of glossy crispy-skinned Cantonese roast duck slices beside steamed white rice and blanched green bok choy (烧鸭饭) in a minimalist matte white ceramic bowl.",
+      "note": "含米饭、去骨带皮烧鸭与青菜",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice",
+              "grams": 210
+            },
+            {
+              "fdc_id": 172409,
+              "name": "广式烧鸭(去骨)",
+              "grams": 100
+            },
+            {
+              "ref": "bokchoy_raw",
+              "grams": 40
+            },
+            {
+              "fdc_id": 174277,
+              "name": "卤汁",
+              "grams": 12
+            },
+            {
+              "fdc_id": 173647,
+              "name": "汁水",
+              "grams": 20
+            }
+          ],
+          "cooked_yield": 0.96,
+          "serving_grams": 360
+        },
+        "notes": "广式烧鸭饭配方"
+      },
+      "en": {
+        "name": "Cantonese roast duck rice",
+        "aliases": [
+          "Roast duck over rice",
+          "Roast duck rice bowl"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Rice with boneless skin-on roast duck and greens"
+      }
+    },
+    {
+      "key": "claypot_rice_sausage",
+      "name": "腊味煲仔饭",
+      "aliases": [
+        "广式煲仔饭",
+        "煲仔饭"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 360
+        }
+      ],
+      "popularity": 5,
+      "image": "claypot_rice_sausage.webp",
+      "image_prompt": "One bowl (360g) of Cantonese claypot rice topped with sliced glossy Cantonese sausage, cured pork, and bright green bok choy drizzled with dark soy glaze (腊味煲仔饭) in a minimalist matte white ceramic bowl.",
+      "note": "含米饭、腊肠腊肉、青菜与甜豉油",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice",
+              "grams": 220
+            },
+            {
+              "ref": "cantonese_sausage",
+              "grams": 55
+            },
+            {
+              "ref": "pork_belly_raw",
+              "grams": 30
+            },
+            {
+              "ref": "bokchoy_raw",
+              "grams": 45
+            },
+            {
+              "fdc_id": 174277,
+              "name": "煲仔饭豉油",
+              "grams": 15
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 4
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 6
+            }
+          ],
+          "cooked_yield": 0.95,
+          "serving_grams": 360
+        },
+        "notes": "广式腊味煲仔饭配方"
+      },
+      "en": {
+        "name": "Cured meat claypot rice",
+        "aliases": [
+          "Cantonese claypot rice",
+          "Lap cheong claypot rice",
+          "Claypot rice"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Rice with cured sausage, cured pork belly, greens, and sweet soy sauce"
+      }
+    },
+    {
+      "key": "claypot_rice_chicken",
+      "name": "香菇滑鸡煲仔饭",
+      "aliases": [
+        "滑鸡煲仔饭"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 390
+        }
+      ],
+      "popularity": 4,
+      "image": "claypot_rice_chicken.webp",
+      "image_prompt": "One bowl (390g) of steamed rice topped with tender soy-glazed chicken pieces, sliced shiitake mushrooms, and green bok choy (香菇滑鸡煲仔饭) in a minimalist matte white ceramic bowl.",
+      "note": "含米饭、香菇嫩鸡块与青菜，相对低脂",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice",
+              "grams": 220
+            },
+            {
+              "fdc_id": 173627,
+              "name": "去皮鸡腿块",
+              "grams": 100
+            },
+            {
+              "fdc_id": 169242,
+              "name": "香菇",
+              "grams": 35
+            },
+            {
+              "ref": "bokchoy_raw",
+              "grams": 40
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 6
+            },
+            {
+              "fdc_id": 174277,
+              "name": "豉油",
+              "grams": 14
+            },
+            {
+              "fdc_id": 169698,
+              "name": "淀粉",
+              "grams": 4
+            }
+          ],
+          "cooked_yield": 0.94,
+          "serving_grams": 390
+        },
+        "notes": "香菇滑鸡煲仔饭配方"
+      },
+      "en": {
+        "name": "Chicken and shiitake claypot rice",
+        "aliases": [
+          "Shiitake chicken claypot rice",
+          "Steamed chicken claypot rice"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Rice with tender chicken, shiitake mushrooms, and greens; relatively low fat"
+      }
+    },
+    {
+      "key": "chicken_katsu_rice",
+      "name": "鸡排饭",
+      "aliases": [
+        "炸鸡排饭",
+        "脆皮鸡排饭"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 370
+        }
+      ],
+      "popularity": 4,
+      "image": "chicken_katsu_rice.webp",
+      "image_prompt": "One serving (370g) of crispy golden-brown sliced fried chicken cutlet over shredded cabbage alongside steamed white rice (鸡排饭) in a minimalist matte white ceramic bowl.",
+      "note": "含米饭与油炸脆皮鸡排，吸油约 18 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice",
+              "grams": 200
+            },
+            {
+              "fdc_id": 171077,
+              "name": "鸡胸排",
+              "grams": 110
+            },
+            {
+              "fdc_id": 169761,
+              "name": "裹粉面包糠",
+              "grams": 20
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 18
+            },
+            {
+              "fdc_id": 169979,
+              "name": "卷心菜丝",
+              "grams": 40
+            },
+            {
+              "ref": "ketchup",
+              "grams": 10
+            },
+            {
+              "ref": "mayonnaise",
+              "grams": 10
+            },
+            {
+              "fdc_id": 173468,
+              "name": "鸡排腌制盐",
+              "grams": 1.5
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 370
+        },
+        "notes": "快餐炸鸡排饭配方"
+      },
+      "en": {
+        "name": "Fried chicken cutlet rice bowl",
+        "aliases": [
+          "Chicken katsu rice",
+          "Crispy chicken rice bowl"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Rice with deep-fried crispy chicken cutlet; absorbs ~18 g oil"
+      }
+    },
+    {
+      "key": "teriyaki_chicken_rice",
+      "name": "照烧鸡腿饭",
+      "aliases": [
+        "日式照烧鸡排饭"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 370
+        }
+      ],
+      "popularity": 5,
+      "image": "teriyaki_chicken_rice.webp",
+      "image_prompt": "One serving (370g) of glossy amber glazed sliced teriyaki chicken thigh with bright green broccoli florets over steamed white rice (照烧鸡腿饭) in a minimalist matte white ceramic bowl.",
+      "note": "含米饭、照烧去骨鸡腿与西兰花",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice",
+              "grams": 200
+            },
+            {
+              "fdc_id": 172385,
+              "name": "带皮鸡腿排",
+              "grams": 120
+            },
+            {
+              "fdc_id": 170379,
+              "name": "西兰花胡萝卜",
+              "grams": 50
+            },
+            {
+              "fdc_id": 171167,
+              "name": "照烧酱",
+              "grams": 22
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 5
+            },
+            {
+              "fdc_id": 169655,
+              "name": "糖",
+              "grams": 4
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 370
+        },
+        "notes": "照烧鸡腿饭配方"
+      },
+      "en": {
+        "name": "Teriyaki chicken rice bowl",
+        "aliases": [
+          "Teriyaki chicken over rice",
+          "Japanese teriyaki chicken rice"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Rice with boneless teriyaki chicken thigh and broccoli"
+      }
+    },
+    {
+      "key": "gyudon_beef_rice",
+      "name": "肥牛饭",
+      "aliases": [
+        "日式牛肉饭",
+        "招牌牛肉饭",
+        "吉式肥牛饭"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 400
+        },
+        {
+          "label": "1 小碗",
+          "grams": 300
+        }
+      ],
+      "popularity": 5,
+      "image": "gyudon_beef_rice.webp",
+      "image_prompt": "One bowl (400g) of Japanese gyudon beef rice bowl (肥牛饭): thinly sliced simmered beef and tender caramelized onion over steamed white rice in a minimalist matte white ceramic bowl.",
+      "note": "含米饭、肥牛与洋葱甜咸汤汁",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice",
+              "grams": 210
+            },
+            {
+              "fdc_id": 168721,
+              "name": "肥牛片",
+              "grams": 95
+            },
+            {
+              "fdc_id": 170000,
+              "name": "洋葱丝",
+              "grams": 50
+            },
+            {
+              "fdc_id": 174277,
+              "name": "日式酱油",
+              "grams": 14
+            },
+            {
+              "fdc_id": 169655,
+              "name": "味淋/糖",
+              "grams": 8
+            },
+            {
+              "fdc_id": 173647,
+              "name": "炖煮汁",
+              "grams": 50
+            }
+          ],
+          "cooked_yield": 0.94,
+          "serving_grams": 400
+        },
+        "notes": "日式洋葱肥牛盖饭配方"
+      },
+      "en": {
+        "name": "Gyudon (Japanese beef rice bowl)",
+        "aliases": [
+          "Japanese beef bowl",
+          "Sliced beef over rice",
+          "Gyudon"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Rice with thinly sliced fatty beef and onions in sweet-savory sauce"
+      }
+    },
+    {
+      "key": "curry_beef_rice",
+      "name": "咖喱牛肉饭",
+      "aliases": [
+        "日式咖喱牛肉饭"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 450
+        }
+      ],
+      "popularity": 4,
+      "image": "curry_beef_rice.webp",
+      "image_prompt": "One serving (450g) of steamed white rice half-covered in rich golden-brown Japanese beef curry with potato and carrot cubes (咖喱牛肉饭) on a minimalist matte white ceramic shallow bowl-plate.",
+      "note": "含米饭与土豆胡萝卜牛肉咖喱",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice",
+              "grams": 200
+            },
+            {
+              "fdc_id": 168607,
+              "name": "牛肉块",
+              "grams": 80
+            },
+            {
+              "fdc_id": 170026,
+              "name": "土豆胡萝卜",
+              "grams": 80
+            },
+            {
+              "fdc_id": 170000,
+              "name": "洋葱",
+              "grams": 30
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 10
+            },
+            {
+              "fdc_id": 170924,
+              "name": "咖喱调料",
+              "grams": 8
+            },
+            {
+              "fdc_id": 169761,
+              "name": "面粉",
+              "grams": 6
+            },
+            {
+              "fdc_id": 173647,
+              "name": "咖喱汤水",
+              "grams": 85
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.2
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 450
+        },
+        "notes": "日式咖喱牛肉饭配方"
+      },
+      "en": {
+        "name": "Beef curry rice",
+        "aliases": [
+          "Japanese beef curry rice",
+          "Curry beef rice bowl"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Rice with beef, potato, and carrot curry"
+      }
+    },
+    {
+      "key": "curry_chicken_rice",
+      "name": "咖喱鸡排饭",
+      "aliases": [
+        "咖喱鸡饭",
+        "日式咖喱鸡肉饭"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 440
+        }
+      ],
+      "popularity": 5,
+      "image": "curry_chicken_rice.webp",
+      "image_prompt": "One serving (440g) of steamed white rice half-covered with thick golden-brown Japanese curry sauce and tender chicken and potato chunks (咖喱鸡排饭) in a minimalist matte white ceramic shallow bowl-plate.",
+      "note": "含米饭与鸡肉咖喱汁",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice",
+              "grams": 200
+            },
+            {
+              "fdc_id": 173627,
+              "name": "鸡肉块/排",
+              "grams": 95
+            },
+            {
+              "fdc_id": 170026,
+              "name": "土豆胡萝卜",
+              "grams": 75
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 12
+            },
+            {
+              "fdc_id": 170924,
+              "name": "咖喱粉",
+              "grams": 8
+            },
+            {
+              "fdc_id": 169761,
+              "name": "面粉",
+              "grams": 8
+            },
+            {
+              "fdc_id": 173647,
+              "name": "水",
+              "grams": 80
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.2
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 440
+        },
+        "notes": "咖喱鸡饭配方"
+      },
+      "en": {
+        "name": "Chicken curry rice",
+        "aliases": [
+          "Japanese chicken curry rice",
+          "Curry chicken rice bowl"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Rice with chicken and curry sauce"
+      }
+    },
+    {
+      "key": "tomato_egg_rice_bowl",
+      "name": "番茄炒蛋盖饭",
+      "aliases": [
+        "西红柿鸡蛋盖浇饭"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 390
+        }
+      ],
+      "popularity": 5,
+      "image": "tomato_egg_rice_bowl.webp",
+      "image_prompt": "One bowl (390g) of steamed white rice generously topped with fluffy golden scrambled eggs and bright red stir-fried tomato wedges (番茄炒蛋盖饭) in a minimalist matte white ceramic bowl.",
+      "note": "约 1 碗米饭配家常番茄炒蛋",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice",
+              "grams": 200
+            },
+            {
+              "ref": "tomato",
+              "grams": 130
+            },
+            {
+              "fdc_id": 171287,
+              "name": "鸡蛋",
+              "grams": 80
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 10
+            },
+            {
+              "fdc_id": 169655,
+              "name": "白砂糖",
+              "grams": 4
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.0
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 390
+        },
+        "notes": "番茄炒蛋盖饭配方"
+      },
+      "en": {
+        "name": "Stir-fried tomato and egg rice bowl",
+        "aliases": [
+          "Tomato and egg over rice",
+          "Tomato egg rice bowl"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "~1 bowl rice topped with home-style stir-fried tomato and egg"
+      }
+    },
+    {
+      "key": "pepper_pork_rice_bowl",
+      "name": "青椒肉丝盖饭",
+      "aliases": [
+        "青椒肉丝盖浇饭"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 360
+        }
+      ],
+      "popularity": 5,
+      "image": "pepper_pork_rice_bowl.webp",
+      "image_prompt": "One bowl (360g) of steamed white rice topped with glossy stir-fried shredded pork and bright green bell pepper strips (青椒肉丝盖饭) in a minimalist matte white ceramic bowl.",
+      "note": "约 1 碗米饭配青椒肉丝，用油约 12 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice",
+              "grams": 200
+            },
+            {
+              "fdc_id": 168249,
+              "name": "猪瘦肉丝",
+              "grams": 80
+            },
+            {
+              "fdc_id": 170427,
+              "name": "青椒",
+              "grams": 85
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 12
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 10
+            },
+            {
+              "fdc_id": 169698,
+              "name": "淀粉",
+              "grams": 4
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.0
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 360
+        },
+        "notes": "青椒肉丝盖饭配方"
+      },
+      "en": {
+        "name": "Green pepper shredded pork rice bowl",
+        "aliases": [
+          "Pepper pork over rice",
+          "Green pepper pork rice bowl"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "~1 bowl rice topped with stir-fried pork and green pepper; ~12 g oil"
+      }
+    },
+    {
+      "key": "yuxiang_pork_rice_bowl",
+      "name": "鱼香肉丝盖饭",
+      "aliases": [
+        "鱼香肉丝盖浇饭"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 380
+        }
+      ],
+      "popularity": 5,
+      "image": "yuxiang_pork_rice_bowl.webp",
+      "image_prompt": "One bowl (380g) of steamed white rice topped with glossy reddish-brown sweet-spicy shredded pork, carrots, and wood ear mushrooms (鱼香肉丝盖饭) in a minimalist matte white ceramic bowl.",
+      "note": "约 1 碗米饭配鱼香肉丝，用油约 14 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice",
+              "grams": 200
+            },
+            {
+              "fdc_id": 168249,
+              "name": "猪瘦肉丝",
+              "grams": 75
+            },
+            {
+              "fdc_id": 170393,
+              "name": "胡萝卜笋丝",
+              "grams": 65
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 14
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 10
+            },
+            {
+              "fdc_id": 169655,
+              "name": "糖",
+              "grams": 8
+            },
+            {
+              "fdc_id": 173469,
+              "name": "醋",
+              "grams": 8
+            },
+            {
+              "fdc_id": 169698,
+              "name": "淀粉",
+              "grams": 5
+            },
+            {
+              "fdc_id": 173647,
+              "name": "芡汁",
+              "grams": 25
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 380
+        },
+        "notes": "鱼香肉丝盖饭配方"
+      },
+      "en": {
+        "name": "Yuxiang shredded pork rice bowl",
+        "aliases": [
+          "Fish-fragrant pork over rice",
+          "Yuxiang pork rice bowl"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "~1 bowl rice topped with yuxiang shredded pork; ~14 g oil"
+      }
+    },
+    {
+      "key": "kungpao_rice_bowl",
+      "name": "宫保鸡丁盖饭",
+      "aliases": [
+        "宫保鸡丁盖浇饭"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 370
+        }
+      ],
+      "popularity": 5,
+      "image": "kungpao_rice_bowl.webp",
+      "image_prompt": "One bowl (370g) of steamed white rice topped with glossy stir-fried Kung Pao diced chicken, roasted peanuts, and cucumber cubes (宫保鸡丁盖饭) in a minimalist matte white ceramic bowl.",
+      "note": "约 1 碗米饭配宫保鸡丁，用油约 12 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice",
+              "grams": 200
+            },
+            {
+              "ref": "chicken_breast_raw",
+              "grams": 90
+            },
+            {
+              "fdc_id": 174261,
+              "name": "花生米",
+              "grams": 18
+            },
+            {
+              "fdc_id": 168409,
+              "name": "黄瓜胡萝卜丁",
+              "grams": 45
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 12
+            },
+            {
+              "fdc_id": 174277,
+              "name": "酱油",
+              "grams": 10
+            },
+            {
+              "fdc_id": 169655,
+              "name": "糖",
+              "grams": 5
+            },
+            {
+              "fdc_id": 169698,
+              "name": "淀粉",
+              "grams": 5
+            },
+            {
+              "fdc_id": 173647,
+              "name": "汁水",
+              "grams": 15
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 370
+        },
+        "notes": "宫保鸡丁盖饭配方"
+      },
+      "en": {
+        "name": "Kung pao chicken rice bowl",
+        "aliases": [
+          "Kung pao chicken over rice",
+          "Gongbao chicken rice bowl"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "~1 bowl rice topped with kung pao chicken; ~12 g oil"
+      }
+    },
+    {
+      "key": "mapo_tofu_rice_bowl",
+      "name": "麻婆豆腐盖饭",
+      "aliases": [
+        "麻婆豆腐盖浇饭"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 420
+        }
+      ],
+      "popularity": 4,
+      "image": "mapo_tofu_rice_bowl.webp",
+      "image_prompt": "One bowl (420g) of steamed white rice topped with glossy spicy crimson-sauced tofu cubes, minced meat, and green scallion bits (麻婆豆腐盖饭) in a minimalist matte white ceramic bowl.",
+      "note": "约 1 碗米饭配麻婆豆腐，用油约 14 g",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice",
+              "grams": 200
+            },
+            {
+              "ref": "tofu_silken",
+              "grams": 160
+            },
+            {
+              "fdc_id": 168372,
+              "name": "肉末",
+              "grams": 30
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 14
+            },
+            {
+              "ref": "doubanjiang",
+              "grams": 16
+            },
+            {
+              "fdc_id": 174277,
+              "name": "生抽",
+              "grams": 8
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.8
+            },
+            {
+              "fdc_id": 169698,
+              "name": "淀粉",
+              "grams": 5
+            },
+            {
+              "fdc_id": 173647,
+              "name": "汤汁",
+              "grams": 45
+            }
+          ],
+          "cooked_yield": 0.94,
+          "serving_grams": 420
+        },
+        "notes": "麻婆豆腐盖饭配方"
+      },
+      "en": {
+        "name": "Mapo tofu rice bowl",
+        "aliases": [
+          "Mapo tofu over rice",
+          "Spicy tofu rice bowl"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "~1 bowl rice topped with mapo tofu; ~14 g oil"
+      }
+    },
+    {
+      "key": "malatang_clear",
+      "name": "麻辣烫(清汤)",
+      "aliases": [
+        "清汤麻辣烫",
+        "骨汤麻辣烫"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 580
+        },
+        {
+          "label": "1 小碗",
+          "grams": 420
+        }
+      ],
+      "popularity": 4,
+      "image": "malatang_clear.webp",
+      "image_prompt": "One generous bowl (580g) of Chinese Malatang hotpot soup in creamy pale bone broth packed with green bok choy, tofu puffs, fish balls, sliced beef, mushrooms, and noodles in a minimalist matte white ceramic bowl.",
+      "note": "含清骨汤整碗（不喝汤热量与钠显著降低），荤素配粉面丸子，不含麻酱",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 168914,
+              "name": "粉面主食",
+              "grams": 100
+            },
+            {
+              "ref": "tofu_skin",
+              "grams": 40
+            },
+            {
+              "ref": "fish_ball",
+              "grams": 50
+            },
+            {
+              "fdc_id": 171816,
+              "name": "瘦肉/蟹柳",
+              "grams": 60
+            },
+            {
+              "ref": "bokchoy_raw",
+              "grams": 120
+            },
+            {
+              "fdc_id": 169242,
+              "name": "菌菇",
+              "grams": 50
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 8
+            },
+            {
+              "fdc_id": 171538,
+              "name": "清骨汤底",
+              "grams": 180
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 2.5
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 580
+        },
+        "notes": "清汤麻辣烫综合单人份配方"
+      },
+      "en": {
+        "name": "Malatang (clear broth)",
+        "aliases": [
+          "Bone broth malatang",
+          "Clear broth malatang"
+        ],
+        "units": [
+          "1 bowl",
+          "1 small bowl"
+        ],
+        "note": "Full bowl with bone broth, meat, veg, noodles, meatballs; no sesame paste (less if undrunk)"
+      }
+    },
+    {
+      "key": "malatang_sesame",
+      "name": "麻辣烫(麻酱)",
+      "aliases": [
+        "麻酱麻辣烫",
+        "东北麻辣烫",
+        "麻辣拌",
+        "麻辣烫"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 580
+        }
+      ],
+      "popularity": 5,
+      "image": "malatang_sesame.webp",
+      "image_prompt": "One rich bowl (580g) of Chinese Malatang coated in thick creamy tan sesame paste and glossy red chili oil with leafy greens, tofu, beef slices, and noodles in a minimalist matte white ceramic bowl.",
+      "note": "含麻酱约 25 g 与红油骨汤整碗（不喝汤热量与钠显著降低）",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 168914,
+              "name": "粉面主食",
+              "grams": 100
+            },
+            {
+              "ref": "tofu_skin",
+              "grams": 40
+            },
+            {
+              "ref": "fish_ball",
+              "grams": 50
+            },
+            {
+              "fdc_id": 171816,
+              "name": "肉类配菜",
+              "grams": 60
+            },
+            {
+              "ref": "bokchoy_raw",
+              "grams": 120
+            },
+            {
+              "fdc_id": 169242,
+              "name": "菌菇",
+              "grams": 50
+            },
+            {
+              "fdc_id": 168604,
+              "name": "麻酱",
+              "grams": 25
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 12
+            },
+            {
+              "fdc_id": 171538,
+              "name": "骨汤底",
+              "grams": 150
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 2.8
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 580
+        },
+        "notes": "麻酱红油麻辣烫配方"
+      },
+      "en": {
+        "name": "Malatang (sesame sauce)",
+        "aliases": [
+          "Sesame paste malatang",
+          "Malatang",
+          "Spicy hot pot bowl"
+        ],
+        "units": [
+          "1 bowl"
+        ],
+        "note": "Full bowl with ~25 g sesame paste and spicy bone broth (less if broth undrunk)"
+      }
+    },
+    {
+      "key": "mala_xiangguo",
+      "name": "麻辣香锅",
+      "aliases": [
+        "麻辣香锅(荤素)"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 340
+        }
+      ],
+      "popularity": 5,
+      "image": "mala_xiangguo.webp",
+      "image_prompt": "One vibrant serving (340g) of glistening spicy Sichuan dry-pot Mala Xiangguo (麻辣香锅) loaded with lotus root slices, broccoli, beef slices, shrimp, dried chilies, and sesame seeds in a minimalist matte white ceramic shallow bowl-plate.",
+      "note": "不含米饭，荤素搭配重油炒制（用油约 30 g）",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "beef_fatty_roll_raw",
+              "grams": 45
+            },
+            {
+              "ref": "luncheon_meat",
+              "grams": 40
+            },
+            {
+              "ref": "shrimp_raw",
+              "grams": 35
+            },
+            {
+              "ref": "qianye_tofu",
+              "grams": 35
+            },
+            {
+              "ref": "tofu_skin",
+              "grams": 25
+            },
+            {
+              "fdc_id": 170026,
+              "name": "土豆莲藕片",
+              "grams": 80
+            },
+            {
+              "fdc_id": 170379,
+              "name": "西兰花/绿叶菜",
+              "grams": 80
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 30
+            },
+            {
+              "ref": "doubanjiang",
+              "grams": 20
+            },
+            {
+              "fdc_id": 174261,
+              "name": "花生芝麻",
+              "grams": 10
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 2.5
+            }
+          ],
+          "cooked_yield": 0.84,
+          "serving_grams": 340
+        },
+        "notes": "川味荤素麻辣香锅单人份配方"
+      },
+      "en": {
+        "name": "Mala xiangguo (spicy stir-fry pot)",
+        "aliases": [
+          "Mala dry pot",
+          "Sichuan spicy stir-fry pot",
+          "Mala xiangguo"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Without rice; mixed meat and veg heavily stir-fried with ~30 g oil"
+      }
+    },
+    {
+      "key": "maocai",
+      "name": "冒菜",
+      "aliases": [
+        "成都冒菜",
+        "荤素冒菜"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 540
+        }
+      ],
+      "popularity": 5,
+      "image": "maocai.webp",
+      "image_prompt": "One bowl (540g) of Chengdu Maocai in aromatic red chili broth filled with tender beef slices, lotus root, potato slices, tofu skin, and green vegetables topped with cilantro in a minimalist matte white ceramic bowl.",
+      "note": "不含米饭，含红油骨汤底与荤素豆皮丸子整碗（不喝汤热量与钠显著降低）",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 171816,
+              "name": "荤菜(牛肉/毛肚/丸子)",
+              "grams": 110
+            },
+            {
+              "ref": "tofu_skin",
+              "grams": 40
+            },
+            {
+              "ref": "fish_ball",
+              "grams": 30
+            },
+            {
+              "fdc_id": 170026,
+              "name": "土豆莲藕",
+              "grams": 70
+            },
+            {
+              "ref": "bokchoy_raw",
+              "grams": 110
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 22
+            },
+            {
+              "ref": "doubanjiang",
+              "grams": 15
+            },
+            {
+              "fdc_id": 171538,
+              "name": "骨汤底",
+              "grams": 180
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 2.8
+            }
+          ],
+          "cooked_yield": 0.96,
+          "serving_grams": 540
+        },
+        "notes": "成都荤素冒菜配方"
+      },
+      "en": {
+        "name": "Maocai (Chengdu spicy hot pot bowl)",
+        "aliases": [
+          "Chengdu maocai",
+          "Maocai"
+        ],
+        "units": [
+          "1 bowl"
+        ],
+        "note": "No rice; full bowl of meat, veg, tofu skin, meatballs in spicy broth (less if undrunk)"
+      }
+    },
+    {
+      "key": "zhujiao_rice_shaxian",
+      "name": "鸭腿饭",
+      "aliases": [
+        "卤鸭腿饭"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 400
+        }
+      ],
+      "popularity": 4,
+      "image": "zhujiao_rice_shaxian.webp",
+      "image_prompt": "One serving (400g) of braised glossy brown duck leg beside steamed white rice, braised tofu slice, and green bok choy (鸭腿饭) in a minimalist matte white ceramic bowl.",
+      "note": "含米饭、去骨卤鸭腿、卤豆干与青菜",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice",
+              "grams": 200
+            },
+            {
+              "fdc_id": 171112,
+              "name": "带皮熟卤鸭腿(去骨)",
+              "grams": 110
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 5
+            },
+            {
+              "ref": "bokchoy_raw",
+              "grams": 45
+            },
+            {
+              "ref": "tofu_dried_spiced",
+              "grams": 35
+            },
+            {
+              "fdc_id": 174277,
+              "name": "卤汁",
+              "grams": 14
+            },
+            {
+              "fdc_id": 173647,
+              "name": "卤汤",
+              "grams": 20
+            }
+          ],
+          "cooked_yield": 0.94,
+          "serving_grams": 400
+        },
+        "notes": "快餐卤鸭腿饭标准单人份(带皮熟鸭腿 + 卤汁油 + 米饭豆干青菜)"
+      },
+      "en": {
+        "name": "Braised duck leg rice bowl",
+        "aliases": [
+          "Braised duck leg over rice",
+          "Duck leg rice"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Rice with boneless braised duck leg, braised dried tofu, and greens"
+      }
+    },
+    {
+      "key": "bibimbap",
+      "name": "石锅拌饭",
+      "aliases": [
+        "韩式石锅拌饭",
+        "烤肉拌饭"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 410
+        }
+      ],
+      "popularity": 5,
+      "image": "bibimbap.webp",
+      "image_prompt": "One vibrant bowl (410g) of Korean Bibimbap (石锅拌饭): steamed rice neatly topped with colorful sections of seasoned spinach, julienned carrots, mushrooms, sautéed beef, a sunny-side-up egg, and red chili paste in a minimalist matte white ceramic bowl.",
+      "note": "含米饭、煎蛋、牛肉、什锦蔬菜与韩式辣酱",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice",
+              "grams": 200
+            },
+            {
+              "fdc_id": 171816,
+              "name": "炒牛肉",
+              "grams": 55
+            },
+            {
+              "fdc_id": 171287,
+              "name": "煎蛋",
+              "grams": 50
+            },
+            {
+              "fdc_id": 170393,
+              "name": "胡萝卜豆芽菠菜香菇",
+              "grams": 100
+            },
+            {
+              "fdc_id": 172886,
+              "name": "韩式辣酱",
+              "grams": 22
+            },
+            {
+              "fdc_id": 171016,
+              "name": "香油",
+              "grams": 8
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 6
+            }
+          ],
+          "cooked_yield": 0.94,
+          "serving_grams": 410
+        },
+        "notes": "韩式石锅拌饭配方"
+      },
+      "en": {
+        "name": "Bibimbap (Korean mixed rice bowl)",
+        "aliases": [
+          "Stone pot bibimbap",
+          "Korean bibimbap",
+          "Bibimbap"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Rice with fried egg, beef, mixed vegetables, and gochujang"
+      }
+    },
+    {
+      "key": "kimbap",
+      "name": "紫菜包饭",
+      "aliases": [
+        "韩式紫菜包饭",
+        "海苔饭卷"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 条",
+          "grams": 240
+        },
+        {
+          "label": "5 块",
+          "grams": 120
+        }
+      ],
+      "popularity": 4,
+      "image": "kimbap.webp",
+      "image_prompt": "Six neat round sliced pieces of Korean Kimbap seaweed rice roll (紫菜包饭) showing colorful cross-sections of white rice, yellow egg, pink ham, green cucumber, and orange carrot on a minimalist matte white ceramic plate.",
+      "note": "含米饭、火腿、蛋条与蔬菜",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice",
+              "grams": 140
+            },
+            {
+              "fdc_id": 168458,
+              "name": "海苔",
+              "grams": 4
+            },
+            {
+              "fdc_id": 171287,
+              "name": "蛋皮",
+              "grams": 30
+            },
+            {
+              "fdc_id": 167874,
+              "name": "火腿条",
+              "grams": 25
+            },
+            {
+              "fdc_id": 168409,
+              "name": "黄瓜胡萝卜腌萝卜",
+              "grams": 45
+            },
+            {
+              "fdc_id": 171016,
+              "name": "香油",
+              "grams": 5
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 240
+        },
+        "notes": "韩式紫菜包饭配方"
+      },
+      "en": {
+        "name": "Kimbap (Korean seaweed rice roll)",
+        "aliases": [
+          "Gimbap",
+          "Korean rice roll",
+          "Kimbap"
+        ],
+        "units": [
+          "1 roll",
+          "5 pieces"
+        ],
+        "note": "Rice rolled with ham, egg strips, and vegetables in seaweed"
+      }
+    },
+    {
+      "key": "budae_jjigae",
+      "name": "部队锅",
+      "aliases": [
+        "韩式部队火锅"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗(单人份)",
+          "grams": 520
+        }
+      ],
+      "popularity": 4,
+      "image": "budae_jjigae.webp",
+      "image_prompt": "One hearty bowl (520g) of Korean Budae Jjigae spicy army stew with wavy ramen noodles, seared luncheon meat slices, tofu, kimchi, and melted yellow cheese in rich red broth in a minimalist matte white ceramic bowl.",
+      "note": "含拉面、午餐肉、豆腐年糕、芝士、泡菜与辣汤整碗",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169732,
+              "name": "拉面",
+              "grams": 110
+            },
+            {
+              "fdc_id": 172951,
+              "name": "午餐肉/火腿肠",
+              "grams": 65
+            },
+            {
+              "ref": "tofu",
+              "grams": 40
+            },
+            {
+              "ref": "nian_gao",
+              "grams": 30
+            },
+            {
+              "ref": "kimchi",
+              "grams": 60
+            },
+            {
+              "fdc_id": 169979,
+              "name": "白菜",
+              "grams": 30
+            },
+            {
+              "fdc_id": 170899,
+              "name": "芝士片",
+              "grams": 15
+            },
+            {
+              "fdc_id": 172886,
+              "name": "韩式辣酱",
+              "grams": 18
+            },
+            {
+              "fdc_id": 174536,
+              "name": "辣汤底",
+              "grams": 180
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 1.0
+            }
+          ],
+          "cooked_yield": 0.96,
+          "serving_grams": 520
+        },
+        "notes": "韩式部队锅单人份配方"
+      },
+      "en": {
+        "name": "Budae jjigae (Korean army stew)",
+        "aliases": [
+          "Korean army base stew",
+          "Budae jjigae"
+        ],
+        "units": [
+          "1 bowl (individual)"
+        ],
+        "note": "Full bowl with ramen, luncheon meat, tofu, rice cakes, cheese, kimchi, spicy broth"
+      }
+    },
+    {
+      "key": "sushi_salmon",
+      "name": "三文鱼寿司",
+      "aliases": [
+        "三文鱼握寿司"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "2 贯",
+          "grams": 70
+        },
+        {
+          "label": "1 贯",
+          "grams": 35
+        }
+      ],
+      "popularity": 5,
+      "image": "sushi_salmon.webp",
+      "image_prompt": "Two neat Japanese salmon nigiri sushi pieces (三文鱼寿司) with fresh bright orange marbled salmon slices draped over compact white vinegared rice pillows on a minimalist matte white ceramic plate.",
+      "note": "每贯约 35 g（含醋饭与三文鱼）",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2708969,
+        "notes": "USDA Survey 三文鱼握寿司"
+      },
+      "en": {
+        "name": "Salmon nigiri sushi",
+        "aliases": [
+          "Salmon sushi",
+          "Salmon nigiri"
+        ],
+        "units": [
+          "2 pieces",
+          "1 piece"
+        ],
+        "note": "~35 g per piece (vinegared rice and salmon)"
+      }
+    },
+    {
+      "key": "sushi_eel",
+      "name": "鳗鱼寿司",
+      "aliases": [
+        "烤鳗鱼寿司",
+        "鳗鱼卷"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "2 贯",
+          "grams": 75
+        },
+        {
+          "label": "1 贯",
+          "grams": 38
+        }
+      ],
+      "popularity": 4,
+      "image": "sushi_eel.webp",
+      "image_prompt": "Two glossy amber glazed unagi eel nigiri sushi pieces wrapped with a thin black nori belt on a minimalist matte white ceramic plate.",
+      "note": "含烤鳗鱼、照烧汁与醋饭",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2708962,
+        "notes": "USDA Survey 鳗鱼寿司"
+      },
+      "en": {
+        "name": "Unagi sushi (grilled eel sushi)",
+        "aliases": [
+          "Eel nigiri",
+          "Grilled eel sushi",
+          "Unagi nigiri"
+        ],
+        "units": [
+          "2 pieces",
+          "1 piece"
+        ],
+        "note": "Grilled eel with sweet glaze over vinegared rice"
+      }
+    },
+    {
+      "key": "sushi_california",
+      "name": "加州卷",
+      "aliases": [
+        "寿司卷",
+        "蟹柳牛油果卷"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "4 个",
+          "grams": 120
+        },
+        {
+          "label": "1 份(6 个)",
+          "grams": 180
+        }
+      ],
+      "popularity": 4,
+      "image": "sushi_california.webp",
+      "image_prompt": "Four neat bite-sized Japanese California sushi roll pieces coated in tiny orange tobiko roe showing crab stick, green avocado, and cucumber inside on a minimalist matte white ceramic plate.",
+      "note": "含醋饭、蟹柳、黄瓜、牛油果与鱼籽",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2708961,
+        "notes": "USDA Survey 加州寿司卷"
+      },
+      "en": {
+        "name": "California roll",
+        "aliases": [
+          "California sushi roll",
+          "Crab avocado sushi roll"
+        ],
+        "units": [
+          "4 pieces",
+          "1 serving (6 pcs)"
+        ],
+        "note": "Vinegared rice, imitation crab, cucumber, avocado, and fish roe"
+      }
+    },
+    {
+      "key": "tonkotsu_ramen",
+      "name": "豚骨拉面",
+      "aliases": [
+        "日式豚骨拉面",
+        "叉烧拉面"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 550
+        }
+      ],
+      "popularity": 5,
+      "image": "tonkotsu_ramen.webp",
+      "image_prompt": "One bowl (550g) of creamy white Japanese Tonkotsu ramen with thin wheat noodles, a slice of seared round pork chashu, half a jammy soft-boiled egg, black wood ear, and green scallions in a minimalist matte white ceramic bowl.",
+      "note": "含浓豚骨汤、叉烧与半颗蛋整碗（不喝汤热量与钠显著降低）",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169732,
+              "name": "日式拉面",
+              "grams": 200
+            },
+            {
+              "ref": "pork_belly_raw",
+              "grams": 55
+            },
+            {
+              "ref": "egg",
+              "grams": 25
+            },
+            {
+              "fdc_id": 171542,
+              "name": "浓缩高汤底",
+              "grams": 100
+            },
+            {
+              "fdc_id": 173647,
+              "name": "兑水",
+              "grams": 150
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 10
+            },
+            {
+              "fdc_id": 174277,
+              "name": "调味汁",
+              "grams": 12
+            },
+            {
+              "fdc_id": 170005,
+              "name": "葱花木耳海苔",
+              "grams": 12
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 2.0
+            }
+          ],
+          "cooked_yield": 0.96,
+          "serving_grams": 550
+        },
+        "notes": "日式豚骨叉烧拉面整碗配方"
+      },
+      "en": {
+        "name": "Tonkotsu ramen",
+        "aliases": [
+          "Pork bone ramen",
+          "Japanese ramen",
+          "Chashu ramen"
+        ],
+        "units": [
+          "1 bowl"
+        ],
+        "note": "Full bowl with rich pork broth, chashu, half egg (less kcal/sodium if undrunk)"
+      }
+    },
+    {
+      "key": "oyakodon",
+      "name": "亲子丼",
+      "aliases": [
+        "滑蛋鸡肉饭",
+        "日式亲子饭"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 440
+        }
+      ],
+      "popularity": 4,
+      "image": "oyakodon.webp",
+      "image_prompt": "One bowl (440g) of Japanese Oyakodon (亲子丼): steamed white rice covered with silky half-set golden eggs, tender simmered chicken thigh pieces, onions, and green scallion bits in a minimalist matte white ceramic bowl.",
+      "note": "高蛋白低油，含米饭、鸡腿肉与滑蛋",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice",
+              "grams": 200
+            },
+            {
+              "fdc_id": 173627,
+              "name": "去皮鸡腿块",
+              "grams": 95
+            },
+            {
+              "fdc_id": 171287,
+              "name": "鸡蛋",
+              "grams": 90
+            },
+            {
+              "fdc_id": 170000,
+              "name": "洋葱丝",
+              "grams": 40
+            },
+            {
+              "fdc_id": 174277,
+              "name": "日式酱油",
+              "grams": 14
+            },
+            {
+              "fdc_id": 169655,
+              "name": "味淋/糖",
+              "grams": 8
+            },
+            {
+              "fdc_id": 173647,
+              "name": "出汁汤",
+              "grams": 45
+            }
+          ],
+          "cooked_yield": 0.94,
+          "serving_grams": 440
+        },
+        "notes": "日式亲子丼配方"
+      },
+      "en": {
+        "name": "Oyakodon (Japanese chicken and egg rice bowl)",
+        "aliases": [
+          "Oyakodon",
+          "Chicken and egg over rice",
+          "Japanese chicken rice bowl"
+        ],
+        "units": [
+          "1 bowl"
+        ],
+        "note": "High protein, low oil; rice with chicken thigh and soft-cooked egg"
+      }
+    },
+    {
+      "key": "unadon",
+      "name": "鳗鱼饭",
+      "aliases": [
+        "蒲烧鳗鱼饭",
+        "日式鳗鱼饭"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 320
+        }
+      ],
+      "popularity": 5,
+      "image": "unadon.webp",
+      "image_prompt": "One serving (320g) of glossy dark caramelized broiled unagi eel fillets draped over steamed white rice sprinkled with white sesame seeds (鳗鱼饭) in a minimalist matte white ceramic bowl.",
+      "note": "含米饭、烤鳗鱼与甜味蒲烧汁",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "ref": "rice",
+              "grams": 200
+            },
+            {
+              "fdc_id": 174194,
+              "name": "烤鳗鱼",
+              "grams": 100
+            },
+            {
+              "fdc_id": 171167,
+              "name": "蒲烧鳗鱼汁",
+              "grams": 20
+            },
+            {
+              "fdc_id": 169655,
+              "name": "甜汁",
+              "grams": 6
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 320
+        },
+        "notes": "日式蒲烧鳗鱼饭配方"
+      },
+      "en": {
+        "name": "Unadon (grilled eel rice bowl)",
+        "aliases": [
+          "Unagi don",
+          "Eel over rice",
+          "Unadon"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Rice with grilled eel and sweet kabayaki glaze"
+      }
+    },
+    {
+      "key": "beef_udon",
+      "name": "牛肉乌冬面",
+      "aliases": [
+        "日式牛肉乌冬",
+        "寿喜烧乌冬面"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 560
+        }
+      ],
+      "popularity": 4,
+      "image": "beef_udon.webp",
+      "image_prompt": "One bowl (560g) of thick snow-white Japanese udon noodles in clear light-amber broth topped with tender simmered beef slices and green scallions (牛肉乌冬面) in a minimalist matte white ceramic bowl.",
+      "note": "含粗乌冬面、肥牛与高汤整碗（不喝汤钠含量显著降低）",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169732,
+              "name": "熟乌冬面",
+              "grams": 220
+            },
+            {
+              "fdc_id": 168721,
+              "name": "肥牛片",
+              "grams": 65
+            },
+            {
+              "fdc_id": 170000,
+              "name": "洋葱",
+              "grams": 30
+            },
+            {
+              "fdc_id": 174277,
+              "name": "日式酱油",
+              "grams": 14
+            },
+            {
+              "fdc_id": 169655,
+              "name": "糖",
+              "grams": 5
+            },
+            {
+              "fdc_id": 174536,
+              "name": "日式高汤底",
+              "grams": 230
+            },
+            {
+              "fdc_id": 173468,
+              "name": "食盐",
+              "grams": 0.8
+            },
+            {
+              "fdc_id": 170005,
+              "name": "葱花",
+              "grams": 8
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 560
+        },
+        "notes": "日式牛肉乌冬面整碗配方"
+      },
+      "en": {
+        "name": "Beef udon noodle soup",
+        "aliases": [
+          "Japanese beef udon",
+          "Niku udon",
+          "Beef udon"
+        ],
+        "units": [
+          "1 bowl"
+        ],
+        "note": "Full bowl with thick udon, fatty beef, and broth (less sodium if undrunk)"
+      }
+    },
+    {
+      "key": "beef_burger",
+      "name": "牛肉汉堡",
+      "aliases": [
+        "经典牛肉堡",
+        "汉堡包",
+        "单层牛肉汉堡"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 150
+        },
+        {
+          "label": "1 个(大)",
+          "grams": 220
+        }
+      ],
+      "popularity": 5,
+      "image": "beef_burger.webp",
+      "image_prompt": "One classic generic single-patty beef burger with melted cheese, crisp green lettuce, and red tomato slice inside a golden sesame bun centered on a minimalist round matte white ceramic plate.",
+      "note": "通用单层牛肉饼汉堡",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170694,
+        "notes": "USDA SR Legacy 通用单层牛肉汉堡"
+      },
+      "en": {
+        "name": "Beef burger",
+        "aliases": [
+          "Hamburger",
+          "Classic beef burger",
+          "Single burger"
+        ],
+        "units": [
+          "1 burger",
+          "1 large burger"
+        ],
+        "note": "Generic single-patty beef burger"
+      }
+    },
+    {
+      "key": "double_cheeseburger",
+      "name": "双层芝士牛肉堡",
+      "aliases": [
+        "双层吉士堡",
+        "双层牛肉汉堡"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 200
+        }
+      ],
+      "popularity": 5,
+      "image": "double_cheeseburger.webp",
+      "image_prompt": "One hearty generic double-patty cheeseburger with two seared beef patties and melted cheddar cheese inside a soft golden bun centered on a minimalist matte white ceramic plate.",
+      "note": "通用双层牛肉饼加芝士汉堡",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170293,
+        "notes": "USDA SR Legacy 双层芝士牛肉汉堡"
+      },
+      "en": {
+        "name": "Double cheeseburger",
+        "aliases": [
+          "Double beef cheeseburger",
+          "Double burger with cheese"
+        ],
+        "units": [
+          "1 burger"
+        ],
+        "note": "Generic double beef patty cheeseburger"
+      }
+    },
+    {
+      "key": "chicken_burger",
+      "name": "鸡腿汉堡",
+      "aliases": [
+        "香辣鸡腿堡",
+        "炸鸡汉堡",
+        "鸡肉汉堡"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 180
+        }
+      ],
+      "popularity": 5,
+      "image": "chicken_burger.webp",
+      "image_prompt": "One generic crispy fried chicken fillet burger with crisp green lettuce and creamy white mayo inside a golden sesame bun on a minimalist matte white ceramic plate.",
+      "note": "通用炸鸡排汉堡",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170295,
+        "notes": "USDA SR Legacy 炸鸡排汉堡"
+      },
+      "en": {
+        "name": "Crispy chicken burger",
+        "aliases": [
+          "Fried chicken sandwich",
+          "Chicken burger",
+          "Spicy chicken burger"
+        ],
+        "units": [
+          "1 burger"
+        ],
+        "note": "Generic fried chicken cutlet burger"
+      }
+    },
+    {
+      "key": "fish_burger",
+      "name": "鳕鱼汉堡",
+      "aliases": [
+        "炸鱼排汉堡",
+        "深海鳕鱼堡"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 160
+        }
+      ],
+      "popularity": 4,
+      "image": "fish_burger.webp",
+      "image_prompt": "One generic golden crispy fried white-fish fillet burger with melted cheese and tartar sauce inside a soft steamed bun on a minimalist matte white ceramic plate.",
+      "note": "通用炸鱼排加芝士汉堡",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170297,
+        "notes": "USDA SR Legacy 炸鱼排芝士汉堡"
+      },
+      "en": {
+        "name": "Crispy fish burger",
+        "aliases": [
+          "Fried fish sandwich",
+          "Fish burger",
+          "Cod fish burger"
+        ],
+        "units": [
+          "1 burger"
+        ],
+        "note": "Generic fried fish fillet burger with cheese"
+      }
+    },
+    {
+      "key": "pizza_pepperoni",
+      "name": "意式香肠披萨",
+      "aliases": [
+        "美式腊肠披萨",
+        "萨拉米披萨",
+        "披萨"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 105
+        },
+        {
+          "label": "2 块",
+          "grams": 210
+        }
+      ],
+      "popularity": 5,
+      "image": "pizza_pepperoni.webp",
+      "image_prompt": "One crisp golden triangular slice of classic pepperoni pizza with melted mozzarella cheese and curled red pepperoni slices resting neatly on a minimalist matte white ceramic plate.",
+      "note": "通用常规饼底意式香肠披萨",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173295,
+        "notes": "USDA SR Legacy 通用常规饼底意式香肠披萨"
+      },
+      "en": {
+        "name": "Pepperoni pizza",
+        "aliases": [
+          "Salami pizza",
+          "Pizza"
+        ],
+        "units": [
+          "1 slice",
+          "2 slices"
+        ],
+        "note": "Generic regular-crust pepperoni pizza"
+      }
+    },
+    {
+      "key": "pizza_cheese",
+      "name": "芝士披萨",
+      "aliases": [
+        "玛格丽特披萨",
+        "经典芝士披萨"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 100
+        },
+        {
+          "label": "2 块",
+          "grams": 200
+        }
+      ],
+      "popularity": 4,
+      "image": "pizza_cheese.webp",
+      "image_prompt": "One golden triangular slice of classic Margherita cheese pizza with bubbly melted mozzarella, red tomato sauce, and a fresh basil leaf on a minimalist matte white ceramic plate.",
+      "note": "通用常规饼底芝士披萨",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173292,
+        "notes": "USDA SR Legacy 通用常规饼底芝士披萨"
+      },
+      "en": {
+        "name": "Cheese pizza",
+        "aliases": [
+          "Plain cheese pizza",
+          "Margherita pizza"
+        ],
+        "units": [
+          "1 slice",
+          "2 slices"
+        ],
+        "note": "Generic regular-crust cheese pizza"
+      }
+    },
+    {
+      "key": "pizza_seafood",
+      "name": "海鲜披萨",
+      "aliases": [
+        "至尊海鲜披萨"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 块",
+          "grams": 105
+        },
+        {
+          "label": "2 块",
+          "grams": 210
+        }
+      ],
+      "popularity": 4,
+      "image": "pizza_seafood.webp",
+      "image_prompt": "One triangular slice of golden seafood pizza topped with melted mozzarella, plump pink shrimp, and tender squid rings on a minimalist matte white ceramic plate.",
+      "note": "通用常规饼底虾仁鱿鱼海鲜披萨",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173292,
+              "name": "芝士披萨底",
+              "grams": 85
+            },
+            {
+              "fdc_id": 175179,
+              "name": "虾仁",
+              "grams": 12
+            },
+            {
+              "fdc_id": 174223,
+              "name": "鱿鱼圈",
+              "grams": 10
+            }
+          ],
+          "cooked_yield": 0.94,
+          "serving_grams": 105
+        },
+        "notes": "芝士披萨加虾仁鱿鱼配比计算"
+      },
+      "en": {
+        "name": "Seafood pizza",
+        "aliases": [
+          "Shrimp and squid pizza",
+          "Supreme seafood pizza"
+        ],
+        "units": [
+          "1 slice",
+          "2 slices"
+        ],
+        "note": "Generic regular-crust shrimp and squid seafood pizza"
+      }
+    },
+    {
+      "key": "sandwich_ham_cheese",
+      "name": "火腿芝士三明治",
+      "aliases": [
+        "火腿三明治",
+        "三明治"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 150
+        },
+        {
+          "label": "半份",
+          "grams": 75
+        }
+      ],
+      "popularity": 5,
+      "image": "sandwich_ham_cheese.webp",
+      "image_prompt": "Two neat triangular halves of a fresh stacked white-bread club sandwich layered with pink ham, yellow cheese, crisp green lettuce, and red tomato slices on a minimalist matte white ceramic plate.",
+      "note": "吐司夹火腿、芝士与生菜番茄",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170707,
+        "notes": "USDA SR Legacy 火腿蔬菜三明治"
+      },
+      "en": {
+        "name": "Ham and cheese sandwich",
+        "aliases": [
+          "Ham sandwich",
+          "Club-style ham sandwich",
+          "Sandwich"
+        ],
+        "units": [
+          "1 sandwich",
+          "½ sandwich"
+        ],
+        "note": "Toast with ham, cheese, lettuce, and tomato"
+      }
+    },
+    {
+      "key": "sandwich_tuna",
+      "name": "金枪鱼三明治",
+      "aliases": [
+        "吞拿鱼三明治",
+        "全麦金枪鱼三明治"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 160
+        },
+        {
+          "label": "半份",
+          "grams": 80
+        }
+      ],
+      "popularity": 4,
+      "image": "sandwich_tuna.webp",
+      "image_prompt": "Two neat triangular halves of a golden toasted sandwich filled with creamy tuna salad, crisp lettuce, and tomato on a minimalist matte white ceramic plate.",
+      "note": "吐司夹金枪鱼沙拉与生菜",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170299,
+        "notes": "USDA SR Legacy 金枪鱼三明治"
+      },
+      "en": {
+        "name": "Tuna sandwich",
+        "aliases": [
+          "Tuna salad sandwich"
+        ],
+        "units": [
+          "1 sandwich",
+          "½ sandwich"
+        ],
+        "note": "Toast with tuna salad and lettuce"
+      }
+    },
+    {
+      "key": "sandwich_egg_avocado",
+      "name": "鸡蛋牛油果三明治",
+      "aliases": [
+        "厚蛋三明治",
+        "滑蛋吐司三明治"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 185
+        }
+      ],
+      "popularity": 4,
+      "image": "sandwich_egg_avocado.webp",
+      "image_prompt": "Two neat halves of a whole-wheat sandwich showing cross-section layers of sliced boiled egg, creamy green avocado, and crisp lettuce on a minimalist matte white ceramic plate.",
+      "note": "全麦吐司夹水煮蛋、牛油果与生菜",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 172687,
+              "name": "全麦吐司",
+              "grams": 70
+            },
+            {
+              "ref": "egg",
+              "grams": 50
+            },
+            {
+              "fdc_id": 171705,
+              "name": "牛油果",
+              "grams": 40
+            },
+            {
+              "fdc_id": 169249,
+              "name": "生菜",
+              "grams": 20
+            },
+            {
+              "fdc_id": 171009,
+              "name": "沙拉酱",
+              "grams": 6
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 185
+        },
+        "notes": "全麦鸡蛋牛油果三明治配方"
+      },
+      "en": {
+        "name": "Egg and avocado sandwich",
+        "aliases": [
+          "Avocado egg sandwich",
+          "Whole wheat egg sandwich"
+        ],
+        "units": [
+          "1 sandwich"
+        ],
+        "note": "Whole wheat toast with boiled egg, avocado, and lettuce"
+      }
+    },
+    {
+      "key": "crispy_chicken_wrap",
+      "name": "炸鸡肉卷",
+      "aliases": [
+        "脆鸡卷",
+        "炸鸡柳卷",
+        "脆皮鸡肉卷"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 180
+        }
+      ],
+      "popularity": 5,
+      "image": "crispy_chicken_wrap.webp",
+      "image_prompt": "One neatly folded golden wheat tortilla wrap cut diagonally in half showing crispy fried chicken strips, fresh green lettuce, and creamy dressing inside on a minimalist matte white ceramic plate.",
+      "note": "通用面饼卷炸鸡柳、生菜与酱汁",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 2707016,
+        "notes": "USDA Survey 通用炸鸡肉卷"
+      },
+      "en": {
+        "name": "Crispy chicken wrap",
+        "aliases": [
+          "Fried chicken wrap",
+          "Crispy chicken strip wrap"
+        ],
+        "units": [
+          "1 wrap"
+        ],
+        "note": "Generic flatbread wrap with fried chicken strips, lettuce, and sauce"
+      }
+    },
+    {
+      "key": "beef_wrap",
+      "name": "烤牛肉卷",
+      "aliases": [
+        "芝士牛肉卷",
+        "牛肉卷饼"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 185
+        }
+      ],
+      "popularity": 4,
+      "image": "beef_wrap.webp",
+      "image_prompt": "One golden baked savory beef wrap halved diagonally showing tender roasted beef strips and melted stretchy cheese inside on a minimalist matte white ceramic plate.",
+      "note": "烘烤面饼卷牛肉与芝士",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 167535,
+              "name": "面饼皮",
+              "grams": 60
+            },
+            {
+              "fdc_id": 171816,
+              "name": "烤牛肉",
+              "grams": 80
+            },
+            {
+              "fdc_id": 170899,
+              "name": "马苏里拉/切达芝士",
+              "grams": 25
+            },
+            {
+              "fdc_id": 170000,
+              "name": "洋葱青椒",
+              "grams": 25
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 5
+            }
+          ],
+          "cooked_yield": 0.94,
+          "serving_grams": 185
+        },
+        "notes": "通用烤芝士牛肉卷配方"
+      },
+      "en": {
+        "name": "Baked beef and cheese wrap",
+        "aliases": [
+          "Beef bake wrap",
+          "Cheese beef wrap",
+          "Baked beef wrap"
+        ],
+        "units": [
+          "1 wrap"
+        ],
+        "note": "Baked flatbread rolled with beef and cheese"
+      }
+    },
+    {
+      "key": "spaghetti_bolognese",
+      "name": "番茄肉酱意面",
+      "aliases": [
+        "意式肉酱面"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 300
+        },
+        {
+          "label": "1 小份",
+          "grams": 200
+        }
+      ],
+      "popularity": 5,
+      "image": "spaghetti_bolognese.webp",
+      "image_prompt": "One serving (300g) of twirled golden spaghetti noodles topped with rich red Italian beef tomato Bolognese sauce and a pinch of herbs on a minimalist matte white ceramic shallow bowl-plate.",
+      "note": "通用意面配番茄牛肉酱",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 167680,
+        "notes": "USDA SR Legacy 餐厅通用番茄肉酱意大利面"
+      },
+      "en": {
+        "name": "Spaghetti Bolognese",
+        "aliases": [
+          "Pasta Bolognese",
+          "Spaghetti with meat sauce",
+          "Meat sauce pasta"
+        ],
+        "units": [
+          "1 serving",
+          "1 small serving"
+        ],
+        "note": "Generic pasta with tomato beef sauce"
+      }
+    },
+    {
+      "key": "pasta_carbonara",
+      "name": "奶油培根意面",
+      "aliases": [
+        "白酱培根意面",
+        "奶油蘑菇意面"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 300
+        }
+      ],
+      "popularity": 4,
+      "image": "pasta_carbonara.webp",
+      "image_prompt": "One serving (300g) of creamy white Alfredo-sauced spaghetti tossed with crisp browned bacon bits and sliced mushrooms on a minimalist matte white ceramic shallow bowl-plate.",
+      "note": "含意面、浓奶油白酱与培根",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 169751,
+              "name": "熟意大利面",
+              "grams": 180
+            },
+            {
+              "fdc_id": 2705809,
+              "name": "奶油白酱",
+              "grams": 75
+            },
+            {
+              "fdc_id": 168322,
+              "name": "煎培根丁",
+              "grams": 30
+            },
+            {
+              "fdc_id": 169242,
+              "name": "口蘑片",
+              "grams": 25
+            }
+          ],
+          "cooked_yield": 0.98,
+          "serving_grams": 300
+        },
+        "notes": "奶油培根蘑菇意面配方"
+      },
+      "en": {
+        "name": "Creamy bacon pasta (carbonara)",
+        "aliases": [
+          "Pasta carbonara",
+          "Spaghetti carbonara",
+          "Creamy bacon pasta"
+        ],
+        "units": [
+          "1 serving"
+        ],
+        "note": "Pasta with rich white cream sauce and bacon"
+      }
+    },
+    {
+      "key": "fried_chicken_nuggets",
+      "name": "炸鸡块",
+      "aliases": [
+        "上校鸡块",
+        "黄金鸡块",
+        "鸡块"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "5 块",
+          "grams": 80
+        },
+        {
+          "label": "1 份(6 块)",
+          "grams": 100
+        }
+      ],
+      "popularity": 5,
+      "image": "fried_chicken_nuggets.webp",
+      "image_prompt": "Five crispy golden-brown bite-sized fried chicken nuggets neatly grouped on a minimalist round matte white ceramic plate.",
+      "note": "通用裹粉油炸鸡块",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173297,
+        "notes": "USDA SR Legacy 通用炸鸡块"
+      },
+      "en": {
+        "name": "Chicken nuggets",
+        "aliases": [
+          "Fried chicken nuggets",
+          "Crispy chicken nuggets"
+        ],
+        "units": [
+          "5 pieces",
+          "1 serving (6 pcs)"
+        ],
+        "note": "Generic battered deep-fried chicken nuggets"
+      }
+    },
+    {
+      "key": "fried_chicken_wings",
+      "name": "炸鸡翅",
+      "aliases": [
+        "香辣鸡翅",
+        "脆皮炸鸡翅"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "2 只(净肉)",
+          "grams": 80
+        },
+        {
+          "label": "1 份(4 只)",
+          "grams": 160
+        }
+      ],
+      "popularity": 5,
+      "image": "fried_chicken_wings.webp",
+      "image_prompt": "Two golden extra-crispy breaded fried chicken wings resting neatly on a minimalist round matte white ceramic plate.",
+      "note": "裹粉油炸带皮鸡翅，按去骨可食部分计",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170360,
+        "notes": "USDA SR Legacy 裹粉脆皮炸鸡翅"
+      },
+      "en": {
+        "name": "Fried chicken wings",
+        "aliases": [
+          "Crispy fried chicken wings",
+          "Spicy fried wings"
+        ],
+        "units": [
+          "2 wings (boneless)",
+          "1 serving (4 wings)"
+        ],
+        "note": "Breaded deep-fried skin-on wings; boneless edible weight"
+      }
+    },
+    {
+      "key": "popcorn_chicken",
+      "name": "鸡米花",
+      "aliases": [
+        "盐酥鸡",
+        "劲爆鸡米花"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 份",
+          "grams": 100
+        },
+        {
+          "label": "1 小份",
+          "grams": 70
+        }
+      ],
+      "popularity": 5,
+      "image": "popcorn_chicken.webp",
+      "image_prompt": "One neat mound (100g) of crisp golden-brown bite-sized fried popcorn chicken pieces on a minimalist round matte white ceramic plate.",
+      "note": "通用裹粉油炸鸡肉丁/条",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 173321,
+        "notes": "USDA SR Legacy 快餐脆皮鸡柳/鸡米花"
+      },
+      "en": {
+        "name": "Popcorn chicken",
+        "aliases": [
+          "Taiwanese popcorn chicken",
+          "Crispy chicken bites"
+        ],
+        "units": [
+          "1 serving",
+          "1 small serving"
+        ],
+        "note": "Generic breaded deep-fried chicken bites or strips"
+      }
+    },
+    {
+      "key": "french_fries",
+      "name": "薯条",
+      "aliases": [
+        "炸薯条",
+        "中份薯条"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 中份",
+          "grams": 110
+        },
+        {
+          "label": "1 小份",
+          "grams": 75
+        },
+        {
+          "label": "1 大份",
+          "grams": 150
+        }
+      ],
+      "popularity": 5,
+      "image": "french_fries.webp",
+      "image_prompt": "One medium portion (110g) of crisp golden-yellow salted French fries neatly piled on a minimalist round matte white ceramic plate.",
+      "note": "通用快餐油炸薯条",
+      "source": {
+        "quality": "measured",
+        "method": "usda",
+        "fdc_id": 170726,
+        "notes": "USDA SR Legacy 快餐油炸薯条"
+      },
+      "en": {
+        "name": "French fries",
+        "aliases": [
+          "Fries",
+          "Potato fries",
+          "Fast food fries"
+        ],
+        "units": [
+          "1 medium serving",
+          "1 small serving",
+          "1 large serving"
+        ],
+        "note": "Generic fast-food deep-fried French fries"
+      }
+    },
+    {
+      "key": "hot_dog",
+      "name": "热狗",
+      "aliases": [
+        "美式热狗",
+        "烤肠热狗"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 115
+        }
+      ],
+      "popularity": 4,
+      "image": "hot_dog.webp",
+      "image_prompt": "One classic hot dog with a glossy browned grilled pork sausage tucked inside a soft split golden bun topped with a neat thin zigzag of ketchup on a minimalist matte white ceramic plate.",
+      "note": "热狗面包夹猪肉烤肠与少量番茄酱",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 172796,
+              "name": "热狗面包",
+              "grams": 50
+            },
+            {
+              "fdc_id": 172964,
+              "name": "猪肉热狗肠",
+              "grams": 55
+            },
+            {
+              "fdc_id": 168556,
+              "name": "番茄酱",
+              "grams": 10
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 115
+        },
+        "notes": "经典美式热狗配方"
+      },
+      "en": {
+        "name": "Hot dog",
+        "aliases": [
+          "American hot dog",
+          "Frankfurter in a bun"
+        ],
+        "units": [
+          "1 hot dog"
+        ],
+        "note": "Hot dog bun with grilled pork sausage and a little ketchup"
+      }
+    },
+    {
+      "key": "poke_salad_bowl",
+      "name": "鸡胸轻食碗",
+      "aliases": [
+        "轻食沙拉碗",
+        "能量碗",
+        "健身轻食碗"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 碗",
+          "grams": 410
+        }
+      ],
+      "popularity": 5,
+      "image": "poke_salad_bowl.webp",
+      "image_prompt": "One vibrant fitness grain bowl (410g) neatly arranged with sliced cooked chicken breast, quinoa, halved boiled egg, green avocado slices, steamed broccoli, cherry tomatoes, and fresh leafy greens in a minimalist matte white ceramic bowl.",
+      "note": "无沙拉酱，含鸡胸、杂粮、鸡蛋、牛油果与时蔬",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 171477,
+              "name": "熟鸡胸肉",
+              "grams": 90
+            },
+            {
+              "fdc_id": 168917,
+              "name": "熟藜麦/糙米",
+              "grams": 80
+            },
+            {
+              "fdc_id": 169249,
+              "name": "混合生菜",
+              "grams": 70
+            },
+            {
+              "fdc_id": 170379,
+              "name": "西兰花",
+              "grams": 45
+            },
+            {
+              "ref": "egg",
+              "grams": 50
+            },
+            {
+              "fdc_id": 170457,
+              "name": "圣女果/玉米",
+              "grams": 45
+            },
+            {
+              "fdc_id": 171705,
+              "name": "牛油果",
+              "grams": 30
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 410
+        },
+        "notes": "健身鸡胸杂粮轻食碗配方(无酱)"
+      },
+      "en": {
+        "name": "Chicken breast grain salad bowl",
+        "aliases": [
+          "Chicken power bowl",
+          "Fitness salad bowl",
+          "Chicken poke bowl"
+        ],
+        "units": [
+          "1 bowl"
+        ],
+        "note": "No dressing; chicken breast, mixed grains, egg, avocado, and seasonal veg"
+      }
+    },
+    {
+      "key": "fried_chicken_drumstick",
+      "name": "脆皮炸鸡腿",
+      "aliases": [
+        "炸琵琶腿",
+        "炸手枪腿",
+        "炸鸡腿"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个(净肉)",
+          "grams": 120
+        }
+      ],
+      "popularity": 4,
+      "image": "fried_chicken_drumstick.webp",
+      "image_prompt": "One crispy golden-brown deep-fried breaded chicken drumstick resting neatly on a minimalist round matte white ceramic plate.",
+      "note": "仅计去骨可食肉与脆皮",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 173624,
+              "name": "裹粉炸带皮鸡腿肉",
+              "grams": 120
+            }
+          ],
+          "cooked_yield": 1.0,
+          "serving_grams": 120
+        },
+        "notes": "USDA SR Legacy 裹粉油炸带皮鸡腿肉"
+      },
+      "en": {
+        "name": "Crispy fried chicken drumstick",
+        "aliases": [
+          "Fried chicken drumstick",
+          "Fried chicken leg",
+          "Crispy fried chicken leg"
+        ],
+        "units": [
+          "1 drumstick (boneless)"
+        ],
+        "note": "Boneless edible meat and crispy skin only"
+      }
+    },
+    {
+      "key": "taco_beef",
+      "name": "牛肉塔可",
+      "aliases": [
+        "墨西哥牛肉卷",
+        "塔可"
+      ],
+      "category": "takeout",
+      "liquid": false,
+      "units": [
+        {
+          "label": "1 个",
+          "grams": 135
+        }
+      ],
+      "popularity": 3,
+      "image": "taco_beef.webp",
+      "image_prompt": "One folded soft Mexican beef taco filled with seasoned minced beef, crisp shredded green lettuce, diced red tomatoes, and grated cheddar cheese resting upright on a minimalist matte white ceramic plate.",
+      "note": "墨西哥风味牛肉生菜芝士塔可",
+      "source": {
+        "quality": "calculated",
+        "method": "recipe",
+        "recipe": {
+          "ingredients": [
+            {
+              "fdc_id": 167535,
+              "name": "玉米/面粉饼皮",
+              "grams": 40
+            },
+            {
+              "fdc_id": 171796,
+              "name": "炒牛肉末",
+              "grams": 55
+            },
+            {
+              "fdc_id": 169249,
+              "name": "生菜碎番茄丁",
+              "grams": 35
+            },
+            {
+              "fdc_id": 170899,
+              "name": "切达芝士碎",
+              "grams": 15
+            },
+            {
+              "ref": "vegetable_oil",
+              "grams": 4
+            }
+          ],
+          "cooked_yield": 0.92,
+          "serving_grams": 135
+        },
+        "notes": "通用牛肉塔可配方"
+      },
+      "en": {
+        "name": "Beef taco",
+        "aliases": [
+          "Mexican beef taco",
+          "Taco"
+        ],
+        "units": [
+          "1 taco"
+        ],
+        "note": "Mexican-style taco with beef, lettuce, and cheese"
+      }
+    }
+  ]
+}

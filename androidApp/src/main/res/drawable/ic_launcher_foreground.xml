@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Kilo A5 (Electric Lime): 45-degree split kinetic K, scaled 0.82 inside 66dp adaptive safe zone -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.82"
+        android:scaleY="0.82">
+        <path
+            android:fillColor="#FF14161A"
+            android:pathData="M35.5,27 H39.2 C40.5,27 41.5,28 41.5,29.3 V78.7 C41.5,80 40.5,81 39.2,81 H30.8 C29.5,81 28.5,80 28.5,78.7 V34.0 C28.5,33.4 28.7,32.8 29.2,32.3 L33.8,27.7 C34.3,27.2 34.9,27 35.5,27 Z" />
+        <path
+            android:fillColor="#FF14161A"
+            android:pathData="M62.6,27 H78.0 C79.6,27 80.4,28.9 79.3,30.0 L48.6,60.7 C47.5,61.8 45.6,61.0 45.6,59.4 V44.4 C45.6,43.7 45.9,43.1 46.3,42.6 L60.8,27.8 C61.3,27.3 61.9,27 62.6,27 Z" />
+        <path
+            android:fillAlpha="0.72"
+            android:fillColor="#FF14161A"
+            android:pathData="M57.1,58.3 L78.7,79.0 C79.8,80.1 79.1,81 77.6,81 H62.8 C62.1,81 61.5,80.7 61.0,80.2 L47.8,67.0 C46.9,66.1 46.9,64.7 47.8,63.8 L54.1,57.5 C55.0,56.6 56.2,57.4 57.1,58.3 Z" />
+    </group>
+</vector>

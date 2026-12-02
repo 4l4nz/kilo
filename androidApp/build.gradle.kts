@@ -14,7 +14,7 @@ android {
         applicationId = "app.kilo"
         minSdk = libs.versions.android.minSdk.get().toInt()
         targetSdk = libs.versions.android.targetSdk.get().toInt()
-        versionCode = 6
+        versionCode = 7
         versionName = "0.2.0"
         // The beta-only feedback button (KiloApp(feedback = …)); off in release builds.
         buildConfigField("boolean", "FEEDBACK", "false")
@@ -37,7 +37,7 @@ android {
         create("beta") {
             initWith(getByName("release"))
             matchingFallbacks += listOf("release")
-            versionNameSuffix = "-beta.5"
+            versionNameSuffix = "-beta.6"
             buildConfigField("boolean", "FEEDBACK", "true")
         }
     }
